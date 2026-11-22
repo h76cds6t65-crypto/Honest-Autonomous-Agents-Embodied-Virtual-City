@@ -1,0 +1,132 @@
+{
+  "blender": "5.2.3 LTS",
+  "assemblies": {
+    "Q_System_E_v01.blend": {
+      "components": 13,
+      "relative_libraries": 13,
+      "routes": 13,
+      "max_route_endpoint_mm": 2.9805960144484898e-05,
+      "reopened_after_relocation": true
+    },
+    "Q_System_B_v01.blend": {
+      "components": 11,
+      "relative_libraries": 11,
+      "routes": 5,
+      "max_route_endpoint_mm": 2.9816870751943667e-05,
+      "reopened_after_relocation": true
+    },
+    "Q_System_F_v01.blend": {
+      "components": 12,
+      "relative_libraries": 12,
+      "routes": 0,
+      "max_route_endpoint_mm": null,
+      "reopened_after_relocation": true
+    },
+    "Q_Organ_Systems_v01.blend": {
+      "components": 96,
+      "relative_libraries": 96,
+      "routes": 62,
+      "max_route_endpoint_mm": 5.960646373703944e-05,
+      "reopened_after_relocation": true
+    },
+    "Q_System_R_v01.blend": {
+      "components": 6,
+      "relative_libraries": 6,
+      "routes": 0,
+      "max_route_endpoint_mm": null,
+      "reopened_after_relocation": true
+    },
+    "Q_System_J_v01.blend": {
+      "components": 8,
+      "relative_libraries": 8,
+      "routes": 0,
+      "max_route_endpoint_mm": null,
+      "reopened_after_relocation": true
+    },
+    "Q_System_A_v01.blend": {
+      "components": 10,
+      "relative_libraries": 10,
+      "routes": 4,
+      "max_route_endpoint_mm": 1.9199706733309015e-06,
+      "reopened_after_relocation": true
+    },
+    "Q_System_C_v01.blend": {
+      "components": 6,
+      "relative_libraries": 6,
+      "routes": 5,
+      "max_route_endpoint_mm": 2.9860473315941913e-05,
+      "reopened_after_relocation": true
+    },
+    "Q_System_D_v01.blend": {
+      "components": 10,
+      "relative_libraries": 10,
+      "routes": 3,
+      "max_route_endpoint_mm": 5.9604644775390625e-05,
+      "reopened_after_relocation": true
+    },
+    "Q_System_H_v01.blend": {
+      "components": 9,
+      "relative_libraries": 9,
+      "routes": 2,
+      "max_route_endpoint_mm": 0.0,
+      "reopened_after_relocation": true
+    },
+    "Q_System_G_v01.blend": {
+      "components": 11,
+      "relative_libraries": 11,
+      "routes": 0,
+      "max_route_endpoint_mm": null,
+      "reopened_after_relocation": true
+    },
+    "GPT_Dragon_Q_v49_With_Organs_v01.blend": {
+      "components": 96,
+      "relative_libraries": 96,
+      "routes": 0,
+      "max_route_endpoint_mm": null,
+      "reopened_after_relocation": true,
+      "source_scene_objects_preserved": 584,
+      "hidden_overlays_enabled_for_measurement": [
+        "G02",
+        "G03",
+        "G08",
+        "J03",
+        "J04"
+      ],
+      "poses": {
+        "as_saved": {
+          "body_vertices": 86274,
+          "body_max_delta_mm": 0.0,
+          "head_vertices": 9715,
+          "head_max_delta_mm": 0.0
+        },
+        "rest": {
+          "body_vertices": 86274,
+          "body_max_delta_mm": 0.0,
+          "head_vertices": 9715,
+          "head_max_delta_mm": 0.0,
+          "max_anchor_delta_mm": 0.00018431718463976653,
+          "max_basis_difference": 1.7881393432617188e-07,
+          "anchors_over_0_03mm": {}
+        },
+        "sit": {
+          "body_vertices": 86274,
+          "body_max_delta_mm": 0.0,
+          "head_vertices": 9715,
+          "head_max_delta_mm": 0.0,
+          "max_anchor_delta_mm": 0.00018431718463976653,
+          "max_basis_difference": 1.7881393432617188e-07,
+          "anchors_over_0_03mm": {}
+        },
+        "knee_bend_120": {
+          "body_vertices": 86274,
+          "body_max_delta_mm": 0.0,
+          "head_vertices": 9715,
+          "head_max_delta_mm": 0.0,
+          "max_anchor_delta_mm": 0.00018431718463976653,
+          "max_basis_difference": 1.7881393432617188e-07,
+          "anchors_over_0_03mm": {}
+        }
+      }
+    }
+  }
+}
