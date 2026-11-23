@@ -1,0 +1,293 @@
+{
+ "component": "E08",
+ "run": "repeat",
+ "sha256": "137cdc0c55f61355a1a55ac67cd6f4bfc59577613350ba94d77a5cc5711c9d8b",
+ "meshes": {
+  "Anal_canal_fluid_domain": {
+   "vertices": 1442,
+   "faces": 2880,
+   "role": "fluid_domain",
+   "source": "Project v02 / local geometric engineering representation",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "external anal sphincter_FJ1450": {
+   "vertices": 250,
+   "faces": 368,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ1450 / external anal sphincter",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "external anal sphincter_FJ1450M": {
+   "vertices": 250,
+   "faces": 368,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ1450M / external anal sphincter",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "external anal sphincter_FJ2543": {
+   "vertices": 240,
+   "faces": 364,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2543 / external anal sphincter",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "external anal sphincter_FJ2548": {
+   "vertices": 250,
+   "faces": 368,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2548 / external anal sphincter",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Inner_external anal sphincter_FJ1450": {
+   "vertices": 250,
+   "faces": 368,
+   "role": "inner_reference",
+   "source": "BodyParts3D 4.0 FJ1450 / external anal sphincter / inward-scaled schematic layer",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "ports": 2,
+ "max_port_error_mm": 1.1679669853082211e-07,
+ "animation_columns": [
+  "strict_self_intersections",
+  "enclosed_signed_volume_mL_or_open_surface_integral",
+  "max_vertex_displacement_mm"
+ ],
+ "animations": {
+  "Anal_canal_fluid_domain": [
+   [
+    0,
+    0.06921189396624397,
+    0.0
+   ],
+   [
+    0,
+    0.06879357599636672,
+    0.01752085518091917
+   ],
+   [
+    0,
+    0.0676553280669955,
+    0.06596075750131636
+   ],
+   [
+    0,
+    0.06598676195906537,
+    0.13913579780204102
+   ],
+   [
+    0,
+    0.06398171478684869,
+    0.23086238174019502
+   ],
+   [
+    0,
+    0.06182294424252754,
+    0.33495653361188915
+   ],
+   [
+    0,
+    0.05967117972378816,
+    0.4452344145608937
+   ],
+   [
+    0,
+    0.05765856840659136,
+    0.555512320715934
+   ],
+   [
+    0,
+    0.05588647745638877,
+    0.6596066048534563
+   ],
+   [
+    0,
+    0.05442769797237815,
+    0.7513331100592251
+   ],
+   [
+    0,
+    0.05333298624601586,
+    0.8245082673952888
+   ],
+   [
+    0,
+    0.052642021015156436,
+    0.8729481316796468
+   ],
+   [
+    0,
+    0.05239871055058731,
+    0.890468839031634
+   ],
+   [
+    0,
+    0.05264202166800745,
+    0.8729481316796468
+   ],
+   [
+    0,
+    0.053332987192443886,
+    0.8245082626166561
+   ],
+   [
+    0,
+    0.05442769797237815,
+    0.7513331100592251
+   ],
+   [
+    0,
+    0.05588647912000278,
+    0.6596065531257216
+   ],
+   [
+    0,
+    0.05765856746712087,
+    0.555512378923595
+   ],
+   [
+    0,
+    0.05967117972378816,
+    0.4452344145608937
+   ],
+   [
+    0,
+    0.061822943341600274,
+    0.33495658108441645
+   ],
+   [
+    0,
+    0.06398171703229713,
+    0.23086230549875958
+   ],
+   [
+    0,
+    0.06598676195906537,
+    0.13913579780204102
+   ],
+   [
+    0,
+    0.06765532904870002,
+    0.0659607081650911
+   ],
+   [
+    0,
+    0.0687935774929132,
+    0.01752075983183684
+   ],
+   [
+    0,
+    0.06921189396624397,
+    0.0
+   ]
+  ]
+ },
+ "features": {
+  "Anal_canal_fluid_domain": "patent control lumen with localized sphincter narrowing"
+ },
+ "original_compartment_fixtures": {
+  "single": {
+   "in_volume_mL": 0.6000000000000004,
+   "remaining_mL": 0.006665397922945388,
+   "reached_outlet_mL": 0.5933346020770549,
+   "first_flow_s": 5.0,
+   "trace_s_stored_out_mL": [
+    [
+     1.9000000000000001,
+     0.2400000000000001,
+     0.0
+    ],
+    [
+     3.9000000000000004,
+     0.4800000000000003,
+     0.0
+    ],
+    [
+     4.9,
+     0.6000000000000004,
+     0.0
+    ],
+    [
+     6.9,
+     0.09917933293295199,
+     0.5008206670670484
+    ],
+    [
+     9.9,
+     0.006665397922945388,
+     0.5933346020770549
+    ]
+   ]
+  },
+  "retest": {
+   "in_volume_mL": 0.7440000000000001,
+   "remaining_mL": 0.008265093424452273,
+   "reached_outlet_mL": 0.7357349065755477,
+   "first_flow_s": 5.0,
+   "trace_s_stored_out_mL": [
+    [
+     1.9000000000000001,
+     0.29760000000000003,
+     0.0
+    ],
+    [
+     3.9000000000000004,
+     0.5952000000000001,
+     0.0
+    ],
+    [
+     4.9,
+     0.7440000000000001,
+     0.0
+    ],
+    [
+     6.9,
+     0.12298237283686037,
+     0.6210176271631397
+    ],
+    [
+     9.9,
+     0.008265093424452273,
+     0.7357349065755477
+    ]
+   ]
+  }
+ },
+ "geometry_problems": []
+}

@@ -1,0 +1,100 @@
+{
+ "component": "E12",
+ "run": "first",
+ "sha256": "354dea7c7a1d405bd05715379f12447289a6f688f7020604e29232ea39a24cd9",
+ "meshes": {
+  "Common_bile_duct_to_duodenum": {
+   "vertices": 682,
+   "faces": 1360,
+   "role": "bile_outflow",
+   "source": "Project v02 / local geometric engineering representation",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "common hepatic duct_FJ3079": {
+   "vertices": 684,
+   "faces": 1364,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ3079 / common hepatic duct",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "cystic duct_FJ3080": {
+   "vertices": 156,
+   "faces": 278,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ3080 / cystic duct",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "left hepatic duct_FJ3096": {
+   "vertices": 428,
+   "faces": 848,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ3096 / left hepatic duct",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "right hepatic duct_FJ3123": {
+   "vertices": 115,
+   "faces": 226,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ3123 / right hepatic duct",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "ports": 4,
+ "max_port_error_mm": 3.982613416762989e-07,
+ "animation_columns": [
+  "strict_self_intersections",
+  "enclosed_signed_volume_mL_or_open_surface_integral",
+  "max_vertex_displacement_mm"
+ ],
+ "animations": {},
+ "features": {
+  "Common_bile_duct_to_duodenum": "Common_bile_duct_to_duodenum"
+ },
+ "original_compartment_fixtures": {
+  "single": {
+   "injected_tracer_mmol": 2.4,
+   "residual_mmol": 0.6411247247180406,
+   "to_gallbladder_mmol": 0.8090826266297012,
+   "to_duodenum_mmol": 0.9497926486522579,
+   "unrelated_duct_mmol": 0.0
+  },
+  "retest": {
+   "injected_tracer_mmol": 2.976,
+   "residual_mmol": 0.794994658650371,
+   "to_gallbladder_mmol": 1.0032624570208293,
+   "to_duodenum_mmol": 1.1777428843287996,
+   "unrelated_duct_mmol": 0.0
+  }
+ },
+ "geometry_problems": []
+}

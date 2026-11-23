@@ -1,0 +1,75 @@
+{
+ "component": "E13",
+ "run": "repeat",
+ "sha256": "e27d0d90674f7879cebac5aa70627f53eb29a86585baf6cf1c16c7cd381d8ca8",
+ "meshes": {
+  "Reference_FJ1896_pancreatic_duct": {
+   "vertices": 3941,
+   "faces": 3368,
+   "role": "atlas_reference",
+   "source": "BodyParts3D 4.0 FJ1896 / pancreatic duct",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "pancreatic duct_FJ1896": {
+   "vertices": 3922,
+   "faces": 7840,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ1896 / pancreatic duct",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Inner_pancreatic duct_FJ1896": {
+   "vertices": 3922,
+   "faces": 7840,
+   "role": "inner_reference",
+   "source": "BodyParts3D 4.0 FJ1896 / pancreatic duct / inward-scaled schematic layer",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "ports": 2,
+ "max_port_error_mm": 5.576814376746259e-07,
+ "animation_columns": [
+  "strict_self_intersections",
+  "enclosed_signed_volume_mL_or_open_surface_integral",
+  "max_vertex_displacement_mm"
+ ],
+ "animations": {},
+ "features": {
+  "pancreatic duct_FJ1896": "continuous main duct swept along 140 stations measured on FJ1896; original atlas surface available as a hidden reference",
+  "Inner_pancreatic duct_FJ1896": "closed central fluid domain with recessed ends inside the main duct wall"
+ },
+ "original_compartment_fixtures": {
+  "single": {
+   "injected_tracer_mmol": 2.4,
+   "residual_mmol": 0.6411247247180406,
+   "to_gallbladder_mmol": 0.0,
+   "to_duodenum_mmol": 1.758875275281959,
+   "unrelated_duct_mmol": 0.0
+  },
+  "retest": {
+   "injected_tracer_mmol": 2.976,
+   "residual_mmol": 0.794994658650371,
+   "to_gallbladder_mmol": 0.0,
+   "to_duodenum_mmol": 2.181005341349629,
+   "unrelated_duct_mmol": 0.0
+  }
+ },
+ "geometry_problems": []
+}

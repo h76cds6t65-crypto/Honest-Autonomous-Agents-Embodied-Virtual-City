@@ -1,0 +1,169 @@
+{
+ "systems": {
+  "Q_System_H_v02.blend": {
+   "components": 9,
+   "routes": 2,
+   "endpoint_max_mm": 0.0,
+   "sha256": "543f32232accd96a271667d5863703f0a665217173de5371a5ff2f3210d00759",
+   "fps": 36.0,
+   "frame_range": [
+    1,
+    25
+   ]
+  },
+  "Q_System_F_v02.blend": {
+   "components": 12,
+   "routes": 0,
+   "endpoint_max_mm": 0,
+   "sha256": "519037af79530653e1f093f9118aeec7cfbc2afe3bf0d6560a414a5261e70c91",
+   "fps": 36.0,
+   "frame_range": [
+    1,
+    25
+   ]
+  },
+  "Q_Organ_Systems_v02.blend": {
+   "components": 96,
+   "routes": 62,
+   "endpoint_max_mm": 5.960646373703944e-05,
+   "sha256": "1a64ad76244570353c098be980e70d1a79556088fdf1171bf9d11838372919e4",
+   "fps": 36.0,
+   "frame_range": [
+    1,
+    25
+   ]
+  },
+  "Q_System_B_v02.blend": {
+   "components": 11,
+   "routes": 5,
+   "endpoint_max_mm": 2.9816870751943667e-05,
+   "sha256": "4eb75c9e0d773abdeb95dd054eca3b8f3a8df71d1dd01f3db250cbf1464c3a84",
+   "fps": 36.0,
+   "frame_range": [
+    1,
+    25
+   ]
+  },
+  "Q_System_C_v02.blend": {
+   "components": 6,
+   "routes": 5,
+   "endpoint_max_mm": 2.9860473315941913e-05,
+   "sha256": "66ead30425244d40d105e91d2ee3a6c155f12e6dab44ede0440688da8961d83f",
+   "fps": 36.0,
+   "frame_range": [
+    1,
+    25
+   ]
+  },
+  "Q_System_E_v02.blend": {
+   "components": 13,
+   "routes": 13,
+   "endpoint_max_mm": 2.9805960144484898e-05,
+   "sha256": "08fac924faa3cf57f4479056dbcb5be3ee143c75fe72961cc1b4a72a9ac6b2d2",
+   "fps": 36.0,
+   "frame_range": [
+    1,
+    25
+   ]
+  },
+  "Q_System_R_v02.blend": {
+   "components": 6,
+   "routes": 0,
+   "endpoint_max_mm": 0,
+   "sha256": "ed0873e12cd14d3e0d0edc8de53bd8af5c823b95131c167047b71f3f3f7018f6",
+   "fps": 36.0,
+   "frame_range": [
+    1,
+    25
+   ]
+  },
+  "Q_System_A_v02.blend": {
+   "components": 10,
+   "routes": 4,
+   "endpoint_max_mm": 1.9199706733309015e-06,
+   "sha256": "69e328132a4fc2816840d0f7e5bcf74b69e826cfb194108578448ed7648aee14",
+   "fps": 36.0,
+   "frame_range": [
+    1,
+    25
+   ]
+  },
+  "Q_System_D_v02.blend": {
+   "components": 10,
+   "routes": 3,
+   "endpoint_max_mm": 5.9604644775390625e-05,
+   "sha256": "e3f581b54130e94b4b16b4f4e55ea0d8c405fc7aa9ea9113988778127c2ad818",
+   "fps": 36.0,
+   "frame_range": [
+    1,
+    25
+   ]
+  },
+  "Q_System_G_v02.blend": {
+   "components": 11,
+   "routes": 0,
+   "endpoint_max_mm": 0,
+   "sha256": "86ff5862f912a394c388a8b05cbf0dd45b2426f4a3f141f689f526a07f71971c",
+   "fps": 36.0,
+   "frame_range": [
+    1,
+    25
+   ]
+  },
+  "Q_System_J_v02.blend": {
+   "components": 8,
+   "routes": 0,
+   "endpoint_max_mm": 0,
+   "sha256": "a8bcc3668c0bf859bd7807f062d106c37e46a77e789ac6161f6a5b2ff65124e3",
+   "fps": 36.0,
+   "frame_range": [
+    1,
+    25
+   ]
+  },
+  "GPT_Dragon_Q_v49_With_Organs_v02.blend": {
+   "components": 96,
+   "routes": 0,
+   "endpoint_max_mm": 0,
+   "sha256": "2591d25c2d4a08753d09af4890f36872e547ee11697529233450d705672bb888",
+   "fps": 24.0,
+   "frame_range": [
+    1,
+    72
+   ]
+  }
+ },
+ "original_comparison": "GPT_Dragon_Q_G1_v49.blend",
+ "source_sha256": "277c8c930fddb202d3c6c3019b97f8ff167f8b6aba272683894e4feeccd62bd7",
+ "body_head_eyes_max_mm": {
+  "as_saved": {
+   "body": 0.0,
+   "head": 0.0,
+   "eyeL": 0.0,
+   "eyeR": 0.0
+  },
+  "rest": {
+   "body": 0.0,
+   "head": 0.0,
+   "eyeL": 0.0,
+   "eyeR": 0.0
+  },
+  "sit": {
+   "body": 0.0,
+   "head": 0.0,
+   "eyeL": 0.0,
+   "eyeR": 0.0
+  },
+  "knee_bend_120": {
+   "body": 0.0,
+   "head": 0.0,
+   "eyeL": 0.0,
+   "eyeR": 0.0
+  }
+ },
+ "anchor_max_mm": {
+  "rest": 0.00018431718463976653,
+  "sit": 0.00018431718463976653,
+  "knee_bend_120": 0.00018431718463976653
+ }
+}

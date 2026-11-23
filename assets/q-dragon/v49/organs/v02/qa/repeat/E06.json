@@ -1,0 +1,150 @@
+{
+ "component": "E06",
+ "run": "repeat",
+ "sha256": "95c6ad2c0ce8f788663df01f350f3fc58282e5de9a67ee2a9282ea3f19f21d34",
+ "meshes": {
+  "ascending colon_FJ2566": {
+   "vertices": 1812,
+   "faces": 3310,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2566 / ascending colon",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "transverse colon_FJ2572": {
+   "vertices": 1738,
+   "faces": 3472,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2572 / transverse colon",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "descending colon_FJ2567": {
+   "vertices": 3039,
+   "faces": 5588,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2567 / descending colon",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Sigmoid_target_segment": {
+   "vertices": 3074,
+   "faces": 6144,
+   "role": "anatomy",
+   "source": "Project procedural geometry",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "ports": 2,
+ "max_port_error_mm": 8.488884966591754e-07,
+ "animation_columns": [
+  "strict_self_intersections",
+  "enclosed_signed_volume_mL_or_open_surface_integral",
+  "max_vertex_displacement_mm"
+ ],
+ "animations": {},
+ "features": {
+  "ascending colon_FJ2566": "atlas mesh locally repositioned to clear kidneys, urethra and abdominal neighbours",
+  "transverse colon_FJ2572": "atlas mesh locally repositioned to clear kidneys, urethra and abdominal neighbours",
+  "descending colon_FJ2567": "atlas mesh locally repositioned to clear kidneys, urethra and abdominal neighbours",
+  "Sigmoid_target_segment": "pelvic sigmoid route from the descending colon to the native rectum"
+ },
+ "original_compartment_fixtures": {
+  "single": {
+   "input_tracer": 2.4,
+   "unit": "mL",
+   "lumen_remaining": 0.641124724718041,
+   "outlet_names": [
+    "recovered_water",
+    "downstream_water"
+   ],
+   "outlets": [
+    1.459866478484026,
+    0.29900879679793313
+   ],
+   "segment_recovery_mL_mmol": [
+    [
+     "ascending",
+     0.384,
+     0.010799999999999999
+    ],
+    [
+     "transverse",
+     0.32256,
+     0.009503999999999999
+    ],
+    [
+     "descending",
+     0.27095040000000004,
+     0.00836352
+    ],
+    [
+     "sigmoid",
+     0.227598336,
+     0.007359897599999999
+    ]
+   ],
+   "rectal_in_mL": 1.194891264,
+   "rectal_in_mmol": 0.053972582399999997
+  },
+  "retest": {
+   "input_tracer": 2.976,
+   "unit": "mL",
+   "lumen_remaining": 0.794994658650371,
+   "outlet_names": [
+    "recovered_water",
+    "downstream_water"
+   ],
+   "outlets": [
+    1.8102344333201923,
+    0.3707709080294371
+   ],
+   "segment_recovery_mL_mmol": [
+    [
+     "ascending",
+     0.47616,
+     0.013391999999999998
+    ],
+    [
+     "transverse",
+     0.3999744,
+     0.011784959999999999
+    ],
+    [
+     "descending",
+     0.33597849599999996,
+     0.010370764799999998
+    ],
+    [
+     "sigmoid",
+     0.28222193663999995,
+     0.009126273023999999
+    ]
+   ],
+   "rectal_in_mL": 1.4816651673599996,
+   "rectal_in_mmol": 0.06692600217599999
+  }
+ },
+ "geometry_problems": []
+}

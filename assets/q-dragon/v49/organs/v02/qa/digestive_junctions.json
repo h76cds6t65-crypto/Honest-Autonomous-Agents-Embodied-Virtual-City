@@ -1,0 +1,284 @@
+{
+ "rest": {
+  "1": {
+   "D10-E01": {
+    "proper_surface_crossings": 160,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E01-E02": {
+    "proper_surface_crossings": 26,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E02-E03": {
+    "proper_surface_crossings": 126,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E03-E04": {
+    "proper_surface_crossings": 203,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E04-ascending": {
+    "proper_surface_crossings": 132,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "ascending-transverse": {
+    "proper_surface_crossings": 59,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "transverse-descending": {
+    "proper_surface_crossings": 42,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "descending-sigmoid": {
+    "proper_surface_crossings": 123,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "sigmoid-E07": {
+    "proper_surface_crossings": 255,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E07-E08": {
+    "proper_surface_crossings": 194,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E04-E05": {
+    "proper_surface_crossings": 85,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   }
+  },
+  "13": {
+   "D10-E01": {
+    "proper_surface_crossings": 160,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E01-E02": {
+    "proper_surface_crossings": 26,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E02-E03": {
+    "proper_surface_crossings": 126,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E03-E04": {
+    "proper_surface_crossings": 203,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E04-ascending": {
+    "proper_surface_crossings": 132,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "ascending-transverse": {
+    "proper_surface_crossings": 59,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "transverse-descending": {
+    "proper_surface_crossings": 42,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "descending-sigmoid": {
+    "proper_surface_crossings": 123,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "sigmoid-E07": {
+    "proper_surface_crossings": 240,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E07-E08": {
+    "proper_surface_crossings": 273,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E04-E05": {
+    "proper_surface_crossings": 85,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   }
+  }
+ },
+ "sit": {
+  "1": {
+   "D10-E01": {
+    "proper_surface_crossings": 166,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E01-E02": {
+    "proper_surface_crossings": 88,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E02-E03": {
+    "proper_surface_crossings": 227,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E03-E04": {
+    "proper_surface_crossings": 198,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E04-ascending": {
+    "proper_surface_crossings": 138,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "ascending-transverse": {
+    "proper_surface_crossings": 59,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "transverse-descending": {
+    "proper_surface_crossings": 42,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "descending-sigmoid": {
+    "proper_surface_crossings": 123,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "sigmoid-E07": {
+    "proper_surface_crossings": 186,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E07-E08": {
+    "proper_surface_crossings": 201,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E04-E05": {
+    "proper_surface_crossings": 89,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   }
+  },
+  "13": {
+   "D10-E01": {
+    "proper_surface_crossings": 166,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E01-E02": {
+    "proper_surface_crossings": 88,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E02-E03": {
+    "proper_surface_crossings": 227,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E03-E04": {
+    "proper_surface_crossings": 198,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E04-ascending": {
+    "proper_surface_crossings": 138,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "ascending-transverse": {
+    "proper_surface_crossings": 59,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "transverse-descending": {
+    "proper_surface_crossings": 42,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "descending-sigmoid": {
+    "proper_surface_crossings": 123,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "sigmoid-E07": {
+    "proper_surface_crossings": 195,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E07-E08": {
+    "proper_surface_crossings": 290,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E04-E05": {
+    "proper_surface_crossings": 89,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   }
+  }
+ },
+ "knee_bend_120": {
+  "1": {
+   "D10-E01": {
+    "proper_surface_crossings": 160,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E01-E02": {
+    "proper_surface_crossings": 26,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E02-E03": {
+    "proper_surface_crossings": 126,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E03-E04": {
+    "proper_surface_crossings": 203,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E04-ascending": {
+    "proper_surface_crossings": 132,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "ascending-transverse": {
+    "proper_surface_crossings": 59,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "transverse-descending": {
+    "proper_surface_crossings": 42,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "descending-sigmoid": {
+    "proper_surface_crossings": 123,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "sigmoid-E07": {
+    "proper_surface_crossings": 255,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E07-E08": {
+    "proper_surface_crossings": 194,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E04-E05": {
+    "proper_surface_crossings": 85,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   }
+  },
+  "13": {
+   "D10-E01": {
+    "proper_surface_crossings": 160,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E01-E02": {
+    "proper_surface_crossings": 26,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E02-E03": {
+    "proper_surface_crossings": 126,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E03-E04": {
+    "proper_surface_crossings": 203,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E04-ascending": {
+    "proper_surface_crossings": 132,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "ascending-transverse": {
+    "proper_surface_crossings": 59,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "transverse-descending": {
+    "proper_surface_crossings": 42,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "descending-sigmoid": {
+    "proper_surface_crossings": 123,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "sigmoid-E07": {
+    "proper_surface_crossings": 240,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E07-E08": {
+    "proper_surface_crossings": 273,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   },
+   "E04-E05": {
+    "proper_surface_crossings": 85,
+    "symmetric_vertex_to_surface_min_mm_if_separate": null
+   }
+  }
+ }
+}

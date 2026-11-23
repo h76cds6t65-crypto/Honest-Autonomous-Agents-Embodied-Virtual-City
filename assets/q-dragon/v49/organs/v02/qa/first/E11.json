@@ -1,0 +1,135 @@
+{
+ "component": "E11",
+ "run": "first",
+ "sha256": "95cce024279ff729ee1eeed59ed65932262e42bafa419d9ab4678492a78110b3",
+ "meshes": {
+  "VH_F_tail_of_pancreas": {
+   "vertices": 8147,
+   "faces": 3997,
+   "role": "anatomy",
+   "source": "HuBMAP HRA: 3d-vh-f-pancreas / VH_F_tail_of_pancreas",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 69
+  },
+  "VH_F_body_of_pancreas": {
+   "vertices": 7373,
+   "faces": 3595,
+   "role": "anatomy",
+   "source": "HuBMAP HRA: 3d-vh-f-pancreas / VH_F_body_of_pancreas",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 143
+  },
+  "VH_F_ucinate_process1": {
+   "vertices": 1709,
+   "faces": 831,
+   "role": "anatomy",
+   "source": "HuBMAP HRA: 3d-vh-f-pancreas / VH_F_ucinate_process1",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 79
+  },
+  "VH_F_head_of_pancreas": {
+   "vertices": 1935,
+   "faces": 3725,
+   "role": "anatomy",
+   "source": "HuBMAP HRA: 3d-vh-f-pancreas / VH_F_head_of_pancreas",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 145
+  },
+  "VH_F_neck_of_pancreas": {
+   "vertices": 1548,
+   "faces": 738,
+   "role": "anatomy",
+   "source": "HuBMAP HRA: 3d-vh-f-pancreas / VH_F_neck_of_pancreas",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 140
+  },
+  "Islet_signal_region": {
+   "vertices": 418,
+   "faces": 832,
+   "role": "anatomy",
+   "source": "Project procedural geometry",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "ports": 2,
+ "max_port_error_mm": 2.16761643479919e-07,
+ "animation_columns": [
+  "strict_self_intersections",
+  "enclosed_signed_volume_mL_or_open_surface_integral",
+  "max_vertex_displacement_mm"
+ ],
+ "animations": {},
+ "features": {
+  "VH_F_head_of_pancreas": "exact weld and duplicate removal; local fairing of intersecting triangles"
+ },
+ "original_compartment_fixtures": {
+  "single": {
+   "channels": [
+    "digestive_juice_mL_s",
+    "hormone_signal_AU"
+   ],
+   "meal_and_glucose": [
+    0.0117,
+    0.1012
+   ],
+   "glucose_only": [
+    0.0,
+    0.1012
+   ],
+   "meal_only": [
+    0.0117,
+    0.0
+   ]
+  },
+  "retest": {
+   "channels": [
+    "digestive_juice_mL_s",
+    "hormone_signal_AU"
+   ],
+   "meal_and_glucose": [
+    0.014508,
+    0.12548800000000002
+   ],
+   "glucose_only": [
+    0.0,
+    0.12548800000000002
+   ],
+   "meal_only": [
+    0.014508,
+    0.0
+   ]
+  }
+ },
+ "geometry_problems": []
+}

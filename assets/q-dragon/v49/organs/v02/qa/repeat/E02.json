@@ -1,0 +1,373 @@
+{
+ "component": "E02",
+ "run": "repeat",
+ "sha256": "0a5bfed1549d058096d73112e5497745cd9566f75b763c13472abefa6ff0c995",
+ "meshes": {
+  "Jejunal_villi_sample": {
+   "vertices": 730,
+   "faces": 1440,
+   "role": "mucosa_detail",
+   "source": "Project v02 / local geometric engineering representation",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Jejunoileal_junction": {
+   "vertices": 1624,
+   "faces": 3248,
+   "role": "junction_wall",
+   "source": "Project Q49 / measured inter-organ junction",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "proximal part of jejunum_FJ2606": {
+   "vertices": 207,
+   "faces": 320,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2606 / proximal part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "proximal part of jejunum_FJ2617": {
+   "vertices": 135,
+   "faces": 234,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2617 / proximal part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "proximal part of jejunum_FJ2622": {
+   "vertices": 99,
+   "faces": 160,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2622 / proximal part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "proximal part of jejunum_FJ2623": {
+   "vertices": 206,
+   "faces": 386,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2623 / proximal part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "proximal part of jejunum_FJ2624": {
+   "vertices": 94,
+   "faces": 172,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2624 / proximal part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "proximal part of jejunum_FJ2625": {
+   "vertices": 79,
+   "faces": 152,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2625 / proximal part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "proximal part of jejunum_FJ2626": {
+   "vertices": 188,
+   "faces": 330,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2626 / proximal part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "proximal part of jejunum_FJ2627": {
+   "vertices": 99,
+   "faces": 190,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2627 / proximal part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "middle part of jejunum_FJ2607": {
+   "vertices": 127,
+   "faces": 240,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2607 / middle part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "middle part of jejunum_FJ2608": {
+   "vertices": 133,
+   "faces": 262,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2608 / middle part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "middle part of jejunum_FJ2609": {
+   "vertices": 98,
+   "faces": 192,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2609 / middle part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "middle part of jejunum_FJ2610": {
+   "vertices": 156,
+   "faces": 296,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2610 / middle part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "middle part of jejunum_FJ2628": {
+   "vertices": 128,
+   "faces": 236,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2628 / middle part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "distal part of jejunum_FJ2611": {
+   "vertices": 123,
+   "faces": 226,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2611 / distal part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "distal part of jejunum_FJ2612": {
+   "vertices": 134,
+   "faces": 248,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2612 / distal part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "distal part of jejunum_FJ2613": {
+   "vertices": 91,
+   "faces": 176,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2613 / distal part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "distal part of jejunum_FJ2614": {
+   "vertices": 120,
+   "faces": 232,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2614 / distal part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "distal part of jejunum_FJ2615": {
+   "vertices": 147,
+   "faces": 264,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2615 / distal part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "distal part of jejunum_FJ2616": {
+   "vertices": 233,
+   "faces": 444,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2616 / distal part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "distal part of jejunum_FJ2618": {
+   "vertices": 117,
+   "faces": 222,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2618 / distal part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "distal part of jejunum_FJ2619": {
+   "vertices": 142,
+   "faces": 260,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2619 / distal part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "distal part of jejunum_FJ2620": {
+   "vertices": 154,
+   "faces": 284,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2620 / distal part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "distal part of jejunum_FJ2621": {
+   "vertices": 278,
+   "faces": 500,
+   "role": "anatomy",
+   "source": "BodyParts3D 4.0 FJ2621 / distal part of jejunum",
+   "self_crossings": 0,
+   "duplicate": 0,
+   "nonmanifold": 0,
+   "winding": 0,
+   "loose": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "ports": 5,
+ "max_port_error_mm": 4.6076062089438455e-07,
+ "animation_columns": [
+  "strict_self_intersections",
+  "enclosed_signed_volume_mL_or_open_surface_integral",
+  "max_vertex_displacement_mm"
+ ],
+ "animations": {},
+ "features": {
+  "Jejunal_villi_sample": "Jejunal_villi_sample",
+  "Jejunoileal_junction": "hollow engineering junction registered to adjacent native surfaces"
+ },
+ "original_compartment_fixtures": {
+  "single": {
+   "input_tracer": 2.4,
+   "unit": "g",
+   "lumen_remaining": 0.641124724718041,
+   "outlet_names": [
+    "portal",
+    "lymph"
+   ],
+   "outlets": [
+    1.2663901982030106,
+    0.4924850770789486
+   ]
+  },
+  "retest": {
+   "input_tracer": 2.976,
+   "unit": "g",
+   "lumen_remaining": 0.794994658650371,
+   "outlet_names": [
+    "portal",
+    "lymph"
+   ],
+   "outlets": [
+    1.570323845771733,
+    0.6106814955778963
+   ]
+  }
+ },
+ "geometry_problems": []
+}

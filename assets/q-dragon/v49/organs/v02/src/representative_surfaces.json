@@ -1,0 +1,191 @@
+{
+ "A01": [
+  "VH_F_left_cardiac_atrium",
+  "VH_F_left_ventricle",
+  "VH_F_right_cardiac_atrium",
+  "VH_F_right_ventricle"
+ ],
+ "A02": [
+  "VH_F_left_anterior_basal_bronchopulmonary_segment",
+  "VH_F_left_lateral_basal_bronchopulmonary_segment",
+  "VH_F_left_medial_basal_bronchopulmonary_segment",
+  "VH_F_left_posterior_basal_bronchopulmonary_segment",
+  "VH_F_left_superior_bronchopulmonary_segment",
+  "VH_F_left_anterior_bronchopulmonary_segment",
+  "VH_F_left_apical_bronchopulmonary_segment",
+  "VH_F_left_posterior_bronchopulmonary_segment",
+  "VH_F_lingula_inferior_bronchopulmonary_segment",
+  "VH_F_lingula_superior_bronchopulmonary_segment"
+ ],
+ "A03": [
+  "VH_F_right_anterior_basal_bronchopulmonary_segment",
+  "VH_F_right_lateral_basal_bronchopulmonary_segment",
+  "VH_F_right_medial_basal_bronchopulmonary_segment",
+  "VH_F_right_posterior_basal_bronchopulmonary_segment",
+  "VH_F_right_superior_bronchopulmonary_segment",
+  "VH_F_right_lateral_bronchopulmonary_segmennt",
+  "VH_F_right_medial_bronchopulmonary_segment",
+  "VH_F_right_anterior_bronchopulmonary_segm",
+  "VH_F_right_apical_bronchopulmonary_segment",
+  "VH_F_right_posterior_bronchopulmonary_segment"
+ ],
+ "A09": [
+  "Parietal_surface"
+ ],
+ "A10": [
+  "Parietal_surface"
+ ],
+ "C01": [
+  "VH_F_kidney_capsule_L"
+ ],
+ "C02": [
+  "VH_F_kidney_capsule_R"
+ ],
+ "C03": [
+  "left ureter_FJ3144"
+ ],
+ "C04": [
+  "right ureter_FJ3146"
+ ],
+ "C05": [
+  "urinary bladder_FJ3149"
+ ],
+ "C06": [
+  "Urethral_lumen",
+  "External_sphincter"
+ ],
+ "D10": [
+  "stomach_FJ2564",
+  "Pyloroduodenal_junction"
+ ],
+ "E01": [
+  "duodenum_FJ2573"
+ ],
+ "E02": [
+  "proximal part of jejunum_FJ2606",
+  "proximal part of jejunum_FJ2617",
+  "proximal part of jejunum_FJ2622",
+  "proximal part of jejunum_FJ2623",
+  "proximal part of jejunum_FJ2624",
+  "proximal part of jejunum_FJ2625",
+  "proximal part of jejunum_FJ2626",
+  "proximal part of jejunum_FJ2627",
+  "middle part of jejunum_FJ2607",
+  "middle part of jejunum_FJ2608",
+  "middle part of jejunum_FJ2609",
+  "middle part of jejunum_FJ2610",
+  "middle part of jejunum_FJ2628",
+  "distal part of jejunum_FJ2611",
+  "distal part of jejunum_FJ2612",
+  "distal part of jejunum_FJ2613",
+  "distal part of jejunum_FJ2614",
+  "distal part of jejunum_FJ2615",
+  "distal part of jejunum_FJ2616",
+  "distal part of jejunum_FJ2618",
+  "distal part of jejunum_FJ2619",
+  "distal part of jejunum_FJ2620",
+  "distal part of jejunum_FJ2621",
+  "Jejunoileal_junction"
+ ],
+ "E03": [
+  "proximal part of ileum_FJ2574",
+  "proximal part of ileum_FJ2575",
+  "proximal part of ileum_FJ2585",
+  "proximal part of ileum_FJ2596",
+  "proximal part of ileum_FJ2600",
+  "proximal part of ileum_FJ2601",
+  "proximal part of ileum_FJ2602",
+  "proximal part of ileum_FJ2603",
+  "proximal part of ileum_FJ2604",
+  "proximal part of ileum_FJ2605",
+  "middle part of ileum_FJ2576",
+  "middle part of ileum_FJ2577",
+  "middle part of ileum_FJ2578",
+  "middle part of ileum_FJ2579",
+  "middle part of ileum_FJ2580",
+  "middle part of ileum_FJ2581",
+  "middle part of ileum_FJ2582",
+  "middle part of ileum_FJ2583",
+  "middle part of ileum_FJ2584",
+  "middle part of ileum_FJ2586",
+  "distal part of ileum_FJ2587",
+  "distal part of ileum_FJ2588",
+  "distal part of ileum_FJ2589",
+  "distal part of ileum_FJ2590",
+  "distal part of ileum_FJ2591",
+  "distal part of ileum_FJ2592",
+  "distal part of ileum_FJ2593",
+  "distal part of ileum_FJ2594",
+  "distal part of ileum_FJ2595",
+  "distal part of ileum_FJ2597",
+  "distal part of ileum_FJ2598",
+  "cecum_FJ2599",
+  "Ileocecal_junction"
+ ],
+ "E04": [
+  "cecum_FJ2599"
+ ],
+ "E05": [
+  "appendix_FJ2565"
+ ],
+ "E06": [
+  "ascending colon_FJ2566",
+  "transverse colon_FJ2572",
+  "descending colon_FJ2567",
+  "Sigmoid_target_segment"
+ ],
+ "E07": [
+  "rectum_FJ2571",
+  "Anorectal_junction"
+ ],
+ "E08": [
+  "external anal sphincter_FJ1450",
+  "external anal sphincter_FJ1450M",
+  "external anal sphincter_FJ2543",
+  "external anal sphincter_FJ2548",
+  "Anal_canal_fluid_domain"
+ ],
+ "E09": [
+  "VH_F_capsule_of_the_liver"
+ ],
+ "E10": [
+  "gallbladder_FJ2817",
+  "Gallbladder_neck_outlet"
+ ],
+ "E11": [
+  "VH_F_tail_of_pancreas",
+  "VH_F_body_of_pancreas",
+  "VH_F_ucinate_process1",
+  "VH_F_head_of_pancreas",
+  "VH_F_neck_of_pancreas"
+ ],
+ "E12": [
+  "common hepatic duct_FJ3079",
+  "cystic duct_FJ3080",
+  "left hepatic duct_FJ3096",
+  "right hepatic duct_FJ3123",
+  "Common_bile_duct_to_duodenum"
+ ],
+ "E13": [
+  "pancreatic duct_FJ1896"
+ ],
+ "B11": [
+  "trunk of left portal vein_FJ3102",
+  "trunk of right portal vein_FJ3122",
+  "left portal vein_FJ1893",
+  "left portal vein_FJ2404",
+  "caudate lobe branch of left portal vein_FJ3124",
+  "lateral inferior segmental branch of left portal vein_FJ3125",
+  "lateral superior segmental branch of left portal vein_FJ3126",
+  "medial superior segmental branch of left portal vein_FJ3127",
+  "medial inferior segmental branch of left portal vein_FJ3128",
+  "right portal vein_FJ1913",
+  "caudate lobe branch of right portal vein_FJ1914",
+  "right portal vein_FJ2405",
+  "anterior superior segmental branch of right portal vein_FJ3073",
+  "anterior inferior segmental branch of right portal vein_FJ3074",
+  "posterior inferior segmental branch of right portal vein_FJ311",
+  "right portal vein_FJ3112",
+  "right portal vein_FJ3113"
+ ]
+}

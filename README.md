@@ -4,7 +4,8 @@
 
 ## 從這裡開始
 
-- [Q 型龍娘 v49 器官整合版與預覽](assets/q-dragon/v49/organs/v01/) · [96 件獨立 Blender 模型](assets/q-dragon/v49/organs/v01/Components.md) · [兩輪測試及裝配紀錄](assets/q-dragon/v49/organs/v01/Validation.md) · [96 件最新複驗與更正](assets/q-dragon/v49/organs/audits/v01-mesh/) · [右肺 v02 候選](assets/q-dragon/v49/organs/candidates/v02-c01/)
+- [Q 型龍娘 v49 器官模型 v02](assets/q-dragon/v49/organs/v02/) · [23 件修訂與四段結腸](assets/q-dragon/v49/organs/v02/Components.md) · [104 頁八視角圖錄](assets/q-dragon/v49/organs/v02/Q_Dragon_v49_Organ_Multiview.pdf) · [穿衣角色與 96 件器官](assets/q-dragon/v49/organs/v02/systems/GPT_Dragon_Q_v49_With_Organs_v02.blend)
+- [Q 型龍娘 v49 器官 v01 整合版與預覽](assets/q-dragon/v49/organs/v01/) · [96 件獨立 Blender 模型](assets/q-dragon/v49/organs/v01/Components.md) · [兩輪測試及裝配紀錄](assets/q-dragon/v49/organs/v01/Validation.md) · [v01 的 96 件複驗與更正](assets/q-dragon/v49/organs/audits/v01-mesh/) · [右肺 v02 候選](assets/q-dragon/v49/organs/candidates/v02-c01/)
 - [Q 型龍娘 v48 測試基準](docs/v2.37/Q_DRAGON_V48_TESTS_ZH-TW.md) · [Q-form v48 tests](docs/v2.37/Q_DRAGON_V48_TESTS_EN.md) · [下載模型與 14 張底圖](assets/q-dragon/v48/)
 - [v2.37 研究基線與開發交接](docs/v2.37/README_ZH-TW.md) · [English v2.37](docs/v2.37/README_EN.md)
 - [v2.36 研究基線與開發交接](docs/v2.36/README_ZH-TW.md) · [English v2.36](docs/v2.36/README_EN.md)
