@@ -26,7 +26,7 @@ def save_pdf_page(pdf,page,key,title):
     pdf.bookmarkPage(key);pdf.addOutlineEntry(title,key,level=0,closed=False)
     stream=io.BytesIO();page.save(stream,'JPEG',quality=92,optimize=True);stream.seek(0)
     pdf.drawImage(ImageReader(stream),0,0,680,455);pdf.showPage()
-def main(cache):
+def main(cache,output_root=P):
     reg=load(cache/'index.json');rep=load(P/'src/representative_surfaces.json')
     libfile=cache/'raster.so';subprocess.run(['cc','-O3','-fPIC','-shared',str(P/'src/raster.c'),'-lm','-o',str(libfile)],check=True)
     lib=ctypes.CDLL(str(libfile));arr=lambda t:ndpointer(dtype=t,flags='C_CONTIGUOUS')
@@ -102,11 +102,11 @@ def main(cache):
         return name,page
     order=[*REGIONS,*ORDER,*SPLIT,*[k for k in reg if k not in ORDER]]
     assert len(order)==104
-    pdf=canvas.Canvas(str(P/'Q_Dragon_v49_Organ_Multiview.pdf'),pagesize=(680,455),pageCompression=1)
+    pdf=canvas.Canvas(str(output_root/'Q_Dragon_v49_Organ_Multiview.pdf'),pagesize=(680,455),pageCompression=1)
     pdf.setTitle('自成之境｜Q 型龍娘 v49 器官八視角圖錄');pdf.setAuthor('自成之境')
     for i,code in enumerate(order,1):
         title,page=page_for(code,i);save_pdf_page(pdf,page,code,title if code in REGIONS else code+' '+title)
-    pdf.save();write(P/'qa/multiview_coverage.json',dict(count=len(order),angles=[v[0] for v in VIEWS],subjects=metrics))
+    pdf.save();write(output_root/'qa/multiview_coverage.json',dict(count=len(order),angles=[v[0] for v in VIEWS],subjects=metrics))
     overview=Image.new('RGB',(1540,1214),BG);d=ImageDraw.Draw(overview)
     d.text((43,29),'自成之境   /   Q 型龍娘 v49',font=font(21,1),fill='#507d69',anchor='lt')
     d.text((40,73),'器官裝配的背面與側面',font=font(49,1),fill=INK,anchor='lt')
@@ -119,5 +119,5 @@ def main(cache):
             tile=topviews[code][i].resize((244,211),Image.Resampling.LANCZOS);overview.paste(tile,(239+j*319,y))
         d.line((42,y+219,1496,y+219),fill=FAINT)
     d.text((44,1162),'左右依角色自身。每一列共用同一倍率，胸膜及肝被膜採固定剖視。完整圖錄含八個方向。',font=font(21),fill=MUTED,anchor='lt')
-    overview.save(P/'Organ_Multiview_Overview.png',optimize=True)
+    overview.save(output_root/'Organ_Multiview_Overview.png',optimize=True)
 if __name__=='__main__':main(Path(sys.argv[-1]))

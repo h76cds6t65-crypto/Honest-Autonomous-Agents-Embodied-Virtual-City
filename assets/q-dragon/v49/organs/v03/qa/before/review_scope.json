@@ -1,0 +1,43 @@
+{
+ "character_sha256": "2591d25c2d4a08753d09af4890f36872e547ee11697529233450d705672bb888",
+ "organ_ids": [
+  "A01",
+  "A02",
+  "A03",
+  "A09",
+  "A10",
+  "C01",
+  "C02",
+  "C03",
+  "C04",
+  "C05",
+  "C06",
+  "D10",
+  "E01",
+  "E02",
+  "E03",
+  "E04",
+  "E05",
+  "E06",
+  "E07",
+  "E08",
+  "E09",
+  "E10",
+  "E11",
+  "E12",
+  "E13",
+  "B11"
+ ],
+ "pairs_tested_per_condition": 325,
+ "reference_contact_counts_reproduced": true,
+ "poses": [
+  "rest",
+  "sit",
+  "knee_bend_120"
+ ],
+ "frames": [
+  1,
+  13
+ ],
+ "depth": "maximum nearest-surface distance for inside vertices of intersecting triangles; open targets omitted"
+}

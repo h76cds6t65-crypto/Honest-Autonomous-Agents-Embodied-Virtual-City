@@ -1,0 +1,17 @@
+{
+ "component": "E06",
+ "sha256": "11f1059a6cef63d27af32d1e2fecad6e836d4061ab0975368a44817088a99441",
+ "features": {
+  "Continuous_lumen_E06": {
+   "triangles": 117494,
+   "self_crossings": 0,
+   "topology": {
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0
+   },
+   "source": "v03 / eroded union of native segmented bowel surfaces"
+  }
+ },
+ "ports": 2
+}

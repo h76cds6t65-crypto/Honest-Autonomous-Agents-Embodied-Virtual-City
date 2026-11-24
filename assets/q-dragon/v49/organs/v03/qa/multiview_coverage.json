@@ -1,0 +1,8543 @@
+{
+ "count": 104,
+ "angles": [
+  "正面",
+  "左前 45°",
+  "左側",
+  "左後 45°",
+  "背面",
+  "右後 45°",
+  "右側",
+  "右前 45°"
+ ],
+ "subjects": {
+  "Thorax": {
+   "正面": {
+    "visible_pixels": 157390,
+    "pixel_margins": [
+     43,
+     43,
+     60,
+     60
+    ],
+    "pixels_per_millimetre": 2.3039425445686006
+   },
+   "左前 45°": {
+    "visible_pixels": 140002,
+    "pixel_margins": [
+     91,
+     68,
+     60,
+     60
+    ],
+    "pixels_per_millimetre": 2.3039425445686006
+   },
+   "左側": {
+    "visible_pixels": 77757,
+    "pixel_margins": [
+     177,
+     177,
+     60,
+     60
+    ],
+    "pixels_per_millimetre": 2.3039425445686006
+   },
+   "左後 45°": {
+    "visible_pixels": 136980,
+    "pixel_margins": [
+     106,
+     77,
+     60,
+     60
+    ],
+    "pixels_per_millimetre": 2.3039425445686006
+   },
+   "背面": {
+    "visible_pixels": 157390,
+    "pixel_margins": [
+     43,
+     43,
+     60,
+     60
+    ],
+    "pixels_per_millimetre": 2.3039425445686006
+   },
+   "右後 45°": {
+    "visible_pixels": 140002,
+    "pixel_margins": [
+     68,
+     91,
+     60,
+     60
+    ],
+    "pixels_per_millimetre": 2.3039425445686006
+   },
+   "右側": {
+    "visible_pixels": 77757,
+    "pixel_margins": [
+     177,
+     177,
+     60,
+     60
+    ],
+    "pixels_per_millimetre": 2.3039425445686006
+   },
+   "右前 45°": {
+    "visible_pixels": 136980,
+    "pixel_margins": [
+     77,
+     106,
+     60,
+     60
+    ],
+    "pixels_per_millimetre": 2.3039425445686006
+   }
+  },
+  "Urinary": {
+   "正面": {
+    "visible_pixels": 62323,
+    "pixel_margins": [
+     43,
+     43,
+     44,
+     44
+    ],
+    "pixels_per_millimetre": 2.7471402125579183
+   },
+   "左前 45°": {
+    "visible_pixels": 53566,
+    "pixel_margins": [
+     113,
+     100,
+     44,
+     44
+    ],
+    "pixels_per_millimetre": 2.7471402125579183
+   },
+   "左側": {
+    "visible_pixels": 28825,
+    "pixel_margins": [
+     231,
+     231,
+     44,
+     44
+    ],
+    "pixels_per_millimetre": 2.7471402125579183
+   },
+   "左後 45°": {
+    "visible_pixels": 55447,
+    "pixel_margins": [
+     114,
+     104,
+     44,
+     44
+    ],
+    "pixels_per_millimetre": 2.7471402125579183
+   },
+   "背面": {
+    "visible_pixels": 62323,
+    "pixel_margins": [
+     43,
+     43,
+     44,
+     44
+    ],
+    "pixels_per_millimetre": 2.7471402125579183
+   },
+   "右後 45°": {
+    "visible_pixels": 53566,
+    "pixel_margins": [
+     100,
+     113,
+     44,
+     44
+    ],
+    "pixels_per_millimetre": 2.7471402125579183
+   },
+   "右側": {
+    "visible_pixels": 28825,
+    "pixel_margins": [
+     231,
+     231,
+     44,
+     44
+    ],
+    "pixels_per_millimetre": 2.7471402125579183
+   },
+   "右前 45°": {
+    "visible_pixels": 55447,
+    "pixel_margins": [
+     104,
+     114,
+     44,
+     44
+    ],
+    "pixels_per_millimetre": 2.7471402125579183
+   }
+  },
+  "Gut": {
+   "正面": {
+    "visible_pixels": 136500,
+    "pixel_margins": [
+     60,
+     60,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.3410916356866376
+   },
+   "左前 45°": {
+    "visible_pixels": 109982,
+    "pixel_margins": [
+     56,
+     144,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.3410916356866376
+   },
+   "左側": {
+    "visible_pixels": 70558,
+    "pixel_margins": [
+     118,
+     118,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.3410916356866376
+   },
+   "左後 45°": {
+    "visible_pixels": 116058,
+    "pixel_margins": [
+     54,
+     157,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.3410916356866376
+   },
+   "背面": {
+    "visible_pixels": 136500,
+    "pixel_margins": [
+     60,
+     60,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.3410916356866376
+   },
+   "右後 45°": {
+    "visible_pixels": 109982,
+    "pixel_margins": [
+     144,
+     56,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.3410916356866376
+   },
+   "右側": {
+    "visible_pixels": 70558,
+    "pixel_margins": [
+     118,
+     118,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.3410916356866376
+   },
+   "右前 45°": {
+    "visible_pixels": 116058,
+    "pixel_margins": [
+     157,
+     54,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.3410916356866376
+   }
+  },
+  "Glands": {
+   "正面": {
+    "visible_pixels": 76931,
+    "pixel_margins": [
+     43,
+     43,
+     92,
+     92
+    ],
+    "pixels_per_millimetre": 2.732133741013486
+   },
+   "左前 45°": {
+    "visible_pixels": 69029,
+    "pixel_margins": [
+     99,
+     94,
+     92,
+     92
+    ],
+    "pixels_per_millimetre": 2.732133741013486
+   },
+   "左側": {
+    "visible_pixels": 49572,
+    "pixel_margins": [
+     173,
+     161,
+     92,
+     92
+    ],
+    "pixels_per_millimetre": 2.732133741013486
+   },
+   "左後 45°": {
+    "visible_pixels": 71798,
+    "pixel_margins": [
+     108,
+     91,
+     92,
+     92
+    ],
+    "pixels_per_millimetre": 2.732133741013486
+   },
+   "背面": {
+    "visible_pixels": 76931,
+    "pixel_margins": [
+     43,
+     43,
+     92,
+     92
+    ],
+    "pixels_per_millimetre": 2.732133741013486
+   },
+   "右後 45°": {
+    "visible_pixels": 69029,
+    "pixel_margins": [
+     94,
+     99,
+     92,
+     92
+    ],
+    "pixels_per_millimetre": 2.732133741013486
+   },
+   "右側": {
+    "visible_pixels": 49572,
+    "pixel_margins": [
+     161,
+     173,
+     92,
+     92
+    ],
+    "pixels_per_millimetre": 2.732133741013486
+   },
+   "右前 45°": {
+    "visible_pixels": 71798,
+    "pixel_margins": [
+     91,
+     108,
+     92,
+     92
+    ],
+    "pixels_per_millimetre": 2.732133741013486
+   }
+  },
+  "A09": {
+   "正面": {
+    "visible_pixels": 80783,
+    "pixel_margins": [
+     193,
+     193,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.5535920950706785
+   },
+   "左前 45°": {
+    "visible_pixels": 82682,
+    "pixel_margins": [
+     160,
+     178,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.5535920950706785
+   },
+   "左側": {
+    "visible_pixels": 82027,
+    "pixel_margins": [
+     179,
+     176,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.5535920950706785
+   },
+   "左後 45°": {
+    "visible_pixels": 86259,
+    "pixel_margins": [
+     198,
+     174,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.5535920950706785
+   },
+   "背面": {
+    "visible_pixels": 80783,
+    "pixel_margins": [
+     193,
+     193,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.5535920950706785
+   },
+   "右後 45°": {
+    "visible_pixels": 82682,
+    "pixel_margins": [
+     178,
+     160,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.5535920950706785
+   },
+   "右側": {
+    "visible_pixels": 82027,
+    "pixel_margins": [
+     176,
+     179,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.5535920950706785
+   },
+   "右前 45°": {
+    "visible_pixels": 86259,
+    "pixel_margins": [
+     174,
+     198,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.5535920950706785
+   }
+  },
+  "A10": {
+   "正面": {
+    "visible_pixels": 102170,
+    "pixel_margins": [
+     171,
+     172,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.784020619620784
+   },
+   "左前 45°": {
+    "visible_pixels": 101094,
+    "pixel_margins": [
+     165,
+     172,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.784020619620784
+   },
+   "左側": {
+    "visible_pixels": 100033,
+    "pixel_margins": [
+     168,
+     167,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.784020619620784
+   },
+   "左後 45°": {
+    "visible_pixels": 109886,
+    "pixel_margins": [
+     116,
+     164,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.784020619620784
+   },
+   "背面": {
+    "visible_pixels": 102170,
+    "pixel_margins": [
+     172,
+     171,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.784020619620784
+   },
+   "右後 45°": {
+    "visible_pixels": 101094,
+    "pixel_margins": [
+     172,
+     165,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.784020619620784
+   },
+   "右側": {
+    "visible_pixels": 100033,
+    "pixel_margins": [
+     167,
+     168,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.784020619620784
+   },
+   "右前 45°": {
+    "visible_pixels": 109886,
+    "pixel_margins": [
+     164,
+     116,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.784020619620784
+   }
+  },
+  "C01": {
+   "正面": {
+    "visible_pixels": 88841,
+    "pixel_margins": [
+     168,
+     168,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.007162730812504
+   },
+   "左前 45°": {
+    "visible_pixels": 81334,
+    "pixel_margins": [
+     201,
+     191,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.007162730812504
+   },
+   "左側": {
+    "visible_pixels": 71829,
+    "pixel_margins": [
+     194,
+     194,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.007162730812504
+   },
+   "左後 45°": {
+    "visible_pixels": 79664,
+    "pixel_margins": [
+     176,
+     178,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.007162730812504
+   },
+   "背面": {
+    "visible_pixels": 88841,
+    "pixel_margins": [
+     168,
+     168,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.007162730812504
+   },
+   "右後 45°": {
+    "visible_pixels": 81334,
+    "pixel_margins": [
+     191,
+     201,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.007162730812504
+   },
+   "右側": {
+    "visible_pixels": 71829,
+    "pixel_margins": [
+     194,
+     194,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.007162730812504
+   },
+   "右前 45°": {
+    "visible_pixels": 79664,
+    "pixel_margins": [
+     178,
+     176,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.007162730812504
+   }
+  },
+  "C02": {
+   "正面": {
+    "visible_pixels": 105805,
+    "pixel_margins": [
+     128,
+     128,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.295985788039378
+   },
+   "左前 45°": {
+    "visible_pixels": 91607,
+    "pixel_margins": [
+     139,
+     158,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.295985788039378
+   },
+   "左側": {
+    "visible_pixels": 83301,
+    "pixel_margins": [
+     181,
+     181,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.295985788039378
+   },
+   "左後 45°": {
+    "visible_pixels": 97907,
+    "pixel_margins": [
+     164,
+     164,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.295985788039378
+   },
+   "背面": {
+    "visible_pixels": 105805,
+    "pixel_margins": [
+     128,
+     128,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.295985788039378
+   },
+   "右後 45°": {
+    "visible_pixels": 91607,
+    "pixel_margins": [
+     158,
+     139,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.295985788039378
+   },
+   "右側": {
+    "visible_pixels": 83301,
+    "pixel_margins": [
+     181,
+     181,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.295985788039378
+   },
+   "右前 45°": {
+    "visible_pixels": 97907,
+    "pixel_margins": [
+     164,
+     164,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.295985788039378
+   }
+  },
+  "C03": {
+   "正面": {
+    "visible_pixels": 15083,
+    "pixel_margins": [
+     179,
+     179,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.99477441943211
+   },
+   "左前 45°": {
+    "visible_pixels": 13662,
+    "pixel_margins": [
+     207,
+     179,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.99477441943211
+   },
+   "左側": {
+    "visible_pixels": 10083,
+    "pixel_margins": [
+     246,
+     246,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.99477441943211
+   },
+   "左後 45°": {
+    "visible_pixels": 12740,
+    "pixel_margins": [
+     246,
+     225,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.99477441943211
+   },
+   "背面": {
+    "visible_pixels": 15083,
+    "pixel_margins": [
+     179,
+     179,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.99477441943211
+   },
+   "右後 45°": {
+    "visible_pixels": 13662,
+    "pixel_margins": [
+     179,
+     207,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.99477441943211
+   },
+   "右側": {
+    "visible_pixels": 10083,
+    "pixel_margins": [
+     246,
+     246,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.99477441943211
+   },
+   "右前 45°": {
+    "visible_pixels": 12740,
+    "pixel_margins": [
+     225,
+     246,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.99477441943211
+   }
+  },
+  "C04": {
+   "正面": {
+    "visible_pixels": 14860,
+    "pixel_margins": [
+     196,
+     197,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.930417165266018
+   },
+   "左前 45°": {
+    "visible_pixels": 12352,
+    "pixel_margins": [
+     230,
+     243,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.930417165266018
+   },
+   "左側": {
+    "visible_pixels": 9591,
+    "pixel_margins": [
+     236,
+     236,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.930417165266018
+   },
+   "左後 45°": {
+    "visible_pixels": 13285,
+    "pixel_margins": [
+     211,
+     226,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.930417165266018
+   },
+   "背面": {
+    "visible_pixels": 14860,
+    "pixel_margins": [
+     197,
+     196,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.930417165266018
+   },
+   "右後 45°": {
+    "visible_pixels": 12352,
+    "pixel_margins": [
+     243,
+     230,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.930417165266018
+   },
+   "右側": {
+    "visible_pixels": 9591,
+    "pixel_margins": [
+     236,
+     236,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.930417165266018
+   },
+   "右前 45°": {
+    "visible_pixels": 13285,
+    "pixel_margins": [
+     226,
+     211,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.930417165266018
+   }
+  },
+  "C05": {
+   "正面": {
+    "visible_pixels": 110381,
+    "pixel_margins": [
+     50,
+     50,
+     133,
+     133
+    ],
+    "pixels_per_millimetre": 10.55422445420953
+   },
+   "左前 45°": {
+    "visible_pixels": 88995,
+    "pixel_margins": [
+     158,
+     43,
+     133,
+     133
+    ],
+    "pixels_per_millimetre": 10.55422445420953
+   },
+   "左側": {
+    "visible_pixels": 67063,
+    "pixel_margins": [
+     122,
+     122,
+     133,
+     133
+    ],
+    "pixels_per_millimetre": 10.55422445420953
+   },
+   "左後 45°": {
+    "visible_pixels": 87376,
+    "pixel_margins": [
+     162,
+     44,
+     133,
+     133
+    ],
+    "pixels_per_millimetre": 10.55422445420953
+   },
+   "背面": {
+    "visible_pixels": 110381,
+    "pixel_margins": [
+     50,
+     50,
+     133,
+     133
+    ],
+    "pixels_per_millimetre": 10.55422445420953
+   },
+   "右後 45°": {
+    "visible_pixels": 88995,
+    "pixel_margins": [
+     43,
+     158,
+     133,
+     133
+    ],
+    "pixels_per_millimetre": 10.55422445420953
+   },
+   "右側": {
+    "visible_pixels": 67063,
+    "pixel_margins": [
+     122,
+     122,
+     133,
+     133
+    ],
+    "pixels_per_millimetre": 10.55422445420953
+   },
+   "右前 45°": {
+    "visible_pixels": 87376,
+    "pixel_margins": [
+     44,
+     162,
+     133,
+     133
+    ],
+    "pixels_per_millimetre": 10.55422445420953
+   }
+  },
+  "C06": {
+   "正面": {
+    "visible_pixels": 17190,
+    "pixel_margins": [
+     273,
+     273,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.667947614391726
+   },
+   "左前 45°": {
+    "visible_pixels": 17209,
+    "pixel_margins": [
+     269,
+     276,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.667947614391726
+   },
+   "左側": {
+    "visible_pixels": 17193,
+    "pixel_margins": [
+     268,
+     268,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.667947614391726
+   },
+   "左後 45°": {
+    "visible_pixels": 17199,
+    "pixel_margins": [
+     269,
+     274,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.667947614391726
+   },
+   "背面": {
+    "visible_pixels": 17190,
+    "pixel_margins": [
+     273,
+     273,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.667947614391726
+   },
+   "右後 45°": {
+    "visible_pixels": 17209,
+    "pixel_margins": [
+     276,
+     269,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.667947614391726
+   },
+   "右側": {
+    "visible_pixels": 17193,
+    "pixel_margins": [
+     268,
+     268,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.667947614391726
+   },
+   "右前 45°": {
+    "visible_pixels": 17199,
+    "pixel_margins": [
+     274,
+     269,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.667947614391726
+   }
+  },
+  "D10": {
+   "正面": {
+    "visible_pixels": 130045,
+    "pixel_margins": [
+     43,
+     43,
+     48,
+     48
+    ],
+    "pixels_per_millimetre": 6.142004556766072
+   },
+   "左前 45°": {
+    "visible_pixels": 118283,
+    "pixel_margins": [
+     83,
+     67,
+     48,
+     48
+    ],
+    "pixels_per_millimetre": 6.142004556766072
+   },
+   "左側": {
+    "visible_pixels": 100259,
+    "pixel_margins": [
+     130,
+     130,
+     48,
+     48
+    ],
+    "pixels_per_millimetre": 6.142004556766072
+   },
+   "左後 45°": {
+    "visible_pixels": 113809,
+    "pixel_margins": [
+     94,
+     68,
+     48,
+     48
+    ],
+    "pixels_per_millimetre": 6.142004556766072
+   },
+   "背面": {
+    "visible_pixels": 130045,
+    "pixel_margins": [
+     43,
+     43,
+     48,
+     48
+    ],
+    "pixels_per_millimetre": 6.142004556766072
+   },
+   "右後 45°": {
+    "visible_pixels": 118283,
+    "pixel_margins": [
+     67,
+     83,
+     48,
+     48
+    ],
+    "pixels_per_millimetre": 6.142004556766072
+   },
+   "右側": {
+    "visible_pixels": 100259,
+    "pixel_margins": [
+     130,
+     130,
+     48,
+     48
+    ],
+    "pixels_per_millimetre": 6.142004556766072
+   },
+   "右前 45°": {
+    "visible_pixels": 113809,
+    "pixel_margins": [
+     68,
+     94,
+     48,
+     48
+    ],
+    "pixels_per_millimetre": 6.142004556766072
+   }
+  },
+  "E01": {
+   "正面": {
+    "visible_pixels": 86389,
+    "pixel_margins": [
+     43,
+     44,
+     62,
+     62
+    ],
+    "pixels_per_millimetre": 6.7080045647486095
+   },
+   "左前 45°": {
+    "visible_pixels": 65483,
+    "pixel_margins": [
+     119,
+     153,
+     62,
+     62
+    ],
+    "pixels_per_millimetre": 6.7080045647486095
+   },
+   "左側": {
+    "visible_pixels": 61640,
+    "pixel_margins": [
+     171,
+     171,
+     62,
+     62
+    ],
+    "pixels_per_millimetre": 6.7080045647486095
+   },
+   "左後 45°": {
+    "visible_pixels": 84245,
+    "pixel_margins": [
+     69,
+     59,
+     62,
+     62
+    ],
+    "pixels_per_millimetre": 6.7080045647486095
+   },
+   "背面": {
+    "visible_pixels": 86389,
+    "pixel_margins": [
+     44,
+     43,
+     62,
+     62
+    ],
+    "pixels_per_millimetre": 6.7080045647486095
+   },
+   "右後 45°": {
+    "visible_pixels": 65483,
+    "pixel_margins": [
+     153,
+     119,
+     62,
+     62
+    ],
+    "pixels_per_millimetre": 6.7080045647486095
+   },
+   "右側": {
+    "visible_pixels": 61640,
+    "pixel_margins": [
+     171,
+     171,
+     62,
+     62
+    ],
+    "pixels_per_millimetre": 6.7080045647486095
+   },
+   "右前 45°": {
+    "visible_pixels": 84245,
+    "pixel_margins": [
+     59,
+     69,
+     62,
+     62
+    ],
+    "pixels_per_millimetre": 6.7080045647486095
+   }
+  },
+  "E02": {
+   "正面": {
+    "visible_pixels": 82739,
+    "pixel_margins": [
+     43,
+     43,
+     157,
+     157
+    ],
+    "pixels_per_millimetre": 3.58780175164071
+   },
+   "左前 45°": {
+    "visible_pixels": 63558,
+    "pixel_margins": [
+     129,
+     97,
+     157,
+     157
+    ],
+    "pixels_per_millimetre": 3.58780175164071
+   },
+   "左側": {
+    "visible_pixels": 28061,
+    "pixel_margins": [
+     226,
+     226,
+     157,
+     157
+    ],
+    "pixels_per_millimetre": 3.58780175164071
+   },
+   "左後 45°": {
+    "visible_pixels": 62324,
+    "pixel_margins": [
+     129,
+     72,
+     157,
+     157
+    ],
+    "pixels_per_millimetre": 3.58780175164071
+   },
+   "背面": {
+    "visible_pixels": 82739,
+    "pixel_margins": [
+     43,
+     43,
+     157,
+     157
+    ],
+    "pixels_per_millimetre": 3.58780175164071
+   },
+   "右後 45°": {
+    "visible_pixels": 63558,
+    "pixel_margins": [
+     97,
+     129,
+     157,
+     157
+    ],
+    "pixels_per_millimetre": 3.58780175164071
+   },
+   "右側": {
+    "visible_pixels": 28061,
+    "pixel_margins": [
+     226,
+     226,
+     157,
+     157
+    ],
+    "pixels_per_millimetre": 3.58780175164071
+   },
+   "右前 45°": {
+    "visible_pixels": 62324,
+    "pixel_margins": [
+     72,
+     129,
+     157,
+     157
+    ],
+    "pixels_per_millimetre": 3.58780175164071
+   }
+  },
+  "E03": {
+   "正面": {
+    "visible_pixels": 103244,
+    "pixel_margins": [
+     43,
+     43,
+     113,
+     113
+    ],
+    "pixels_per_millimetre": 4.19115067004501
+   },
+   "左前 45°": {
+    "visible_pixels": 70626,
+    "pixel_margins": [
+     116,
+     103,
+     113,
+     113
+    ],
+    "pixels_per_millimetre": 4.19115067004501
+   },
+   "左側": {
+    "visible_pixels": 43301,
+    "pixel_margins": [
+     199,
+     199,
+     113,
+     113
+    ],
+    "pixels_per_millimetre": 4.19115067004501
+   },
+   "左後 45°": {
+    "visible_pixels": 86582,
+    "pixel_margins": [
+     126,
+     54,
+     113,
+     113
+    ],
+    "pixels_per_millimetre": 4.19115067004501
+   },
+   "背面": {
+    "visible_pixels": 103244,
+    "pixel_margins": [
+     43,
+     43,
+     113,
+     113
+    ],
+    "pixels_per_millimetre": 4.19115067004501
+   },
+   "右後 45°": {
+    "visible_pixels": 70626,
+    "pixel_margins": [
+     103,
+     116,
+     113,
+     113
+    ],
+    "pixels_per_millimetre": 4.19115067004501
+   },
+   "右側": {
+    "visible_pixels": 43301,
+    "pixel_margins": [
+     199,
+     199,
+     113,
+     113
+    ],
+    "pixels_per_millimetre": 4.19115067004501
+   },
+   "右前 45°": {
+    "visible_pixels": 86582,
+    "pixel_margins": [
+     54,
+     126,
+     113,
+     113
+    ],
+    "pixels_per_millimetre": 4.19115067004501
+   }
+  },
+  "E04": {
+   "正面": {
+    "visible_pixels": 118892,
+    "pixel_margins": [
+     82,
+     82,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 17.32250264916763
+   },
+   "左前 45°": {
+    "visible_pixels": 96422,
+    "pixel_margins": [
+     144,
+     137,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 17.32250264916763
+   },
+   "左側": {
+    "visible_pixels": 98975,
+    "pixel_margins": [
+     128,
+     128,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 17.32250264916763
+   },
+   "左後 45°": {
+    "visible_pixels": 121165,
+    "pixel_margins": [
+     95,
+     57,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 17.32250264916763
+   },
+   "背面": {
+    "visible_pixels": 118892,
+    "pixel_margins": [
+     82,
+     82,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 17.32250264916763
+   },
+   "右後 45°": {
+    "visible_pixels": 96422,
+    "pixel_margins": [
+     137,
+     144,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 17.32250264916763
+   },
+   "右側": {
+    "visible_pixels": 98975,
+    "pixel_margins": [
+     128,
+     128,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 17.32250264916763
+   },
+   "右前 45°": {
+    "visible_pixels": 121165,
+    "pixel_margins": [
+     57,
+     95,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 17.32250264916763
+   }
+  },
+  "E05": {
+   "正面": {
+    "visible_pixels": 28725,
+    "pixel_margins": [
+     96,
+     96,
+     199,
+     199
+    ],
+    "pixels_per_millimetre": 10.037864997689185
+   },
+   "左前 45°": {
+    "visible_pixels": 35720,
+    "pixel_margins": [
+     45,
+     43,
+     199,
+     199
+    ],
+    "pixels_per_millimetre": 10.037864997689185
+   },
+   "左側": {
+    "visible_pixels": 26784,
+    "pixel_margins": [
+     129,
+     129,
+     199,
+     199
+    ],
+    "pixels_per_millimetre": 10.037864997689185
+   },
+   "左後 45°": {
+    "visible_pixels": 9230,
+    "pixel_margins": [
+     259,
+     254,
+     199,
+     199
+    ],
+    "pixels_per_millimetre": 10.037864997689185
+   },
+   "背面": {
+    "visible_pixels": 28725,
+    "pixel_margins": [
+     96,
+     96,
+     199,
+     199
+    ],
+    "pixels_per_millimetre": 10.037864997689185
+   },
+   "右後 45°": {
+    "visible_pixels": 35720,
+    "pixel_margins": [
+     43,
+     45,
+     199,
+     199
+    ],
+    "pixels_per_millimetre": 10.037864997689185
+   },
+   "右側": {
+    "visible_pixels": 26784,
+    "pixel_margins": [
+     129,
+     129,
+     199,
+     199
+    ],
+    "pixels_per_millimetre": 10.037864997689185
+   },
+   "右前 45°": {
+    "visible_pixels": 9230,
+    "pixel_margins": [
+     254,
+     259,
+     199,
+     199
+    ],
+    "pixels_per_millimetre": 10.037864997689185
+   }
+  },
+  "E06": {
+   "正面": {
+    "visible_pixels": 69843,
+    "pixel_margins": [
+     43,
+     43,
+     84,
+     84
+    ],
+    "pixels_per_millimetre": 2.4920349620063
+   },
+   "左前 45°": {
+    "visible_pixels": 57654,
+    "pixel_margins": [
+     46,
+     127,
+     84,
+     84
+    ],
+    "pixels_per_millimetre": 2.4920349620063
+   },
+   "左側": {
+    "visible_pixels": 39615,
+    "pixel_margins": [
+     119,
+     119,
+     84,
+     84
+    ],
+    "pixels_per_millimetre": 2.4920349620063
+   },
+   "左後 45°": {
+    "visible_pixels": 63779,
+    "pixel_margins": [
+     44,
+     143,
+     84,
+     84
+    ],
+    "pixels_per_millimetre": 2.4920349620063
+   },
+   "背面": {
+    "visible_pixels": 69843,
+    "pixel_margins": [
+     43,
+     43,
+     84,
+     84
+    ],
+    "pixels_per_millimetre": 2.4920349620063
+   },
+   "右後 45°": {
+    "visible_pixels": 57654,
+    "pixel_margins": [
+     127,
+     46,
+     84,
+     84
+    ],
+    "pixels_per_millimetre": 2.4920349620063
+   },
+   "右側": {
+    "visible_pixels": 39615,
+    "pixel_margins": [
+     119,
+     119,
+     84,
+     84
+    ],
+    "pixels_per_millimetre": 2.4920349620063
+   },
+   "右前 45°": {
+    "visible_pixels": 63779,
+    "pixel_margins": [
+     143,
+     44,
+     84,
+     84
+    ],
+    "pixels_per_millimetre": 2.4920349620063
+   }
+  },
+  "E07": {
+   "正面": {
+    "visible_pixels": 72048,
+    "pixel_margins": [
+     193,
+     193,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.143858385770242
+   },
+   "左前 45°": {
+    "visible_pixels": 62131,
+    "pixel_margins": [
+     185,
+     210,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.143858385770242
+   },
+   "左側": {
+    "visible_pixels": 51360,
+    "pixel_margins": [
+     217,
+     217,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.143858385770242
+   },
+   "左後 45°": {
+    "visible_pixels": 65434,
+    "pixel_margins": [
+     188,
+     196,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.143858385770242
+   },
+   "背面": {
+    "visible_pixels": 72048,
+    "pixel_margins": [
+     193,
+     193,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.143858385770242
+   },
+   "右後 45°": {
+    "visible_pixels": 62131,
+    "pixel_margins": [
+     210,
+     185,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.143858385770242
+   },
+   "右側": {
+    "visible_pixels": 51360,
+    "pixel_margins": [
+     217,
+     217,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.143858385770242
+   },
+   "右前 45°": {
+    "visible_pixels": 65434,
+    "pixel_margins": [
+     196,
+     188,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.143858385770242
+   }
+  },
+  "E08": {
+   "正面": {
+    "visible_pixels": 141915,
+    "pixel_margins": [
+     53,
+     53,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 24.38151279385843
+   },
+   "左前 45°": {
+    "visible_pixels": 109736,
+    "pixel_margins": [
+     108,
+     103,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 24.38151279385843
+   },
+   "左側": {
+    "visible_pixels": 67912,
+    "pixel_margins": [
+     164,
+     164,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 24.38151279385843
+   },
+   "左後 45°": {
+    "visible_pixels": 109829,
+    "pixel_margins": [
+     109,
+     103,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 24.38151279385843
+   },
+   "背面": {
+    "visible_pixels": 141915,
+    "pixel_margins": [
+     53,
+     53,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 24.38151279385843
+   },
+   "右後 45°": {
+    "visible_pixels": 109736,
+    "pixel_margins": [
+     103,
+     108,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 24.38151279385843
+   },
+   "右側": {
+    "visible_pixels": 67912,
+    "pixel_margins": [
+     164,
+     164,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 24.38151279385843
+   },
+   "右前 45°": {
+    "visible_pixels": 109829,
+    "pixel_margins": [
+     103,
+     109,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 24.38151279385843
+   }
+  },
+  "E09": {
+   "正面": {
+    "visible_pixels": 134758,
+    "pixel_margins": [
+     43,
+     43,
+     96,
+     96
+    ],
+    "pixels_per_millimetre": 3.216704648395133
+   },
+   "左前 45°": {
+    "visible_pixels": 91946,
+    "pixel_margins": [
+     102,
+     131,
+     96,
+     96
+    ],
+    "pixels_per_millimetre": 3.216704648395133
+   },
+   "左側": {
+    "visible_pixels": 80824,
+    "pixel_margins": [
+     156,
+     156,
+     96,
+     96
+    ],
+    "pixels_per_millimetre": 3.216704648395133
+   },
+   "左後 45°": {
+    "visible_pixels": 125344,
+    "pixel_margins": [
+     91,
+     59,
+     96,
+     96
+    ],
+    "pixels_per_millimetre": 3.216704648395133
+   },
+   "背面": {
+    "visible_pixels": 134758,
+    "pixel_margins": [
+     43,
+     43,
+     96,
+     96
+    ],
+    "pixels_per_millimetre": 3.216704648395133
+   },
+   "右後 45°": {
+    "visible_pixels": 91946,
+    "pixel_margins": [
+     131,
+     102,
+     96,
+     96
+    ],
+    "pixels_per_millimetre": 3.216704648395133
+   },
+   "右側": {
+    "visible_pixels": 80824,
+    "pixel_margins": [
+     156,
+     156,
+     96,
+     96
+    ],
+    "pixels_per_millimetre": 3.216704648395133
+   },
+   "右前 45°": {
+    "visible_pixels": 125344,
+    "pixel_margins": [
+     59,
+     91,
+     96,
+     96
+    ],
+    "pixels_per_millimetre": 3.216704648395133
+   }
+  },
+  "E10": {
+   "正面": {
+    "visible_pixels": 82786,
+    "pixel_margins": [
+     108,
+     108,
+     52,
+     52
+    ],
+    "pixels_per_millimetre": 13.93118823469422
+   },
+   "左前 45°": {
+    "visible_pixels": 93284,
+    "pixel_margins": [
+     68,
+     43,
+     52,
+     52
+    ],
+    "pixels_per_millimetre": 13.93118823469422
+   },
+   "左側": {
+    "visible_pixels": 110786,
+    "pixel_margins": [
+     76,
+     76,
+     52,
+     52
+    ],
+    "pixels_per_millimetre": 13.93118823469422
+   },
+   "左後 45°": {
+    "visible_pixels": 102564,
+    "pixel_margins": [
+     124,
+     113,
+     52,
+     52
+    ],
+    "pixels_per_millimetre": 13.93118823469422
+   },
+   "背面": {
+    "visible_pixels": 82786,
+    "pixel_margins": [
+     108,
+     108,
+     52,
+     52
+    ],
+    "pixels_per_millimetre": 13.93118823469422
+   },
+   "右後 45°": {
+    "visible_pixels": 93284,
+    "pixel_margins": [
+     43,
+     68,
+     52,
+     52
+    ],
+    "pixels_per_millimetre": 13.93118823469422
+   },
+   "右側": {
+    "visible_pixels": 110786,
+    "pixel_margins": [
+     76,
+     76,
+     52,
+     52
+    ],
+    "pixels_per_millimetre": 13.93118823469422
+   },
+   "右前 45°": {
+    "visible_pixels": 102564,
+    "pixel_margins": [
+     113,
+     124,
+     52,
+     52
+    ],
+    "pixels_per_millimetre": 13.93118823469422
+   }
+  },
+  "E11": {
+   "正面": {
+    "visible_pixels": 47488,
+    "pixel_margins": [
+     43,
+     43,
+     187,
+     187
+    ],
+    "pixels_per_millimetre": 4.680502053223343
+   },
+   "左前 45°": {
+    "visible_pixels": 41044,
+    "pixel_margins": [
+     92,
+     57,
+     187,
+     187
+    ],
+    "pixels_per_millimetre": 4.680502053223343
+   },
+   "左側": {
+    "visible_pixels": 15919,
+    "pixel_margins": [
+     213,
+     213,
+     187,
+     187
+    ],
+    "pixels_per_millimetre": 4.680502053223343
+   },
+   "左後 45°": {
+    "visible_pixels": 29572,
+    "pixel_margins": [
+     178,
+     142,
+     187,
+     187
+    ],
+    "pixels_per_millimetre": 4.680502053223343
+   },
+   "背面": {
+    "visible_pixels": 47488,
+    "pixel_margins": [
+     43,
+     43,
+     187,
+     187
+    ],
+    "pixels_per_millimetre": 4.680502053223343
+   },
+   "右後 45°": {
+    "visible_pixels": 41044,
+    "pixel_margins": [
+     57,
+     92,
+     187,
+     187
+    ],
+    "pixels_per_millimetre": 4.680502053223343
+   },
+   "右側": {
+    "visible_pixels": 15919,
+    "pixel_margins": [
+     213,
+     213,
+     187,
+     187
+    ],
+    "pixels_per_millimetre": 4.680502053223343
+   },
+   "右前 45°": {
+    "visible_pixels": 29572,
+    "pixel_margins": [
+     142,
+     178,
+     187,
+     187
+    ],
+    "pixels_per_millimetre": 4.680502053223343
+   }
+  },
+  "E12": {
+   "正面": {
+    "visible_pixels": 11613,
+    "pixel_margins": [
+     145,
+     145,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.051368881004621
+   },
+   "左前 45°": {
+    "visible_pixels": 10160,
+    "pixel_margins": [
+     186,
+     269,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.051368881004621
+   },
+   "左側": {
+    "visible_pixels": 10031,
+    "pixel_margins": [
+     191,
+     191,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.051368881004621
+   },
+   "左後 45°": {
+    "visible_pixels": 11375,
+    "pixel_margins": [
+     114,
+     113,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.051368881004621
+   },
+   "背面": {
+    "visible_pixels": 11613,
+    "pixel_margins": [
+     145,
+     145,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.051368881004621
+   },
+   "右後 45°": {
+    "visible_pixels": 10160,
+    "pixel_margins": [
+     269,
+     186,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.051368881004621
+   },
+   "右側": {
+    "visible_pixels": 10031,
+    "pixel_margins": [
+     191,
+     191,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.051368881004621
+   },
+   "右前 45°": {
+    "visible_pixels": 11375,
+    "pixel_margins": [
+     113,
+     114,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.051368881004621
+   }
+  },
+  "E13": {
+   "正面": {
+    "visible_pixels": 7862,
+    "pixel_margins": [
+     43,
+     43,
+     187,
+     187
+    ],
+    "pixels_per_millimetre": 6.055262251108575
+   },
+   "左前 45°": {
+    "visible_pixels": 6834,
+    "pixel_margins": [
+     124,
+     67,
+     187,
+     187
+    ],
+    "pixels_per_millimetre": 6.055262251108575
+   },
+   "左側": {
+    "visible_pixels": 5471,
+    "pixel_margins": [
+     230,
+     230,
+     187,
+     187
+    ],
+    "pixels_per_millimetre": 6.055262251108575
+   },
+   "左後 45°": {
+    "visible_pixels": 6429,
+    "pixel_margins": [
+     174,
+     110,
+     187,
+     187
+    ],
+    "pixels_per_millimetre": 6.055262251108575
+   },
+   "背面": {
+    "visible_pixels": 7862,
+    "pixel_margins": [
+     43,
+     43,
+     187,
+     187
+    ],
+    "pixels_per_millimetre": 6.055262251108575
+   },
+   "右後 45°": {
+    "visible_pixels": 6834,
+    "pixel_margins": [
+     67,
+     124,
+     187,
+     187
+    ],
+    "pixels_per_millimetre": 6.055262251108575
+   },
+   "右側": {
+    "visible_pixels": 5471,
+    "pixel_margins": [
+     230,
+     230,
+     187,
+     187
+    ],
+    "pixels_per_millimetre": 6.055262251108575
+   },
+   "右前 45°": {
+    "visible_pixels": 6429,
+    "pixel_margins": [
+     110,
+     174,
+     187,
+     187
+    ],
+    "pixels_per_millimetre": 6.055262251108575
+   }
+  },
+  "B11": {
+   "正面": {
+    "visible_pixels": 22878,
+    "pixel_margins": [
+     81,
+     81,
+     150,
+     150
+    ],
+    "pixels_per_millimetre": 3.5315360505931963
+   },
+   "左前 45°": {
+    "visible_pixels": 18367,
+    "pixel_margins": [
+     108,
+     159,
+     150,
+     150
+    ],
+    "pixels_per_millimetre": 3.5315360505931963
+   },
+   "左側": {
+    "visible_pixels": 17659,
+    "pixel_margins": [
+     125,
+     125,
+     149,
+     149
+    ],
+    "pixels_per_millimetre": 3.5315360505931963
+   },
+   "左後 45°": {
+    "visible_pixels": 23786,
+    "pixel_margins": [
+     43,
+     97,
+     150,
+     150
+    ],
+    "pixels_per_millimetre": 3.5315360505931963
+   },
+   "背面": {
+    "visible_pixels": 22878,
+    "pixel_margins": [
+     81,
+     81,
+     150,
+     150
+    ],
+    "pixels_per_millimetre": 3.5315360505931963
+   },
+   "右後 45°": {
+    "visible_pixels": 18367,
+    "pixel_margins": [
+     159,
+     108,
+     150,
+     150
+    ],
+    "pixels_per_millimetre": 3.5315360505931963
+   },
+   "右側": {
+    "visible_pixels": 17659,
+    "pixel_margins": [
+     125,
+     125,
+     149,
+     149
+    ],
+    "pixels_per_millimetre": 3.5315360505931963
+   },
+   "右前 45°": {
+    "visible_pixels": 23786,
+    "pixel_margins": [
+     97,
+     43,
+     150,
+     150
+    ],
+    "pixels_per_millimetre": 3.5315360505931963
+   }
+  },
+  "Ascending": {
+   "正面": {
+    "visible_pixels": 59226,
+    "pixel_margins": [
+     215,
+     215,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.235840822718075
+   },
+   "左前 45°": {
+    "visible_pixels": 55516,
+    "pixel_margins": [
+     205,
+     176,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.235840822718075
+   },
+   "左側": {
+    "visible_pixels": 48275,
+    "pixel_margins": [
+     176,
+     176,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.235840822718075
+   },
+   "左後 45°": {
+    "visible_pixels": 53541,
+    "pixel_margins": [
+     191,
+     190,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.235840822718075
+   },
+   "背面": {
+    "visible_pixels": 59226,
+    "pixel_margins": [
+     215,
+     215,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.235840822718075
+   },
+   "右後 45°": {
+    "visible_pixels": 55516,
+    "pixel_margins": [
+     176,
+     205,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.235840822718075
+   },
+   "右側": {
+    "visible_pixels": 48275,
+    "pixel_margins": [
+     176,
+     176,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.235840822718075
+   },
+   "右前 45°": {
+    "visible_pixels": 53541,
+    "pixel_margins": [
+     190,
+     191,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.235840822718075
+   }
+  },
+  "Transverse": {
+   "正面": {
+    "visible_pixels": 23810,
+    "pixel_margins": [
+     43,
+     43,
+     219,
+     219
+    ],
+    "pixels_per_millimetre": 3.2256516130914186
+   },
+   "左前 45°": {
+    "visible_pixels": 18141,
+    "pixel_margins": [
+     122,
+     94,
+     219,
+     219
+    ],
+    "pixels_per_millimetre": 3.2256516130914186
+   },
+   "左側": {
+    "visible_pixels": 5542,
+    "pixel_margins": [
+     247,
+     247,
+     219,
+     219
+    ],
+    "pixels_per_millimetre": 3.2256516130914186
+   },
+   "左後 45°": {
+    "visible_pixels": 16658,
+    "pixel_margins": [
+     148,
+     119,
+     219,
+     219
+    ],
+    "pixels_per_millimetre": 3.2256516130914186
+   },
+   "背面": {
+    "visible_pixels": 23810,
+    "pixel_margins": [
+     43,
+     43,
+     219,
+     219
+    ],
+    "pixels_per_millimetre": 3.2256516130914186
+   },
+   "右後 45°": {
+    "visible_pixels": 18141,
+    "pixel_margins": [
+     94,
+     122,
+     219,
+     219
+    ],
+    "pixels_per_millimetre": 3.2256516130914186
+   },
+   "右側": {
+    "visible_pixels": 5542,
+    "pixel_margins": [
+     247,
+     247,
+     219,
+     219
+    ],
+    "pixels_per_millimetre": 3.2256516130914186
+   },
+   "右前 45°": {
+    "visible_pixels": 16658,
+    "pixel_margins": [
+     119,
+     148,
+     219,
+     219
+    ],
+    "pixels_per_millimetre": 3.2256516130914186
+   }
+  },
+  "Descending": {
+   "正面": {
+    "visible_pixels": 50890,
+    "pixel_margins": [
+     139,
+     139,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.1270443172304483
+   },
+   "左前 45°": {
+    "visible_pixels": 41514,
+    "pixel_margins": [
+     229,
+     224,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.1270443172304483
+   },
+   "左側": {
+    "visible_pixels": 48821,
+    "pixel_margins": [
+     146,
+     146,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.1270443172304483
+   },
+   "左後 45°": {
+    "visible_pixels": 54762,
+    "pixel_margins": [
+     96,
+     100,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.1270443172304483
+   },
+   "背面": {
+    "visible_pixels": 50890,
+    "pixel_margins": [
+     139,
+     139,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.1270443172304483
+   },
+   "右後 45°": {
+    "visible_pixels": 41514,
+    "pixel_margins": [
+     224,
+     229,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.1270443172304483
+   },
+   "右側": {
+    "visible_pixels": 48821,
+    "pixel_margins": [
+     146,
+     146,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.1270443172304483
+   },
+   "右前 45°": {
+    "visible_pixels": 54762,
+    "pixel_margins": [
+     100,
+     96,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.1270443172304483
+   }
+  },
+  "Sigmoid": {
+   "正面": {
+    "visible_pixels": 38586,
+    "pixel_margins": [
+     168,
+     168,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.905325981227735
+   },
+   "左前 45°": {
+    "visible_pixels": 38230,
+    "pixel_margins": [
+     235,
+     177,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.905325981227735
+   },
+   "左側": {
+    "visible_pixels": 39674,
+    "pixel_margins": [
+     161,
+     161,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.905325981227735
+   },
+   "左後 45°": {
+    "visible_pixels": 40214,
+    "pixel_margins": [
+     145,
+     145,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.905325981227735
+   },
+   "背面": {
+    "visible_pixels": 38586,
+    "pixel_margins": [
+     168,
+     168,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.905325981227735
+   },
+   "右後 45°": {
+    "visible_pixels": 38230,
+    "pixel_margins": [
+     177,
+     235,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.905325981227735
+   },
+   "右側": {
+    "visible_pixels": 39674,
+    "pixel_margins": [
+     161,
+     161,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.905325981227735
+   },
+   "右前 45°": {
+    "visible_pixels": 40214,
+    "pixel_margins": [
+     145,
+     145,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.905325981227735
+   }
+  },
+  "A01": {
+   "正面": {
+    "visible_pixels": 159895,
+    "pixel_margins": [
+     47,
+     47,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 5.098777553053058
+   },
+   "左前 45°": {
+    "visible_pixels": 138620,
+    "pixel_margins": [
+     81,
+     99,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 5.098777553053058
+   },
+   "左側": {
+    "visible_pixels": 107629,
+    "pixel_margins": [
+     148,
+     148,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 5.098777553053058
+   },
+   "左後 45°": {
+    "visible_pixels": 144787,
+    "pixel_margins": [
+     78,
+     43,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 5.098777553053058
+   },
+   "背面": {
+    "visible_pixels": 159895,
+    "pixel_margins": [
+     47,
+     47,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 5.098777553053058
+   },
+   "右後 45°": {
+    "visible_pixels": 138620,
+    "pixel_margins": [
+     99,
+     81,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 5.098777553053058
+   },
+   "右側": {
+    "visible_pixels": 107629,
+    "pixel_margins": [
+     148,
+     148,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 5.098777553053058
+   },
+   "右前 45°": {
+    "visible_pixels": 144787,
+    "pixel_margins": [
+     43,
+     78,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 5.098777553053058
+   }
+  },
+  "A02": {
+   "正面": {
+    "visible_pixels": 79436,
+    "pixel_margins": [
+     196,
+     196,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.6408757824419005
+   },
+   "左前 45°": {
+    "visible_pixels": 81341,
+    "pixel_margins": [
+     157,
+     180,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.6408757824419005
+   },
+   "左側": {
+    "visible_pixels": 80631,
+    "pixel_margins": [
+     177,
+     177,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.6408757824419005
+   },
+   "左後 45°": {
+    "visible_pixels": 85288,
+    "pixel_margins": [
+     196,
+     176,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.6408757824419005
+   },
+   "背面": {
+    "visible_pixels": 79436,
+    "pixel_margins": [
+     196,
+     196,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.6408757824419005
+   },
+   "右後 45°": {
+    "visible_pixels": 81341,
+    "pixel_margins": [
+     180,
+     157,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.6408757824419005
+   },
+   "右側": {
+    "visible_pixels": 80631,
+    "pixel_margins": [
+     177,
+     177,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.6408757824419005
+   },
+   "右前 45°": {
+    "visible_pixels": 85288,
+    "pixel_margins": [
+     176,
+     196,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.6408757824419005
+   }
+  },
+  "A03": {
+   "正面": {
+    "visible_pixels": 101739,
+    "pixel_margins": [
+     171,
+     171,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.866311117723276
+   },
+   "左前 45°": {
+    "visible_pixels": 100419,
+    "pixel_margins": [
+     163,
+     174,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.866311117723276
+   },
+   "左側": {
+    "visible_pixels": 99401,
+    "pixel_margins": [
+     167,
+     167,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.866311117723276
+   },
+   "左後 45°": {
+    "visible_pixels": 109874,
+    "pixel_margins": [
+     114,
+     164,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.866311117723276
+   },
+   "背面": {
+    "visible_pixels": 101739,
+    "pixel_margins": [
+     171,
+     171,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.866311117723276
+   },
+   "右後 45°": {
+    "visible_pixels": 100419,
+    "pixel_margins": [
+     174,
+     163,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.866311117723276
+   },
+   "右側": {
+    "visible_pixels": 99401,
+    "pixel_margins": [
+     167,
+     167,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.866311117723276
+   },
+   "右前 45°": {
+    "visible_pixels": 109874,
+    "pixel_margins": [
+     164,
+     114,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.866311117723276
+   }
+  },
+  "A04": {
+   "正面": {
+    "visible_pixels": 137225,
+    "pixel_margins": [
+     43,
+     43,
+     75,
+     75
+    ],
+    "pixels_per_millimetre": 2.704976492328424
+   },
+   "左前 45°": {
+    "visible_pixels": 134825,
+    "pixel_margins": [
+     84,
+     56,
+     75,
+     75
+    ],
+    "pixels_per_millimetre": 2.704976492328424
+   },
+   "左側": {
+    "visible_pixels": 98007,
+    "pixel_margins": [
+     136,
+     136,
+     75,
+     75
+    ],
+    "pixels_per_millimetre": 2.704976492328424
+   },
+   "左後 45°": {
+    "visible_pixels": 143779,
+    "pixel_margins": [
+     83,
+     55,
+     75,
+     75
+    ],
+    "pixels_per_millimetre": 2.704976492328424
+   },
+   "背面": {
+    "visible_pixels": 137225,
+    "pixel_margins": [
+     43,
+     43,
+     75,
+     75
+    ],
+    "pixels_per_millimetre": 2.704976492328424
+   },
+   "右後 45°": {
+    "visible_pixels": 134825,
+    "pixel_margins": [
+     56,
+     84,
+     75,
+     75
+    ],
+    "pixels_per_millimetre": 2.704976492328424
+   },
+   "右側": {
+    "visible_pixels": 98007,
+    "pixel_margins": [
+     136,
+     136,
+     75,
+     75
+    ],
+    "pixels_per_millimetre": 2.704976492328424
+   },
+   "右前 45°": {
+    "visible_pixels": 143779,
+    "pixel_margins": [
+     55,
+     83,
+     75,
+     75
+    ],
+    "pixels_per_millimetre": 2.704976492328424
+   }
+  },
+  "A05": {
+   "正面": {
+    "visible_pixels": 30416,
+    "pixel_margins": [
+     265,
+     265,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.065989774147231
+   },
+   "左前 45°": {
+    "visible_pixels": 27441,
+    "pixel_margins": [
+     272,
+     262,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.065989774147231
+   },
+   "左側": {
+    "visible_pixels": 19200,
+    "pixel_margins": [
+     276,
+     276,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.065989774147231
+   },
+   "左後 45°": {
+    "visible_pixels": 26977,
+    "pixel_margins": [
+     275,
+     262,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.065989774147231
+   },
+   "背面": {
+    "visible_pixels": 30416,
+    "pixel_margins": [
+     265,
+     265,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.065989774147231
+   },
+   "右後 45°": {
+    "visible_pixels": 27441,
+    "pixel_margins": [
+     262,
+     272,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.065989774147231
+   },
+   "右側": {
+    "visible_pixels": 19200,
+    "pixel_margins": [
+     276,
+     276,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.065989774147231
+   },
+   "右前 45°": {
+    "visible_pixels": 26977,
+    "pixel_margins": [
+     262,
+     275,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.065989774147231
+   }
+  },
+  "A06": {
+   "正面": {
+    "visible_pixels": 57440,
+    "pixel_margins": [
+     98,
+     98,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.039321752698104
+   },
+   "左前 45°": {
+    "visible_pixels": 51201,
+    "pixel_margins": [
+     113,
+     100,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.039321752698104
+   },
+   "左側": {
+    "visible_pixels": 32345,
+    "pixel_margins": [
+     213,
+     213,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.039321752698104
+   },
+   "左後 45°": {
+    "visible_pixels": 50486,
+    "pixel_margins": [
+     112,
+     171,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.039321752698104
+   },
+   "背面": {
+    "visible_pixels": 57440,
+    "pixel_margins": [
+     98,
+     98,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.039321752698104
+   },
+   "右後 45°": {
+    "visible_pixels": 51201,
+    "pixel_margins": [
+     100,
+     113,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.039321752698104
+   },
+   "右側": {
+    "visible_pixels": 32345,
+    "pixel_margins": [
+     213,
+     213,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.039321752698104
+   },
+   "右前 45°": {
+    "visible_pixels": 50486,
+    "pixel_margins": [
+     171,
+     112,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.039321752698104
+   }
+  },
+  "A07": {
+   "正面": {
+    "visible_pixels": 34214,
+    "pixel_margins": [
+     192,
+     192,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.638620755562192
+   },
+   "左前 45°": {
+    "visible_pixels": 34612,
+    "pixel_margins": [
+     201,
+     239,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.638620755562192
+   },
+   "左側": {
+    "visible_pixels": 27748,
+    "pixel_margins": [
+     230,
+     230,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.638620755562192
+   },
+   "左後 45°": {
+    "visible_pixels": 34076,
+    "pixel_margins": [
+     190,
+     176,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.638620755562192
+   },
+   "背面": {
+    "visible_pixels": 34214,
+    "pixel_margins": [
+     192,
+     192,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.638620755562192
+   },
+   "右後 45°": {
+    "visible_pixels": 34612,
+    "pixel_margins": [
+     239,
+     201,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.638620755562192
+   },
+   "右側": {
+    "visible_pixels": 27748,
+    "pixel_margins": [
+     230,
+     230,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.638620755562192
+   },
+   "右前 45°": {
+    "visible_pixels": 34076,
+    "pixel_margins": [
+     176,
+     190,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.638620755562192
+   }
+  },
+  "A08": {
+   "正面": {
+    "visible_pixels": 165755,
+    "pixel_margins": [
+     47,
+     47,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 4.765212795547572
+   },
+   "左前 45°": {
+    "visible_pixels": 141904,
+    "pixel_margins": [
+     81,
+     99,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 4.765212795547572
+   },
+   "左側": {
+    "visible_pixels": 110883,
+    "pixel_margins": [
+     148,
+     148,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 4.765212795547572
+   },
+   "左後 45°": {
+    "visible_pixels": 151696,
+    "pixel_margins": [
+     78,
+     43,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 4.765212795547572
+   },
+   "背面": {
+    "visible_pixels": 165755,
+    "pixel_margins": [
+     47,
+     47,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 4.765212795547572
+   },
+   "右後 45°": {
+    "visible_pixels": 141904,
+    "pixel_margins": [
+     99,
+     81,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 4.765212795547572
+   },
+   "右側": {
+    "visible_pixels": 110883,
+    "pixel_margins": [
+     148,
+     148,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 4.765212795547572
+   },
+   "右前 45°": {
+    "visible_pixels": 151696,
+    "pixel_margins": [
+     43,
+     78,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 4.765212795547572
+   }
+  },
+  "B01": {
+   "正面": {
+    "visible_pixels": 13615,
+    "pixel_margins": [
+     280,
+     280,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.706037873005324
+   },
+   "左前 45°": {
+    "visible_pixels": 15686,
+    "pixel_margins": [
+     257,
+     257,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.706037873005324
+   },
+   "左側": {
+    "visible_pixels": 13724,
+    "pixel_margins": [
+     256,
+     256,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.706037873005324
+   },
+   "左後 45°": {
+    "visible_pixels": 13050,
+    "pixel_margins": [
+     271,
+     276,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.706037873005324
+   },
+   "背面": {
+    "visible_pixels": 13615,
+    "pixel_margins": [
+     280,
+     280,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.706037873005324
+   },
+   "右後 45°": {
+    "visible_pixels": 15686,
+    "pixel_margins": [
+     257,
+     257,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.706037873005324
+   },
+   "右側": {
+    "visible_pixels": 13724,
+    "pixel_margins": [
+     256,
+     256,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.706037873005324
+   },
+   "右前 45°": {
+    "visible_pixels": 13050,
+    "pixel_margins": [
+     276,
+     271,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.706037873005324
+   }
+  },
+  "B02": {
+   "正面": {
+    "visible_pixels": 140670,
+    "pixel_margins": [
+     148,
+     148,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 16.933220271339817
+   },
+   "左前 45°": {
+    "visible_pixels": 128621,
+    "pixel_margins": [
+     157,
+     151,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 16.933220271339817
+   },
+   "左側": {
+    "visible_pixels": 121799,
+    "pixel_margins": [
+     154,
+     154,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 16.933220271339817
+   },
+   "左後 45°": {
+    "visible_pixels": 130870,
+    "pixel_margins": [
+     152,
+     151,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 16.933220271339817
+   },
+   "背面": {
+    "visible_pixels": 140670,
+    "pixel_margins": [
+     148,
+     148,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 16.933220271339817
+   },
+   "右後 45°": {
+    "visible_pixels": 128621,
+    "pixel_margins": [
+     151,
+     157,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 16.933220271339817
+   },
+   "右側": {
+    "visible_pixels": 121799,
+    "pixel_margins": [
+     154,
+     154,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 16.933220271339817
+   },
+   "右前 45°": {
+    "visible_pixels": 130870,
+    "pixel_margins": [
+     151,
+     152,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 16.933220271339817
+   }
+  },
+  "B03": {
+   "正面": {
+    "visible_pixels": 20118,
+    "pixel_margins": [
+     280,
+     280,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.8787070845060545
+   },
+   "左前 45°": {
+    "visible_pixels": 18995,
+    "pixel_margins": [
+     280,
+     276,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.8787070845060545
+   },
+   "左側": {
+    "visible_pixels": 17829,
+    "pixel_margins": [
+     282,
+     282,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.8787070845060545
+   },
+   "左後 45°": {
+    "visible_pixels": 18964,
+    "pixel_margins": [
+     284,
+     282,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.8787070845060545
+   },
+   "背面": {
+    "visible_pixels": 20118,
+    "pixel_margins": [
+     280,
+     280,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.8787070845060545
+   },
+   "右後 45°": {
+    "visible_pixels": 18995,
+    "pixel_margins": [
+     276,
+     280,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.8787070845060545
+   },
+   "右側": {
+    "visible_pixels": 17829,
+    "pixel_margins": [
+     282,
+     282,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.8787070845060545
+   },
+   "右前 45°": {
+    "visible_pixels": 18964,
+    "pixel_margins": [
+     282,
+     284,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.8787070845060545
+   }
+  },
+  "B04": {
+   "正面": {
+    "visible_pixels": 112101,
+    "pixel_margins": [
+     129,
+     129,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 13.830039533708428
+   },
+   "左前 45°": {
+    "visible_pixels": 128008,
+    "pixel_margins": [
+     130,
+     43,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 13.830039533708428
+   },
+   "左側": {
+    "visible_pixels": 117597,
+    "pixel_margins": [
+     107,
+     107,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 13.830039533708428
+   },
+   "左後 45°": {
+    "visible_pixels": 123046,
+    "pixel_margins": [
+     106,
+     73,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 13.830039533708428
+   },
+   "背面": {
+    "visible_pixels": 112101,
+    "pixel_margins": [
+     129,
+     129,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 13.830039533708428
+   },
+   "右後 45°": {
+    "visible_pixels": 128008,
+    "pixel_margins": [
+     43,
+     130,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 13.830039533708428
+   },
+   "右側": {
+    "visible_pixels": 117597,
+    "pixel_margins": [
+     107,
+     107,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 13.830039533708428
+   },
+   "右前 45°": {
+    "visible_pixels": 123046,
+    "pixel_margins": [
+     73,
+     106,
+     56,
+     56
+    ],
+    "pixels_per_millimetre": 13.830039533708428
+   }
+  },
+  "B05": {
+   "正面": {
+    "visible_pixels": 21168,
+    "pixel_margins": [
+     198,
+     198,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.4660127219409236
+   },
+   "左前 45°": {
+    "visible_pixels": 19130,
+    "pixel_margins": [
+     178,
+     197,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.4660127219409236
+   },
+   "左側": {
+    "visible_pixels": 21413,
+    "pixel_margins": [
+     183,
+     183,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.4660127219409236
+   },
+   "左後 45°": {
+    "visible_pixels": 22681,
+    "pixel_margins": [
+     193,
+     186,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.4660127219409236
+   },
+   "背面": {
+    "visible_pixels": 21168,
+    "pixel_margins": [
+     198,
+     198,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.4660127219409236
+   },
+   "右後 45°": {
+    "visible_pixels": 19130,
+    "pixel_margins": [
+     197,
+     178,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.4660127219409236
+   },
+   "右側": {
+    "visible_pixels": 21413,
+    "pixel_margins": [
+     183,
+     183,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.4660127219409236
+   },
+   "右前 45°": {
+    "visible_pixels": 22681,
+    "pixel_margins": [
+     186,
+     193,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.4660127219409236
+   }
+  },
+  "B06": {
+   "正面": {
+    "visible_pixels": 13760,
+    "pixel_margins": [
+     197,
+     197,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.7833750520086311
+   },
+   "左前 45°": {
+    "visible_pixels": 11417,
+    "pixel_margins": [
+     197,
+     249,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.7833750520086311
+   },
+   "左側": {
+    "visible_pixels": 10867,
+    "pixel_margins": [
+     212,
+     212,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.7833750520086311
+   },
+   "左後 45°": {
+    "visible_pixels": 14057,
+    "pixel_margins": [
+     198,
+     194,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.7833750520086311
+   },
+   "背面": {
+    "visible_pixels": 13760,
+    "pixel_margins": [
+     197,
+     197,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.7833750520086311
+   },
+   "右後 45°": {
+    "visible_pixels": 11417,
+    "pixel_margins": [
+     249,
+     197,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.7833750520086311
+   },
+   "右側": {
+    "visible_pixels": 10867,
+    "pixel_margins": [
+     212,
+     212,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.7833750520086311
+   },
+   "右前 45°": {
+    "visible_pixels": 14057,
+    "pixel_margins": [
+     194,
+     198,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.7833750520086311
+   }
+  },
+  "B07": {
+   "正面": {
+    "visible_pixels": 16549,
+    "pixel_margins": [
+     218,
+     218,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.4270221326415973
+   },
+   "左前 45°": {
+    "visible_pixels": 12461,
+    "pixel_margins": [
+     209,
+     220,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.4270221326415973
+   },
+   "左側": {
+    "visible_pixels": 13553,
+    "pixel_margins": [
+     192,
+     192,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.4270221326415973
+   },
+   "左後 45°": {
+    "visible_pixels": 16654,
+    "pixel_margins": [
+     195,
+     208,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.4270221326415973
+   },
+   "背面": {
+    "visible_pixels": 16549,
+    "pixel_margins": [
+     218,
+     218,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.4270221326415973
+   },
+   "右後 45°": {
+    "visible_pixels": 12461,
+    "pixel_margins": [
+     220,
+     209,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.4270221326415973
+   },
+   "右側": {
+    "visible_pixels": 13553,
+    "pixel_margins": [
+     192,
+     192,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.4270221326415973
+   },
+   "右前 45°": {
+    "visible_pixels": 16654,
+    "pixel_margins": [
+     208,
+     195,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.4270221326415973
+   }
+  },
+  "B08": {
+   "正面": {
+    "visible_pixels": 22841,
+    "pixel_margins": [
+     194,
+     194,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.6005346261913944
+   },
+   "左前 45°": {
+    "visible_pixels": 20007,
+    "pixel_margins": [
+     180,
+     200,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.6005346261913944
+   },
+   "左側": {
+    "visible_pixels": 16389,
+    "pixel_margins": [
+     184,
+     184,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.6005346261913944
+   },
+   "左後 45°": {
+    "visible_pixels": 20916,
+    "pixel_margins": [
+     199,
+     165,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.6005346261913944
+   },
+   "背面": {
+    "visible_pixels": 22841,
+    "pixel_margins": [
+     194,
+     194,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.6005346261913944
+   },
+   "右後 45°": {
+    "visible_pixels": 20007,
+    "pixel_margins": [
+     200,
+     180,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.6005346261913944
+   },
+   "右側": {
+    "visible_pixels": 16389,
+    "pixel_margins": [
+     184,
+     184,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.6005346261913944
+   },
+   "右前 45°": {
+    "visible_pixels": 20916,
+    "pixel_margins": [
+     165,
+     199,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 2.6005346261913944
+   }
+  },
+  "B09": {
+   "正面": {
+    "visible_pixels": 24700,
+    "pixel_margins": [
+     68,
+     68,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.885734601551632
+   },
+   "左前 45°": {
+    "visible_pixels": 24965,
+    "pixel_margins": [
+     49,
+     102,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.885734601551632
+   },
+   "左側": {
+    "visible_pixels": 21198,
+    "pixel_margins": [
+     131,
+     131,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.885734601551632
+   },
+   "左後 45°": {
+    "visible_pixels": 18022,
+    "pixel_margins": [
+     93,
+     158,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.885734601551632
+   },
+   "背面": {
+    "visible_pixels": 24700,
+    "pixel_margins": [
+     68,
+     68,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.885734601551632
+   },
+   "右後 45°": {
+    "visible_pixels": 24965,
+    "pixel_margins": [
+     102,
+     49,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.885734601551632
+   },
+   "右側": {
+    "visible_pixels": 21198,
+    "pixel_margins": [
+     131,
+     131,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.885734601551632
+   },
+   "右前 45°": {
+    "visible_pixels": 18022,
+    "pixel_margins": [
+     158,
+     93,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.885734601551632
+   }
+  },
+  "B10": {
+   "正面": {
+    "visible_pixels": 12164,
+    "pixel_margins": [
+     43,
+     43,
+     248,
+     248
+    ],
+    "pixels_per_millimetre": 44.43333333333334
+   },
+   "左前 45°": {
+    "visible_pixels": 10174,
+    "pixel_margins": [
+     112,
+     111,
+     248,
+     248
+    ],
+    "pixels_per_millimetre": 44.43333333333334
+   },
+   "左側": {
+    "visible_pixels": 3556,
+    "pixel_margins": [
+     183,
+     183,
+     248,
+     248
+    ],
+    "pixels_per_millimetre": 44.43333333333334
+   },
+   "左後 45°": {
+    "visible_pixels": 10174,
+    "pixel_margins": [
+     111,
+     112,
+     248,
+     248
+    ],
+    "pixels_per_millimetre": 44.43333333333334
+   },
+   "背面": {
+    "visible_pixels": 12164,
+    "pixel_margins": [
+     43,
+     43,
+     248,
+     248
+    ],
+    "pixels_per_millimetre": 44.43333333333334
+   },
+   "右後 45°": {
+    "visible_pixels": 10174,
+    "pixel_margins": [
+     111,
+     112,
+     248,
+     248
+    ],
+    "pixels_per_millimetre": 44.43333333333334
+   },
+   "右側": {
+    "visible_pixels": 3556,
+    "pixel_margins": [
+     183,
+     183,
+     248,
+     248
+    ],
+    "pixels_per_millimetre": 44.43333333333334
+   },
+   "右前 45°": {
+    "visible_pixels": 10174,
+    "pixel_margins": [
+     112,
+     111,
+     248,
+     248
+    ],
+    "pixels_per_millimetre": 44.43333333333334
+   }
+  },
+  "D01": {
+   "正面": {
+    "visible_pixels": 66923,
+    "pixel_margins": [
+     217,
+     217,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.693086759455002
+   },
+   "左前 45°": {
+    "visible_pixels": 79985,
+    "pixel_margins": [
+     187,
+     187,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.693086759455002
+   },
+   "左側": {
+    "visible_pixels": 80750,
+    "pixel_margins": [
+     173,
+     173,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.693086759455002
+   },
+   "左後 45°": {
+    "visible_pixels": 79621,
+    "pixel_margins": [
+     187,
+     187,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.693086759455002
+   },
+   "背面": {
+    "visible_pixels": 66923,
+    "pixel_margins": [
+     217,
+     217,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.693086759455002
+   },
+   "右後 45°": {
+    "visible_pixels": 79985,
+    "pixel_margins": [
+     187,
+     187,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.693086759455002
+   },
+   "右側": {
+    "visible_pixels": 80750,
+    "pixel_margins": [
+     173,
+     173,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.693086759455002
+   },
+   "右前 45°": {
+    "visible_pixels": 79621,
+    "pixel_margins": [
+     187,
+     187,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.693086759455002
+   }
+  },
+  "D02": {
+   "正面": {
+    "visible_pixels": 85421,
+    "pixel_margins": [
+     183,
+     183,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.515189867501694
+   },
+   "左前 45°": {
+    "visible_pixels": 92543,
+    "pixel_margins": [
+     87,
+     117,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.515189867501694
+   },
+   "左側": {
+    "visible_pixels": 94454,
+    "pixel_margins": [
+     109,
+     109,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.515189867501694
+   },
+   "左後 45°": {
+    "visible_pixels": 88139,
+    "pixel_margins": [
+     228,
+     131,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.515189867501694
+   },
+   "背面": {
+    "visible_pixels": 85421,
+    "pixel_margins": [
+     183,
+     183,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.515189867501694
+   },
+   "右後 45°": {
+    "visible_pixels": 92543,
+    "pixel_margins": [
+     117,
+     87,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.515189867501694
+   },
+   "右側": {
+    "visible_pixels": 94454,
+    "pixel_margins": [
+     109,
+     109,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.515189867501694
+   },
+   "右前 45°": {
+    "visible_pixels": 88139,
+    "pixel_margins": [
+     131,
+     228,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.515189867501694
+   }
+  },
+  "D03": {
+   "正面": {
+    "visible_pixels": 85421,
+    "pixel_margins": [
+     183,
+     183,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.515189867501694
+   },
+   "左前 45°": {
+    "visible_pixels": 88139,
+    "pixel_margins": [
+     228,
+     131,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.515189867501694
+   },
+   "左側": {
+    "visible_pixels": 94454,
+    "pixel_margins": [
+     109,
+     109,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.515189867501694
+   },
+   "左後 45°": {
+    "visible_pixels": 92543,
+    "pixel_margins": [
+     87,
+     117,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.515189867501694
+   },
+   "背面": {
+    "visible_pixels": 85421,
+    "pixel_margins": [
+     183,
+     183,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.515189867501694
+   },
+   "右後 45°": {
+    "visible_pixels": 88139,
+    "pixel_margins": [
+     131,
+     228,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.515189867501694
+   },
+   "右側": {
+    "visible_pixels": 94454,
+    "pixel_margins": [
+     109,
+     109,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.515189867501694
+   },
+   "右前 45°": {
+    "visible_pixels": 92543,
+    "pixel_margins": [
+     117,
+     87,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.515189867501694
+   }
+  },
+  "D04": {
+   "正面": {
+    "visible_pixels": 37794,
+    "pixel_margins": [
+     238,
+     238,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.627699803256966
+   },
+   "左前 45°": {
+    "visible_pixels": 55060,
+    "pixel_margins": [
+     211,
+     204,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.627699803256966
+   },
+   "左側": {
+    "visible_pixels": 48194,
+    "pixel_margins": [
+     224,
+     224,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.627699803256966
+   },
+   "左後 45°": {
+    "visible_pixels": 22754,
+    "pixel_margins": [
+     269,
+     279,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.627699803256966
+   },
+   "背面": {
+    "visible_pixels": 37794,
+    "pixel_margins": [
+     238,
+     238,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.627699803256966
+   },
+   "右後 45°": {
+    "visible_pixels": 55060,
+    "pixel_margins": [
+     204,
+     211,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.627699803256966
+   },
+   "右側": {
+    "visible_pixels": 48194,
+    "pixel_margins": [
+     224,
+     224,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.627699803256966
+   },
+   "右前 45°": {
+    "visible_pixels": 22754,
+    "pixel_margins": [
+     279,
+     269,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.627699803256966
+   }
+  },
+  "D05": {
+   "正面": {
+    "visible_pixels": 38035,
+    "pixel_margins": [
+     236,
+     236,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.61748288368978
+   },
+   "左前 45°": {
+    "visible_pixels": 23080,
+    "pixel_margins": [
+     269,
+     279,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.61748288368978
+   },
+   "左側": {
+    "visible_pixels": 48364,
+    "pixel_margins": [
+     225,
+     224,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.61748288368978
+   },
+   "左後 45°": {
+    "visible_pixels": 54828,
+    "pixel_margins": [
+     210,
+     205,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.61748288368978
+   },
+   "背面": {
+    "visible_pixels": 38035,
+    "pixel_margins": [
+     236,
+     236,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.61748288368978
+   },
+   "右後 45°": {
+    "visible_pixels": 23080,
+    "pixel_margins": [
+     279,
+     269,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.61748288368978
+   },
+   "右側": {
+    "visible_pixels": 48364,
+    "pixel_margins": [
+     224,
+     225,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.61748288368978
+   },
+   "右前 45°": {
+    "visible_pixels": 54828,
+    "pixel_margins": [
+     205,
+     210,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.61748288368978
+   }
+  },
+  "D06": {
+   "正面": {
+    "visible_pixels": 35317,
+    "pixel_margins": [
+     220,
+     220,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 12.989746719182676
+   },
+   "左前 45°": {
+    "visible_pixels": 63272,
+    "pixel_margins": [
+     167,
+     158,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 12.989746719182676
+   },
+   "左側": {
+    "visible_pixels": 60023,
+    "pixel_margins": [
+     180,
+     180,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 12.989746719182676
+   },
+   "左後 45°": {
+    "visible_pixels": 28088,
+    "pixel_margins": [
+     242,
+     272,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 12.989746719182676
+   },
+   "背面": {
+    "visible_pixels": 35317,
+    "pixel_margins": [
+     220,
+     220,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 12.989746719182676
+   },
+   "右後 45°": {
+    "visible_pixels": 63272,
+    "pixel_margins": [
+     158,
+     167,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 12.989746719182676
+   },
+   "右側": {
+    "visible_pixels": 60023,
+    "pixel_margins": [
+     180,
+     180,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 12.989746719182676
+   },
+   "右前 45°": {
+    "visible_pixels": 28088,
+    "pixel_margins": [
+     272,
+     242,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 12.989746719182676
+   }
+  },
+  "D07": {
+   "正面": {
+    "visible_pixels": 34528,
+    "pixel_margins": [
+     220,
+     220,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 12.901298676451496
+   },
+   "左前 45°": {
+    "visible_pixels": 27355,
+    "pixel_margins": [
+     242,
+     272,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 12.901298676451496
+   },
+   "左側": {
+    "visible_pixels": 58495,
+    "pixel_margins": [
+     181,
+     181,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 12.901298676451496
+   },
+   "左後 45°": {
+    "visible_pixels": 62100,
+    "pixel_margins": [
+     167,
+     159,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 12.901298676451496
+   },
+   "背面": {
+    "visible_pixels": 34528,
+    "pixel_margins": [
+     220,
+     220,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 12.901298676451496
+   },
+   "右後 45°": {
+    "visible_pixels": 27355,
+    "pixel_margins": [
+     272,
+     242,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 12.901298676451496
+   },
+   "右側": {
+    "visible_pixels": 58495,
+    "pixel_margins": [
+     181,
+     181,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 12.901298676451496
+   },
+   "右前 45°": {
+    "visible_pixels": 62100,
+    "pixel_margins": [
+     159,
+     167,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 12.901298676451496
+   }
+  },
+  "D08": {
+   "正面": {
+    "visible_pixels": 29851,
+    "pixel_margins": [
+     249,
+     249,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.6090087822196164
+   },
+   "左前 45°": {
+    "visible_pixels": 24158,
+    "pixel_margins": [
+     240,
+     267,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.6090087822196164
+   },
+   "左側": {
+    "visible_pixels": 11798,
+    "pixel_margins": [
+     269,
+     269,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.6090087822196164
+   },
+   "左後 45°": {
+    "visible_pixels": 24061,
+    "pixel_margins": [
+     239,
+     267,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.6090087822196164
+   },
+   "背面": {
+    "visible_pixels": 29851,
+    "pixel_margins": [
+     249,
+     249,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.6090087822196164
+   },
+   "右後 45°": {
+    "visible_pixels": 24158,
+    "pixel_margins": [
+     267,
+     240,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.6090087822196164
+   },
+   "右側": {
+    "visible_pixels": 11798,
+    "pixel_margins": [
+     269,
+     269,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.6090087822196164
+   },
+   "右前 45°": {
+    "visible_pixels": 24061,
+    "pixel_margins": [
+     267,
+     239,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.6090087822196164
+   }
+  },
+  "D09": {
+   "正面": {
+    "visible_pixels": 12236,
+    "pixel_margins": [
+     285,
+     285,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.8610024774371856
+   },
+   "左前 45°": {
+    "visible_pixels": 9423,
+    "pixel_margins": [
+     294,
+     288,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.8610024774371856
+   },
+   "左側": {
+    "visible_pixels": 6410,
+    "pixel_margins": [
+     278,
+     278,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.8610024774371856
+   },
+   "左後 45°": {
+    "visible_pixels": 9999,
+    "pixel_margins": [
+     273,
+     274,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.8610024774371856
+   },
+   "背面": {
+    "visible_pixels": 12236,
+    "pixel_margins": [
+     285,
+     285,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.8610024774371856
+   },
+   "右後 45°": {
+    "visible_pixels": 9423,
+    "pixel_margins": [
+     288,
+     294,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.8610024774371856
+   },
+   "右側": {
+    "visible_pixels": 6410,
+    "pixel_margins": [
+     278,
+     278,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.8610024774371856
+   },
+   "右前 45°": {
+    "visible_pixels": 9999,
+    "pixel_margins": [
+     274,
+     273,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.8610024774371856
+   }
+  },
+  "F01": {
+   "正面": {
+    "visible_pixels": 83704,
+    "pixel_margins": [
+     178,
+     178,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 0.8918802284103364
+   },
+   "左前 45°": {
+    "visible_pixels": 83494,
+    "pixel_margins": [
+     176,
+     173,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 0.8918802284103364
+   },
+   "左側": {
+    "visible_pixels": 76175,
+    "pixel_margins": [
+     180,
+     180,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 0.8918802284103364
+   },
+   "左後 45°": {
+    "visible_pixels": 83475,
+    "pixel_margins": [
+     177,
+     173,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 0.8918802284103364
+   },
+   "背面": {
+    "visible_pixels": 83704,
+    "pixel_margins": [
+     178,
+     178,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 0.8918802284103364
+   },
+   "右後 45°": {
+    "visible_pixels": 83494,
+    "pixel_margins": [
+     173,
+     176,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 0.8918802284103364
+   },
+   "右側": {
+    "visible_pixels": 76175,
+    "pixel_margins": [
+     180,
+     180,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 0.8918802284103364
+   },
+   "右前 45°": {
+    "visible_pixels": 83475,
+    "pixel_margins": [
+     173,
+     177,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 0.8918802284103364
+   }
+  },
+  "F02": {
+   "正面": {
+    "visible_pixels": 4483,
+    "pixel_margins": [
+     302,
+     302,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.009863111111111
+   },
+   "左前 45°": {
+    "visible_pixels": 4404,
+    "pixel_margins": [
+     282,
+     281,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.009863111111111
+   },
+   "左側": {
+    "visible_pixels": 5645,
+    "pixel_margins": [
+     269,
+     269,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.009863111111111
+   },
+   "左後 45°": {
+    "visible_pixels": 4378,
+    "pixel_margins": [
+     280,
+     281,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.009863111111111
+   },
+   "背面": {
+    "visible_pixels": 4483,
+    "pixel_margins": [
+     302,
+     302,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.009863111111111
+   },
+   "右後 45°": {
+    "visible_pixels": 4404,
+    "pixel_margins": [
+     281,
+     282,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.009863111111111
+   },
+   "右側": {
+    "visible_pixels": 5645,
+    "pixel_margins": [
+     269,
+     269,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.009863111111111
+   },
+   "右前 45°": {
+    "visible_pixels": 4378,
+    "pixel_margins": [
+     281,
+     280,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.009863111111111
+   }
+  },
+  "F03": {
+   "正面": {
+    "visible_pixels": 7898,
+    "pixel_margins": [
+     274,
+     274,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.056170603502394
+   },
+   "左前 45°": {
+    "visible_pixels": 7644,
+    "pixel_margins": [
+     284,
+     284,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.056170603502394
+   },
+   "左側": {
+    "visible_pixels": 2074,
+    "pixel_margins": [
+     306,
+     306,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.056170603502394
+   },
+   "左後 45°": {
+    "visible_pixels": 7644,
+    "pixel_margins": [
+     284,
+     284,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.056170603502394
+   },
+   "背面": {
+    "visible_pixels": 7898,
+    "pixel_margins": [
+     274,
+     274,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.056170603502394
+   },
+   "右後 45°": {
+    "visible_pixels": 7644,
+    "pixel_margins": [
+     284,
+     284,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.056170603502394
+   },
+   "右側": {
+    "visible_pixels": 2074,
+    "pixel_margins": [
+     306,
+     306,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.056170603502394
+   },
+   "右前 45°": {
+    "visible_pixels": 7644,
+    "pixel_margins": [
+     284,
+     284,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.056170603502394
+   }
+  },
+  "F04": {
+   "正面": {
+    "visible_pixels": 64125,
+    "pixel_margins": [
+     205,
+     205,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 8.845636006727602
+   },
+   "左前 45°": {
+    "visible_pixels": 55948,
+    "pixel_margins": [
+     212,
+     221,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 8.845636006727602
+   },
+   "左側": {
+    "visible_pixels": 39684,
+    "pixel_margins": [
+     232,
+     232,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 8.845636006727602
+   },
+   "左後 45°": {
+    "visible_pixels": 55960,
+    "pixel_margins": [
+     212,
+     221,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 8.845636006727602
+   },
+   "背面": {
+    "visible_pixels": 64125,
+    "pixel_margins": [
+     205,
+     205,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 8.845636006727602
+   },
+   "右後 45°": {
+    "visible_pixels": 55948,
+    "pixel_margins": [
+     221,
+     212,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 8.845636006727602
+   },
+   "右側": {
+    "visible_pixels": 39684,
+    "pixel_margins": [
+     232,
+     232,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 8.845636006727602
+   },
+   "右前 45°": {
+    "visible_pixels": 55960,
+    "pixel_margins": [
+     221,
+     212,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 8.845636006727602
+   }
+  },
+  "F05": {
+   "正面": {
+    "visible_pixels": 74019,
+    "pixel_margins": [
+     210,
+     210,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 14.880400364110667
+   },
+   "左前 45°": {
+    "visible_pixels": 78489,
+    "pixel_margins": [
+     191,
+     179,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 14.880400364110667
+   },
+   "左側": {
+    "visible_pixels": 78594,
+    "pixel_margins": [
+     172,
+     172,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 14.880400364110667
+   },
+   "左後 45°": {
+    "visible_pixels": 81634,
+    "pixel_margins": [
+     193,
+     174,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 14.880400364110667
+   },
+   "背面": {
+    "visible_pixels": 74019,
+    "pixel_margins": [
+     210,
+     210,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 14.880400364110667
+   },
+   "右後 45°": {
+    "visible_pixels": 78489,
+    "pixel_margins": [
+     179,
+     191,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 14.880400364110667
+   },
+   "右側": {
+    "visible_pixels": 78594,
+    "pixel_margins": [
+     172,
+     172,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 14.880400364110667
+   },
+   "右前 45°": {
+    "visible_pixels": 81634,
+    "pixel_margins": [
+     174,
+     193,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 14.880400364110667
+   }
+  },
+  "F06": {
+   "正面": {
+    "visible_pixels": 123896,
+    "pixel_margins": [
+     43,
+     43,
+     82,
+     82
+    ],
+    "pixels_per_millimetre": 11.469260722483309
+   },
+   "左前 45°": {
+    "visible_pixels": 111403,
+    "pixel_margins": [
+     101,
+     97,
+     82,
+     82
+    ],
+    "pixels_per_millimetre": 11.469260722483309
+   },
+   "左側": {
+    "visible_pixels": 50666,
+    "pixel_margins": [
+     220,
+     220,
+     82,
+     82
+    ],
+    "pixels_per_millimetre": 11.469260722483309
+   },
+   "左後 45°": {
+    "visible_pixels": 111403,
+    "pixel_margins": [
+     101,
+     97,
+     82,
+     82
+    ],
+    "pixels_per_millimetre": 11.469260722483309
+   },
+   "背面": {
+    "visible_pixels": 123896,
+    "pixel_margins": [
+     43,
+     43,
+     82,
+     82
+    ],
+    "pixels_per_millimetre": 11.469260722483309
+   },
+   "右後 45°": {
+    "visible_pixels": 111403,
+    "pixel_margins": [
+     97,
+     101,
+     82,
+     82
+    ],
+    "pixels_per_millimetre": 11.469260722483309
+   },
+   "右側": {
+    "visible_pixels": 50666,
+    "pixel_margins": [
+     220,
+     220,
+     82,
+     82
+    ],
+    "pixels_per_millimetre": 11.469260722483309
+   },
+   "右前 45°": {
+    "visible_pixels": 111403,
+    "pixel_margins": [
+     97,
+     101,
+     82,
+     82
+    ],
+    "pixels_per_millimetre": 11.469260722483309
+   }
+  },
+  "F07": {
+   "正面": {
+    "visible_pixels": 109931,
+    "pixel_margins": [
+     134,
+     134,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "左前 45°": {
+    "visible_pixels": 96313,
+    "pixel_margins": [
+     187,
+     158,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "左側": {
+    "visible_pixels": 82912,
+    "pixel_margins": [
+     195,
+     195,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "左後 45°": {
+    "visible_pixels": 97242,
+    "pixel_margins": [
+     158,
+     164,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "背面": {
+    "visible_pixels": 109931,
+    "pixel_margins": [
+     134,
+     134,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "右後 45°": {
+    "visible_pixels": 96313,
+    "pixel_margins": [
+     158,
+     187,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "右側": {
+    "visible_pixels": 82912,
+    "pixel_margins": [
+     195,
+     195,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "右前 45°": {
+    "visible_pixels": 97242,
+    "pixel_margins": [
+     164,
+     158,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   }
+  },
+  "F08": {
+   "正面": {
+    "visible_pixels": 109931,
+    "pixel_margins": [
+     134,
+     134,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "左前 45°": {
+    "visible_pixels": 96313,
+    "pixel_margins": [
+     187,
+     158,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "左側": {
+    "visible_pixels": 82912,
+    "pixel_margins": [
+     195,
+     195,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "左後 45°": {
+    "visible_pixels": 97242,
+    "pixel_margins": [
+     158,
+     164,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "背面": {
+    "visible_pixels": 109931,
+    "pixel_margins": [
+     134,
+     134,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "右後 45°": {
+    "visible_pixels": 96313,
+    "pixel_margins": [
+     158,
+     187,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "右側": {
+    "visible_pixels": 82912,
+    "pixel_margins": [
+     195,
+     195,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "右前 45°": {
+    "visible_pixels": 97242,
+    "pixel_margins": [
+     164,
+     158,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   }
+  },
+  "F09": {
+   "正面": {
+    "visible_pixels": 109931,
+    "pixel_margins": [
+     134,
+     134,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "左前 45°": {
+    "visible_pixels": 97242,
+    "pixel_margins": [
+     158,
+     164,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "左側": {
+    "visible_pixels": 82912,
+    "pixel_margins": [
+     195,
+     195,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "左後 45°": {
+    "visible_pixels": 96313,
+    "pixel_margins": [
+     187,
+     158,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "背面": {
+    "visible_pixels": 109931,
+    "pixel_margins": [
+     134,
+     134,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "右後 45°": {
+    "visible_pixels": 97242,
+    "pixel_margins": [
+     164,
+     158,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "右側": {
+    "visible_pixels": 82912,
+    "pixel_margins": [
+     195,
+     195,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "右前 45°": {
+    "visible_pixels": 96313,
+    "pixel_margins": [
+     158,
+     187,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   }
+  },
+  "F10": {
+   "正面": {
+    "visible_pixels": 109931,
+    "pixel_margins": [
+     134,
+     134,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "左前 45°": {
+    "visible_pixels": 97242,
+    "pixel_margins": [
+     158,
+     164,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "左側": {
+    "visible_pixels": 82912,
+    "pixel_margins": [
+     195,
+     195,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "左後 45°": {
+    "visible_pixels": 96313,
+    "pixel_margins": [
+     187,
+     158,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "背面": {
+    "visible_pixels": 109931,
+    "pixel_margins": [
+     134,
+     134,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "右後 45°": {
+    "visible_pixels": 97242,
+    "pixel_margins": [
+     164,
+     158,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "右側": {
+    "visible_pixels": 82912,
+    "pixel_margins": [
+     195,
+     195,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   },
+   "右前 45°": {
+    "visible_pixels": 96313,
+    "pixel_margins": [
+     158,
+     187,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 46.39275050371025
+   }
+  },
+  "F11": {
+   "正面": {
+    "visible_pixels": 112367,
+    "pixel_margins": [
+     43,
+     43,
+     54,
+     54
+    ],
+    "pixels_per_millimetre": 13.607024652070947
+   },
+   "左前 45°": {
+    "visible_pixels": 99054,
+    "pixel_margins": [
+     78,
+     91,
+     54,
+     54
+    ],
+    "pixels_per_millimetre": 13.607024652070947
+   },
+   "左側": {
+    "visible_pixels": 51996,
+    "pixel_margins": [
+     218,
+     218,
+     54,
+     54
+    ],
+    "pixels_per_millimetre": 13.607024652070947
+   },
+   "左後 45°": {
+    "visible_pixels": 81406,
+    "pixel_margins": [
+     137,
+     140,
+     54,
+     54
+    ],
+    "pixels_per_millimetre": 13.607024652070947
+   },
+   "背面": {
+    "visible_pixels": 112367,
+    "pixel_margins": [
+     43,
+     43,
+     54,
+     54
+    ],
+    "pixels_per_millimetre": 13.607024652070947
+   },
+   "右後 45°": {
+    "visible_pixels": 99054,
+    "pixel_margins": [
+     91,
+     78,
+     54,
+     54
+    ],
+    "pixels_per_millimetre": 13.607024652070947
+   },
+   "右側": {
+    "visible_pixels": 51996,
+    "pixel_margins": [
+     218,
+     218,
+     54,
+     54
+    ],
+    "pixels_per_millimetre": 13.607024652070947
+   },
+   "右前 45°": {
+    "visible_pixels": 81406,
+    "pixel_margins": [
+     140,
+     137,
+     54,
+     54
+    ],
+    "pixels_per_millimetre": 13.607024652070947
+   }
+  },
+  "F12": {
+   "正面": {
+    "visible_pixels": 97646,
+    "pixel_margins": [
+     109,
+     109,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 15.575073344868333
+   },
+   "左前 45°": {
+    "visible_pixels": 62485,
+    "pixel_margins": [
+     238,
+     192,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 15.575073344868333
+   },
+   "左側": {
+    "visible_pixels": 68734,
+    "pixel_margins": [
+     165,
+     165,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 15.575073344868333
+   },
+   "左後 45°": {
+    "visible_pixels": 102588,
+    "pixel_margins": [
+     84,
+     80,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 15.575073344868333
+   },
+   "背面": {
+    "visible_pixels": 97646,
+    "pixel_margins": [
+     109,
+     109,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 15.575073344868333
+   },
+   "右後 45°": {
+    "visible_pixels": 62485,
+    "pixel_margins": [
+     192,
+     238,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 15.575073344868333
+   },
+   "右側": {
+    "visible_pixels": 68734,
+    "pixel_margins": [
+     165,
+     165,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 15.575073344868333
+   },
+   "右前 45°": {
+    "visible_pixels": 102588,
+    "pixel_margins": [
+     80,
+     84,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 15.575073344868333
+   }
+  },
+  "G01": {
+   "正面": {
+    "visible_pixels": 32892,
+    "pixel_margins": [
+     249,
+     249,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.769786991475466
+   },
+   "左前 45°": {
+    "visible_pixels": 27806,
+    "pixel_margins": [
+     267,
+     240,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.769786991475466
+   },
+   "左側": {
+    "visible_pixels": 19969,
+    "pixel_margins": [
+     269,
+     269,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.769786991475466
+   },
+   "左後 45°": {
+    "visible_pixels": 27751,
+    "pixel_margins": [
+     267,
+     240,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.769786991475466
+   },
+   "背面": {
+    "visible_pixels": 32892,
+    "pixel_margins": [
+     249,
+     249,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.769786991475466
+   },
+   "右後 45°": {
+    "visible_pixels": 27806,
+    "pixel_margins": [
+     240,
+     267,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.769786991475466
+   },
+   "右側": {
+    "visible_pixels": 19969,
+    "pixel_margins": [
+     269,
+     269,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.769786991475466
+   },
+   "右前 45°": {
+    "visible_pixels": 27751,
+    "pixel_margins": [
+     240,
+     267,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.769786991475466
+   }
+  },
+  "G02": {
+   "正面": {
+    "visible_pixels": 160288,
+    "pixel_margins": [
+     85,
+     85,
+     40,
+     40
+    ],
+    "pixels_per_millimetre": 1.5225347354236183
+   },
+   "左前 45°": {
+    "visible_pixels": 159244,
+    "pixel_margins": [
+     71,
+     102,
+     40,
+     40
+    ],
+    "pixels_per_millimetre": 1.5225347354236183
+   },
+   "左側": {
+    "visible_pixels": 165553,
+    "pixel_margins": [
+     43,
+     43,
+     40,
+     40
+    ],
+    "pixels_per_millimetre": 1.5225347354236183
+   },
+   "左後 45°": {
+    "visible_pixels": 161247,
+    "pixel_margins": [
+     71,
+     52,
+     40,
+     40
+    ],
+    "pixels_per_millimetre": 1.5225347354236183
+   },
+   "背面": {
+    "visible_pixels": 160288,
+    "pixel_margins": [
+     85,
+     85,
+     40,
+     40
+    ],
+    "pixels_per_millimetre": 1.5225347354236183
+   },
+   "右後 45°": {
+    "visible_pixels": 159244,
+    "pixel_margins": [
+     102,
+     71,
+     40,
+     40
+    ],
+    "pixels_per_millimetre": 1.5225347354236183
+   },
+   "右側": {
+    "visible_pixels": 165553,
+    "pixel_margins": [
+     43,
+     43,
+     40,
+     40
+    ],
+    "pixels_per_millimetre": 1.5225347354236183
+   },
+   "右前 45°": {
+    "visible_pixels": 161247,
+    "pixel_margins": [
+     52,
+     71,
+     40,
+     40
+    ],
+    "pixels_per_millimetre": 1.5225347354236183
+   }
+  },
+  "G03": {
+   "正面": {
+    "visible_pixels": 160288,
+    "pixel_margins": [
+     85,
+     85,
+     40,
+     40
+    ],
+    "pixels_per_millimetre": 1.5225347354236183
+   },
+   "左前 45°": {
+    "visible_pixels": 161247,
+    "pixel_margins": [
+     71,
+     52,
+     40,
+     40
+    ],
+    "pixels_per_millimetre": 1.5225347354236183
+   },
+   "左側": {
+    "visible_pixels": 165553,
+    "pixel_margins": [
+     43,
+     43,
+     40,
+     40
+    ],
+    "pixels_per_millimetre": 1.5225347354236183
+   },
+   "左後 45°": {
+    "visible_pixels": 159244,
+    "pixel_margins": [
+     71,
+     102,
+     40,
+     40
+    ],
+    "pixels_per_millimetre": 1.5225347354236183
+   },
+   "背面": {
+    "visible_pixels": 160288,
+    "pixel_margins": [
+     85,
+     85,
+     40,
+     40
+    ],
+    "pixels_per_millimetre": 1.5225347354236183
+   },
+   "右後 45°": {
+    "visible_pixels": 161247,
+    "pixel_margins": [
+     52,
+     71,
+     40,
+     40
+    ],
+    "pixels_per_millimetre": 1.5225347354236183
+   },
+   "右側": {
+    "visible_pixels": 165553,
+    "pixel_margins": [
+     43,
+     43,
+     40,
+     40
+    ],
+    "pixels_per_millimetre": 1.5225347354236183
+   },
+   "右前 45°": {
+    "visible_pixels": 159244,
+    "pixel_margins": [
+     102,
+     71,
+     40,
+     40
+    ],
+    "pixels_per_millimetre": 1.5225347354236183
+   }
+  },
+  "G04": {
+   "正面": {
+    "visible_pixels": 96374,
+    "pixel_margins": [
+     48,
+     48,
+     60,
+     60
+    ],
+    "pixels_per_millimetre": 15.331080141387929
+   },
+   "左前 45°": {
+    "visible_pixels": 82081,
+    "pixel_margins": [
+     43,
+     72,
+     60,
+     60
+    ],
+    "pixels_per_millimetre": 15.331080141387929
+   },
+   "左側": {
+    "visible_pixels": 83311,
+    "pixel_margins": [
+     128,
+     128,
+     60,
+     60
+    ],
+    "pixels_per_millimetre": 15.331080141387929
+   },
+   "左後 45°": {
+    "visible_pixels": 77821,
+    "pixel_margins": [
+     72,
+     123,
+     60,
+     60
+    ],
+    "pixels_per_millimetre": 15.331080141387929
+   },
+   "背面": {
+    "visible_pixels": 96374,
+    "pixel_margins": [
+     48,
+     48,
+     60,
+     60
+    ],
+    "pixels_per_millimetre": 15.331080141387929
+   },
+   "右後 45°": {
+    "visible_pixels": 82081,
+    "pixel_margins": [
+     72,
+     43,
+     60,
+     60
+    ],
+    "pixels_per_millimetre": 15.331080141387929
+   },
+   "右側": {
+    "visible_pixels": 83311,
+    "pixel_margins": [
+     128,
+     128,
+     60,
+     60
+    ],
+    "pixels_per_millimetre": 15.331080141387929
+   },
+   "右前 45°": {
+    "visible_pixels": 77821,
+    "pixel_margins": [
+     123,
+     72,
+     60,
+     60
+    ],
+    "pixels_per_millimetre": 15.331080141387929
+   }
+  },
+  "G05": {
+   "正面": {
+    "visible_pixels": 105054,
+    "pixel_margins": [
+     43,
+     43,
+     49,
+     49
+    ],
+    "pixels_per_millimetre": 16.196984369336423
+   },
+   "左前 45°": {
+    "visible_pixels": 84796,
+    "pixel_margins": [
+     65,
+     116,
+     49,
+     49
+    ],
+    "pixels_per_millimetre": 16.196984369336423
+   },
+   "左側": {
+    "visible_pixels": 92982,
+    "pixel_margins": [
+     117,
+     117,
+     49,
+     49
+    ],
+    "pixels_per_millimetre": 16.196984369336423
+   },
+   "左後 45°": {
+    "visible_pixels": 87871,
+    "pixel_margins": [
+     48,
+     65,
+     49,
+     49
+    ],
+    "pixels_per_millimetre": 16.196984369336423
+   },
+   "背面": {
+    "visible_pixels": 105054,
+    "pixel_margins": [
+     43,
+     43,
+     49,
+     49
+    ],
+    "pixels_per_millimetre": 16.196984369336423
+   },
+   "右後 45°": {
+    "visible_pixels": 84796,
+    "pixel_margins": [
+     116,
+     65,
+     49,
+     49
+    ],
+    "pixels_per_millimetre": 16.196984369336423
+   },
+   "右側": {
+    "visible_pixels": 92982,
+    "pixel_margins": [
+     117,
+     117,
+     49,
+     49
+    ],
+    "pixels_per_millimetre": 16.196984369336423
+   },
+   "右前 45°": {
+    "visible_pixels": 87871,
+    "pixel_margins": [
+     65,
+     48,
+     49,
+     49
+    ],
+    "pixels_per_millimetre": 16.196984369336423
+   }
+  },
+  "G06": {
+   "正面": {
+    "visible_pixels": 6825,
+    "pixel_margins": [
+     202,
+     202,
+     194,
+     194
+    ],
+    "pixels_per_millimetre": 3.7664434293391404
+   },
+   "左前 45°": {
+    "visible_pixels": 13671,
+    "pixel_margins": [
+     162,
+     190,
+     194,
+     194
+    ],
+    "pixels_per_millimetre": 3.7664434293391404
+   },
+   "左側": {
+    "visible_pixels": 20148,
+    "pixel_margins": [
+     44,
+     43,
+     194,
+     194
+    ],
+    "pixels_per_millimetre": 3.7664434293391404
+   },
+   "左後 45°": {
+    "visible_pixels": 16201,
+    "pixel_margins": [
+     68,
+     50,
+     194,
+     194
+    ],
+    "pixels_per_millimetre": 3.7664434293391404
+   },
+   "背面": {
+    "visible_pixels": 6825,
+    "pixel_margins": [
+     202,
+     202,
+     194,
+     194
+    ],
+    "pixels_per_millimetre": 3.7664434293391404
+   },
+   "右後 45°": {
+    "visible_pixels": 13671,
+    "pixel_margins": [
+     190,
+     162,
+     194,
+     194
+    ],
+    "pixels_per_millimetre": 3.7664434293391404
+   },
+   "右側": {
+    "visible_pixels": 20148,
+    "pixel_margins": [
+     43,
+     44,
+     194,
+     194
+    ],
+    "pixels_per_millimetre": 3.7664434293391404
+   },
+   "右前 45°": {
+    "visible_pixels": 16201,
+    "pixel_margins": [
+     50,
+     68,
+     194,
+     194
+    ],
+    "pixels_per_millimetre": 3.7664434293391404
+   }
+  },
+  "G07": {
+   "正面": {
+    "visible_pixels": 7014,
+    "pixel_margins": [
+     210,
+     210,
+     176,
+     175
+    ],
+    "pixels_per_millimetre": 3.649034615561713
+   },
+   "左前 45°": {
+    "visible_pixels": 13154,
+    "pixel_margins": [
+     73,
+     73,
+     175,
+     175
+    ],
+    "pixels_per_millimetre": 3.649034615561713
+   },
+   "左側": {
+    "visible_pixels": 18914,
+    "pixel_margins": [
+     44,
+     43,
+     175,
+     175
+    ],
+    "pixels_per_millimetre": 3.649034615561713
+   },
+   "左後 45°": {
+    "visible_pixels": 14952,
+    "pixel_margins": [
+     158,
+     167,
+     176,
+     175
+    ],
+    "pixels_per_millimetre": 3.649034615561713
+   },
+   "背面": {
+    "visible_pixels": 7014,
+    "pixel_margins": [
+     210,
+     210,
+     176,
+     175
+    ],
+    "pixels_per_millimetre": 3.649034615561713
+   },
+   "右後 45°": {
+    "visible_pixels": 13154,
+    "pixel_margins": [
+     73,
+     73,
+     175,
+     175
+    ],
+    "pixels_per_millimetre": 3.649034615561713
+   },
+   "右側": {
+    "visible_pixels": 18914,
+    "pixel_margins": [
+     43,
+     44,
+     175,
+     175
+    ],
+    "pixels_per_millimetre": 3.649034615561713
+   },
+   "右前 45°": {
+    "visible_pixels": 14952,
+    "pixel_margins": [
+     167,
+     158,
+     176,
+     175
+    ],
+    "pixels_per_millimetre": 3.649034615561713
+   }
+  },
+  "G08": {
+   "正面": {
+    "visible_pixels": 52024,
+    "pixel_margins": [
+     194,
+     194,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 0.23672341620273454
+   },
+   "左前 45°": {
+    "visible_pixels": 49432,
+    "pixel_margins": [
+     216,
+     223,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 0.23672341620273454
+   },
+   "左側": {
+    "visible_pixels": 37677,
+    "pixel_margins": [
+     226,
+     226,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 0.23672341620273454
+   },
+   "左後 45°": {
+    "visible_pixels": 49463,
+    "pixel_margins": [
+     216,
+     223,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 0.23672341620273454
+   },
+   "背面": {
+    "visible_pixels": 52024,
+    "pixel_margins": [
+     194,
+     194,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 0.23672341620273454
+   },
+   "右後 45°": {
+    "visible_pixels": 49432,
+    "pixel_margins": [
+     223,
+     216,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 0.23672341620273454
+   },
+   "右側": {
+    "visible_pixels": 37677,
+    "pixel_margins": [
+     226,
+     226,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 0.23672341620273454
+   },
+   "右前 45°": {
+    "visible_pixels": 49463,
+    "pixel_margins": [
+     223,
+     216,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 0.23672341620273454
+   }
+  },
+  "G09": {
+   "正面": {
+    "visible_pixels": 43088,
+    "pixel_margins": [
+     166,
+     166,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 59.96465687948105
+   },
+   "左前 45°": {
+    "visible_pixels": 40146,
+    "pixel_margins": [
+     164,
+     178,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 59.96465687948105
+   },
+   "左側": {
+    "visible_pixels": 38498,
+    "pixel_margins": [
+     171,
+     171,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 59.96465687948105
+   },
+   "左後 45°": {
+    "visible_pixels": 41442,
+    "pixel_margins": [
+     174,
+     151,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 59.96465687948105
+   },
+   "背面": {
+    "visible_pixels": 43088,
+    "pixel_margins": [
+     166,
+     166,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 59.96465687948105
+   },
+   "右後 45°": {
+    "visible_pixels": 40146,
+    "pixel_margins": [
+     178,
+     164,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 59.96465687948105
+   },
+   "右側": {
+    "visible_pixels": 38498,
+    "pixel_margins": [
+     171,
+     171,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 59.96465687948105
+   },
+   "右前 45°": {
+    "visible_pixels": 41442,
+    "pixel_margins": [
+     151,
+     174,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 59.96465687948105
+   }
+  },
+  "G10": {
+   "正面": {
+    "visible_pixels": 50548,
+    "pixel_margins": [
+     43,
+     43,
+     166,
+     166
+    ],
+    "pixels_per_millimetre": 11.61167235113818
+   },
+   "左前 45°": {
+    "visible_pixels": 51424,
+    "pixel_margins": [
+     89,
+     78,
+     166,
+     166
+    ],
+    "pixels_per_millimetre": 11.61167235113818
+   },
+   "左側": {
+    "visible_pixels": 29580,
+    "pixel_margins": [
+     217,
+     217,
+     166,
+     166
+    ],
+    "pixels_per_millimetre": 11.61167235113818
+   },
+   "左後 45°": {
+    "visible_pixels": 48684,
+    "pixel_margins": [
+     103,
+     89,
+     166,
+     166
+    ],
+    "pixels_per_millimetre": 11.61167235113818
+   },
+   "背面": {
+    "visible_pixels": 50548,
+    "pixel_margins": [
+     43,
+     43,
+     166,
+     166
+    ],
+    "pixels_per_millimetre": 11.61167235113818
+   },
+   "右後 45°": {
+    "visible_pixels": 51424,
+    "pixel_margins": [
+     78,
+     89,
+     166,
+     166
+    ],
+    "pixels_per_millimetre": 11.61167235113818
+   },
+   "右側": {
+    "visible_pixels": 29580,
+    "pixel_margins": [
+     217,
+     217,
+     166,
+     166
+    ],
+    "pixels_per_millimetre": 11.61167235113818
+   },
+   "右前 45°": {
+    "visible_pixels": 48684,
+    "pixel_margins": [
+     89,
+     103,
+     166,
+     166
+    ],
+    "pixels_per_millimetre": 11.61167235113818
+   }
+  },
+  "G11": {
+   "正面": {
+    "visible_pixels": 50548,
+    "pixel_margins": [
+     43,
+     43,
+     166,
+     166
+    ],
+    "pixels_per_millimetre": 11.61167235113818
+   },
+   "左前 45°": {
+    "visible_pixels": 48684,
+    "pixel_margins": [
+     103,
+     89,
+     166,
+     166
+    ],
+    "pixels_per_millimetre": 11.61167235113818
+   },
+   "左側": {
+    "visible_pixels": 29580,
+    "pixel_margins": [
+     217,
+     217,
+     166,
+     166
+    ],
+    "pixels_per_millimetre": 11.61167235113818
+   },
+   "左後 45°": {
+    "visible_pixels": 51424,
+    "pixel_margins": [
+     89,
+     78,
+     166,
+     166
+    ],
+    "pixels_per_millimetre": 11.61167235113818
+   },
+   "背面": {
+    "visible_pixels": 50548,
+    "pixel_margins": [
+     43,
+     43,
+     166,
+     166
+    ],
+    "pixels_per_millimetre": 11.61167235113818
+   },
+   "右後 45°": {
+    "visible_pixels": 48684,
+    "pixel_margins": [
+     89,
+     103,
+     166,
+     166
+    ],
+    "pixels_per_millimetre": 11.61167235113818
+   },
+   "右側": {
+    "visible_pixels": 29580,
+    "pixel_margins": [
+     217,
+     217,
+     166,
+     166
+    ],
+    "pixels_per_millimetre": 11.61167235113818
+   },
+   "右前 45°": {
+    "visible_pixels": 51424,
+    "pixel_margins": [
+     78,
+     89,
+     166,
+     166
+    ],
+    "pixels_per_millimetre": 11.61167235113818
+   }
+  },
+  "H01": {
+   "正面": {
+    "visible_pixels": 123285,
+    "pixel_margins": [
+     120,
+     120,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.236565564145462
+   },
+   "左前 45°": {
+    "visible_pixels": 80768,
+    "pixel_margins": [
+     179,
+     182,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.236565564145462
+   },
+   "左側": {
+    "visible_pixels": 75369,
+    "pixel_margins": [
+     183,
+     183,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.236565564145462
+   },
+   "左後 45°": {
+    "visible_pixels": 122797,
+    "pixel_margins": [
+     98,
+     131,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.236565564145462
+   },
+   "背面": {
+    "visible_pixels": 123285,
+    "pixel_margins": [
+     120,
+     120,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.236565564145462
+   },
+   "右後 45°": {
+    "visible_pixels": 80768,
+    "pixel_margins": [
+     182,
+     179,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.236565564145462
+   },
+   "右側": {
+    "visible_pixels": 75369,
+    "pixel_margins": [
+     183,
+     183,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.236565564145462
+   },
+   "右前 45°": {
+    "visible_pixels": 122797,
+    "pixel_margins": [
+     131,
+     98,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 6.236565564145462
+   }
+  },
+  "H02": {
+   "正面": {
+    "visible_pixels": 92256,
+    "pixel_margins": [
+     152,
+     152,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.976410579212072
+   },
+   "左前 45°": {
+    "visible_pixels": 57627,
+    "pixel_margins": [
+     250,
+     149,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.976410579212072
+   },
+   "左側": {
+    "visible_pixels": 38597,
+    "pixel_margins": [
+     203,
+     203,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.976410579212072
+   },
+   "左後 45°": {
+    "visible_pixels": 82593,
+    "pixel_margins": [
+     145,
+     131,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.976410579212072
+   },
+   "背面": {
+    "visible_pixels": 92256,
+    "pixel_margins": [
+     152,
+     152,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.976410579212072
+   },
+   "右後 45°": {
+    "visible_pixels": 57627,
+    "pixel_margins": [
+     149,
+     250,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.976410579212072
+   },
+   "右側": {
+    "visible_pixels": 38597,
+    "pixel_margins": [
+     203,
+     203,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.976410579212072
+   },
+   "右前 45°": {
+    "visible_pixels": 82593,
+    "pixel_margins": [
+     131,
+     145,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 7.976410579212072
+   }
+  },
+  "H03": {
+   "正面": {
+    "visible_pixels": 88216,
+    "pixel_margins": [
+     176,
+     176,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 16.70427150193974
+   },
+   "左前 45°": {
+    "visible_pixels": 73696,
+    "pixel_margins": [
+     199,
+     199,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 16.70427150193974
+   },
+   "左側": {
+    "visible_pixels": 53159,
+    "pixel_margins": [
+     228,
+     228,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 16.70427150193974
+   },
+   "左後 45°": {
+    "visible_pixels": 73517,
+    "pixel_margins": [
+     199,
+     199,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 16.70427150193974
+   },
+   "背面": {
+    "visible_pixels": 88216,
+    "pixel_margins": [
+     176,
+     176,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 16.70427150193974
+   },
+   "右後 45°": {
+    "visible_pixels": 73696,
+    "pixel_margins": [
+     199,
+     199,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 16.70427150193974
+   },
+   "右側": {
+    "visible_pixels": 53159,
+    "pixel_margins": [
+     228,
+     228,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 16.70427150193974
+   },
+   "右前 45°": {
+    "visible_pixels": 73517,
+    "pixel_margins": [
+     199,
+     199,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 16.70427150193974
+   }
+  },
+  "H04": {
+   "正面": {
+    "visible_pixels": 3493,
+    "pixel_margins": [
+     238,
+     238,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.0278105872387866
+   },
+   "左前 45°": {
+    "visible_pixels": 3255,
+    "pixel_margins": [
+     257,
+     261,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.0278105872387866
+   },
+   "左側": {
+    "visible_pixels": 2137,
+    "pixel_margins": [
+     305,
+     305,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.0278105872387866
+   },
+   "左後 45°": {
+    "visible_pixels": 3362,
+    "pixel_margins": [
+     257,
+     261,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.0278105872387866
+   },
+   "背面": {
+    "visible_pixels": 3493,
+    "pixel_margins": [
+     238,
+     238,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.0278105872387866
+   },
+   "右後 45°": {
+    "visible_pixels": 3255,
+    "pixel_margins": [
+     261,
+     257,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.0278105872387866
+   },
+   "右側": {
+    "visible_pixels": 2137,
+    "pixel_margins": [
+     305,
+     305,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.0278105872387866
+   },
+   "右前 45°": {
+    "visible_pixels": 3362,
+    "pixel_margins": [
+     261,
+     257,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.0278105872387866
+   }
+  },
+  "H05": {
+   "正面": {
+    "visible_pixels": 29680,
+    "pixel_margins": [
+     269,
+     269,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.086524159339608
+   },
+   "左前 45°": {
+    "visible_pixels": 30656,
+    "pixel_margins": [
+     268,
+     268,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.086524159339608
+   },
+   "左側": {
+    "visible_pixels": 31639,
+    "pixel_margins": [
+     267,
+     267,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.086524159339608
+   },
+   "左後 45°": {
+    "visible_pixels": 30657,
+    "pixel_margins": [
+     268,
+     268,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.086524159339608
+   },
+   "背面": {
+    "visible_pixels": 29680,
+    "pixel_margins": [
+     269,
+     269,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.086524159339608
+   },
+   "右後 45°": {
+    "visible_pixels": 30656,
+    "pixel_margins": [
+     268,
+     268,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.086524159339608
+   },
+   "右側": {
+    "visible_pixels": 31639,
+    "pixel_margins": [
+     267,
+     267,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.086524159339608
+   },
+   "右前 45°": {
+    "visible_pixels": 30657,
+    "pixel_margins": [
+     268,
+     268,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 4.086524159339608
+   }
+  },
+  "H06": {
+   "正面": {
+    "visible_pixels": 88701,
+    "pixel_margins": [
+     135,
+     135,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.549897859903214
+   },
+   "左前 45°": {
+    "visible_pixels": 82430,
+    "pixel_margins": [
+     159,
+     147,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.549897859903214
+   },
+   "左側": {
+    "visible_pixels": 53467,
+    "pixel_margins": [
+     191,
+     191,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.549897859903214
+   },
+   "左後 45°": {
+    "visible_pixels": 82413,
+    "pixel_margins": [
+     159,
+     147,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.549897859903214
+   },
+   "背面": {
+    "visible_pixels": 88701,
+    "pixel_margins": [
+     135,
+     135,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.549897859903214
+   },
+   "右後 45°": {
+    "visible_pixels": 82430,
+    "pixel_margins": [
+     147,
+     159,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.549897859903214
+   },
+   "右側": {
+    "visible_pixels": 53467,
+    "pixel_margins": [
+     191,
+     191,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.549897859903214
+   },
+   "右前 45°": {
+    "visible_pixels": 82413,
+    "pixel_margins": [
+     147,
+     159,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.549897859903214
+   }
+  },
+  "H07": {
+   "正面": {
+    "visible_pixels": 16540,
+    "pixel_margins": [
+     285,
+     285,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.487619047619047
+   },
+   "左前 45°": {
+    "visible_pixels": 17096,
+    "pixel_margins": [
+     283,
+     283,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.487619047619047
+   },
+   "左側": {
+    "visible_pixels": 12636,
+    "pixel_margins": [
+     289,
+     289,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.487619047619047
+   },
+   "左後 45°": {
+    "visible_pixels": 17096,
+    "pixel_margins": [
+     283,
+     283,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.487619047619047
+   },
+   "背面": {
+    "visible_pixels": 16540,
+    "pixel_margins": [
+     285,
+     285,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.487619047619047
+   },
+   "右後 45°": {
+    "visible_pixels": 17096,
+    "pixel_margins": [
+     283,
+     283,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.487619047619047
+   },
+   "右側": {
+    "visible_pixels": 12636,
+    "pixel_margins": [
+     289,
+     289,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.487619047619047
+   },
+   "右前 45°": {
+    "visible_pixels": 17096,
+    "pixel_margins": [
+     283,
+     283,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 5.487619047619047
+   }
+  },
+  "H08": {
+   "正面": {
+    "visible_pixels": 75773,
+    "pixel_margins": [
+     123,
+     123,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.659615397631208
+   },
+   "左前 45°": {
+    "visible_pixels": 83049,
+    "pixel_margins": [
+     140,
+     143,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.659615397631208
+   },
+   "左側": {
+    "visible_pixels": 48475,
+    "pixel_margins": [
+     199,
+     199,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.659615397631208
+   },
+   "左後 45°": {
+    "visible_pixels": 83049,
+    "pixel_margins": [
+     140,
+     143,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.659615397631208
+   },
+   "背面": {
+    "visible_pixels": 75773,
+    "pixel_margins": [
+     123,
+     123,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.659615397631208
+   },
+   "右後 45°": {
+    "visible_pixels": 83049,
+    "pixel_margins": [
+     143,
+     140,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.659615397631208
+   },
+   "右側": {
+    "visible_pixels": 48475,
+    "pixel_margins": [
+     199,
+     199,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.659615397631208
+   },
+   "右前 45°": {
+    "visible_pixels": 83049,
+    "pixel_margins": [
+     143,
+     140,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 1.659615397631208
+   }
+  },
+  "H09": {
+   "正面": {
+    "visible_pixels": 140936,
+    "pixel_margins": [
+     99,
+     99,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.056213717326979
+   },
+   "左前 45°": {
+    "visible_pixels": 100367,
+    "pixel_margins": [
+     124,
+     158,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.056213717326979
+   },
+   "左側": {
+    "visible_pixels": 47349,
+    "pixel_margins": [
+     161,
+     162,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.056213717326979
+   },
+   "左後 45°": {
+    "visible_pixels": 110034,
+    "pixel_margins": [
+     136,
+     156,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.056213717326979
+   },
+   "背面": {
+    "visible_pixels": 140936,
+    "pixel_margins": [
+     99,
+     99,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.056213717326979
+   },
+   "右後 45°": {
+    "visible_pixels": 100367,
+    "pixel_margins": [
+     158,
+     124,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.056213717326979
+   },
+   "右側": {
+    "visible_pixels": 47349,
+    "pixel_margins": [
+     162,
+     161,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.056213717326979
+   },
+   "右前 45°": {
+    "visible_pixels": 110034,
+    "pixel_margins": [
+     156,
+     136,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 3.056213717326979
+   }
+  },
+  "J01": {
+   "正面": {
+    "visible_pixels": 124414,
+    "pixel_margins": [
+     109,
+     109,
+     87,
+     87
+    ],
+    "pixels_per_millimetre": 11.776506341896678
+   },
+   "左前 45°": {
+    "visible_pixels": 158360,
+    "pixel_margins": [
+     48,
+     43,
+     87,
+     87
+    ],
+    "pixels_per_millimetre": 11.776506341896678
+   },
+   "左側": {
+    "visible_pixels": 149453,
+    "pixel_margins": [
+     53,
+     53,
+     87,
+     87
+    ],
+    "pixels_per_millimetre": 11.776506341896678
+   },
+   "左後 45°": {
+    "visible_pixels": 158360,
+    "pixel_margins": [
+     48,
+     43,
+     87,
+     87
+    ],
+    "pixels_per_millimetre": 11.776506341896678
+   },
+   "背面": {
+    "visible_pixels": 124414,
+    "pixel_margins": [
+     109,
+     109,
+     87,
+     87
+    ],
+    "pixels_per_millimetre": 11.776506341896678
+   },
+   "右後 45°": {
+    "visible_pixels": 158360,
+    "pixel_margins": [
+     43,
+     48,
+     87,
+     87
+    ],
+    "pixels_per_millimetre": 11.776506341896678
+   },
+   "右側": {
+    "visible_pixels": 149453,
+    "pixel_margins": [
+     53,
+     53,
+     87,
+     87
+    ],
+    "pixels_per_millimetre": 11.776506341896678
+   },
+   "右前 45°": {
+    "visible_pixels": 158360,
+    "pixel_margins": [
+     43,
+     48,
+     87,
+     87
+    ],
+    "pixels_per_millimetre": 11.776506341896678
+   }
+  },
+  "J02": {
+   "正面": {
+    "visible_pixels": 124414,
+    "pixel_margins": [
+     109,
+     109,
+     87,
+     87
+    ],
+    "pixels_per_millimetre": 11.776506341896678
+   },
+   "左前 45°": {
+    "visible_pixels": 158360,
+    "pixel_margins": [
+     48,
+     43,
+     87,
+     87
+    ],
+    "pixels_per_millimetre": 11.776506341896678
+   },
+   "左側": {
+    "visible_pixels": 149453,
+    "pixel_margins": [
+     53,
+     53,
+     87,
+     87
+    ],
+    "pixels_per_millimetre": 11.776506341896678
+   },
+   "左後 45°": {
+    "visible_pixels": 158360,
+    "pixel_margins": [
+     48,
+     43,
+     87,
+     87
+    ],
+    "pixels_per_millimetre": 11.776506341896678
+   },
+   "背面": {
+    "visible_pixels": 124414,
+    "pixel_margins": [
+     109,
+     109,
+     87,
+     87
+    ],
+    "pixels_per_millimetre": 11.776506341896678
+   },
+   "右後 45°": {
+    "visible_pixels": 158360,
+    "pixel_margins": [
+     43,
+     48,
+     87,
+     87
+    ],
+    "pixels_per_millimetre": 11.776506341896678
+   },
+   "右側": {
+    "visible_pixels": 149453,
+    "pixel_margins": [
+     53,
+     53,
+     87,
+     87
+    ],
+    "pixels_per_millimetre": 11.776506341896678
+   },
+   "右前 45°": {
+    "visible_pixels": 158360,
+    "pixel_margins": [
+     43,
+     48,
+     87,
+     87
+    ],
+    "pixels_per_millimetre": 11.776506341896678
+   }
+  },
+  "J03": {
+   "正面": {
+    "visible_pixels": 38840,
+    "pixel_margins": [
+     79,
+     79,
+     145,
+     145
+    ],
+    "pixels_per_millimetre": 0.6020155134043638
+   },
+   "左前 45°": {
+    "visible_pixels": 42034,
+    "pixel_margins": [
+     44,
+     44,
+     145,
+     146
+    ],
+    "pixels_per_millimetre": 0.6020155134043638
+   },
+   "左側": {
+    "visible_pixels": 20714,
+    "pixel_margins": [
+     164,
+     164,
+     145,
+     146
+    ],
+    "pixels_per_millimetre": 0.6020155134043638
+   },
+   "左後 45°": {
+    "visible_pixels": 13539,
+    "pixel_margins": [
+     250,
+     250,
+     146,
+     146
+    ],
+    "pixels_per_millimetre": 0.6020155134043638
+   },
+   "背面": {
+    "visible_pixels": 38840,
+    "pixel_margins": [
+     79,
+     79,
+     145,
+     145
+    ],
+    "pixels_per_millimetre": 0.6020155134043638
+   },
+   "右後 45°": {
+    "visible_pixels": 42034,
+    "pixel_margins": [
+     44,
+     44,
+     145,
+     146
+    ],
+    "pixels_per_millimetre": 0.6020155134043638
+   },
+   "右側": {
+    "visible_pixels": 20714,
+    "pixel_margins": [
+     164,
+     164,
+     145,
+     146
+    ],
+    "pixels_per_millimetre": 0.6020155134043638
+   },
+   "右前 45°": {
+    "visible_pixels": 13539,
+    "pixel_margins": [
+     250,
+     250,
+     146,
+     146
+    ],
+    "pixels_per_millimetre": 0.6020155134043638
+   }
+  },
+  "J04": {
+   "正面": {
+    "visible_pixels": 38834,
+    "pixel_margins": [
+     79,
+     80,
+     145,
+     146
+    ],
+    "pixels_per_millimetre": 0.6022072842168327
+   },
+   "左前 45°": {
+    "visible_pixels": 13509,
+    "pixel_margins": [
+     250,
+     250,
+     146,
+     147
+    ],
+    "pixels_per_millimetre": 0.6022072842168327
+   },
+   "左側": {
+    "visible_pixels": 20743,
+    "pixel_margins": [
+     164,
+     164,
+     145,
+     146
+    ],
+    "pixels_per_millimetre": 0.6022072842168327
+   },
+   "左後 45°": {
+    "visible_pixels": 42053,
+    "pixel_margins": [
+     44,
+     44,
+     145,
+     146
+    ],
+    "pixels_per_millimetre": 0.6022072842168327
+   },
+   "背面": {
+    "visible_pixels": 38834,
+    "pixel_margins": [
+     80,
+     79,
+     145,
+     146
+    ],
+    "pixels_per_millimetre": 0.6022072842168327
+   },
+   "右後 45°": {
+    "visible_pixels": 13509,
+    "pixel_margins": [
+     250,
+     250,
+     146,
+     147
+    ],
+    "pixels_per_millimetre": 0.6022072842168327
+   },
+   "右側": {
+    "visible_pixels": 20743,
+    "pixel_margins": [
+     164,
+     164,
+     145,
+     146
+    ],
+    "pixels_per_millimetre": 0.6022072842168327
+   },
+   "右前 45°": {
+    "visible_pixels": 42053,
+    "pixel_margins": [
+     44,
+     44,
+     145,
+     146
+    ],
+    "pixels_per_millimetre": 0.6022072842168327
+   }
+  },
+  "J05": {
+   "正面": {
+    "visible_pixels": 84038,
+    "pixel_margins": [
+     156,
+     156,
+     108,
+     108
+    ],
+    "pixels_per_millimetre": 8.357367370799244
+   },
+   "左前 45°": {
+    "visible_pixels": 131449,
+    "pixel_margins": [
+     59,
+     56,
+     108,
+     108
+    ],
+    "pixels_per_millimetre": 8.357367370799244
+   },
+   "左側": {
+    "visible_pixels": 137929,
+    "pixel_margins": [
+     43,
+     43,
+     108,
+     108
+    ],
+    "pixels_per_millimetre": 8.357367370799244
+   },
+   "左後 45°": {
+    "visible_pixels": 131449,
+    "pixel_margins": [
+     59,
+     56,
+     108,
+     108
+    ],
+    "pixels_per_millimetre": 8.357367370799244
+   },
+   "背面": {
+    "visible_pixels": 84038,
+    "pixel_margins": [
+     156,
+     156,
+     108,
+     108
+    ],
+    "pixels_per_millimetre": 8.357367370799244
+   },
+   "右後 45°": {
+    "visible_pixels": 131449,
+    "pixel_margins": [
+     56,
+     59,
+     108,
+     108
+    ],
+    "pixels_per_millimetre": 8.357367370799244
+   },
+   "右側": {
+    "visible_pixels": 137929,
+    "pixel_margins": [
+     43,
+     43,
+     108,
+     108
+    ],
+    "pixels_per_millimetre": 8.357367370799244
+   },
+   "右前 45°": {
+    "visible_pixels": 131449,
+    "pixel_margins": [
+     56,
+     59,
+     108,
+     108
+    ],
+    "pixels_per_millimetre": 8.357367370799244
+   }
+  },
+  "J06": {
+   "正面": {
+    "visible_pixels": 80584,
+    "pixel_margins": [
+     198,
+     198,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 8.632215657699978
+   },
+   "左前 45°": {
+    "visible_pixels": 91788,
+    "pixel_margins": [
+     182,
+     182,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 8.632215657699978
+   },
+   "左側": {
+    "visible_pixels": 102288,
+    "pixel_margins": [
+     168,
+     168,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 8.632215657699978
+   },
+   "左後 45°": {
+    "visible_pixels": 91788,
+    "pixel_margins": [
+     182,
+     182,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 8.632215657699978
+   },
+   "背面": {
+    "visible_pixels": 80584,
+    "pixel_margins": [
+     198,
+     198,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 8.632215657699978
+   },
+   "右後 45°": {
+    "visible_pixels": 91788,
+    "pixel_margins": [
+     182,
+     182,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 8.632215657699978
+   },
+   "右側": {
+    "visible_pixels": 102288,
+    "pixel_margins": [
+     168,
+     168,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 8.632215657699978
+   },
+   "右前 45°": {
+    "visible_pixels": 91788,
+    "pixel_margins": [
+     182,
+     182,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 8.632215657699978
+   }
+  },
+  "J07": {
+   "正面": {
+    "visible_pixels": 61238,
+    "pixel_margins": [
+     44,
+     44,
+     195,
+     195
+    ],
+    "pixels_per_millimetre": 9.467328314261657
+   },
+   "左前 45°": {
+    "visible_pixels": 54778,
+    "pixel_margins": [
+     75,
+     75,
+     195,
+     195
+    ],
+    "pixels_per_millimetre": 9.467328314261657
+   },
+   "左側": {
+    "visible_pixels": 48086,
+    "pixel_margins": [
+     111,
+     111,
+     195,
+     195
+    ],
+    "pixels_per_millimetre": 9.467328314261657
+   },
+   "左後 45°": {
+    "visible_pixels": 54778,
+    "pixel_margins": [
+     75,
+     75,
+     195,
+     195
+    ],
+    "pixels_per_millimetre": 9.467328314261657
+   },
+   "背面": {
+    "visible_pixels": 61238,
+    "pixel_margins": [
+     44,
+     44,
+     195,
+     195
+    ],
+    "pixels_per_millimetre": 9.467328314261657
+   },
+   "右後 45°": {
+    "visible_pixels": 54778,
+    "pixel_margins": [
+     75,
+     75,
+     195,
+     195
+    ],
+    "pixels_per_millimetre": 9.467328314261657
+   },
+   "右側": {
+    "visible_pixels": 48086,
+    "pixel_margins": [
+     111,
+     111,
+     195,
+     195
+    ],
+    "pixels_per_millimetre": 9.467328314261657
+   },
+   "右前 45°": {
+    "visible_pixels": 54778,
+    "pixel_margins": [
+     75,
+     75,
+     195,
+     195
+    ],
+    "pixels_per_millimetre": 9.467328314261657
+   }
+  },
+  "J08": {
+   "正面": {
+    "visible_pixels": 61238,
+    "pixel_margins": [
+     44,
+     44,
+     195,
+     195
+    ],
+    "pixels_per_millimetre": 9.467328314261657
+   },
+   "左前 45°": {
+    "visible_pixels": 54778,
+    "pixel_margins": [
+     75,
+     75,
+     195,
+     195
+    ],
+    "pixels_per_millimetre": 9.467328314261657
+   },
+   "左側": {
+    "visible_pixels": 48086,
+    "pixel_margins": [
+     111,
+     111,
+     195,
+     195
+    ],
+    "pixels_per_millimetre": 9.467328314261657
+   },
+   "左後 45°": {
+    "visible_pixels": 54778,
+    "pixel_margins": [
+     75,
+     75,
+     195,
+     195
+    ],
+    "pixels_per_millimetre": 9.467328314261657
+   },
+   "背面": {
+    "visible_pixels": 61238,
+    "pixel_margins": [
+     44,
+     44,
+     195,
+     195
+    ],
+    "pixels_per_millimetre": 9.467328314261657
+   },
+   "右後 45°": {
+    "visible_pixels": 54778,
+    "pixel_margins": [
+     75,
+     75,
+     195,
+     195
+    ],
+    "pixels_per_millimetre": 9.467328314261657
+   },
+   "右側": {
+    "visible_pixels": 48086,
+    "pixel_margins": [
+     111,
+     111,
+     195,
+     195
+    ],
+    "pixels_per_millimetre": 9.467328314261657
+   },
+   "右前 45°": {
+    "visible_pixels": 54778,
+    "pixel_margins": [
+     75,
+     75,
+     195,
+     195
+    ],
+    "pixels_per_millimetre": 9.467328314261657
+   }
+  },
+  "R01": {
+   "正面": {
+    "visible_pixels": 110485,
+    "pixel_margins": [
+     131,
+     131,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 18.76462781909118
+   },
+   "左前 45°": {
+    "visible_pixels": 89114,
+    "pixel_margins": [
+     200,
+     168,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 18.76462781909118
+   },
+   "左側": {
+    "visible_pixels": 62068,
+    "pixel_margins": [
+     224,
+     224,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 18.76462781909118
+   },
+   "左後 45°": {
+    "visible_pixels": 89896,
+    "pixel_margins": [
+     168,
+     158,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 18.76462781909118
+   },
+   "背面": {
+    "visible_pixels": 110485,
+    "pixel_margins": [
+     131,
+     131,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 18.76462781909118
+   },
+   "右後 45°": {
+    "visible_pixels": 89114,
+    "pixel_margins": [
+     168,
+     200,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 18.76462781909118
+   },
+   "右側": {
+    "visible_pixels": 62068,
+    "pixel_margins": [
+     224,
+     224,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 18.76462781909118
+   },
+   "右前 45°": {
+    "visible_pixels": 89896,
+    "pixel_margins": [
+     158,
+     168,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 18.76462781909118
+   }
+  },
+  "R02": {
+   "正面": {
+    "visible_pixels": 110485,
+    "pixel_margins": [
+     131,
+     131,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 18.76462781909118
+   },
+   "左前 45°": {
+    "visible_pixels": 89896,
+    "pixel_margins": [
+     168,
+     158,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 18.76462781909118
+   },
+   "左側": {
+    "visible_pixels": 62068,
+    "pixel_margins": [
+     224,
+     224,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 18.76462781909118
+   },
+   "左後 45°": {
+    "visible_pixels": 89114,
+    "pixel_margins": [
+     200,
+     168,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 18.76462781909118
+   },
+   "背面": {
+    "visible_pixels": 110485,
+    "pixel_margins": [
+     131,
+     131,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 18.76462781909118
+   },
+   "右後 45°": {
+    "visible_pixels": 89896,
+    "pixel_margins": [
+     158,
+     168,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 18.76462781909118
+   },
+   "右側": {
+    "visible_pixels": 62068,
+    "pixel_margins": [
+     224,
+     224,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 18.76462781909118
+   },
+   "右前 45°": {
+    "visible_pixels": 89114,
+    "pixel_margins": [
+     168,
+     200,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 18.76462781909118
+   }
+  },
+  "R03": {
+   "正面": {
+    "visible_pixels": 16349,
+    "pixel_margins": [
+     44,
+     44,
+     186,
+     186
+    ],
+    "pixels_per_millimetre": 13.335642278382116
+   },
+   "左前 45°": {
+    "visible_pixels": 13403,
+    "pixel_margins": [
+     112,
+     118,
+     186,
+     186
+    ],
+    "pixels_per_millimetre": 13.335642278382116
+   },
+   "左側": {
+    "visible_pixels": 5283,
+    "pixel_margins": [
+     284,
+     284,
+     186,
+     186
+    ],
+    "pixels_per_millimetre": 13.335642278382116
+   },
+   "左後 45°": {
+    "visible_pixels": 13245,
+    "pixel_margins": [
+     113,
+     117,
+     186,
+     186
+    ],
+    "pixels_per_millimetre": 13.335642278382116
+   },
+   "背面": {
+    "visible_pixels": 16349,
+    "pixel_margins": [
+     44,
+     44,
+     186,
+     186
+    ],
+    "pixels_per_millimetre": 13.335642278382116
+   },
+   "右後 45°": {
+    "visible_pixels": 13403,
+    "pixel_margins": [
+     118,
+     112,
+     186,
+     186
+    ],
+    "pixels_per_millimetre": 13.335642278382116
+   },
+   "右側": {
+    "visible_pixels": 5283,
+    "pixel_margins": [
+     284,
+     284,
+     186,
+     186
+    ],
+    "pixels_per_millimetre": 13.335642278382116
+   },
+   "右前 45°": {
+    "visible_pixels": 13245,
+    "pixel_margins": [
+     117,
+     113,
+     186,
+     186
+    ],
+    "pixels_per_millimetre": 13.335642278382116
+   }
+  },
+  "R04": {
+   "正面": {
+    "visible_pixels": 16349,
+    "pixel_margins": [
+     44,
+     44,
+     186,
+     186
+    ],
+    "pixels_per_millimetre": 13.335642278382116
+   },
+   "左前 45°": {
+    "visible_pixels": 13245,
+    "pixel_margins": [
+     113,
+     117,
+     186,
+     186
+    ],
+    "pixels_per_millimetre": 13.335642278382116
+   },
+   "左側": {
+    "visible_pixels": 5283,
+    "pixel_margins": [
+     284,
+     284,
+     186,
+     186
+    ],
+    "pixels_per_millimetre": 13.335642278382116
+   },
+   "左後 45°": {
+    "visible_pixels": 13403,
+    "pixel_margins": [
+     112,
+     118,
+     186,
+     186
+    ],
+    "pixels_per_millimetre": 13.335642278382116
+   },
+   "背面": {
+    "visible_pixels": 16349,
+    "pixel_margins": [
+     44,
+     44,
+     186,
+     186
+    ],
+    "pixels_per_millimetre": 13.335642278382116
+   },
+   "右後 45°": {
+    "visible_pixels": 13245,
+    "pixel_margins": [
+     117,
+     113,
+     186,
+     186
+    ],
+    "pixels_per_millimetre": 13.335642278382116
+   },
+   "右側": {
+    "visible_pixels": 5283,
+    "pixel_margins": [
+     284,
+     284,
+     186,
+     186
+    ],
+    "pixels_per_millimetre": 13.335642278382116
+   },
+   "右前 45°": {
+    "visible_pixels": 13403,
+    "pixel_margins": [
+     118,
+     112,
+     186,
+     186
+    ],
+    "pixels_per_millimetre": 13.335642278382116
+   }
+  },
+  "R05": {
+   "正面": {
+    "visible_pixels": 131638,
+    "pixel_margins": [
+     106,
+     106,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 9.849575218676762
+   },
+   "左前 45°": {
+    "visible_pixels": 102640,
+    "pixel_margins": [
+     151,
+     151,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 9.849575218676762
+   },
+   "左側": {
+    "visible_pixels": 61500,
+    "pixel_margins": [
+     216,
+     216,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 9.849575218676762
+   },
+   "左後 45°": {
+    "visible_pixels": 102640,
+    "pixel_margins": [
+     151,
+     151,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 9.849575218676762
+   },
+   "背面": {
+    "visible_pixels": 131638,
+    "pixel_margins": [
+     106,
+     106,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 9.849575218676762
+   },
+   "右後 45°": {
+    "visible_pixels": 102640,
+    "pixel_margins": [
+     151,
+     151,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 9.849575218676762
+   },
+   "右側": {
+    "visible_pixels": 61500,
+    "pixel_margins": [
+     216,
+     216,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 9.849575218676762
+   },
+   "右前 45°": {
+    "visible_pixels": 102640,
+    "pixel_margins": [
+     151,
+     151,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 9.849575218676762
+   }
+  },
+  "R06": {
+   "正面": {
+    "visible_pixels": 36740,
+    "pixel_margins": [
+     268,
+     268,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 11.780108062241855
+   },
+   "左前 45°": {
+    "visible_pixels": 35519,
+    "pixel_margins": [
+     253,
+     253,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 11.780108062241855
+   },
+   "左側": {
+    "visible_pixels": 33739,
+    "pixel_margins": [
+     246,
+     246,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 11.780108062241855
+   },
+   "左後 45°": {
+    "visible_pixels": 35519,
+    "pixel_margins": [
+     253,
+     253,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 11.780108062241855
+   },
+   "背面": {
+    "visible_pixels": 36740,
+    "pixel_margins": [
+     268,
+     268,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 11.780108062241855
+   },
+   "右後 45°": {
+    "visible_pixels": 35519,
+    "pixel_margins": [
+     253,
+     253,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 11.780108062241855
+   },
+   "右側": {
+    "visible_pixels": 33739,
+    "pixel_margins": [
+     246,
+     246,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 11.780108062241855
+   },
+   "右前 45°": {
+    "visible_pixels": 35519,
+    "pixel_margins": [
+     253,
+     253,
+     38,
+     38
+    ],
+    "pixels_per_millimetre": 11.780108062241855
+   }
+  }
+ }
+}

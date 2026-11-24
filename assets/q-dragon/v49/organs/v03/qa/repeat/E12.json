@@ -1,0 +1,70 @@
+{
+ "component": "E12",
+ "sha256": "a7e48e1f1b22833af1f7dea3ae9f88a8821d888be5f16cc6a87cdb61887c223f",
+ "features": {
+  "common hepatic duct_FJ3079": {
+   "triangles": 3520,
+   "self_crossings": 0,
+   "topology": {
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0
+   },
+   "source": "Q49 v03 / individually registered curved channel in assembled Q-millimetres"
+  },
+  "Lumen_common hepatic duct_FJ3079": {
+   "triangles": 3520,
+   "self_crossings": 0,
+   "topology": {
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0
+   },
+   "source": "Q49 v03 / individually registered curved channel in assembled Q-millimetres",
+   "lateral_wall_crossings": 0
+  },
+  "cystic duct_FJ3080": {
+   "triangles": 3520,
+   "self_crossings": 0,
+   "topology": {
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0
+   },
+   "source": "Q49 v03 / individually registered curved channel in assembled Q-millimetres"
+  },
+  "Lumen_cystic duct_FJ3080": {
+   "triangles": 3520,
+   "self_crossings": 0,
+   "topology": {
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0
+   },
+   "source": "Q49 v03 / individually registered curved channel in assembled Q-millimetres",
+   "lateral_wall_crossings": 0
+  },
+  "Common_bile_duct_to_duodenum": {
+   "triangles": 3520,
+   "self_crossings": 0,
+   "topology": {
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0
+   },
+   "source": "Q49 v03 / individually registered curved channel in assembled Q-millimetres"
+  },
+  "Lumen_Common_bile_duct_to_duodenum": {
+   "triangles": 3520,
+   "self_crossings": 0,
+   "topology": {
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0
+   },
+   "source": "Q49 v03 / individually registered curved channel in assembled Q-millimetres",
+   "lateral_wall_crossings": 0
+  }
+ },
+ "ports": 4
+}

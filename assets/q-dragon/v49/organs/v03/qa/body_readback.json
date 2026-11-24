@@ -1,0 +1,79 @@
+{
+ "v49_baseline": "GPT_Dragon_Q_v49_With_Organs_v01.blend",
+ "baseline_sha256": "0f27d5ef57610c526001573920ca61176ebee4bd921cd07d030c9646cd98769c",
+ "compared": "GPT_Dragon_Q_v49_With_Organs_v03.blend",
+ "poses": {
+  "as_saved": {
+   "body": {
+    "vertices": 86274,
+    "max_mm": 0.0
+   },
+   "head": {
+    "vertices": 9715,
+    "max_mm": 0.0
+   },
+   "eyeL": {
+    "vertices": 3010,
+    "max_mm": 0.0
+   },
+   "eyeR": {
+    "vertices": 3010,
+    "max_mm": 0.0
+   }
+  },
+  "rest": {
+   "body": {
+    "vertices": 86274,
+    "max_mm": 0.0
+   },
+   "head": {
+    "vertices": 9715,
+    "max_mm": 0.0
+   },
+   "eyeL": {
+    "vertices": 3010,
+    "max_mm": 0.0
+   },
+   "eyeR": {
+    "vertices": 3010,
+    "max_mm": 0.0
+   }
+  },
+  "sit": {
+   "body": {
+    "vertices": 86274,
+    "max_mm": 0.0
+   },
+   "head": {
+    "vertices": 9715,
+    "max_mm": 0.0
+   },
+   "eyeL": {
+    "vertices": 3010,
+    "max_mm": 0.0
+   },
+   "eyeR": {
+    "vertices": 3010,
+    "max_mm": 0.0
+   }
+  },
+  "knee_bend_120": {
+   "body": {
+    "vertices": 86274,
+    "max_mm": 0.0
+   },
+   "head": {
+    "vertices": 9715,
+    "max_mm": 0.0
+   },
+   "eyeL": {
+    "vertices": 3010,
+    "max_mm": 0.0
+   },
+   "eyeR": {
+    "vertices": 3010,
+    "max_mm": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,962 @@
+{
+ "A01": {
+  "name": "心臟",
+  "model": "v01/models/Q_Heart_v01.blend",
+  "sha256": "4e254a66a9649fde06fce8dd2b765c7dccfd9390e1345c20223c6ec060822b3d",
+  "vertices": 50153,
+  "triangles": 98574,
+  "meshes": 30,
+  "port_markers": 9,
+  "benchmarks_replayed": 2
+ },
+ "A02": {
+  "name": "左肺",
+  "model": "v01/models/Q_Lung_L_v01.blend",
+  "sha256": "3cbe1626a4da774cd8fe39f2d1bd3bc5654f3b891bf26eb26a71fca8d777e6c1",
+  "vertices": 234121,
+  "triangles": 136564,
+  "meshes": 35,
+  "port_markers": 4,
+  "benchmarks_replayed": 2
+ },
+ "A03": {
+  "name": "右肺",
+  "model": "candidates/v02-c01/Q_Lung_R_v02_Candidate01.blend",
+  "sha256": "4a8b4dd2158d666fe59979b41057b4d07ab6636669de4aa16c7c6b493906235b",
+  "vertices": 290099,
+  "triangles": 172349,
+  "meshes": 37,
+  "port_markers": 4,
+  "benchmarks_replayed": 2
+ },
+ "A04": {
+  "name": "橫膈膜",
+  "model": "v01/models/Q_Diaphragm_v01.blend",
+  "sha256": "e6ec9fcced9b877bfeaa0b81f7cab0ed7c15a70b65b70dc40425489f1723b9f4",
+  "vertices": 71054,
+  "triangles": 137044,
+  "meshes": 2,
+  "port_markers": 3,
+  "benchmarks_replayed": 2
+ },
+ "A05": {
+  "name": "氣管",
+  "model": "v01/models/Q_Trachea_v01.blend",
+  "sha256": "60e5336a595569c6b8a9bae63298ee4080a9b87a5ca12870a928c74a9077f742",
+  "vertices": 5214,
+  "triangles": 9992,
+  "meshes": 2,
+  "port_markers": 3,
+  "benchmarks_replayed": 2
+ },
+ "A06": {
+  "name": "左主支氣管",
+  "model": "v01/models/Q_Main_bronchus_L_v01.blend",
+  "sha256": "d0c2f643e7a272e7088a3159e44ba035160b53c18d55f529db2d925022775343",
+  "vertices": 4608,
+  "triangles": 8272,
+  "meshes": 2,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "A07": {
+  "name": "右主支氣管",
+  "model": "v01/models/Q_Main_bronchus_R_v01.blend",
+  "sha256": "a7b0cf89f2fa0935c3062700964a7cf8472e76cc4a20cfbf6f05adcb9bf25945",
+  "vertices": 5128,
+  "triangles": 8936,
+  "meshes": 2,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "A08": {
+  "name": "心包",
+  "model": "v01/models/Q_Pericardium_v01.blend",
+  "sha256": "39c1be81d292f3a26a32279428013235bfcfc5313b03f4fa73d452a734e1b6e9",
+  "vertices": 4714,
+  "triangles": 9420,
+  "meshes": 2,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "A09": {
+  "name": "左胸膜與胸膜腔",
+  "model": "v02/models/Q_Pleura_L_v02.blend",
+  "sha256": "0d216661598bc342168c5e6ced313b54dc701c5da462a779ca140bc460779024",
+  "vertices": 33946,
+  "triangles": 67884,
+  "meshes": 2,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "A10": {
+  "name": "右胸膜與胸膜腔",
+  "model": "v02/models/Q_Pleura_R_v02.blend",
+  "sha256": "a8fceadff7f36ddb960b0da194556433fbf633e0a0f77d5ded9123616319ae25",
+  "vertices": 119036,
+  "triangles": 238064,
+  "meshes": 2,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "B01": {
+  "name": "主動脈",
+  "model": "v01/models/Q_Aorta_v01.blend",
+  "sha256": "3af507084def3564ce06cda4539048d3ebb11437a5a5edbc47a922e5ace8ba33",
+  "vertices": 4294,
+  "triangles": 7916,
+  "meshes": 5,
+  "port_markers": 6,
+  "benchmarks_replayed": 2
+ },
+ "B02": {
+  "name": "上腔靜脈",
+  "model": "v01/models/Q_Vena_cava_superior_v01.blend",
+  "sha256": "d64be9690c32c595e3b6a099181e76b443b2659d7b090baabef05448a9f9eda5",
+  "vertices": 636,
+  "triangles": 1196,
+  "meshes": 2,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "B03": {
+  "name": "下腔靜脈",
+  "model": "v01/models/Q_Vena_cava_inferior_v01.blend",
+  "sha256": "9ba9e4120685be481af1cfda8e9cb2416cd8284c98a3cb09d98ed85b76493754",
+  "vertices": 2729,
+  "triangles": 4750,
+  "meshes": 3,
+  "port_markers": 5,
+  "benchmarks_replayed": 2
+ },
+ "B04": {
+  "name": "肺動脈幹",
+  "model": "v01/models/Q_Pulmonary_trunk_v01.blend",
+  "sha256": "7bd384eef2c04ac389f49a1c1809fdaf2d31ee44134d07a43c7db0740bca9332",
+  "vertices": 1742,
+  "triangles": 2604,
+  "meshes": 2,
+  "port_markers": 3,
+  "benchmarks_replayed": 2
+ },
+ "B05": {
+  "name": "左肺動脈",
+  "model": "v01/models/Q_Pulmonary_artery_L_v01.blend",
+  "sha256": "dd1aa3813973065bf88eda41ed93bbab47889e689a75c5213201c8964b0cf5fb",
+  "vertices": 15516,
+  "triangles": 28376,
+  "meshes": 39,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "B06": {
+  "name": "右肺動脈",
+  "model": "v01/models/Q_Pulmonary_artery_R_v01.blend",
+  "sha256": "b5c71cdc5a11168090d7fafeaddc4dfb2f10046fb1f2c78f398985d251b2f379",
+  "vertices": 13201,
+  "triangles": 21468,
+  "meshes": 56,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "B07": {
+  "name": "左肺靜脈組",
+  "model": "v01/models/Q_Pulmonary_veins_L_v01.blend",
+  "sha256": "c825b010893675dcd9c957c8aa1e7e0fa6cf56a391189d35fcc02d2674e022d9",
+  "vertices": 6440,
+  "triangles": 11276,
+  "meshes": 41,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "B08": {
+  "name": "右肺靜脈組",
+  "model": "v01/models/Q_Pulmonary_veins_R_v01.blend",
+  "sha256": "996920692009f33ae0deb5e3efe53171bc13cb2e9118f7a41f8f573b7b9e4c89",
+  "vertices": 7073,
+  "triangles": 12270,
+  "meshes": 51,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "B09": {
+  "name": "冠狀血管網",
+  "model": "v01/models/Q_Coronary_circulation_v01.blend",
+  "sha256": "85eff1b90b3cc8b328ae75d7b338d469f579d749155fa9bb56a0bea63f1a40fc",
+  "vertices": 7280,
+  "triangles": 11866,
+  "meshes": 18,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "B10": {
+  "name": "組織微血管床樣板",
+  "model": "v01/models/Q_Tissue_capillary_bed_v01.blend",
+  "sha256": "fcc29cb74a37ef45f2d868efac7db4911b1c64da5494c1e282b7954365f09e24",
+  "vertices": 564,
+  "triangles": 1092,
+  "meshes": 9,
+  "port_markers": 6,
+  "benchmarks_replayed": 2
+ },
+ "B11": {
+  "name": "肝門靜脈",
+  "model": "v02/models/Q_Hepatic_portal_vein_v02.blend",
+  "sha256": "50b321e065d6b9dc86d1e4e26dab2e6418f8b560a4b833bd2a0a27a5c6d257f7",
+  "vertices": 27194,
+  "triangles": 54234,
+  "meshes": 17,
+  "port_markers": 5,
+  "benchmarks_replayed": 2
+ },
+ "C01": {
+  "name": "左腎",
+  "model": "v03/models/Q_Kidney_L_v03.blend",
+  "sha256": "2ccc3b4d0d82239945ba01b629b95bf75f72cdfd149c52bd6cfb0510d45c7b58",
+  "vertices": 48175,
+  "triangles": 95580,
+  "meshes": 33,
+  "port_markers": 6,
+  "benchmarks_replayed": 2
+ },
+ "C02": {
+  "name": "右腎",
+  "model": "v03/models/Q_Kidney_R_v03.blend",
+  "sha256": "96ea71cbfeb9eba7c2e9934596934c80b8eca28a2f259bfbd839466b42896210",
+  "vertices": 43032,
+  "triangles": 85341,
+  "meshes": 31,
+  "port_markers": 6,
+  "benchmarks_replayed": 2
+ },
+ "C03": {
+  "name": "左輸尿管",
+  "model": "v02/models/Q_Ureter_L_v02.blend",
+  "sha256": "50b7a272be2f2ee1191c44a5be2f557ea80d33f5cf1b9674bcaa7ae2fe219454",
+  "vertices": 2250,
+  "triangles": 4124,
+  "meshes": 2,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "C04": {
+  "name": "右輸尿管",
+  "model": "v02/models/Q_Ureter_R_v02.blend",
+  "sha256": "1395ccbf333d3fe314442aa2acb98c3c3aa3419a4790238090aeb766eefa7821",
+  "vertices": 2264,
+  "triangles": 3848,
+  "meshes": 2,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "C05": {
+  "name": "膀胱",
+  "model": "v02/models/Q_Bladder_v02.blend",
+  "sha256": "a9d6d64d87acb0b580d2a8f62b0acc4ebf9a8d5e9976d5b1e98429d513e8593a",
+  "vertices": 3620,
+  "triangles": 7232,
+  "meshes": 2,
+  "port_markers": 6,
+  "benchmarks_replayed": 2
+ },
+ "C06": {
+  "name": "尿道",
+  "model": "v02/models/Q_Urethra_v02.blend",
+  "sha256": "f505c01d59ffe37652b975213708108c179b6003a04e72a717e6275238959411",
+  "vertices": 2210,
+  "triangles": 4416,
+  "meshes": 2,
+  "port_markers": 3,
+  "benchmarks_replayed": 2
+ },
+ "D01": {
+  "name": "舌",
+  "model": "v01/models/Q_Tongue_v01.blend",
+  "sha256": "ea9f46a42be7c41e2734d46fa0f5b8ae567e9f2addc56d0ab03d3cccb001b6c5",
+  "vertices": 552,
+  "triangles": 1048,
+  "meshes": 2,
+  "port_markers": 8,
+  "benchmarks_replayed": 2
+ },
+ "D02": {
+  "name": "左腮腺",
+  "model": "v01/models/Q_Parotid_L_v01.blend",
+  "sha256": "5f87979231a54fd0e054c4825f7c52d4db8ecc9abd103a3bdf7b7ced04c5477f",
+  "vertices": 2148,
+  "triangles": 4272,
+  "meshes": 6,
+  "port_markers": 1,
+  "benchmarks_replayed": 2
+ },
+ "D03": {
+  "name": "右腮腺",
+  "model": "v01/models/Q_Parotid_R_v01.blend",
+  "sha256": "e9177ecb6dae170857e91ba2f8b4f7aa656279a3f3141755ebc8efa7587293d5",
+  "vertices": 2148,
+  "triangles": 4272,
+  "meshes": 6,
+  "port_markers": 1,
+  "benchmarks_replayed": 2
+ },
+ "D04": {
+  "name": "左下頷下腺",
+  "model": "v01/models/Q_Submandibular_gland_L_v01.blend",
+  "sha256": "02507ba525fbeb32052cb20f0133efdafe8a23da5ba921dee969f25f65a33ae6",
+  "vertices": 167,
+  "triangles": 312,
+  "meshes": 2,
+  "port_markers": 1,
+  "benchmarks_replayed": 2
+ },
+ "D05": {
+  "name": "右下頷下腺",
+  "model": "v01/models/Q_Submandibular_gland_R_v01.blend",
+  "sha256": "36a333aa99e674823650d031b0e89bee72b0f8f089d9c6d592c73f3db2934eec",
+  "vertices": 166,
+  "triangles": 312,
+  "meshes": 2,
+  "port_markers": 1,
+  "benchmarks_replayed": 2
+ },
+ "D06": {
+  "name": "左舌下腺",
+  "model": "v01/models/Q_Sublingual_gland_L_v01.blend",
+  "sha256": "bcd36a44394a3de65f10f0560c8d52750610748d984a1ee3f70af43df1628793",
+  "vertices": 187,
+  "triangles": 314,
+  "meshes": 2,
+  "port_markers": 1,
+  "benchmarks_replayed": 2
+ },
+ "D07": {
+  "name": "右舌下腺",
+  "model": "v01/models/Q_Sublingual_gland_R_v01.blend",
+  "sha256": "dcc2d59114e4229e8ae3173d1024d2987c63ad9cc893f215f05203095b706cf2",
+  "vertices": 187,
+  "triangles": 328,
+  "meshes": 2,
+  "port_markers": 1,
+  "benchmarks_replayed": 2
+ },
+ "D08": {
+  "name": "咽",
+  "model": "v01/models/Q_Pharynx_v01.blend",
+  "sha256": "e5ad52a98aa2d801ab45d0a4a9db488d10e63a125c37d9e3de70c2174d7ed52b",
+  "vertices": 28564,
+  "triangles": 48090,
+  "meshes": 6,
+  "port_markers": 5,
+  "benchmarks_replayed": 2
+ },
+ "D09": {
+  "name": "食道",
+  "model": "v01/models/Q_Esophagus_v01.blend",
+  "sha256": "fadbef315b1e34f45a362fa244e7e0565e2cf715f880a7494f22d9d13748f9f5",
+  "vertices": 646,
+  "triangles": 1156,
+  "meshes": 2,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "D10": {
+  "name": "胃",
+  "model": "v02/models/Q_Stomach_v02.blend",
+  "sha256": "187714ec431df6f1cc7a48ff38583448f32bc895c636b7e2cc9ca789d88487a5",
+  "vertices": 3452,
+  "triangles": 6868,
+  "meshes": 3,
+  "port_markers": 3,
+  "benchmarks_replayed": 2
+ },
+ "E01": {
+  "name": "十二指腸",
+  "model": "v03/models/Q_Duodenum_v03.blend",
+  "sha256": "ea17a965e3621f883d5c9c603ea344eebdb4a0edb897a73f0d7c7141b813a91e",
+  "vertices": 2428,
+  "triangles": 4656,
+  "meshes": 3,
+  "port_markers": 4,
+  "benchmarks_replayed": 2
+ },
+ "E02": {
+  "name": "空腸",
+  "model": "v03/models/Q_Jejunum_v03.blend",
+  "sha256": "814b9d87f97ef73ed404154aa5bc47f1b73c9e555c85418a4cea9d4f10169d15",
+  "vertices": 38882,
+  "triangles": 77230,
+  "meshes": 26,
+  "port_markers": 5,
+  "benchmarks_replayed": 2
+ },
+ "E03": {
+  "name": "迴腸",
+  "model": "v03/models/Q_Ileum_v03.blend",
+  "sha256": "fcf4b7e8f168be7078011043dd85bb3265621aed23d331a245cf2bf1bea902b7",
+  "vertices": 34580,
+  "triangles": 68598,
+  "meshes": 35,
+  "port_markers": 5,
+  "benchmarks_replayed": 2
+ },
+ "E04": {
+  "name": "盲腸",
+  "model": "v02/models/Q_Cecum_v02.blend",
+  "sha256": "f4d34997497e0f5b330b1e4e31404ffe8b24f44829a3ca1fdf607d7c68e08f66",
+  "vertices": 5086,
+  "triangles": 10152,
+  "meshes": 3,
+  "port_markers": 3,
+  "benchmarks_replayed": 2
+ },
+ "E05": {
+  "name": "闌尾",
+  "model": "v02/models/Q_Appendix_v02.blend",
+  "sha256": "4434aebb91af5b71f23fa57774107eab641aad77adacda9b16e5b9a52958c27d",
+  "vertices": 926,
+  "triangles": 1748,
+  "meshes": 3,
+  "port_markers": 1,
+  "benchmarks_replayed": 2
+ },
+ "E06": {
+  "name": "結腸",
+  "model": "v03/models/Q_Colon_v03.blend",
+  "sha256": "11f1059a6cef63d27af32d1e2fecad6e836d4061ab0975368a44817088a99441",
+  "vertices": 68412,
+  "triangles": 136008,
+  "meshes": 5,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "E07": {
+  "name": "直腸",
+  "model": "v02/models/Q_Rectum_v02.blend",
+  "sha256": "7a3fab50046c9ac4a0f1c7768e33d918459c686b2aa0cf8eed9cedb6632655de",
+  "vertices": 3866,
+  "triangles": 7484,
+  "meshes": 3,
+  "port_markers": 4,
+  "benchmarks_replayed": 2
+ },
+ "E08": {
+  "name": "肛管與括約區",
+  "model": "v02/models/Q_Anal_canal_v02.blend",
+  "sha256": "137cdc0c55f61355a1a55ac67cd6f4bfc59577613350ba94d77a5cc5711c9d8b",
+  "vertices": 2682,
+  "triangles": 4716,
+  "meshes": 6,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "E09": {
+  "name": "肝臟",
+  "model": "v02/models/Q_Liver_v02.blend",
+  "sha256": "d1f6e988487657e165018b358bdc93add3b5903a3af62f20cf160d5a2d7ab410",
+  "vertices": 48116,
+  "triangles": 93303,
+  "meshes": 26,
+  "port_markers": 5,
+  "benchmarks_replayed": 2
+ },
+ "E10": {
+  "name": "膽囊",
+  "model": "v03/models/Q_Gallbladder_v03.blend",
+  "sha256": "a21ef973cc059a9ddf7feb02e00a900a64545391085c7441126fb79219477f3d",
+  "vertices": 6218,
+  "triangles": 12408,
+  "meshes": 5,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "E11": {
+  "name": "胰臟",
+  "model": "v02/models/Q_Pancreas_v02.blend",
+  "sha256": "95cce024279ff729ee1eeed59ed65932262e42bafa419d9ab4678492a78110b3",
+  "vertices": 21130,
+  "triangles": 13718,
+  "meshes": 6,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "E12": {
+  "name": "肝外膽道",
+  "model": "v03/models/Q_Extrahepatic_bile_ducts_v03.blend",
+  "sha256": "a7e48e1f1b22833af1f7dea3ae9f88a8821d888be5f16cc6a87cdb61887c223f",
+  "vertices": 12637,
+  "triangles": 25196,
+  "meshes": 11,
+  "port_markers": 4,
+  "benchmarks_replayed": 2
+ },
+ "E13": {
+  "name": "主胰管",
+  "model": "v02/models/Q_Pancreatic_duct_v02.blend",
+  "sha256": "e27d0d90674f7879cebac5aa70627f53eb29a86585baf6cf1c16c7cd381d8ca8",
+  "vertices": 11785,
+  "triangles": 19048,
+  "meshes": 3,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "F01": {
+  "name": "腦",
+  "model": "v01/models/Q_Brain_v01.blend",
+  "sha256": "a41268f7b82ef26872417954bb3bb545aaacf3b7e56fdfff4e187474797ce431",
+  "vertices": 172607,
+  "triangles": 310488,
+  "meshes": 55,
+  "port_markers": 17,
+  "benchmarks_replayed": 2
+ },
+ "F02": {
+  "name": "脊髓",
+  "model": "v01/models/Q_Spinal_cord_v01.blend",
+  "sha256": "0b0fb7d9f0bb2909fec211b414618457fc9c8a39c438030d28525c8297164b00",
+  "vertices": 854,
+  "triangles": 1456,
+  "meshes": 2,
+  "port_markers": 5,
+  "benchmarks_replayed": 2
+ },
+ "F03": {
+  "name": "自主神經路徑",
+  "model": "v01/models/Q_Autonomic_paths_v01.blend",
+  "sha256": "eaf7fe920dc9b44b0a66524d4b76de8d8799a5f70b932f5d6eed8202ad0b4097",
+  "vertices": 7592,
+  "triangles": 15104,
+  "meshes": 20,
+  "port_markers": 6,
+  "benchmarks_replayed": 2
+ },
+ "F04": {
+  "name": "腦垂體",
+  "model": "v01/models/Q_Pituitary_v01.blend",
+  "sha256": "135fdb0a24cda9dd71a77729816857ed80b1f38de8d56c373c9fe950ecb00904",
+  "vertices": 1218,
+  "triangles": 2328,
+  "meshes": 2,
+  "port_markers": 4,
+  "benchmarks_replayed": 2
+ },
+ "F05": {
+  "name": "松果體",
+  "model": "v01/models/Q_Pineal_gland_v01.blend",
+  "sha256": "c4c3830a006121fd003d0d03745d609731bebbd1092fa93505279a3457f57d98",
+  "vertices": 584,
+  "triangles": 1160,
+  "meshes": 2,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "F06": {
+  "name": "甲狀腺",
+  "model": "v01/models/Q_Thyroid_v01.blend",
+  "sha256": "a37e9bf2c9bde8883fde4aacb9503ac9196c6ca918b53a69d473e3e693d90153",
+  "vertices": 1254,
+  "triangles": 2496,
+  "meshes": 3,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "F07": {
+  "name": "左上副甲狀腺",
+  "model": "v01/models/Q_Parathyroid_L_upper_v01.blend",
+  "sha256": "afb9cad7839cef5a182b60e6605892246a89a0d0f83e6565403212ac324c487c",
+  "vertices": 880,
+  "triangles": 1748,
+  "meshes": 3,
+  "port_markers": 1,
+  "benchmarks_replayed": 2
+ },
+ "F08": {
+  "name": "左下副甲狀腺",
+  "model": "v01/models/Q_Parathyroid_L_lower_v01.blend",
+  "sha256": "8ea606b32030f934ddb9e5288674852b8f33937c00b61429fbc2d1d01fa1de66",
+  "vertices": 880,
+  "triangles": 1748,
+  "meshes": 3,
+  "port_markers": 1,
+  "benchmarks_replayed": 2
+ },
+ "F09": {
+  "name": "右上副甲狀腺",
+  "model": "v01/models/Q_Parathyroid_R_upper_v01.blend",
+  "sha256": "14b6cc76066e6403dde2bb4836c0762d7b8277baea346aac5c8a87763984074e",
+  "vertices": 880,
+  "triangles": 1748,
+  "meshes": 3,
+  "port_markers": 1,
+  "benchmarks_replayed": 2
+ },
+ "F10": {
+  "name": "右下副甲狀腺",
+  "model": "v01/models/Q_Parathyroid_R_lower_v01.blend",
+  "sha256": "0a0ac185d1cb70c139f1257bf1d6e9879d47cdfaf64cb370407abddd796ed4da",
+  "vertices": 880,
+  "triangles": 1748,
+  "meshes": 3,
+  "port_markers": 1,
+  "benchmarks_replayed": 2
+ },
+ "F11": {
+  "name": "左腎上腺",
+  "model": "v01/models/Q_Adrenal_L_v01.blend",
+  "sha256": "b4d40b3e77be27fe878e55dd6916a92be72bab2c4e4a2a533971a64a3c5754c3",
+  "vertices": 2418,
+  "triangles": 4828,
+  "meshes": 2,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "F12": {
+  "name": "右腎上腺",
+  "model": "v01/models/Q_Adrenal_R_v01.blend",
+  "sha256": "feae21ae0dda71f5248a68be6d8a46dec326fb1bab775f97490e8c4b4a4652e8",
+  "vertices": 1567,
+  "triangles": 3126,
+  "meshes": 2,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "G01": {
+  "name": "喉",
+  "model": "v01/models/Q_Larynx_v01.blend",
+  "sha256": "b8e0508d180a7427c3844234a61ce440a06c21efddebbca5c06fe8ca418eecb7",
+  "vertices": 10721,
+  "triangles": 14170,
+  "meshes": 8,
+  "port_markers": 3,
+  "benchmarks_replayed": 2
+ },
+ "G02": {
+  "name": "左眼球",
+  "model": "v01/models/Q_Eye_L_v01.blend",
+  "sha256": "af50fe37a7f6ad5777ebbe2158a706171e7d05b9ee618dad0a122fb66299cc90",
+  "vertices": 2722,
+  "triangles": 5396,
+  "meshes": 7,
+  "port_markers": 1,
+  "benchmarks_replayed": 2
+ },
+ "G03": {
+  "name": "右眼球",
+  "model": "v01/models/Q_Eye_R_v01.blend",
+  "sha256": "26044b6b03e50d030124179a8a23291bffe84ab3266143cd0f685df51e219f73",
+  "vertices": 2722,
+  "triangles": 5396,
+  "meshes": 7,
+  "port_markers": 1,
+  "benchmarks_replayed": 2
+ },
+ "G04": {
+  "name": "左內耳",
+  "model": "v01/models/Q_Inner_ear_L_v01.blend",
+  "sha256": "ebbd067d7d2b218626a02f1f0d5a50453ff91bb31af3ed0084d788cd813324e2",
+  "vertices": 3864,
+  "triangles": 7648,
+  "meshes": 5,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "G05": {
+  "name": "右內耳",
+  "model": "v01/models/Q_Inner_ear_R_v01.blend",
+  "sha256": "9e20a6a168d9b65d535ff43486a0d7fd4668c6fb65f7b1f5275f265607b2572d",
+  "vertices": 3864,
+  "triangles": 7648,
+  "meshes": 5,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "G06": {
+  "name": "左鼻腔與嗅區",
+  "model": "v01/models/Q_Nasal_cavity_L_v01.blend",
+  "sha256": "deb54af154b0408c00c5ee8f38cafd48dc4b911671d6694b923e452dd5b72961",
+  "vertices": 900,
+  "triangles": 1570,
+  "meshes": 2,
+  "port_markers": 3,
+  "benchmarks_replayed": 2
+ },
+ "G07": {
+  "name": "右鼻腔與嗅區",
+  "model": "v01/models/Q_Nasal_cavity_R_v01.blend",
+  "sha256": "f484f11005b93a0114a9bd8aae8604d7ac5aeb2760051b9361828a21a4a1001b",
+  "vertices": 990,
+  "triangles": 1546,
+  "meshes": 2,
+  "port_markers": 3,
+  "benchmarks_replayed": 2
+ },
+ "G08": {
+  "name": "皮膚功能層",
+  "model": "v01/models/Q_Skin_v01.blend",
+  "sha256": "8c1d99c3b87d274c7956a696bac9151b1124f356a52d522f26e99f63602de298",
+  "vertices": 95989,
+  "triangles": 191695,
+  "meshes": 2,
+  "port_markers": 6,
+  "benchmarks_replayed": 2
+ },
+ "G09": {
+  "name": "汗腺樣單元",
+  "model": "v01/models/Q_Sweat_unit_v01.blend",
+  "sha256": "5cf33450d1f1cf1cf5872b7c6a0c779049ac4391f08fe127803cca29ea356123",
+  "vertices": 2314,
+  "triangles": 4596,
+  "meshes": 3,
+  "port_markers": 4,
+  "benchmarks_replayed": 2
+ },
+ "G10": {
+  "name": "左耳道與中耳傳音單元",
+  "model": "v01/models/Q_Middle_ear_L_v01.blend",
+  "sha256": "94c6f2086048801c9830713db0ed438a8947e2be6048557c4b40fb5078b95208",
+  "vertices": 2304,
+  "triangles": 4564,
+  "meshes": 6,
+  "port_markers": 1,
+  "benchmarks_replayed": 2
+ },
+ "G11": {
+  "name": "右耳道與中耳傳音單元",
+  "model": "v01/models/Q_Middle_ear_R_v01.blend",
+  "sha256": "73ab6e3a296ab4e6105557efad44b88f2424f02e29e3b8f73296e6ba0a6a2bec",
+  "vertices": 2304,
+  "triangles": 4564,
+  "meshes": 6,
+  "port_markers": 1,
+  "benchmarks_replayed": 2
+ },
+ "H01": {
+  "name": "脾臟",
+  "model": "v01/models/Q_Spleen_v01.blend",
+  "sha256": "4cbd524856a27cec2f07791b271e812d37de8b739c015e62ef96df2a9e990012",
+  "vertices": 6804,
+  "triangles": 12882,
+  "meshes": 6,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "H02": {
+  "name": "胸腺",
+  "model": "v01/models/Q_Thymus_v01.blend",
+  "sha256": "4da92933787e2487e241bcc3b59b0947f818d620ae39fcfa7f438c8ceac99536",
+  "vertices": 1811,
+  "triangles": 3130,
+  "meshes": 3,
+  "port_markers": 1,
+  "benchmarks_replayed": 2
+ },
+ "H03": {
+  "name": "淋巴結樣板",
+  "model": "v01/models/Q_Lymph_node_v01.blend",
+  "sha256": "e358aead287dcf0475da93d9fad5c2c41c9c12fd1fae1ff97ddee862ad985704",
+  "vertices": 956,
+  "triangles": 1888,
+  "meshes": 6,
+  "port_markers": 3,
+  "benchmarks_replayed": 2
+ },
+ "H04": {
+  "name": "淋巴管網",
+  "model": "v01/models/Q_Lymph_vessels_v01.blend",
+  "sha256": "24f09b7333e5847821be29da3b9aa15ef29673f4c8d80bd506cd8c149b36610b",
+  "vertices": 638,
+  "triangles": 1232,
+  "meshes": 11,
+  "port_markers": 5,
+  "benchmarks_replayed": 2
+ },
+ "H05": {
+  "name": "紅骨髓樣板",
+  "model": "v01/models/Q_Red_marrow_v01.blend",
+  "sha256": "6780cd38e53f395acb7ed5f0a4d2640ad27fb305735d5a79f8682bfa0bc47c9b",
+  "vertices": 1758,
+  "triangles": 3492,
+  "meshes": 6,
+  "port_markers": 3,
+  "benchmarks_replayed": 2
+ },
+ "H06": {
+  "name": "胸廓與體腔定位樣板",
+  "model": "v01/models/Q_Thorax_cavity_v01.blend",
+  "sha256": "2a0528e122f5e825bfa1f818169f8d6cc1465b709b59780bef66d8d7ebc36020",
+  "vertices": 131569,
+  "triangles": 233572,
+  "meshes": 52,
+  "port_markers": 9,
+  "benchmarks_replayed": 2
+ },
+ "H07": {
+  "name": "肌束與肌腱樣板",
+  "model": "v01/models/Q_Muscle_tendon_v01.blend",
+  "sha256": "fb0031659210502b1a6f583d316de3f216458caf4437e337b0f5f5c42abde996",
+  "vertices": 1342,
+  "triangles": 2664,
+  "meshes": 5,
+  "port_markers": 1,
+  "benchmarks_replayed": 2
+ },
+ "H08": {
+  "name": "肋間肌樣板",
+  "model": "v01/models/Q_Intercostal_unit_v01.blend",
+  "sha256": "24dde735f783a6b967b5c3552eccdb325f9a346a92b1fd01ae74124db96ba405",
+  "vertices": 171531,
+  "triangles": 197856,
+  "meshes": 2,
+  "port_markers": 1,
+  "benchmarks_replayed": 2
+ },
+ "H09": {
+  "name": "腹膜與腸繫膜定位件",
+  "model": "v01/models/Q_Peritoneum_mesenteries_v01.blend",
+  "sha256": "02b82b62ca273c5a4feb8f70e351c008b27c58ec2d4ba5f6960099e4fa8c6063",
+  "vertices": 58313,
+  "triangles": 39758,
+  "meshes": 2,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "J01": {
+  "name": "左翼根承力單元",
+  "model": "v01/models/Q_Wing_root_L_v01.blend",
+  "sha256": "99abf08334e9d2132b1447c19ea9824ed11999cb89ce9042db59d176230fd2bb",
+  "vertices": 1804,
+  "triangles": 3580,
+  "meshes": 7,
+  "port_markers": 3,
+  "benchmarks_replayed": 2
+ },
+ "J02": {
+  "name": "右翼根承力單元",
+  "model": "v01/models/Q_Wing_root_R_v01.blend",
+  "sha256": "de91009a03e814c6dd692d32e180a7313c634661a9f0d2195931f8c61631bfd1",
+  "vertices": 1804,
+  "triangles": 3580,
+  "meshes": 7,
+  "port_markers": 3,
+  "benchmarks_replayed": 2
+ },
+ "J03": {
+  "name": "左翼膜功能層",
+  "model": "v01/models/Q_Wing_membrane_L_v01.blend",
+  "sha256": "fbb5e4ab4107cea59b76ef1d6ed060ec2b8c5a7432c049e91413f9f93bfe62c9",
+  "vertices": 1183,
+  "triangles": 2161,
+  "meshes": 5,
+  "port_markers": 1,
+  "benchmarks_replayed": 2
+ },
+ "J04": {
+  "name": "右翼膜功能層",
+  "model": "v01/models/Q_Wing_membrane_R_v01.blend",
+  "sha256": "0d65d2a28f8689c38bd3481f42b1f81c1e94ecb087d126f7eaec26b7c13a54ad",
+  "vertices": 1183,
+  "triangles": 2161,
+  "meshes": 5,
+  "port_markers": 1,
+  "benchmarks_replayed": 2
+ },
+ "J05": {
+  "name": "尾根承力單元",
+  "model": "v01/models/Q_Tail_root_v01.blend",
+  "sha256": "2716af1745f702bc0157f8a88a23172f4b02b24ebbb6371bda45af133ee3a6e0",
+  "vertices": 1804,
+  "triangles": 3580,
+  "meshes": 7,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "J06": {
+  "name": "龍尾魔力器官預留件",
+  "model": "v01/models/Q_Tail_mana_candidate_v01.blend",
+  "sha256": "7bb1032aefd1acb0bc8fb6122d64ee77960c6f5dac55b3b15409c1e37d19b79c",
+  "vertices": 2182,
+  "triangles": 4288,
+  "meshes": 4,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "J07": {
+  "name": "左角根定位件",
+  "model": "v01/models/Q_Horn_root_L_v01.blend",
+  "sha256": "71c4f0fa913966cc372a4df89602465e3dd8f88f9488fd59a0ed69d6a76a65ad",
+  "vertices": 1006,
+  "triangles": 1984,
+  "meshes": 2,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "J08": {
+  "name": "右角根定位件",
+  "model": "v01/models/Q_Horn_root_R_v01.blend",
+  "sha256": "8daa35efd9fda0f3c3d125daa5544a9774640ff430b3a6afa684aadfce8b0977",
+  "vertices": 1006,
+  "triangles": 1984,
+  "meshes": 2,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "R01": {
+  "name": "左卵巢",
+  "model": "v01/models/Q_Ovary_L_v01.blend",
+  "sha256": "15a29ef6d875e9421f3b69438ceaa087293efff411e249594b52c3fcf46a4bb2",
+  "vertices": 880,
+  "triangles": 1748,
+  "meshes": 3,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "R02": {
+  "name": "右卵巢",
+  "model": "v01/models/Q_Ovary_R_v01.blend",
+  "sha256": "2722e56a4b84cc6c1b18b2394ec23ec03ba3adeccce11b278fc86991473d4d2d",
+  "vertices": 880,
+  "triangles": 1748,
+  "meshes": 3,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "R03": {
+  "name": "左子宮管",
+  "model": "v01/models/Q_Uterine_tube_L_v01.blend",
+  "sha256": "d29a8d0f98402e9817cd18b4725e8eb39b51eb25f8de4a02d5bfea362037c713",
+  "vertices": 252,
+  "triangles": 476,
+  "meshes": 7,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "R04": {
+  "name": "右子宮管",
+  "model": "v01/models/Q_Uterine_tube_R_v01.blend",
+  "sha256": "8812d616ec2fef921ee344d56587ac285d3dd0e6c81d46d57b4f55b09435186f",
+  "vertices": 252,
+  "triangles": 476,
+  "meshes": 7,
+  "port_markers": 2,
+  "benchmarks_replayed": 2
+ },
+ "R05": {
+  "name": "子宮",
+  "model": "v01/models/Q_Uterus_v01.blend",
+  "sha256": "a7cda996127a8ac53fe4db19510dbff69cebba200934d8b1ab36d41e5da3643d",
+  "vertices": 1254,
+  "triangles": 2496,
+  "meshes": 3,
+  "port_markers": 5,
+  "benchmarks_replayed": 2
+ },
+ "R06": {
+  "name": "陰道",
+  "model": "v01/models/Q_Vagina_v01.blend",
+  "sha256": "1a314709e65531c83e00f496ee7c5e8eda04a44dedfc0b2ed84a292a3befe606",
+  "vertices": 2998,
+  "triangles": 5872,
+  "meshes": 6,
+  "port_markers": 3,
+  "benchmarks_replayed": 2
+ }
+}

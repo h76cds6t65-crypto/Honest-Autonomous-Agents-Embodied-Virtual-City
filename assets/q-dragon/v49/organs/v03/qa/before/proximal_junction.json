@@ -1,0 +1,338 @@
+{
+ "rest_1": [
+  {
+   "pitch_mm": 0.16,
+   "center_mm": [
+    9.6,
+    -6.22,
+    362.36
+   ],
+   "proximal_shared_mm3": 0.0,
+   "overlap_inscribed_mm": 0.0,
+   "exclusive_seed_depth_mm": [
+    0.0,
+    0.0
+   ],
+   "exclusive_seeds_world_mm": [
+    [
+     4.159999999999999,
+     -11.66,
+     356.92
+    ],
+    [
+     4.159999999999999,
+     -11.66,
+     356.92
+    ]
+   ],
+   "joined_at_045mm_clearance": false
+  },
+  {
+   "pitch_mm": 0.1,
+   "center_mm": [
+    9.6,
+    -6.22,
+    362.36
+   ],
+   "proximal_shared_mm3": 0.0,
+   "overlap_inscribed_mm": 0.0,
+   "exclusive_seed_depth_mm": [
+    0.0,
+    0.0
+   ],
+   "exclusive_seeds_world_mm": [
+    [
+     4.199999999999999,
+     -11.620000000000001,
+     356.96000000000004
+    ],
+    [
+     4.199999999999999,
+     -11.620000000000001,
+     356.96000000000004
+    ]
+   ],
+   "joined_at_045mm_clearance": false
+  }
+ ],
+ "rest_13": [
+  {
+   "pitch_mm": 0.16,
+   "center_mm": [
+    9.6,
+    -6.22,
+    362.36
+   ],
+   "proximal_shared_mm3": 0.0,
+   "overlap_inscribed_mm": 0.0,
+   "exclusive_seed_depth_mm": [
+    0.0,
+    0.0
+   ],
+   "exclusive_seeds_world_mm": [
+    [
+     4.159999999999999,
+     -11.66,
+     356.92
+    ],
+    [
+     4.159999999999999,
+     -11.66,
+     356.92
+    ]
+   ],
+   "joined_at_045mm_clearance": false
+  },
+  {
+   "pitch_mm": 0.1,
+   "center_mm": [
+    9.6,
+    -6.22,
+    362.36
+   ],
+   "proximal_shared_mm3": 0.0,
+   "overlap_inscribed_mm": 0.0,
+   "exclusive_seed_depth_mm": [
+    0.0,
+    0.0
+   ],
+   "exclusive_seeds_world_mm": [
+    [
+     4.199999999999999,
+     -11.620000000000001,
+     356.96000000000004
+    ],
+    [
+     4.199999999999999,
+     -11.620000000000001,
+     356.96000000000004
+    ]
+   ],
+   "joined_at_045mm_clearance": false
+  }
+ ],
+ "knee_bend_120_1": [
+  {
+   "pitch_mm": 0.16,
+   "center_mm": [
+    9.6,
+    -6.22,
+    362.36
+   ],
+   "proximal_shared_mm3": 0.0,
+   "overlap_inscribed_mm": 0.0,
+   "exclusive_seed_depth_mm": [
+    0.0,
+    0.0
+   ],
+   "exclusive_seeds_world_mm": [
+    [
+     4.159999999999999,
+     -11.66,
+     356.92
+    ],
+    [
+     4.159999999999999,
+     -11.66,
+     356.92
+    ]
+   ],
+   "joined_at_045mm_clearance": false
+  },
+  {
+   "pitch_mm": 0.1,
+   "center_mm": [
+    9.6,
+    -6.22,
+    362.36
+   ],
+   "proximal_shared_mm3": 0.0,
+   "overlap_inscribed_mm": 0.0,
+   "exclusive_seed_depth_mm": [
+    0.0,
+    0.0
+   ],
+   "exclusive_seeds_world_mm": [
+    [
+     4.199999999999999,
+     -11.620000000000001,
+     356.96000000000004
+    ],
+    [
+     4.199999999999999,
+     -11.620000000000001,
+     356.96000000000004
+    ]
+   ],
+   "joined_at_045mm_clearance": false
+  }
+ ],
+ "knee_bend_120_13": [
+  {
+   "pitch_mm": 0.16,
+   "center_mm": [
+    9.6,
+    -6.22,
+    362.36
+   ],
+   "proximal_shared_mm3": 0.0,
+   "overlap_inscribed_mm": 0.0,
+   "exclusive_seed_depth_mm": [
+    0.0,
+    0.0
+   ],
+   "exclusive_seeds_world_mm": [
+    [
+     4.159999999999999,
+     -11.66,
+     356.92
+    ],
+    [
+     4.159999999999999,
+     -11.66,
+     356.92
+    ]
+   ],
+   "joined_at_045mm_clearance": false
+  },
+  {
+   "pitch_mm": 0.1,
+   "center_mm": [
+    9.6,
+    -6.22,
+    362.36
+   ],
+   "proximal_shared_mm3": 0.0,
+   "overlap_inscribed_mm": 0.0,
+   "exclusive_seed_depth_mm": [
+    0.0,
+    0.0
+   ],
+   "exclusive_seeds_world_mm": [
+    [
+     4.199999999999999,
+     -11.620000000000001,
+     356.96000000000004
+    ],
+    [
+     4.199999999999999,
+     -11.620000000000001,
+     356.96000000000004
+    ]
+   ],
+   "joined_at_045mm_clearance": false
+  }
+ ],
+ "sit_1": [
+  {
+   "pitch_mm": 0.16,
+   "center_mm": [
+    10.48,
+    5.7783,
+    362.58
+   ],
+   "proximal_shared_mm3": 0.0,
+   "overlap_inscribed_mm": 0.0,
+   "exclusive_seed_depth_mm": [
+    0.0,
+    0.0
+   ],
+   "exclusive_seeds_world_mm": [
+    [
+     5.04,
+     0.3382999999999994,
+     357.14
+    ],
+    [
+     5.04,
+     0.3382999999999994,
+     357.14
+    ]
+   ],
+   "joined_at_045mm_clearance": false
+  },
+  {
+   "pitch_mm": 0.1,
+   "center_mm": [
+    10.48,
+    5.7783,
+    362.58
+   ],
+   "proximal_shared_mm3": 0.0,
+   "overlap_inscribed_mm": 0.0,
+   "exclusive_seed_depth_mm": [
+    0.0,
+    0.0
+   ],
+   "exclusive_seeds_world_mm": [
+    [
+     5.08,
+     0.3782999999999994,
+     357.18
+    ],
+    [
+     5.08,
+     0.3782999999999994,
+     357.18
+    ]
+   ],
+   "joined_at_045mm_clearance": false
+  }
+ ],
+ "sit_13": [
+  {
+   "pitch_mm": 0.16,
+   "center_mm": [
+    10.48,
+    5.7783,
+    362.58
+   ],
+   "proximal_shared_mm3": 0.0,
+   "overlap_inscribed_mm": 0.0,
+   "exclusive_seed_depth_mm": [
+    0.0,
+    0.0
+   ],
+   "exclusive_seeds_world_mm": [
+    [
+     5.04,
+     0.3382999999999994,
+     357.14
+    ],
+    [
+     5.04,
+     0.3382999999999994,
+     357.14
+    ]
+   ],
+   "joined_at_045mm_clearance": false
+  },
+  {
+   "pitch_mm": 0.1,
+   "center_mm": [
+    10.48,
+    5.7783,
+    362.58
+   ],
+   "proximal_shared_mm3": 0.0,
+   "overlap_inscribed_mm": 0.0,
+   "exclusive_seed_depth_mm": [
+    0.0,
+    0.0
+   ],
+   "exclusive_seeds_world_mm": [
+    [
+     5.08,
+     0.3782999999999994,
+     357.18
+    ],
+    [
+     5.08,
+     0.3782999999999994,
+     357.18
+    ]
+   ],
+   "joined_at_045mm_clearance": false
+  }
+ ]
+}

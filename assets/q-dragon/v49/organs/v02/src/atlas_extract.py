@@ -4,9 +4,9 @@ import sys
 import bpy,numpy as np
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from common import PACKAGE,SPEC,ORDER,world,evaluated,faces,write
-def run(dest):
+def run(dest,assembly=None):
     dest.mkdir(exist_ok=True,parents=True)
-    bpy.ops.wm.open_mainfile(filepath=str(PACKAGE/'systems/Q_Organ_Systems_v02.blend'),load_ui=False)
+    bpy.ops.wm.open_mainfile(filepath=str(assembly or PACKAGE/'systems/Q_Organ_Systems_v02.blend'),load_ui=False)
     sc=bpy.context.scene
     for lc in bpy.context.view_layer.layer_collection.children:
         for child in lc.children:child.exclude=False
