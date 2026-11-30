@@ -1,0 +1,68 @@
+{
+ "source_sha256": "8c1d99c3b87d274c7956a696bac9151b1124f356a52d522f26e99f63602de298",
+ "objects": {
+  "Craniofacial_integument": {
+   "method": "thin tissue envelope of open source surface, with rim around its existing openings",
+   "source_metrics": {
+    "self_pairs": 1873,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 277
+   },
+   "result_metrics": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "source_triangles": 19151,
+   "result_triangles": 280072,
+   "pitch_mm": 1.0315397917066962,
+   "source_to_result": {
+    "samples": 24000,
+    "p95_mm": 1.4335511368699363,
+    "max_mm": 3.5231648944318295
+   },
+   "result_to_source": {
+    "samples": 24000,
+    "p95_mm": 1.3044111081399024,
+    "max_mm": 1.7442521639168262
+   },
+   "retained_keys": 0,
+   "motion_fit": null
+  }
+ },
+ "first_reopen": {
+  "sha256": "901e5492127c83f2155cdea90696f175a6197fd5338a8ec94f10e7be5691fc84",
+  "rest": {
+   "Torso_limb_integument": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "Craniofacial_integument": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   }
+  },
+  "animated_objects": 0,
+  "animated_failures": {},
+  "ports": 6,
+  "native_benchmarks": 2
+ }
+}

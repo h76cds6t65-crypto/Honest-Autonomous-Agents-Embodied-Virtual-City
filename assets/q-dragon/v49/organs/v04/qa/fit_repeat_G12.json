@@ -1,0 +1,96 @@
+{
+ "id": "G12",
+ "sha256": "9086b241231617b6de3ff53630ab92f25ef92c3ea824c0c17e2ef3089170c728",
+ "rest": {
+  "Lacrimal_gland_FJ1299": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Excretory_duct_1": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Excretory_duct_2": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Excretory_duct_3": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "lumina": {
+  "1": {
+   "duct_1": {
+    "crossings": 0,
+    "min_mm": 0.158585,
+    "probes": 133
+   },
+   "duct_2": {
+    "crossings": 0,
+    "min_mm": 0.158585,
+    "probes": 133
+   },
+   "duct_3": {
+    "crossings": 0,
+    "min_mm": 0.158587,
+    "probes": 146
+   }
+  },
+  "13": {
+   "duct_1": {
+    "crossings": 0,
+    "min_mm": 0.158585,
+    "probes": 133
+   },
+   "duct_2": {
+    "crossings": 0,
+    "min_mm": 0.158585,
+    "probes": 133
+   },
+   "duct_3": {
+    "crossings": 0,
+    "min_mm": 0.158587,
+    "probes": 146
+   }
+  },
+  "25": {
+   "duct_1": {
+    "crossings": 0,
+    "min_mm": 0.158585,
+    "probes": 133
+   },
+   "duct_2": {
+    "crossings": 0,
+    "min_mm": 0.158585,
+    "probes": 133
+   },
+   "duct_3": {
+    "crossings": 0,
+    "min_mm": 0.158587,
+    "probes": 146
+   }
+  }
+ },
+ "motion_frames": {}
+}

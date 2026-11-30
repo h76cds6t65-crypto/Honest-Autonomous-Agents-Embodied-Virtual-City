@@ -1,0 +1,102 @@
+{
+ "source_sha256": "02b82b62ca273c5a4feb8f70e351c008b27c58ec2d4ba5f6960099e4fa8c6063",
+ "objects": {
+  "mesentery of small intestine_FJ3396": {
+   "method": "voxel union of solid",
+   "source_metrics": {
+    "self_pairs": 1029,
+    "duplicate_faces": 118,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "result_metrics": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "source_triangles": 38274,
+   "result_triangles": 282890,
+   "pitch_mm": 0.2761161265273889,
+   "source_to_result": {
+    "samples": 24000,
+    "p95_mm": 0.6100231490563601,
+    "max_mm": 0.9674692992120981
+   },
+   "result_to_source": {
+    "samples": 24000,
+    "p95_mm": 0.31142762600211427,
+    "max_mm": 0.4167071601841599
+   },
+   "retained_keys": 0
+  },
+  "transverse mesocolon_FJ3398": {
+   "method": "voxel union of solid",
+   "source_metrics": {
+    "self_pairs": 211,
+    "duplicate_faces": 3,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "result_metrics": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "source_triangles": 1484,
+   "result_triangles": 115250,
+   "pitch_mm": 0.30806161729352816,
+   "source_to_result": {
+    "samples": 2850,
+    "p95_mm": 0.32177536631934345,
+    "max_mm": 0.5810020957142115
+   },
+   "result_to_source": {
+    "samples": 24000,
+    "p95_mm": 0.33180797763634473,
+    "max_mm": 0.42262813076376915
+   },
+   "retained_keys": 0
+  }
+ },
+ "first_reopen": {
+  "sha256": "8884bbf5bf54ad5bfdb4b36381d681dc3728336d31860c99b1f848e576e616ea",
+  "rest": {
+   "mesentery of small intestine_FJ3396": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "transverse mesocolon_FJ3398": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   }
+  },
+  "animated_objects": 0,
+  "animated_failures": {},
+  "ports": 2,
+  "native_benchmarks": 2
+ }
+}

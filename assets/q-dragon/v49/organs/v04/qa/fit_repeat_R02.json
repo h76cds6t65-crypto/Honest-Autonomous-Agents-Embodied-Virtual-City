@@ -1,0 +1,84 @@
+{
+ "id": "R02",
+ "sha256": "d7d86b8c7219716be61fbc03eeec1490d2ea435e2bf0a9f585a5d6f2b7273f09",
+ "rest": {
+  "Ovary_cortex": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Ovary_medulla": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Hilar_bundle": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Cortical_follicle_1": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Cortical_follicle_2": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Cortical_follicle_3": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Cortical_follicle_4": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Cortical_follicle_5": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "lumina": {
+  "1": {},
+  "13": {},
+  "25": {}
+ },
+ "motion_frames": {}
+}

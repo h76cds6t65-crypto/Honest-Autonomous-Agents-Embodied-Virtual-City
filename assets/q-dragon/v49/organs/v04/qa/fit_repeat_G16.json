@@ -1,0 +1,39 @@
+{
+ "id": "G16",
+ "sha256": "cfda24f831b16c6c2a535ed2726f9d6cf092c10a7b047bfe357b11bb909aaddf",
+ "rest": {
+  "Nasolacrimal_duct_wall": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "lumina": {
+  "1": {
+   "drain": {
+    "crossings": 0,
+    "min_mm": 0.55647,
+    "probes": 336
+   }
+  },
+  "13": {
+   "drain": {
+    "crossings": 0,
+    "min_mm": 0.55647,
+    "probes": 336
+   }
+  },
+  "25": {
+   "drain": {
+    "crossings": 0,
+    "min_mm": 0.55647,
+    "probes": 336
+   }
+  }
+ },
+ "motion_frames": {}
+}

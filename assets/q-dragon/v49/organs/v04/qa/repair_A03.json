@@ -1,0 +1,506 @@
+{
+ "source_sha256": "4a8b4dd2158d666fe59979b41057b4d07ab6636669de4aa16c7c6b493906235b",
+ "objects": {
+  "VH_F_hilum_R": {
+   "method": "cancel coincident faces and compact exact positions; local fairing of crossing triangles; fitted original inspiratory displacement field",
+   "source_metrics": {
+    "self_pairs": 148,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 202
+   },
+   "result_metrics": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 202
+   },
+   "source_triangles": 3784,
+   "result_triangles": 3784,
+   "pitch_mm": null,
+   "source_to_result": {
+    "samples": 5776,
+    "p95_mm": 0.27702346415026113,
+    "max_mm": 2.3628121707588434
+   },
+   "result_to_source": {
+    "samples": 5776,
+    "p95_mm": 0.1879227565950714,
+    "max_mm": 0.7789302035234869
+   },
+   "retained_keys": 2,
+   "motion_fit": [
+    {
+     "max_mm": 0.07060504580785755,
+     "rms_mm": 0.02131243493800488
+    }
+   ]
+  },
+  "VH_F_right_anterior_bronchopulmonary_segm": {
+   "method": "cancel coincident faces and compact exact positions; local fairing of crossing triangles",
+   "source_metrics": {
+    "self_pairs": 1,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 104
+   },
+   "result_metrics": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 104
+   },
+   "source_triangles": 2744,
+   "result_triangles": 2744,
+   "pitch_mm": null,
+   "source_to_result": {
+    "samples": 4169,
+    "p95_mm": 1.862645149230957e-06,
+    "max_mm": 0.6271237507462502
+   },
+   "result_to_source": {
+    "samples": 4169,
+    "p95_mm": 1.862645149230957e-06,
+    "max_mm": 0.20658689027186483
+   },
+   "retained_keys": 2,
+   "motion_fit": null
+  },
+  "VH_F_cartilage_of_lobar_bronchus_R": {
+   "method": "cancel coincident faces and compact exact positions; local fairing of crossing triangles; fitted original inspiratory displacement field",
+   "source_metrics": {
+    "self_pairs": 187,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 844
+   },
+   "result_metrics": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 844
+   },
+   "source_triangles": 29218,
+   "result_triangles": 29218,
+   "pitch_mm": null,
+   "source_to_result": {
+    "samples": 24000,
+    "p95_mm": 0.002159761675102342,
+    "max_mm": 0.13397587463259697
+   },
+   "result_to_source": {
+    "samples": 24000,
+    "p95_mm": 0.001825380013542592,
+    "max_mm": 0.04527490818873048
+   },
+   "retained_keys": 2,
+   "motion_fit": [
+    {
+     "max_mm": 0.043239934631487,
+     "rms_mm": 0.01540846309949872
+    }
+   ]
+  },
+  "VH_F_cartilage_of_tertiary_bronchus_R": {
+   "method": "thin tissue envelope of open source surface, with rim around its existing openings; fitted original inspiratory displacement field",
+   "source_metrics": {
+    "self_pairs": 640,
+    "duplicate_faces": 15,
+    "multi_edges": 19,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 494
+   },
+   "result_metrics": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "source_triangles": 105786,
+   "result_triangles": 53390,
+   "pitch_mm": 0.23192069992156966,
+   "source_to_result": {
+    "samples": 24000,
+    "p95_mm": 0.28119871130911633,
+    "max_mm": 0.5146734183654189
+   },
+   "result_to_source": {
+    "samples": 24000,
+    "p95_mm": 0.27857532259076834,
+    "max_mm": 0.3917069116141647
+   },
+   "retained_keys": 2,
+   "motion_fit": [
+    {
+     "max_mm": 0.14217429888257704,
+     "rms_mm": 0.04704472434316013
+    }
+   ]
+  }
+ },
+ "first_reopen": {
+  "sha256": "dc13ee45b05249f4b44ccf49f3fbd757ddaa25c46e462371f54d78d139db3791",
+  "rest": {
+   "VH_F_hilum_R": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 202
+   },
+   "VH_F_hilum_lower_R": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 70
+   },
+   "VH_F_right_anterior_basal_bronchopulmonary_segment": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 124
+   },
+   "VH_F_right_lateral_basal_bronchopulmonary_segment": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 114
+   },
+   "VH_F_right_medial_basal_bronchopulmonary_segment": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 64
+   },
+   "VH_F_right_posterior_basal_bronchopulmonary_segment": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 100
+   },
+   "VH_F_right_superior_bronchopulmonary_segment": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 102
+   },
+   "VH_F_hilum_middle_R": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 64
+   },
+   "VH_F_right_lateral_bronchopulmonary_segmennt": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 88
+   },
+   "VH_F_right_medial_bronchopulmonary_segment": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 96
+   },
+   "VH_F_hilum_upper_R": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 68
+   },
+   "VH_F_right_anterior_bronchopulmonary_segm": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 104
+   },
+   "VH_F_right_apical_bronchopulmonary_segment": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 72
+   },
+   "VH_F_right_posterior_bronchopulmonary_segment": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 86
+   },
+   "VH_F_right_inferior_lobar_bronchus": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 120
+   },
+   "VH_F_right_middle_lobar_bronchus": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 46
+   },
+   "VH_F_right_superior_lobar_bronchus": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 58
+   },
+   "VH_F_cartilage_of_lobar_bronchus_R": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 844
+   },
+   "VH_F_cartilage_of_tertiary_bronchus_R": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "VH_F_right_anterior_basal_bronchus": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 60
+   },
+   "VH_F_right_anterior_bronchus": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 71
+   },
+   "VH_F_right_apical_bronchus": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 104
+   },
+   "VH_F_right_lateral_basal_bronchus": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 36
+   },
+   "VH_F_right_lateral_bronchus": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 52
+   },
+   "VH_F_right_medial_basal_bronchus": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 52
+   },
+   "VH_F_right_medial_bronchus": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 50
+   },
+   "VH_F_right_posterior_basal_bronchus": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 40
+   },
+   "VH_F_right_posterior_bronchus": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 62
+   },
+   "VH_F_right_superior_bronchus": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 56
+   },
+   "Alveolar_unit_1": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "Alveolar_unit_2": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "Alveolar_unit_3": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "Alveolar_unit_4": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "Alveolar_unit_5": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "Alveolar_unit_6": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "Alveolar_unit_7": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "Acinar_duct": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   }
+  },
+  "animated_objects": 37,
+  "animated_failures": {},
+  "ports": 4,
+  "native_benchmarks": 2
+ }
+}

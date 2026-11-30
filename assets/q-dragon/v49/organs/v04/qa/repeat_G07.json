@@ -1,0 +1,27 @@
+{
+ "sha256": "62ae749b39b86b8b94f2b00fc00356b33174e245ebf4a2c60091f4dc8b17ad74",
+ "rest": {
+  "right inferior nasal concha_FJ3369": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Olfactory_epithelium": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "animated_objects": 0,
+ "animated_failures": {},
+ "ports": 3,
+ "native_benchmarks": 2
+}

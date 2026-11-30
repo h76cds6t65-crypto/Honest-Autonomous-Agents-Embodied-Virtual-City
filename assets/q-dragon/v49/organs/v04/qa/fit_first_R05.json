@@ -1,0 +1,62 @@
+{
+ "id": "R05",
+ "sha256": "6201833c90248b2c9bf8c582023b5ec0b32cb2ba5eb73012242cf5305cf66d60",
+ "rest": {
+  "Fundus_and_body": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Endometrial_cavity": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Cervix": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Uterus_cervix_continuous_tissue": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "lumina": {
+  "1": {
+   "to_left": {
+    "crossings": 0,
+    "min_mm": 0.640207,
+    "probes": 68
+   },
+   "to_right": {
+    "crossings": 0,
+    "min_mm": 0.640186,
+    "probes": 68
+   },
+   "cervical_canal": {
+    "crossings": 0,
+    "min_mm": 0.656126,
+    "probes": 184
+   }
+  }
+ },
+ "motion_frames": {}
+}

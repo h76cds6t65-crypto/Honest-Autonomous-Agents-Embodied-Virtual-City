@@ -1,0 +1,27 @@
+{
+ "id": "G19",
+ "sha256": "e64262c69acc061098936fe59f37e925af99b8e6dc6f85ee1cdb922a9df9f417",
+ "rest": {
+  "Pharyngotympanic_wall": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "lumina": {
+  "1": {
+   "vent": {
+    "crossings": 0,
+    "min_mm": 0.239915,
+    "probes": 657
+   }
+  }
+ },
+ "motion_frames": {
+  "1": 1
+ }
+}

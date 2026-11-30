@@ -1,0 +1,25 @@
+{
+ "id": "G17",
+ "sha256": "95a4a7e5c072248f16a6e41d3a451b45a9fe32a351388c157db32c494bf0fcfc",
+ "rest": {
+  "Nasolacrimal_duct_wall": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "lumina": {
+  "1": {
+   "drain": {
+    "crossings": 0,
+    "min_mm": 0.556469,
+    "probes": 336
+   }
+  }
+ },
+ "motion_frames": {}
+}

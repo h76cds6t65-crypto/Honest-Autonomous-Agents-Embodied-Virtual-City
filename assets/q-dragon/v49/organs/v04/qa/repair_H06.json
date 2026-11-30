@@ -1,0 +1,867 @@
+{
+ "source_sha256": "2a0528e122f5e825bfa1f818169f8d6cc1465b709b59780bef66d8d7ebc36020",
+ "objects": {
+  "body of organ_FJ3178": {
+   "method": "voxel union of solid",
+   "source_metrics": {
+    "self_pairs": 10,
+    "duplicate_faces": 8,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "result_metrics": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "source_triangles": 4646,
+   "result_triangles": 46398,
+   "pitch_mm": 0.21743732629277343,
+   "source_to_result": {
+    "samples": 8337,
+    "p95_mm": 0.2851886383723467,
+    "max_mm": 0.9668346028774977
+   },
+   "result_to_source": {
+    "samples": 24000,
+    "p95_mm": 0.23754909852868877,
+    "max_mm": 0.299029954476282
+   },
+   "retained_keys": 0
+  },
+  "fourth thoracic intervertebral symphysis_FJ3203": {
+   "method": "cancel coincident faces and compact exact positions",
+   "source_metrics": {
+    "self_pairs": 0,
+    "duplicate_faces": 6,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "result_metrics": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "source_triangles": 1560,
+   "result_triangles": 1548,
+   "pitch_mm": null,
+   "source_to_result": {
+    "samples": 2724,
+    "p95_mm": 3.754281330259346e-06,
+    "max_mm": 0.08260220056399703
+   },
+   "result_to_source": {
+    "samples": 2324,
+    "p95_mm": 3.73255915064874e-06,
+    "max_mm": 6.320826528849466e-06
+   },
+   "retained_keys": 0
+  },
+  "sixth thoracic intervertebral symphysis_FJ3205": {
+   "method": "cancel coincident faces and compact exact positions; local fairing of crossing triangles",
+   "source_metrics": {
+    "self_pairs": 3,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "result_metrics": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "source_triangles": 2564,
+   "result_triangles": 2564,
+   "pitch_mm": null,
+   "source_to_result": {
+    "samples": 4670,
+    "p95_mm": 0.0033658283996374004,
+    "max_mm": 0.12447912013158202
+   },
+   "result_to_source": {
+    "samples": 3842,
+    "p95_mm": 2.644447771871228e-06,
+    "max_mm": 0.03874661706504412
+   },
+   "retained_keys": 0
+  },
+  "seventh thoracic intervertebral symphysis_FJ3206": {
+   "method": "voxel union of solid",
+   "source_metrics": {
+    "self_pairs": 6,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "result_metrics": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "source_triangles": 2630,
+   "result_triangles": 119264,
+   "pitch_mm": 0.06327326991595328,
+   "source_to_result": {
+    "samples": 4735,
+    "p95_mm": 0.0684906030073762,
+    "max_mm": 0.10121244849869981
+   },
+   "result_to_source": {
+    "samples": 24000,
+    "p95_mm": 0.06849694254924543,
+    "max_mm": 0.08782300574239343
+   },
+   "retained_keys": 0
+  },
+  "eighth thoracic intervertebral symphysis_FJ3207": {
+   "method": "voxel union of solid",
+   "source_metrics": {
+    "self_pairs": 16,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "result_metrics": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "source_triangles": 2894,
+   "result_triangles": 117738,
+   "pitch_mm": 0.06615326440493975,
+   "source_to_result": {
+    "samples": 5813,
+    "p95_mm": 0.07330547232413663,
+    "max_mm": 0.10666855814633891
+   },
+   "result_to_source": {
+    "samples": 24000,
+    "p95_mm": 0.07193067285697907,
+    "max_mm": 0.08536066889064386
+   },
+   "retained_keys": 0
+  },
+  "ninth thoracic intervertebral symphysis_FJ3208": {
+   "method": "cancel coincident faces and compact exact positions; local fairing of crossing triangles",
+   "source_metrics": {
+    "self_pairs": 5,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "result_metrics": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "source_triangles": 2940,
+   "result_triangles": 2940,
+   "pitch_mm": null,
+   "source_to_result": {
+    "samples": 5816,
+    "p95_mm": 0.00265977826074959,
+    "max_mm": 0.09886510815704241
+   },
+   "result_to_source": {
+    "samples": 4390,
+    "p95_mm": 2.0825006163960325e-06,
+    "max_mm": 0.03494132761261426
+   },
+   "retained_keys": 0
+  },
+  "tenth thoracic intervertebral symphysis_FJ3209": {
+   "method": "cancel coincident faces and compact exact positions; local fairing of crossing triangles",
+   "source_metrics": {
+    "self_pairs": 5,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "result_metrics": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "source_triangles": 3102,
+   "result_triangles": 3102,
+   "pitch_mm": null,
+   "source_to_result": {
+    "samples": 6065,
+    "p95_mm": 1.9199706269290573e-06,
+    "max_mm": 0.09806748130358756
+   },
+   "result_to_source": {
+    "samples": 4647,
+    "p95_mm": 1.9199706269290573e-06,
+    "max_mm": 0.05570460780290887
+   },
+   "retained_keys": 0
+  },
+  "eleventh thoracic intervertebral symphysis_FJ3210": {
+   "method": "voxel union of solid",
+   "source_metrics": {
+    "self_pairs": 15,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "result_metrics": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "source_triangles": 3336,
+   "result_triangles": 96450,
+   "pitch_mm": 0.07317371533385345,
+   "source_to_result": {
+    "samples": 6689,
+    "p95_mm": 0.07911646680440754,
+    "max_mm": 0.11310591798974201
+   },
+   "result_to_source": {
+    "samples": 24000,
+    "p95_mm": 0.07924768651719205,
+    "max_mm": 0.09149565448751673
+   },
+   "retained_keys": 0
+  },
+  "first thoracic intervertebral symphysis_FJ3222": {
+   "method": "voxel union of solid",
+   "source_metrics": {
+    "self_pairs": 2,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "result_metrics": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "source_triangles": 1232,
+   "result_triangles": 66936,
+   "pitch_mm": 0.06248431080686195,
+   "source_to_result": {
+    "samples": 2281,
+    "p95_mm": 0.07348924555117264,
+    "max_mm": 0.14179229037836194
+   },
+   "result_to_source": {
+    "samples": 24000,
+    "p95_mm": 0.06742833866155706,
+    "max_mm": 0.08223030454246327
+   },
+   "retained_keys": 0
+  },
+  "second thoracic intervertebral symphysis_FJ3223": {
+   "method": "cancel coincident faces and compact exact positions; local fairing of crossing triangles",
+   "source_metrics": {
+    "self_pairs": 12,
+    "duplicate_faces": 5,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "result_metrics": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "source_triangles": 1374,
+   "result_triangles": 1364,
+   "pitch_mm": null,
+   "source_to_result": {
+    "samples": 2611,
+    "p95_mm": 0.00698078019922832,
+    "max_mm": 0.18381817790213972
+   },
+   "result_to_source": {
+    "samples": 2054,
+    "p95_mm": 7.580416294672432e-06,
+    "max_mm": 0.062189792515709996
+   },
+   "retained_keys": 0
+  },
+  "third thoracic intervertebral symphysis_FJ3224": {
+   "method": "cancel coincident faces and compact exact positions; local fairing of crossing triangles",
+   "source_metrics": {
+    "self_pairs": 10,
+    "duplicate_faces": 8,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "result_metrics": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "source_triangles": 1474,
+   "result_triangles": 1458,
+   "pitch_mm": null,
+   "source_to_result": {
+    "samples": 2969,
+    "p95_mm": 0.003861773893731826,
+    "max_mm": 0.18794582865666598
+   },
+   "result_to_source": {
+    "samples": 2193,
+    "p95_mm": 3.839954665352252e-06,
+    "max_mm": 0.06927190406713635
+   },
+   "retained_keys": 0
+  }
+ },
+ "first_reopen": {
+  "sha256": "87f09f13f4e131cd3fa0ee154efb7c33a3446011d9e4b3128f818e3ddac7882d",
+  "rest": {
+   "left first rib_FJ3228": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "left second rib_FJ3229": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "left third rib_FJ3230": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "left fourth rib_FJ3231": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "left fifth rib_FJ3232": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "left sixth rib_FJ3233": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "left seventh rib_FJ3234": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "right first rib_FJ3334": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "right second rib_FJ3336": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "right third rib_FJ3338": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "right fourth rib_FJ3340": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "right fifth rib_FJ3342": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "right sixth rib_FJ3344": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "right seventh rib_FJ3346": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "left tenth rib_FJ3225": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "left eleventh rib_FJ3226": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "left twelfth rib_FJ3227": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "left eighth rib_FJ3235": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "left ninth rib_FJ3236": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "right tenth rib_FJ3330": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "right eleventh rib_FJ3331": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "right twelfth rib_FJ3332": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "right eighth rib_FJ3347": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "right ninth rib_FJ3348": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "xiphoid process_FJ3153": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "body of organ_FJ3178": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "manubrium_FJ3290": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "tenth thoracic vertebra_FJ3154": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "eleventh thoracic vertebra_FJ3155": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "twelfth thoracic vertebra_FJ3156": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "first thoracic vertebra_FJ3158": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "second thoracic vertebra_FJ3160": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "third thoracic vertebra_FJ3163": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "fourth thoracic vertebra_FJ3166": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "fifth thoracic vertebra_FJ3169": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "sixth thoracic vertebra_FJ3171": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "seventh thoracic vertebra_FJ3173": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "eighth thoracic vertebra_FJ3174": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "ninth thoracic vertebra_FJ3175": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "fourth thoracic intervertebral symphysis_FJ3203": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "fifth thoracic intervertebral symphysis_FJ3204": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "sixth thoracic intervertebral symphysis_FJ3205": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "seventh thoracic intervertebral symphysis_FJ3206": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "eighth thoracic intervertebral symphysis_FJ3207": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "ninth thoracic intervertebral symphysis_FJ3208": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "tenth thoracic intervertebral symphysis_FJ3209": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "eleventh thoracic intervertebral symphysis_FJ3210": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "first thoracic intervertebral symphysis_FJ3222": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "second thoracic intervertebral symphysis_FJ3223": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "third thoracic intervertebral symphysis_FJ3224": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "Thoracic_measurement_envelope": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "Abdominal_measurement_envelope": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   }
+  },
+  "animated_objects": 0,
+  "animated_failures": {},
+  "ports": 9,
+  "native_benchmarks": 2
+ }
+}

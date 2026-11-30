@@ -1,0 +1,35 @@
+{
+ "id": "G14",
+ "sha256": "e98eef29d145a501656d39cd315aa516843a52603f133361cef67949e85f3812",
+ "rest": {
+  "Canaliculi_and_lacrimal_sac_wall": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "lumina": {
+  "1": {
+   "sac": {
+    "crossings": 0,
+    "min_mm": 0.488164,
+    "probes": 144
+   },
+   "canaliculus_1": {
+    "crossings": 0,
+    "min_mm": 0.27468,
+    "probes": 84
+   },
+   "canaliculus_2": {
+    "crossings": 0,
+    "min_mm": 0.257405,
+    "probes": 84
+   }
+  }
+ },
+ "motion_frames": {}
+}

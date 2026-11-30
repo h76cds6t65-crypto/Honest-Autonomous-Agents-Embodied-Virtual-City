@@ -1,0 +1,27 @@
+{
+ "sha256": "1823b84978a93ed3b08946780a968275261777325ed9199736cdfb013866b585",
+ "rest": {
+  "Torso_limb_integument": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Craniofacial_integument": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "animated_objects": 0,
+ "animated_failures": {},
+ "ports": 6,
+ "native_benchmarks": 2
+}

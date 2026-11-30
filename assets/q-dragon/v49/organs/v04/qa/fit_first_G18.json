@@ -1,0 +1,27 @@
+{
+ "id": "G18",
+ "sha256": "8bc62d5fdd70443aecd7a05cd378cd623c29c718e06e060b06427ccc1c90497c",
+ "rest": {
+  "Pharyngotympanic_wall": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "lumina": {
+  "1": {
+   "vent": {
+    "crossings": 0,
+    "min_mm": 0.239915,
+    "probes": 657
+   }
+  }
+ },
+ "motion_frames": {
+  "1": 1
+ }
+}

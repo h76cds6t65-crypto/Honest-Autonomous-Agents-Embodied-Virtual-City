@@ -1,0 +1,67 @@
+{
+ "source_sha256": "f484f11005b93a0114a9bd8aae8604d7ac5aeb2760051b9361828a21a4a1001b",
+ "objects": {
+  "right inferior nasal concha_FJ3369": {
+   "method": "voxel union of solid",
+   "source_metrics": {
+    "self_pairs": 2,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "result_metrics": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "source_triangles": 714,
+   "result_triangles": 68484,
+   "pitch_mm": 0.11356792778574995,
+   "source_to_result": {
+    "samples": 1286,
+    "p95_mm": 0.12305635755183175,
+    "max_mm": 0.19064749358221889
+   },
+   "result_to_source": {
+    "samples": 24000,
+    "p95_mm": 0.12371613920549862,
+    "max_mm": 0.1463172520743683
+   },
+   "retained_keys": 0
+  }
+ },
+ "first_reopen": {
+  "sha256": "62ae749b39b86b8b94f2b00fc00356b33174e245ebf4a2c60091f4dc8b17ad74",
+  "rest": {
+   "right inferior nasal concha_FJ3369": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   },
+   "Olfactory_epithelium": {
+    "self_pairs": 0,
+    "duplicate_faces": 0,
+    "multi_edges": 0,
+    "winding": 0,
+    "orphan": 0,
+    "zero": 0,
+    "boundary": 0
+   }
+  },
+  "animated_objects": 0,
+  "animated_failures": {},
+  "ports": 3,
+  "native_benchmarks": 2
+ }
+}

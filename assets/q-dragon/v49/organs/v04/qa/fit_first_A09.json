@@ -1,0 +1,45 @@
+{
+ "id": "A09",
+ "sha256": "cf8107b480c600d887506cefa8015ce7c6d9635930e351aaa0c1ed71b03fba4e",
+ "rest": {
+  "Visceral_surface": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Parietal_surface": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Pleural_sac_with_hilar_reflection": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "lumina": {
+  "1": {
+   "bronchial_clearance": {
+    "crossings": 0,
+    "min_mm": 4.715973,
+    "probes": 272
+   }
+  }
+ },
+ "motion_frames": {
+  "1": 1
+ }
+}

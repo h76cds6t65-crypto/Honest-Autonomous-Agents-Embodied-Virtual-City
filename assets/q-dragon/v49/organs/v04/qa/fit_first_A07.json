@@ -1,0 +1,43 @@
+{
+ "id": "A07",
+ "sha256": "a924ed61ceb31302584b727b2b7de3dbbfd7520ea7f59eed285c85ddf3c766bc",
+ "rest": {
+  "right main bronchus_FJ2539": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Inner_right main bronchus_FJ2539": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Working_airway_wall_A07": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "lumina": {
+  "1": {
+   "airway": {
+    "crossings": 0,
+    "min_mm": 1.647686,
+    "probes": 316
+   }
+  }
+ },
+ "motion_frames": {}
+}

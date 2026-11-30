@@ -1,0 +1,131 @@
+{
+ "id": "D10",
+ "sha256": "ab5e640618d30c7293e041d161048fea92f2282d959f7be9a6145c44f859a8e3",
+ "rest": {
+  "Pyloroduodenal_junction": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "stomach_FJ2564": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Inner_stomach_FJ2564": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Gastric_wall_with_cardia_and_pylorus": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Pyloric_sleeve_to_duodenum": {
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "lumina": {
+  "1": {
+   "cardia": {
+    "crossings": 0,
+    "min_mm": 1.923185,
+    "probes": 125
+   },
+   "pylorus": {
+    "crossings": 0,
+    "min_mm": 1.239917,
+    "probes": 37
+   },
+   "pyloric_sleeve": {
+    "crossings": 0,
+    "min_mm": 1.175753,
+    "probes": 144
+   }
+  },
+  "13": {
+   "cardia": {
+    "crossings": 0,
+    "min_mm": 1.665018,
+    "probes": 125
+   },
+   "pylorus": {
+    "crossings": 0,
+    "min_mm": 1.047601,
+    "probes": 37
+   },
+   "pyloric_sleeve": {
+    "crossings": 0,
+    "min_mm": 1.175753,
+    "probes": 144
+   }
+  },
+  "25": {
+   "cardia": {
+    "crossings": 0,
+    "min_mm": 1.923185,
+    "probes": 125
+   },
+   "pylorus": {
+    "crossings": 0,
+    "min_mm": 1.239917,
+    "probes": 37
+   },
+   "pyloric_sleeve": {
+    "crossings": 0,
+    "min_mm": 1.175753,
+    "probes": 144
+   }
+  }
+ },
+ "motion_frames": {
+  "1": 1,
+  "2": 1,
+  "3": 1,
+  "4": 1,
+  "5": 1,
+  "6": 1,
+  "7": 1,
+  "8": 1,
+  "9": 1,
+  "10": 1,
+  "11": 1,
+  "12": 1,
+  "13": 1,
+  "14": 1,
+  "15": 1,
+  "16": 1,
+  "17": 1,
+  "18": 1,
+  "19": 1,
+  "20": 1,
+  "21": 1,
+  "22": 1,
+  "23": 1,
+  "24": 1,
+  "25": 1
+ }
+}
