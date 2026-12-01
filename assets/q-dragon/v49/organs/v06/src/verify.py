@@ -101,16 +101,20 @@ def pore_indices(sc,dg,raw):
     ev=ob.evaluated_get(dg);m=ev.to_mesh();t=np.asarray(mount.matrix_world)@np.asarray(ev.matrix_world)
     p=np.array([list(m.vertices[int(i)].co) for i in sc['q49_pore_ring']]);ev.to_mesh_clear()
     return [int(np.linalg.norm(raw-x,axis=1).argmin()) for x in (p@t[:3,:3].T+t[:3,3])]
-def dump(p,obj):p.write_text(json.dumps(obj,ensure_ascii=False,separators=(',',':'))+'\n')
+def dump(p,obj):p.write_text(json.dumps(obj,ensure_ascii=False,default=lambda x:x.item(),separators=(',',':'))+'\n')
 def run(cache,mode,keys):
     cache.mkdir(parents=True,exist_ok=True);self_test()
     original=mode=='original'
     source=next((ROOT.parent/'v05/systems').glob('GPT*.blend')) if original else MODEL
     bpy.ops.wm.open_mainfile(filepath=str(source),load_ui=False);sc=bpy.context.scene;dg=bpy.context.evaluated_depsgraph_get()
     if original:
-        hashes={}
-        for k,s in POSES.items():set_pose(sc,s);hashes[k]=exterior(sc,dg)
-        dump(cache/'original.json',hashes);return
+        from native import body_copy,direct_case
+        proxy=body_copy(sc,BODY);hashes={};extra={}
+        for k,s in POSES.items():
+            set_pose(sc,s);hashes[k]=exterior(sc,dg)
+            visual=cache/(k+'.npz')
+            if visual.is_file():extra[k]=direct_case(visual,bound(proxy,dg),islands,measure)
+        dump(cache/'original.json',hashes);dump(cache/'native_surface.json',extra);return
     obs={o['component_id']:o for o in sc.objects if 'component_id' in o}
     inventory=json.loads((ROOT.parent/'v05/qa/inventory.json').read_text());assert set(inventory)==set(obs) and len(obs)==104
     for k,r in inventory.items():

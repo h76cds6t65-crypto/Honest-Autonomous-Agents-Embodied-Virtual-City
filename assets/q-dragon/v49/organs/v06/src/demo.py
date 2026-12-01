@@ -19,6 +19,11 @@ def play(scene,choice):
         if actor.animation_data:
             actor.animation_data.action=None
             for track in actor.animation_data.nla_tracks:track.mute=True
+    # Keep sequential deformation state, without retaining a separate full mesh for every
+    # frame of every component. Only the selected pressure specimen needs scrub history.
+    for obj in scene.objects:
+        if 'component_id' in obj:
+            obj.use_simulation_cache=(obj['component_id']==choice)
     scene.frame_set(1)
     neutral(scene)
     probe.location=PARK
