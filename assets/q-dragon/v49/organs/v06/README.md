@@ -2,7 +2,7 @@
 
 [角色與 104 件器官的 Blender 總裝](systems/GPT_Dragon_Q_v49_SkinContainment_v06.blend) · [全部單件](../v05/Components.md) · [五個角度的器官位置](views/Skin_poses_v06.png) · [實測數字](qa/acceptance.json)
 
-使用 Blender 5.2.3。總裝會從 v01 至 v05 的相對路徑讀入 104 個獨立單體及一個角色場景。下載時請保留資料夾結構。
+使用 Blender 5.2.3。解壓縮整包後，開啟 `v06/systems/GPT_Dragon_Q_v49_SkinContainment_v06.blend`。總裝會從 v01 至 v05 的相對路徑讀入 104 個獨立單體與一個角色場景。`v05/systems/` 另有十個分系統、只含器官的總裝與上一版角色總裝。
 
 內皮隨角色的骨架變形，每次從當下的外側曲面往內取 2 mm 的等距面，距離場體素大小是 1.5 mm。16 個姿勢下，21 個原角色外表面的頂點與三角面和 v05 校驗值一致。修形集中在肋間肌後外側及左右翼根。
 
@@ -11,6 +11,8 @@
 104 件逐件檢查，涵蓋 16 個固定姿勢，以及由站立、下蹲、扭身到起身的 13 個連續動作格。共 3,016 組，依部件接觸條件未發現非預期穿越。98 件使用內皮，雙眼使用眼球所在的外側包絡，汗孔定位在皮膚表面，原皮膚與兩側薄翼膜直接對照原網格。另將九件胸腹與骨盆器官直接對照原軀幹表面，五個姿勢的 45 組皆位於體內。
 
 站姿從內皮抽取 3,000 個點，離外側包絡面的距離中位數是 1.994 mm。沿原皮膚的內向法線量測時，腰部中位數是 2.035 mm，腋下附近是 1.982 mm，指端是 2.260 mm。指端有 796／800 個點在 8 mm 內取得交點。其餘四點到最近內皮的距離為 2.126–2.738 mm，這四點沿法線的厚度仍未核定。
+
+[16 個姿勢逐件記錄](qa/poses.json) · [連續動作 13 格逐件記錄](qa/motion.json) · [原軀幹交叉檢查與指端測點](qa/native_surface.json)
 
 ## 壓入、持續受壓與放開
 
@@ -21,6 +23,8 @@
 | 左腎 | 4.276 | 2.451 | 3.295 | 0.0022 |
 | 心臟 | 4.168 | 2.081 | 3.212 | 0.0022 |
 | 肝臟 | 4.432 | 1.324 | 3.416 | 0.0023 |
+
+[胸部橫切面與三件器官的回彈曲線](views/Skin_section_and_pressure_v06.png) · [站姿下三件器官各 40 格原始數據](qa/pressure.json)
 
 在 Blender 的文字編輯器開啟內建的「Q49 | 播放內皮試驗.py」。設定 DEMO 為 C01（左腎）、A01（心臟）、E09（肝臟）或 MOTION（蹲下轉身），按 Alt+P，回到第 1 格播放。在物件清單選取器官，用數字鍵盤 / 切換局部檢視，可看清楚形變。內皮物件名為「Q49 | Inner skin」。
 
@@ -37,6 +41,6 @@
 
 啟用碰撞回應時，兩組各 40 格，左腎對內皮的相交面對數和完全越界的連通塊數均為 0。影片以原速的四分之一播放。在總裝的 Blender 文字編輯器開啟 `v06/src/bend_pressure.py`，按 Alt+P 後從第 1 格播放即可重現骨盆前傾組。
 
-[完整模型下載（ZIP）](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/archive/refs/heads/downloads/q49-skin-v06.zip) · [解壓後搬到另一位置的讀回驗證](qa/portable_readback.json)
+[完整模型下載（ZIP）](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/archive/refs/heads/downloads/q49-skin-v06.zip) · [解壓後搬到另一位置的讀回驗證](qa/portable_readback.json) · [十二個既有裝配的讀回驗證](qa/portable_systems.json)
 
 器官彼此的擠壓、受壓時的體積守恆、人體材料參數及任意兩格之間的連續碰撞仍待驗證。

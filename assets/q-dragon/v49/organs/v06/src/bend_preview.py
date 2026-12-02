@@ -20,15 +20,16 @@ def paint_kidney(draw,a,cam,center,scale,w,h):
         chunks.append((v,f[bins==j],(1-t+k)*stops[k]+(t-k)*stops[k+1]))
     return draw(chunks,cam,center,scale,w,h)[0]
 
-def torso(draw,a,w,h):
-    cam=camera(150,5);verts=a["skin"];faces=a["sf"]
-    mid=verts[faces].mean(axis=1)
-    belt=(mid[:,2]>.263)&(mid[:,2]<.553)&(abs(mid[:,0])<.142)
-    center=np.array([0.,0.,.408])@cam;scale=h/.307
-    body,_=draw([(verts,faces[belt],(142,194,193))],cam,center,scale,w,h)
-    kidney,sel=draw([(a["world"],a["f"],(151,82,128))],cam,center,scale,w,h)
-    pic=body*.65+np.asarray(PAPER)*.35;pic[sel]=kidney[sel]
-    return Image.fromarray(pic.astype("u1"))
+def torso(draw, a, w, h):
+    # Camera framing isolates the torso while preserving every triangle on the inner skin.
+    cam = camera(150, 5)
+    center = np.array([0.0, 0.0, 0.416]) @ cam
+    scale = h / 0.28
+    body, _ = draw([(a["skin"], a["sf"], (142, 194, 193))], cam, center, scale, w, h)
+    kidney, visible = draw([(a["world"], a["f"], (151, 82, 128))], cam, center, scale, w, h)
+    picture = body * 0.65 + np.asarray(PAPER) * 0.35
+    picture[visible] = kidney[visible]
+    return Image.fromarray(picture.astype("uint8"))
 
 def figure(folder, fixed, rows, draw):
     im=Image.new("RGB",(1600,920),PAPER);d=ImageDraw.Draw(im);cam=camera(170,5)

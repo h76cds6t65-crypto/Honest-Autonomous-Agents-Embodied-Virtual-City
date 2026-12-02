@@ -35,5 +35,35 @@ def readback(model,target):
                 wall_vertices=wall_size,libraries=files,images=images,actions=actions,components=sizes)
     target.write_text(json.dumps(result,ensure_ascii=False,indent=1)+'\n')
     print('READBACK',len(files),len(sizes),wall_size,[(i['name'],i['available']) for i in images],flush=True)
-if __name__=='__main__':
-    a=sys.argv[sys.argv.index('--')+1:];readback(Path(a[0]).resolve(),Path(a[1]).resolve())
+
+
+def read_systems(root, target):
+    inventory = json.loads((root / "v05/qa/inventory.json").read_text())
+    expected = json.loads((root / "v05/qa/systems.json").read_text())
+    models = {row["model"]: key for key, row in inventory.items()}
+    reports = {}
+    for name, record in sorted(expected.items()):
+        path = root / "v05/systems" / name
+        bpy.ops.wm.open_mainfile(filepath=str(path), load_ui=False)
+        loaded = set()
+        for link in bpy.data.libraries:
+            file = Path(bpy.path.abspath(link.filepath, library=link.parent)).resolve()
+            assert link.filepath.startswith("//") and file.is_relative_to(root), (name, link.filepath)
+            assert file.is_file() and not link.is_missing, (name, file)
+            key = models.get(file.relative_to(root).as_posix())
+            if key:
+                loaded.add(key)
+        assert loaded == set(record["ids"]), (name, loaded.symmetric_difference(record["ids"]))
+        reports[name] = {"components": len(loaded), "libraries": len(bpy.data.libraries),
+                         "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
+    assert len(reports) == 12
+    target.write_text(json.dumps(reports, indent=2) + "\n")
+    print("Read back twelve v05 assemblies", flush=True)
+
+
+if __name__ == "__main__":
+    args = sys.argv[sys.argv.index("--") + 1:]
+    if args[0] == "--systems":
+        read_systems(Path(args[1]).resolve(), Path(args[2]).resolve())
+    else:
+        readback(Path(args[0]).resolve(), Path(args[1]).resolve())

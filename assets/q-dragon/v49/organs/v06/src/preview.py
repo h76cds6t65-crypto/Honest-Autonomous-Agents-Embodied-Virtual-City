@@ -112,6 +112,6 @@ def detail(cache):
         d.line([p(r['frame'],r['max_mm']) for r in traces[k]],fill=c,width=4)
         x=960+i*151;d.line([x,957,x+29,957],fill=c,width=4);label(d,x+38,944,n,18)
     label(d,1656,944,'格數（24 格／秒）',17,False,MUTED,'rt')
-    im.save(ROOT/'views/Skin_pressure_v06.png',optimize=True)
+    im.save(ROOT/'views/Skin_section_and_pressure_v06.png',optimize=True)
 if __name__=='__main__':
     p=Path(sys.argv[1]);(overview if sys.argv[2]=='poses' else detail)(p)
