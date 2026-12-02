@@ -1,0 +1,211 @@
+{
+ "id": "B10",
+ "sha256": "3aa6d533aca1924b89917c9a8ce90c2fe75d53d1e7e80554f64d71f29169bf44",
+ "meshes": {
+  "Cuff_0": {
+   "triangles": 240,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Cuff_1": {
+   "triangles": 240,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Cuff_2": {
+   "triangles": 240,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Cuff_3": {
+   "triangles": 240,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Cuff_4": {
+   "triangles": 240,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Cuff_5": {
+   "triangles": 240,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Cuff_6": {
+   "triangles": 240,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Microvessel_wall": {
+   "triangles": 87560,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "lumina": {
+  "exchange_0": {
+   "crossings": 0,
+   "min_mm": 0.06959,
+   "probes": 64
+  },
+  "exchange_1": {
+   "crossings": 0,
+   "min_mm": 0.06855,
+   "probes": 64
+  },
+  "a_rail_1": {
+   "crossings": 0,
+   "min_mm": 0.142207,
+   "probes": 4
+  },
+  "v_rail_1": {
+   "crossings": 0,
+   "min_mm": 0.164653,
+   "probes": 4
+  },
+  "exchange_2": {
+   "crossings": 0,
+   "min_mm": 0.069396,
+   "probes": 64
+  },
+  "a_rail_2": {
+   "crossings": 0,
+   "min_mm": 0.141982,
+   "probes": 4
+  },
+  "v_rail_2": {
+   "crossings": 0,
+   "min_mm": 0.164815,
+   "probes": 4
+  },
+  "exchange_3": {
+   "crossings": 0,
+   "min_mm": 0.067687,
+   "probes": 64
+  },
+  "a_rail_3": {
+   "crossings": 0,
+   "min_mm": 0.141579,
+   "probes": 4
+  },
+  "v_rail_3": {
+   "crossings": 0,
+   "min_mm": 0.164802,
+   "probes": 4
+  },
+  "exchange_4": {
+   "crossings": 0,
+   "min_mm": 0.068612,
+   "probes": 64
+  },
+  "a_rail_4": {
+   "crossings": 0,
+   "min_mm": 0.14271,
+   "probes": 4
+  },
+  "v_rail_4": {
+   "crossings": 0,
+   "min_mm": 0.165127,
+   "probes": 4
+  },
+  "exchange_5": {
+   "crossings": 0,
+   "min_mm": 0.069543,
+   "probes": 64
+  },
+  "a_rail_5": {
+   "crossings": 0,
+   "min_mm": 0.143034,
+   "probes": 4
+  },
+  "v_rail_5": {
+   "crossings": 0,
+   "min_mm": 0.164345,
+   "probes": 4
+  },
+  "exchange_6": {
+   "crossings": 0,
+   "min_mm": 0.068491,
+   "probes": 64
+  },
+  "a_rail_6": {
+   "crossings": 0,
+   "min_mm": 0.141272,
+   "probes": 4
+  },
+  "v_rail_6": {
+   "crossings": 0,
+   "min_mm": 0.1648,
+   "probes": 4
+  },
+  "feed": {
+   "crossings": 0,
+   "min_mm": 0.149749,
+   "probes": 6
+  },
+  "drain": {
+   "crossings": 0,
+   "min_mm": 0.177908,
+   "probes": 6
+  },
+  "terminal_arteriole": {
+   "crossings": 0,
+   "min_mm": 0.152074,
+   "probes": 4
+  },
+  "terminal_venule": {
+   "crossings": 0,
+   "min_mm": 0.18146,
+   "probes": 4
+  }
+ },
+ "motion_frames": [],
+ "seated_objects": 0,
+ "function": {
+  "open_paths": 7,
+  "occluded_path_flow": 0.0,
+  "remaining_flow_fraction": 0.8645225010865017,
+  "mass_balance_error": 3.3034284942917713e-19
+ }
+}

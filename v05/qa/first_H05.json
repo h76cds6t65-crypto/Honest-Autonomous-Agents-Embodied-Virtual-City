@@ -1,0 +1,257 @@
+{
+ "id": "H05",
+ "sha256": "cfd0ed0c23aada49c85b1271fe4d26b3d30b8a0b05e1c2df44ec7a1c9d52a56a",
+ "meshes": {
+  "Connected_trabecular_lattice": {
+   "triangles": 43866,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Haematopoietic_cord_1": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Marrow_adipocyte_1": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Haematopoietic_cord_2": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Marrow_adipocyte_2": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Haematopoietic_cord_3": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Marrow_adipocyte_3": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Haematopoietic_cord_4": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Marrow_adipocyte_4": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Haematopoietic_cord_5": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Marrow_adipocyte_5": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Haematopoietic_cord_6": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Marrow_adipocyte_6": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Marrow_vascular_wall": {
+   "triangles": 29140,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "lumina": {
+  "sinusoid_0": {
+   "crossings": 0,
+   "min_mm": 0.39095,
+   "probes": 76
+  },
+  "sinusoid_1": {
+   "crossings": 0,
+   "min_mm": 0.392131,
+   "probes": 76
+  },
+  "a_trunk_1": {
+   "crossings": 0,
+   "min_mm": 0.471827,
+   "probes": 42
+  },
+  "v_trunk_1": {
+   "crossings": 0,
+   "min_mm": 0.644069,
+   "probes": 42
+  },
+  "sinusoid_2": {
+   "crossings": 0,
+   "min_mm": 0.392458,
+   "probes": 76
+  },
+  "a_trunk_2": {
+   "crossings": 0,
+   "min_mm": 0.471586,
+   "probes": 42
+  },
+  "v_trunk_2": {
+   "crossings": 0,
+   "min_mm": 0.658764,
+   "probes": 42
+  },
+  "sinusoid_3": {
+   "crossings": 0,
+   "min_mm": 0.383943,
+   "probes": 76
+  },
+  "a_trunk_3": {
+   "crossings": 0,
+   "min_mm": 0.471585,
+   "probes": 42
+  },
+  "v_trunk_3": {
+   "crossings": 0,
+   "min_mm": 0.644004,
+   "probes": 42
+  },
+  "sinusoid_4": {
+   "crossings": 0,
+   "min_mm": 0.391988,
+   "probes": 76
+  },
+  "a_trunk_4": {
+   "crossings": 0,
+   "min_mm": 0.456283,
+   "probes": 42
+  },
+  "v_trunk_4": {
+   "crossings": 0,
+   "min_mm": 0.639109,
+   "probes": 42
+  },
+  "arterial_in": {
+   "crossings": 0,
+   "min_mm": 0.465926,
+   "probes": 52
+  },
+  "venous_out": {
+   "crossings": 0,
+   "min_mm": 0.683119,
+   "probes": 48
+  },
+  "terminal_in": {
+   "crossings": 0,
+   "min_mm": 0.471592,
+   "probes": 10
+  },
+  "terminal_out": {
+   "crossings": 0,
+   "min_mm": 0.70874,
+   "probes": 13
+  }
+ },
+ "motion_frames": [],
+ "seated_objects": 0,
+ "function": {
+  "cases": [
+   {
+    "stimulus": 0,
+    "resources": 6.0,
+    "first_output_tick": null,
+    "issued": 0.0
+   },
+   {
+    "stimulus": 1,
+    "resources": 6.0,
+    "first_output_tick": 5,
+    "issued": 6.0
+   },
+   {
+    "stimulus": 1,
+    "resources": 0.0,
+    "first_output_tick": null,
+    "issued": 0.0
+   }
+  ]
+ }
+}

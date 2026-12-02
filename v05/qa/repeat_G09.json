@@ -1,0 +1,119 @@
+{
+ "id": "G09",
+ "sha256": "8ffae60db462e6b4c771a68271145bc60b268c121083819c0cc5bfafd8a99245",
+ "meshes": {
+  "Myoepithelial_strip_1": {
+   "triangles": 2720,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Myoepithelial_strip_2": {
+   "triangles": 2720,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Myoepithelial_strip_3": {
+   "triangles": 2720,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Coil_to_surface_pore": {
+   "triangles": 19440,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "lumina": {
+  "secretion_to_pore": {
+   "crossings": 0,
+   "min_mm": 0.059261,
+   "probes": 480
+  },
+  "terminal_pore": {
+   "crossings": 0,
+   "min_mm": 0.059261,
+   "probes": 3
+  }
+ },
+ "motion_frames": [],
+ "seated_objects": 4,
+ "function": {
+  "path_mm": 13.620069969288778,
+  "cases": [
+   {
+    "water_mg": 0,
+    "evaporated_mg": 0.0,
+    "surface_mg": 0.0,
+    "heat_J": 0.0,
+    "ions": {
+     "Na": {
+      "input_mg": 0.0,
+      "reabsorbed_mg": 0.0,
+      "surface_mg": 0.0
+     },
+     "Cl": {
+      "input_mg": 0.0,
+      "reabsorbed_mg": 0.0,
+      "surface_mg": 0.0
+     }
+    }
+   },
+   {
+    "water_mg": 1.0,
+    "evaporated_mg": 0.75,
+    "surface_mg": 0.25,
+    "heat_J": 1.7999999999999998,
+    "ions": {
+     "Na": {
+      "input_mg": 0.0035403511845862197,
+      "reabsorbed_mg": 0.0024074388055186297,
+      "surface_mg": 0.00113291237906759
+     },
+     "Cl": {
+      "input_mg": 0.00545964881541378,
+      "reabsorbed_mg": 0.0037125611944813708,
+      "surface_mg": 0.0017470876209324093
+     }
+    }
+   },
+   {
+    "water_mg": 1.0,
+    "evaporated_mg": 0.15000000000000002,
+    "surface_mg": 0.85,
+    "heat_J": 0.36000000000000004,
+    "ions": {
+     "Na": {
+      "input_mg": 0.0035403511845862197,
+      "reabsorbed_mg": 0.0024074388055186297,
+      "surface_mg": 0.00113291237906759
+     },
+     "Cl": {
+      "input_mg": 0.00545964881541378,
+      "reabsorbed_mg": 0.0037125611944813708,
+      "surface_mg": 0.0017470876209324093
+     }
+    }
+   }
+  ]
+ }
+}

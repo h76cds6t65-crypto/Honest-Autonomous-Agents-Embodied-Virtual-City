@@ -1,0 +1,213 @@
+{
+ "tear_film": {
+  "L": {
+   "corneal_area_mm2": 5450.285110980258,
+   "nodes": 223,
+   "source_vertices": [
+    171,
+    171,
+    171
+   ],
+   "punctum_vertices": [
+    104
+   ],
+   "scenarios": {
+    "no_blink": {
+     "input_uL": 1.0,
+     "film_uL": 0.9117120778387728,
+     "evaporated_uL": 0.08828792216043176,
+     "drained_uL": 7.927329364986505e-13,
+     "wet_fraction_at_tick480": 0.11452624760223004,
+     "max_error_uL": 1.1379786002407855e-15
+    },
+    "blink": {
+     "input_uL": 1.0,
+     "film_uL": 0.00019694610137632247,
+     "evaporated_uL": 0.03563766830665387,
+     "drained_uL": 0.9641653855919671,
+     "wet_fraction_at_tick480": 0.4078710535704089,
+     "max_error_uL": 8.951173136040325e-16
+    },
+    "drain_blocked": {
+     "input_uL": 1.0,
+     "film_uL": 0.9117120778395588,
+     "evaporated_uL": 0.08828792216043904,
+     "drained_uL": 0.0,
+     "wet_fraction_at_tick480": 0.4125738438793578,
+     "max_error_uL": 1.429412144204889e-15
+    },
+    "dry": {
+     "input_uL": 0.0,
+     "film_uL": 0.0,
+     "evaporated_uL": 0.0,
+     "drained_uL": 0.0,
+     "wet_fraction_at_tick480": 0.0,
+     "max_error_uL": 0.0
+    }
+   }
+  },
+  "R": {
+   "corneal_area_mm2": 5450.285110980258,
+   "nodes": 223,
+   "source_vertices": [
+    172,
+    172,
+    172
+   ],
+   "punctum_vertices": [
+    103
+   ],
+   "scenarios": {
+    "no_blink": {
+     "input_uL": 1.0,
+     "film_uL": 0.9117120778394429,
+     "evaporated_uL": 0.08828792216043795,
+     "drained_uL": 1.1669742624157455e-13,
+     "wet_fraction_at_tick480": 0.08056736612941526,
+     "max_error_uL": 1.6844164951734797e-15
+    },
+    "blink": {
+     "input_uL": 1.0,
+     "film_uL": 0.0017610936465204759,
+     "evaporated_uL": 0.033040176621759135,
+     "drained_uL": 0.9651987297317172,
+     "wet_fraction_at_tick480": 0.26185458976793086,
+     "max_error_uL": 1.1379786002407855e-15
+    },
+    "drain_blocked": {
+     "input_uL": 1.0,
+     "film_uL": 0.911712077839559,
+     "evaporated_uL": 0.088287922160439,
+     "drained_uL": 0.0,
+     "wet_fraction_at_tick480": 0.28684122254104305,
+     "max_error_uL": 8.81239525796218e-16
+    },
+    "dry": {
+     "input_uL": 0.0,
+     "film_uL": 0.0,
+     "evaporated_uL": 0.0,
+     "drained_uL": 0.0,
+     "wet_fraction_at_tick480": 0.0,
+     "max_error_uL": 0.0
+    }
+   }
+  }
+ },
+ "middle_ear": {
+  "G18": {
+   "measured_rest_open_areas_mm2": [
+    0.478814,
+    2.406473
+   ],
+   "assumed_compliance_mm3_per_Pa": 0.032,
+   "scenarios": {
+    "held_narrow_negative": {
+     "initial_Pa": -80.0,
+     "final_Pa": -53.56075693176021,
+     "net_vented_mm3": -0.846055778183673,
+     "residual_mm3": 3.3306690738754696e-16
+    },
+    "held_narrow_positive": {
+     "initial_Pa": 80.0,
+     "final_Pa": 53.56075693176021,
+     "net_vented_mm3": 0.846055778183673,
+     "residual_mm3": 3.3306690738754696e-16
+    },
+    "swallow_negative": {
+     "initial_Pa": -80.0,
+     "final_Pa": -0.929642452510969,
+     "net_vented_mm3": -2.5302514415196504,
+     "residual_mm3": 1.3322676295501878e-15
+    },
+    "swallow_positive": {
+     "initial_Pa": 80.0,
+     "final_Pa": 0.929642452510969,
+     "net_vented_mm3": 2.5302514415196504,
+     "residual_mm3": 1.3322676295501878e-15
+    },
+    "blocked_negative": {
+     "initial_Pa": -80.0,
+     "final_Pa": -80.0,
+     "net_vented_mm3": 0.0,
+     "residual_mm3": 0.0
+    },
+    "blocked_positive": {
+     "initial_Pa": 80.0,
+     "final_Pa": 80.0,
+     "net_vented_mm3": 0.0,
+     "residual_mm3": 0.0
+    }
+   }
+  },
+  "G19": {
+   "measured_rest_open_areas_mm2": [
+    0.478814,
+    2.406473
+   ],
+   "assumed_compliance_mm3_per_Pa": 0.032,
+   "scenarios": {
+    "held_narrow_negative": {
+     "initial_Pa": -80.0,
+     "final_Pa": -53.56075693176021,
+     "net_vented_mm3": -0.846055778183673,
+     "residual_mm3": 3.3306690738754696e-16
+    },
+    "held_narrow_positive": {
+     "initial_Pa": 80.0,
+     "final_Pa": 53.56075693176021,
+     "net_vented_mm3": 0.846055778183673,
+     "residual_mm3": 3.3306690738754696e-16
+    },
+    "swallow_negative": {
+     "initial_Pa": -80.0,
+     "final_Pa": -0.929642452510969,
+     "net_vented_mm3": -2.5302514415196504,
+     "residual_mm3": 1.3322676295501878e-15
+    },
+    "swallow_positive": {
+     "initial_Pa": 80.0,
+     "final_Pa": 0.929642452510969,
+     "net_vented_mm3": 2.5302514415196504,
+     "residual_mm3": 1.3322676295501878e-15
+    },
+    "blocked_negative": {
+     "initial_Pa": -80.0,
+     "final_Pa": -80.0,
+     "net_vented_mm3": 0.0,
+     "residual_mm3": 0.0
+    },
+    "blocked_positive": {
+     "initial_Pa": 80.0,
+     "final_Pa": 80.0,
+     "net_vented_mm3": 0.0,
+     "residual_mm3": 0.0
+    }
+   }
+  }
+ },
+ "thorax": {
+  "ribs": 24,
+  "rib_bundles": 204,
+  "rest_hull_mL": 638.9800206344096,
+  "peak_hull_mL": 657.6903446231901,
+  "delta_mL": 18.710323988780495,
+  "max_displacement_mm": 5.423697043944937,
+  "pressure_test_Pa": 100,
+  "work_J": 0.0018710323988780496,
+  "layer_strain_ranges": {
+   "External": [
+    -0.06721019114775506,
+    0.07713038524032889
+   ],
+   "Internal": [
+    -0.0021153955863502105,
+    0.12596614604509782
+   ],
+   "Innermost": [
+    0.007321016359232324,
+    0.11627177768247487
+   ]
+  },
+  "scope": "prescribed small rotations; rib convex hull, not tidal volume"
+ }
+}

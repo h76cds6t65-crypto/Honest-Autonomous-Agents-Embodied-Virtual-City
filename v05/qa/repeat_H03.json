@@ -1,0 +1,452 @@
+{
+ "id": "H03",
+ "sha256": "b0ebe99bde6995e58427456cd2c422961cbe2b4ba2b7cf36d7f4c34cf1436b22",
+ "meshes": {
+  "Germinal_center_1A": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Germinal_center_1P": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Germinal_center_2A": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Germinal_center_2P": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Germinal_center_3A": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Germinal_center_3P": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Germinal_center_4A": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Germinal_center_4P": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Germinal_center_5A": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Germinal_center_5P": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Germinal_center_6A": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Germinal_center_6P": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Germinal_center_7A": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Germinal_center_7P": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Germinal_center_8A": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Germinal_center_8P": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Reniform_capsule": {
+   "triangles": 38458,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Follicle_1A": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Follicle_1P": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Follicle_2A": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Follicle_2P": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Follicle_3A": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Follicle_3P": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Follicle_4A": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Follicle_4P": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Follicle_5A": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Follicle_5P": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Follicle_6A": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Follicle_6P": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Follicle_7A": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Follicle_7P": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Follicle_8A": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Follicle_8P": {
+   "triangles": 952,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Medullary_cord_1": {
+   "triangles": 544,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Medullary_cord_2": {
+   "triangles": 544,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Medullary_cord_3": {
+   "triangles": 544,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  },
+  "Lymph_sinuses": {
+   "triangles": 16818,
+   "self_pairs": 0,
+   "duplicate_faces": 0,
+   "multi_edges": 0,
+   "winding": 0,
+   "orphan": 0,
+   "zero": 0,
+   "boundary": 0
+  }
+ },
+ "lumina": {
+  "afferent_0": {
+   "crossings": 0,
+   "min_mm": 0.217125,
+   "probes": 26
+  },
+  "medullary_0": {
+   "crossings": 0,
+   "min_mm": 0.238641,
+   "probes": 63
+  },
+  "afferent_1": {
+   "crossings": 0,
+   "min_mm": 0.223714,
+   "probes": 26
+  },
+  "medullary_1": {
+   "crossings": 0,
+   "min_mm": 0.242877,
+   "probes": 63
+  },
+  "afferent_2": {
+   "crossings": 0,
+   "min_mm": 0.220765,
+   "probes": 26
+  },
+  "medullary_2": {
+   "crossings": 0,
+   "min_mm": 0.241462,
+   "probes": 63
+  },
+  "subcapsular_0": {
+   "crossings": 0,
+   "min_mm": 0.228747,
+   "probes": 31
+  },
+  "subcapsular_1": {
+   "crossings": 0,
+   "min_mm": 0.233206,
+   "probes": 31
+  },
+  "efferent": {
+   "crossings": 0,
+   "min_mm": 0.348016,
+   "probes": 38
+  },
+  "terminal_in0": {
+   "crossings": 0,
+   "min_mm": 0.217125,
+   "probes": 6
+  },
+  "terminal_in1": {
+   "crossings": 0,
+   "min_mm": 0.223714,
+   "probes": 6
+  },
+  "terminal_in2": {
+   "crossings": 0,
+   "min_mm": 0.224061,
+   "probes": 6
+  },
+  "terminal_out": {
+   "crossings": 0,
+   "min_mm": 0.351817,
+   "probes": 7
+  }
+ },
+ "motion_frames": [],
+ "seated_objects": 0,
+ "function": {
+  "input": 8.0,
+  "retained": 1.75542666530907,
+  "drained": 6.223785449732151,
+  "in_transit": 0.02078788495877531,
+  "max_residual": 4.440892098500626e-15
+ }
+}
