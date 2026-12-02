@@ -1,0 +1,771 @@
+{
+ "model_sha256": "5a554fd7e279b8f952837511a44a2d44a631cb2be63473ed2695c471ae919a01",
+ "pelvic_tilt": true,
+ "frames": [
+  {
+   "frame": 1,
+   "angles_deg": {
+    "pelvis": 0.0,
+    "spine.01": 0.0,
+    "spine.02": 0.0
+   },
+   "raw_centroid_travel_mm": 0.0,
+   "max_mm": 0.0,
+   "span_shortening_mm": 0.0,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.1527693271636963,
+    0.370712548494339
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 2,
+   "angles_deg": {
+    "pelvis": 0.8320000703946511,
+    "spine.01": 1.2480001055919765,
+    "spine.02": 0.8320000703946511
+   },
+   "raw_centroid_travel_mm": 0.7708400614065513,
+   "max_mm": 0.0,
+   "span_shortening_mm": -2.6112981221793063e-06,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.15187311172485352,
+    0.3727211356163025
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 3,
+   "angles_deg": {
+    "pelvis": 2.816000123327751,
+    "spine.01": 4.224000291713333,
+    "spine.02": 2.816000123327751
+   },
+   "raw_centroid_travel_mm": 2.608746496998317,
+   "max_mm": 0.0,
+   "span_shortening_mm": 2.2371140495636155e-06,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.1271461844444275,
+    0.37635138630867004
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 4,
+   "angles_deg": {
+    "pelvis": 5.184000028144727,
+    "spine.01": 7.775999615330266,
+    "spine.02": 5.184000028144727
+   },
+   "raw_centroid_travel_mm": 4.801304491231252,
+   "max_mm": 0.0,
+   "span_shortening_mm": 1.6139502512224624e-06,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.1019001230597496,
+    0.37893667817115784
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 5,
+   "angles_deg": {
+    "pelvis": 7.168000081077826,
+    "spine.01": 10.752000975390386,
+    "spine.02": 7.168000081077826
+   },
+   "raw_centroid_travel_mm": 6.636771640333687,
+   "max_mm": 0.0,
+   "span_shortening_mm": -1.4867804210005886e-06,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.07713666558265686,
+    0.3791309595108032
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 6,
+   "angles_deg": {
+    "pelvis": 7.999999938029066,
+    "spine.01": 12.000000333930423,
+    "spine.02": 7.999999938029066
+   },
+   "raw_centroid_travel_mm": 7.4059342755279784,
+   "max_mm": 4.158797521652912,
+   "span_shortening_mm": 2.4123175401464247,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.05384514108300209,
+    0.376909077167511
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 7,
+   "angles_deg": {
+    "pelvis": 7.999999938029066,
+    "spine.01": 12.000000333930423,
+    "spine.02": 7.999999938029066
+   },
+   "raw_centroid_travel_mm": 7.4059342755279784,
+   "max_mm": 4.158797521652912,
+   "span_shortening_mm": 2.4123175401464247,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.05384514108300209,
+    0.376909077167511
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 8,
+   "angles_deg": {
+    "pelvis": 7.999999938029066,
+    "spine.01": 12.000000333930423,
+    "spine.02": 7.999999938029066
+   },
+   "raw_centroid_travel_mm": 7.4059342755279784,
+   "max_mm": 4.158797521652912,
+   "span_shortening_mm": 2.4123175401464247,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.05384514108300209,
+    0.376909077167511
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 9,
+   "angles_deg": {
+    "pelvis": 7.999999938029066,
+    "spine.01": 12.000000333930423,
+    "spine.02": 7.999999938029066
+   },
+   "raw_centroid_travel_mm": 7.4059342755279784,
+   "max_mm": 4.158797521652912,
+   "span_shortening_mm": 2.4123175401464247,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.05384514108300209,
+    0.376909077167511
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 10,
+   "angles_deg": {
+    "pelvis": 7.999999938029066,
+    "spine.01": 12.000000333930423,
+    "spine.02": 7.999999938029066
+   },
+   "raw_centroid_travel_mm": 7.4059342755279784,
+   "max_mm": 4.158797521652912,
+   "span_shortening_mm": 2.4123175401464247,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.05384514108300209,
+    0.376909077167511
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0,
+   "bypassed": {
+    "pairs": 783,
+    "outside_islands": 0,
+    "ray_ties": 0
+   }
+  },
+  {
+   "frame": 11,
+   "angles_deg": {
+    "pelvis": 7.999999938029066,
+    "spine.01": 12.000000333930423,
+    "spine.02": 7.999999938029066
+   },
+   "raw_centroid_travel_mm": 7.4059342755279784,
+   "max_mm": 4.158797521652912,
+   "span_shortening_mm": 2.4123175401464247,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.05384514108300209,
+    0.376909077167511
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 12,
+   "angles_deg": {
+    "pelvis": 7.999999938029066,
+    "spine.01": 12.000000333930423,
+    "spine.02": 7.999999938029066
+   },
+   "raw_centroid_travel_mm": 7.4059342755279784,
+   "max_mm": 3.2053085227490983,
+   "span_shortening_mm": 2.338437582947328,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.1429692655801773,
+    0.3894346356391907
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 13,
+   "angles_deg": {
+    "pelvis": 7.999999938029066,
+    "spine.01": 12.000000333930423,
+    "spine.02": 7.999999938029066
+   },
+   "raw_centroid_travel_mm": 7.4059342755279784,
+   "max_mm": 2.4704295299206027,
+   "span_shortening_mm": 2.224384095169618,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.1429692655801773,
+    0.3894346356391907
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 14,
+   "angles_deg": {
+    "pelvis": 7.999999938029066,
+    "spine.01": 12.000000333930423,
+    "spine.02": 7.999999938029066
+   },
+   "raw_centroid_travel_mm": 7.4059342755279784,
+   "max_mm": 1.9040336841413878,
+   "span_shortening_mm": 1.8596632737890029,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.1429692655801773,
+    0.3894346356391907
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 15,
+   "angles_deg": {
+    "pelvis": 7.999999938029066,
+    "spine.01": 12.000000333930423,
+    "spine.02": 7.999999938029066
+   },
+   "raw_centroid_travel_mm": 7.4059342755279784,
+   "max_mm": 1.4674955161858607,
+   "span_shortening_mm": 1.4437867660299086,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.1429692655801773,
+    0.3894346356391907
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 16,
+   "angles_deg": {
+    "pelvis": 7.999999938029066,
+    "spine.01": 12.000000333930423,
+    "spine.02": 7.999999938029066
+   },
+   "raw_centroid_travel_mm": 7.4059342755279784,
+   "max_mm": 1.1310458445950342,
+   "span_shortening_mm": 1.1184124607816481,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.1429692655801773,
+    0.3894346356391907
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 17,
+   "angles_deg": {
+    "pelvis": 7.999999938029066,
+    "spine.01": 12.000000333930423,
+    "spine.02": 7.999999938029066
+   },
+   "raw_centroid_travel_mm": 7.4059342755279784,
+   "max_mm": 0.8717301035341382,
+   "span_shortening_mm": 0.8619932789579177,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.1429692655801773,
+    0.3894346356391907
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 18,
+   "angles_deg": {
+    "pelvis": 7.898073878818612,
+    "spine.01": 11.847111672001564,
+    "spine.02": 7.898073878818612
+   },
+   "raw_centroid_travel_mm": 7.3117293114426865,
+   "max_mm": 0.6718719875721829,
+   "span_shortening_mm": 0.6643541998423985,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.14311036467552185,
+    0.38920506834983826
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 19,
+   "angles_deg": {
+    "pelvis": 7.61125972141779,
+    "spine.01": 11.416889155239863,
+    "spine.02": 7.61125972141779
+   },
+   "raw_centroid_travel_mm": 7.046599058750048,
+   "max_mm": 0.5178314685564559,
+   "span_shortening_mm": 0.5120154033723123,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.1435052454471588,
+    0.3885577917098999
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 20,
+   "angles_deg": {
+    "pelvis": 7.168000081077826,
+    "spine.01": 10.75200012161674,
+    "spine.02": 7.168000081077826
+   },
+   "raw_centroid_travel_mm": 6.636771640333687,
+   "max_mm": 0.3991057668596309,
+   "span_shortening_mm": 0.3945663604714711,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.14410912990570068,
+    0.3875535726547241
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 21,
+   "angles_deg": {
+    "pelvis": 6.596740561257708,
+    "spine.01": 9.895111055329973,
+    "spine.02": 6.596740561257708
+   },
+   "raw_centroid_travel_mm": 6.108467137596515,
+   "max_mm": 0.30760656012618903,
+   "span_shortening_mm": 0.30402232278803343,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.14487586915493011,
+    0.3862524926662445
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 22,
+   "angles_deg": {
+    "pelvis": 5.925925484755953,
+    "spine.01": 8.888889294350989,
+    "spine.02": 5.925925484755953
+   },
+   "raw_centroid_travel_mm": 5.48788758146442,
+   "max_mm": 0.23707899584700226,
+   "span_shortening_mm": 0.23422307286141697,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.14575965702533722,
+    0.3847150504589081
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 23,
+   "angles_deg": {
+    "pelvis": 5.184000028144727,
+    "spine.01": 7.775999615330266,
+    "spine.02": 5.184000028144727
+   },
+   "raw_centroid_travel_mm": 4.801304491231252,
+   "max_mm": 0.18272552625005203,
+   "span_shortening_mm": 0.18040252194356787,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.14671605825424194,
+    0.3830026388168335
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 24,
+   "angles_deg": {
+    "pelvis": 4.399407660448899,
+    "spine.01": 6.599111063786526,
+    "spine.02": 4.399407660448899
+   },
+   "raw_centroid_travel_mm": 4.075022105505386,
+   "max_mm": 0.14082943922981334,
+   "span_shortening_mm": 0.1389217367917528,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.14770327508449554,
+    0.38117849826812744
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 25,
+   "angles_deg": {
+    "pelvis": 3.6005922775801666,
+    "spine.01": 5.40088841637025,
+    "spine.02": 3.6005922775801666
+   },
+   "raw_centroid_travel_mm": 3.335379767132335,
+   "max_mm": 0.10854333746962302,
+   "span_shortening_mm": 0.10695479110806039,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.1486825942993164,
+    0.37930750846862793
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 26,
+   "angles_deg": {
+    "pelvis": 2.8159999098843396,
+    "spine.01": 4.224000291713333,
+    "spine.02": 2.8159999098843396
+   },
+   "raw_centroid_travel_mm": 2.608746496998317,
+   "max_mm": 0.08365589508919116,
+   "span_shortening_mm": 0.08233115271005786,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.14961904287338257,
+    0.37745678424835205
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 27,
+   "angles_deg": {
+    "pelvis": 2.0740735994994663,
+    "spine.01": 3.111111039579434,
+    "spine.02": 2.0740735994994663
+   },
+   "raw_centroid_travel_mm": 1.9215119072103193,
+   "max_mm": 0.06447824646593615,
+   "span_shortening_mm": 0.06337012486468119,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.15048113465309143,
+    0.37569504976272583
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 28,
+   "angles_deg": {
+    "pelvis": 1.403259803658181,
+    "spine.01": 2.104889278600448,
+    "spine.02": 1.403259803658181
+   },
+   "raw_centroid_travel_mm": 1.3000845384413164,
+   "max_mm": 0.04969686518850029,
+   "span_shortening_mm": 0.04877371798417407,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.15124090015888214,
+    0.3740926682949066
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 29,
+   "angles_deg": {
+    "pelvis": 0.8319998569512395,
+    "spine.01": 1.2479993585400362,
+    "spine.02": 0.8319998569512395
+   },
+   "raw_centroid_travel_mm": 0.7708418896015197,
+   "max_mm": 0.03830060454531007,
+   "span_shortening_mm": 0.03754258483806838,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.15187311172485352,
+    0.3727211654186249
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 30,
+   "angles_deg": {
+    "pelvis": 0.38874192415856823,
+    "spine.01": 0.5831120324642061,
+    "spine.02": 0.38874192415856823
+   },
+   "raw_centroid_travel_mm": 0.3601753898409106,
+   "max_mm": 0.029518003591206352,
+   "span_shortening_mm": 0.02890790388510034,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.15235421061515808,
+    0.37165266275405884
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 31,
+   "angles_deg": {
+    "pelvis": 0.10192776675774654,
+    "spine.01": 0.15288866192885792,
+    "spine.02": 0.10192776675774654
+   },
+   "raw_centroid_travel_mm": 0.09443694180010753,
+   "max_mm": 0.022751143283135655,
+   "span_shortening_mm": 0.022262482672889827,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.15266108512878418,
+    0.3709592819213867
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 32,
+   "angles_deg": {
+    "pelvis": 0.0,
+    "spine.01": 0.0,
+    "spine.02": 0.0
+   },
+   "raw_centroid_travel_mm": 0.0,
+   "max_mm": 0.017538768402817095,
+   "span_shortening_mm": 0.017154961824417114,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.1527693271636963,
+    0.370712548494339
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 33,
+   "angles_deg": {
+    "pelvis": 0.0,
+    "spine.01": 0.0,
+    "spine.02": 0.0
+   },
+   "raw_centroid_travel_mm": 0.0,
+   "max_mm": 0.013515396842451049,
+   "span_shortening_mm": 0.013221055269241333,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.1527693271636963,
+    0.370712548494339
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 34,
+   "angles_deg": {
+    "pelvis": 0.0,
+    "spine.01": 0.0,
+    "spine.02": 0.0
+   },
+   "raw_centroid_travel_mm": 0.0,
+   "max_mm": 0.010418099852848594,
+   "span_shortening_mm": 0.010188668966293335,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.1527693271636963,
+    0.370712548494339
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 35,
+   "angles_deg": {
+    "pelvis": 0.0,
+    "spine.01": 0.0,
+    "spine.02": 0.0
+   },
+   "raw_centroid_travel_mm": 0.0,
+   "max_mm": 0.008027350585825566,
+   "span_shortening_mm": 0.007852911949157715,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.1527693271636963,
+    0.370712548494339
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 36,
+   "angles_deg": {
+    "pelvis": 0.0,
+    "spine.01": 0.0,
+    "spine.02": 0.0
+   },
+   "raw_centroid_travel_mm": 0.0,
+   "max_mm": 0.006186877294204685,
+   "span_shortening_mm": 0.00605359673500061,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.1527693271636963,
+    0.370712548494339
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 37,
+   "angles_deg": {
+    "pelvis": 0.0,
+    "spine.01": 0.0,
+    "spine.02": 0.0
+   },
+   "raw_centroid_travel_mm": 0.0,
+   "max_mm": 0.004766569714482012,
+   "span_shortening_mm": 0.004664063453674316,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.1527693271636963,
+    0.370712548494339
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 38,
+   "angles_deg": {
+    "pelvis": 0.0,
+    "spine.01": 0.0,
+    "spine.02": 0.0
+   },
+   "raw_centroid_travel_mm": 0.0,
+   "max_mm": 0.0036772842282613606,
+   "span_shortening_mm": 0.003594905138015747,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.1527693271636963,
+    0.370712548494339
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 39,
+   "angles_deg": {
+    "pelvis": 0.0,
+    "spine.01": 0.0,
+    "spine.02": 0.0
+   },
+   "raw_centroid_travel_mm": 0.0,
+   "max_mm": 0.002833298184422998,
+   "span_shortening_mm": 0.002771615982055664,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.1527693271636963,
+    0.370712548494339
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  },
+  {
+   "frame": 40,
+   "angles_deg": {
+    "pelvis": 0.0,
+    "spine.01": 0.0,
+    "spine.02": 0.0
+   },
+   "raw_centroid_travel_mm": 0.0,
+   "max_mm": 0.002186580394631035,
+   "span_shortening_mm": 0.0021345913410186768,
+   "probe_world_m": [
+    0.03447942063212395,
+    0.1527693271636963,
+    0.370712548494339
+   ],
+   "pairs": 0,
+   "outside_islands": 0,
+   "ray_ties": 0
+  }
+ ]
+}

@@ -1,0 +1,600 @@
+{
+ "demo_script_sha256": "54fecc7d9f6767d4a62659dd869148427ea79e962d9dddde15096226a3582e25",
+ "blender": "5.2.3 LTS",
+ "model": "GPT_Dragon_Q_v49_SkinContainment_v06.blend",
+ "model_sha256": "5a554fd7e279b8f952837511a44a2d44a631cb2be63473ed2695c471ae919a01",
+ "wall_vertices": 105544,
+ "libraries": {
+  "v01/systems/GPT_Dragon_Q_v49_With_Organs_v01.blend": "0f27d5ef57610c526001573920ca61176ebee4bd921cd07d030c9646cd98769c",
+  "v01/models/Q_Adrenal_L_v01.blend": "b4d40b3e77be27fe878e55dd6916a92be72bab2c4e4a2a533971a64a3c5754c3",
+  "v01/models/Q_Adrenal_R_v01.blend": "feae21ae0dda71f5248a68be6d8a46dec326fb1bab775f97490e8c4b4a4652e8",
+  "v02/models/Q_Anal_canal_v02.blend": "137cdc0c55f61355a1a55ac67cd6f4bfc59577613350ba94d77a5cc5711c9d8b",
+  "v01/models/Q_Aorta_v01.blend": "3af507084def3564ce06cda4539048d3ebb11437a5a5edbc47a922e5ace8ba33",
+  "v02/models/Q_Appendix_v02.blend": "4434aebb91af5b71f23fa57774107eab641aad77adacda9b16e5b9a52958c27d",
+  "v04/models/Q_Auditory_tube_L_v04.blend": "8bc62d5fdd70443aecd7a05cd378cd623c29c718e06e060b06427ccc1c90497c",
+  "v04/models/Q_Auditory_tube_R_v04.blend": "e64262c69acc061098936fe59f37e925af99b8e6dc6f85ee1cdb922a9df9f417",
+  "v01/models/Q_Autonomic_paths_v01.blend": "eaf7fe920dc9b44b0a66524d4b76de8d8799a5f70b932f5d6eed8202ad0b4097",
+  "v02/models/Q_Bladder_v02.blend": "a9d6d64d87acb0b580d2a8f62b0acc4ebf9a8d5e9976d5b1e98429d513e8593a",
+  "v04/models/Q_Brain_v04.blend": "194ab93606e8609b2dcc71e24a49ff38337063e133b2402608b8b9919e2db94a",
+  "v02/models/Q_Cecum_v02.blend": "f4d34997497e0f5b330b1e4e31404ffe8b24f44829a3ca1fdf607d7c68e08f66",
+  "v03/models/Q_Colon_v03.blend": "11f1059a6cef63d27af32d1e2fecad6e836d4061ab0975368a44817088a99441",
+  "v01/models/Q_Coronary_circulation_v01.blend": "85eff1b90b3cc8b328ae75d7b338d469f579d749155fa9bb56a0bea63f1a40fc",
+  "v04/models/Q_Diaphragm_v04.blend": "f633c78231f09262bd6dd405405136122007176467fb68675ddb5f2ab082085c",
+  "v03/models/Q_Duodenum_v03.blend": "ea17a965e3621f883d5c9c603ea344eebdb4a0edb897a73f0d7c7141b813a91e",
+  "v01/models/Q_Esophagus_v01.blend": "fadbef315b1e34f45a362fa244e7e0565e2cf715f880a7494f22d9d13748f9f5",
+  "v03/models/Q_Extrahepatic_bile_ducts_v03.blend": "a7e48e1f1b22833af1f7dea3ae9f88a8821d888be5f16cc6a87cdb61887c223f",
+  "v01/models/Q_Eye_L_v01.blend": "af50fe37a7f6ad5777ebbe2158a706171e7d05b9ee618dad0a122fb66299cc90",
+  "v01/models/Q_Eye_R_v01.blend": "26044b6b03e50d030124179a8a23291bffe84ab3266143cd0f685df51e219f73",
+  "v03/models/Q_Gallbladder_v03.blend": "a21ef973cc059a9ddf7feb02e00a900a64545391085c7441126fb79219477f3d",
+  "v04/models/Q_Heart_v04.blend": "daadbe5bd5ec4f625fee3a4c3f3b8de11ec9b50aa1c350f4cd0b0e8447220be9",
+  "v02/models/Q_Hepatic_portal_vein_v02.blend": "50b321e065d6b9dc86d1e4e26dab2e6418f8b560a4b833bd2a0a27a5c6d257f7",
+  "v01/models/Q_Horn_root_L_v01.blend": "71c4f0fa913966cc372a4df89602465e3dd8f88f9488fd59a0ed69d6a76a65ad",
+  "v01/models/Q_Horn_root_R_v01.blend": "8daa35efd9fda0f3c3d125daa5544a9774640ff430b3a6afa684aadfce8b0977",
+  "v03/models/Q_Ileum_v03.blend": "fcf4b7e8f168be7078011043dd85bb3265621aed23d331a245cf2bf1bea902b7",
+  "v01/models/Q_Inner_ear_L_v01.blend": "ebbd067d7d2b218626a02f1f0d5a50453ff91bb31af3ed0084d788cd813324e2",
+  "v01/models/Q_Inner_ear_R_v01.blend": "9e20a6a168d9b65d535ff43486a0d7fd4668c6fb65f7b1f5275f265607b2572d",
+  "v05/models/Q_Intercostal_unit_v05.blend": "7b059fecd620223e1a3e671eb16fd4237d76b74a0c20c351f189b46f67d34469",
+  "v03/models/Q_Jejunum_v03.blend": "814b9d87f97ef73ed404154aa5bc47f1b73c9e555c85418a4cea9d4f10169d15",
+  "v03/models/Q_Kidney_L_v03.blend": "2ccc3b4d0d82239945ba01b629b95bf75f72cdfd149c52bd6cfb0510d45c7b58",
+  "v03/models/Q_Kidney_R_v03.blend": "96ea71cbfeb9eba7c2e9934596934c80b8eca28a2f259bfbd839466b42896210",
+  "v04/models/Q_Lacrimal_gland_L_v04.blend": "9086b241231617b6de3ff53630ab92f25ef92c3ea824c0c17e2ef3089170c728",
+  "v04/models/Q_Lacrimal_gland_R_v04.blend": "e4d54b17806d076342af9999b99ce159a35682ac5dd42c7473a2e3e374cd0a29",
+  "v04/models/Q_Lacrimal_sac_L_v04.blend": "e98eef29d145a501656d39cd315aa516843a52603f133361cef67949e85f3812",
+  "v04/models/Q_Lacrimal_sac_R_v04.blend": "0c064b6efb0c70f686d44a7683d566a5173b40a6820bd55bc26d09c0766bf895",
+  "v04/models/Q_Larynx_v04.blend": "a621ff2b9bb0397c68ea0b379d41bf7521e37e60873d1e753fb62430c2955386",
+  "v02/models/Q_Liver_v02.blend": "d1f6e988487657e165018b358bdc93add3b5903a3af62f20cf160d5a2d7ab410",
+  "v04/models/Q_Lung_L_v04.blend": "15aab8a93111e265c5b1ed88f38aa9d742b5e67d5114f3aa81812880d31ca7b8",
+  "v04/models/Q_Lung_R_v04.blend": "dc13ee45b05249f4b44ccf49f3fbd757ddaa25c46e462371f54d78d139db3791",
+  "v05/models/Q_Lymph_node_v05.blend": "b0ebe99bde6995e58427456cd2c422961cbe2b4ba2b7cf36d7f4c34cf1436b22",
+  "v01/models/Q_Lymph_vessels_v01.blend": "24f09b7333e5847821be29da3b9aa15ef29673f4c8d80bd506cd8c149b36610b",
+  "v04/models/Q_Main_bronchus_L_v04.blend": "3eca9ffe1278a735be756d65b6f81a3f19f743085c4d36471f25c34724b6ca4c",
+  "v04/models/Q_Main_bronchus_R_v04.blend": "a924ed61ceb31302584b727b2b7de3dbbfd7520ea7f59eed285c85ddf3c766bc",
+  "v01/models/Q_Middle_ear_L_v01.blend": "94c6f2086048801c9830713db0ed438a8947e2be6048557c4b40fb5078b95208",
+  "v01/models/Q_Middle_ear_R_v01.blend": "73ab6e3a296ab4e6105557efad44b88f2424f02e29e3b8f73296e6ba0a6a2bec",
+  "v05/models/Q_Muscle_tendon_v05.blend": "22614284a372eb77a4a9cfea810192031023e390fcb7da7bf0763ddace29a800",
+  "v01/models/Q_Nasal_cavity_L_v01.blend": "deb54af154b0408c00c5ee8f38cafd48dc4b911671d6694b923e452dd5b72961",
+  "v04/models/Q_Nasal_cavity_R_v04.blend": "62ae749b39b86b8b94f2b00fc00356b33174e245ebf4a2c60091f4dc8b17ad74",
+  "v04/models/Q_Nasolacrimal_duct_L_v04.blend": "cfda24f831b16c6c2a535ed2726f9d6cf092c10a7b047bfe357b11bb909aaddf",
+  "v04/models/Q_Nasolacrimal_duct_R_v04.blend": "95a4a7e5c072248f16a6e41d3a451b45a9fe32a351388c157db32c494bf0fcfc",
+  "v04/models/Q_Ovary_L_v04.blend": "12791c27fe2a2ba4327c97dc2815f1c54fd8ad96a1c8d490ad8dd58e8f846f0a",
+  "v04/models/Q_Ovary_R_v04.blend": "d7d86b8c7219716be61fbc03eeec1490d2ea435e2bf0a9f585a5d6f2b7273f09",
+  "v02/models/Q_Pancreas_v02.blend": "95cce024279ff729ee1eeed59ed65932262e42bafa419d9ab4678492a78110b3",
+  "v02/models/Q_Pancreatic_duct_v02.blend": "e27d0d90674f7879cebac5aa70627f53eb29a86585baf6cf1c16c7cd381d8ca8",
+  "v01/models/Q_Parathyroid_L_lower_v01.blend": "8ea606b32030f934ddb9e5288674852b8f33937c00b61429fbc2d1d01fa1de66",
+  "v01/models/Q_Parathyroid_L_upper_v01.blend": "afb9cad7839cef5a182b60e6605892246a89a0d0f83e6565403212ac324c487c",
+  "v01/models/Q_Parathyroid_R_lower_v01.blend": "0a0ac185d1cb70c139f1257bf1d6e9879d47cdfaf64cb370407abddd796ed4da",
+  "v01/models/Q_Parathyroid_R_upper_v01.blend": "14b6cc76066e6403dde2bb4836c0762d7b8277baea346aac5c8a87763984074e",
+  "v01/models/Q_Parotid_L_v01.blend": "5f87979231a54fd0e054c4825f7c52d4db8ecc9abd103a3bdf7b7ced04c5477f",
+  "v01/models/Q_Parotid_R_v01.blend": "e9177ecb6dae170857e91ba2f8b4f7aa656279a3f3141755ebc8efa7587293d5",
+  "v01/models/Q_Pericardium_v01.blend": "39c1be81d292f3a26a32279428013235bfcfc5313b03f4fa73d452a734e1b6e9",
+  "v04/models/Q_Peritoneum_mesenteries_v04.blend": "8884bbf5bf54ad5bfdb4b36381d681dc3728336d31860c99b1f848e576e616ea",
+  "v01/models/Q_Pharynx_v01.blend": "e5ad52a98aa2d801ab45d0a4a9db488d10e63a125c37d9e3de70c2174d7ed52b",
+  "v01/models/Q_Pineal_gland_v01.blend": "c4c3830a006121fd003d0d03745d609731bebbd1092fa93505279a3457f57d98",
+  "v01/models/Q_Pituitary_v01.blend": "135fdb0a24cda9dd71a77729816857ed80b1f38de8d56c373c9fe950ecb00904",
+  "v04/models/Q_Pleura_L_v04.blend": "cf8107b480c600d887506cefa8015ce7c6d9635930e351aaa0c1ed71b03fba4e",
+  "v04/models/Q_Pleura_R_v04.blend": "e84b7a6cfaa9e0db7ef0885bc2c993f8f9247d0477870db3285c6f84d2d4f8ab",
+  "v01/models/Q_Pulmonary_artery_L_v01.blend": "dd1aa3813973065bf88eda41ed93bbab47889e689a75c5213201c8964b0cf5fb",
+  "v01/models/Q_Pulmonary_artery_R_v01.blend": "b5c71cdc5a11168090d7fafeaddc4dfb2f10046fb1f2c78f398985d251b2f379",
+  "v01/models/Q_Pulmonary_trunk_v01.blend": "7bd384eef2c04ac389f49a1c1809fdaf2d31ee44134d07a43c7db0740bca9332",
+  "v04/models/Q_Pulmonary_veins_L_v04.blend": "ddf6b4f0d118f2615c8145d5e463e59910cd8fdd5e9e7ee1b25ed7ab2aff29aa",
+  "v01/models/Q_Pulmonary_veins_R_v01.blend": "996920692009f33ae0deb5e3efe53171bc13cb2e9118f7a41f8f573b7b9e4c89",
+  "v02/models/Q_Rectum_v02.blend": "7a3fab50046c9ac4a0f1c7768e33d918459c686b2aa0cf8eed9cedb6632655de",
+  "v05/models/Q_Red_marrow_v05.blend": "cfd0ed0c23aada49c85b1271fe4d26b3d30b8a0b05e1c2df44ec7a1c9d52a56a",
+  "v04/models/Q_Skin_v04.blend": "1823b84978a93ed3b08946780a968275261777325ed9199736cdfb013866b585",
+  "v01/models/Q_Spinal_cord_v01.blend": "0b0fb7d9f0bb2909fec211b414618457fc9c8a39c438030d28525c8297164b00",
+  "v01/models/Q_Spleen_v01.blend": "4cbd524856a27cec2f07791b271e812d37de8b739c015e62ef96df2a9e990012",
+  "v04/models/Q_Stomach_v04.blend": "ab5e640618d30c7293e041d161048fea92f2282d959f7be9a6145c44f859a8e3",
+  "v01/models/Q_Sublingual_gland_L_v01.blend": "bcd36a44394a3de65f10f0560c8d52750610748d984a1ee3f70af43df1628793",
+  "v01/models/Q_Sublingual_gland_R_v01.blend": "dcc2d59114e4229e8ae3173d1024d2987c63ad9cc893f215f05203095b706cf2",
+  "v01/models/Q_Submandibular_gland_L_v01.blend": "02507ba525fbeb32052cb20f0133efdafe8a23da5ba921dee969f25f65a33ae6",
+  "v01/models/Q_Submandibular_gland_R_v01.blend": "36a333aa99e674823650d031b0e89bee72b0f8f089d9c6d592c73f3db2934eec",
+  "v05/models/Q_Sweat_unit_v05.blend": "8ffae60db462e6b4c771a68271145bc60b268c121083819c0cc5bfafd8a99245",
+  "v01/models/Q_Tail_mana_candidate_v01.blend": "7bb1032aefd1acb0bc8fb6122d64ee77960c6f5dac55b3b15409c1e37d19b79c",
+  "v01/models/Q_Tail_root_v01.blend": "2716af1745f702bc0157f8a88a23172f4b02b24ebbb6371bda45af133ee3a6e0",
+  "v04/models/Q_Thorax_cavity_v04.blend": "23d44461281995bb179ac9cef32eb412d3f2f9dde6c416195fda1ae44ecdb044",
+  "v01/models/Q_Thymus_v01.blend": "4da92933787e2487e241bcc3b59b0947f818d620ae39fcfa7f438c8ceac99536",
+  "v01/models/Q_Thyroid_v01.blend": "a37e9bf2c9bde8883fde4aacb9503ac9196c6ca918b53a69d473e3e693d90153",
+  "v05/models/Q_Tissue_capillary_bed_v05.blend": "3aa6d533aca1924b89917c9a8ce90c2fe75d53d1e7e80554f64d71f29169bf44",
+  "v01/models/Q_Tongue_v01.blend": "ea9f46a42be7c41e2734d46fa0f5b8ae567e9f2addc56d0ab03d3cccb001b6c5",
+  "v04/models/Q_Trachea_v04.blend": "582a18e6ee68d214f86cdf78c7f9b7a3f2cde414afa70c76c545f0f899f8cae5",
+  "v02/models/Q_Ureter_L_v02.blend": "50b7a272be2f2ee1191c44a5be2f557ea80d33f5cf1b9674bcaa7ae2fe219454",
+  "v02/models/Q_Ureter_R_v02.blend": "1395ccbf333d3fe314442aa2acb98c3c3aa3419a4790238090aeb766eefa7821",
+  "v02/models/Q_Urethra_v02.blend": "f505c01d59ffe37652b975213708108c179b6003a04e72a717e6275238959411",
+  "v04/models/Q_Uterine_tube_L_v04.blend": "bd6c95cb1e20c9369c624623b5e56ac7f3982d8f3f529a22efdd9a81ed2f6659",
+  "v04/models/Q_Uterine_tube_R_v04.blend": "29d3531fd4a00f0ce11498fc0c9dc0e703815c8cd5cb537c8d69e79852f2941e",
+  "v04/models/Q_Uterus_v04.blend": "6201833c90248b2c9bf8c582023b5ec0b32cb2ba5eb73012242cf5305cf66d60",
+  "v04/models/Q_Vagina_v04.blend": "30d641ef6dc98c5c5c11738cd9b80bb93b2006cefe48fd93d130c6ec5acde02d",
+  "v01/models/Q_Vena_cava_inferior_v01.blend": "9ba9e4120685be481af1cfda8e9cb2416cd8284c98a3cb09d98ed85b76493754",
+  "v01/models/Q_Vena_cava_superior_v01.blend": "d64be9690c32c595e3b6a099181e76b443b2659d7b090baabef05448a9f9eda5",
+  "v01/models/Q_Wing_membrane_L_v01.blend": "fbb5e4ab4107cea59b76ef1d6ed060ec2b8c5a7432c049e91413f9f93bfe62c9",
+  "v01/models/Q_Wing_membrane_R_v01.blend": "0d65d2a28f8689c38bd3481f42b1f81c1e94ecb087d126f7eaec26b7c13a54ad",
+  "v01/models/Q_Wing_root_L_v01.blend": "99abf08334e9d2132b1447c19ea9824ed11999cb89ce9042db59d176230fd2bb",
+  "v01/models/Q_Wing_root_R_v01.blend": "de91009a03e814c6dd692d32e180a7313c634661a9f0d2195931f8c61631bfd1"
+ },
+ "images": [
+  {
+   "name": "back.png",
+   "packed": true,
+   "available": true
+  },
+  {
+   "name": "eye_v16.png",
+   "packed": true,
+   "available": true
+  },
+  {
+   "name": "eyeball_v17.png",
+   "packed": true,
+   "available": true
+  },
+  {
+   "name": "eyelids_v17.png",
+   "packed": true,
+   "available": true
+  },
+  {
+   "name": "F00_000_00_EyeHighlight_00_EYE_baseColor.png",
+   "packed": true,
+   "available": true
+  },
+  {
+   "name": "F00_000_00_FaceBrow_00_FACE_baseColor.png",
+   "packed": true,
+   "available": true
+  },
+  {
+   "name": "F00_000_00_FaceEyelash_00_FACE_baseColor.png",
+   "packed": true,
+   "available": true
+  },
+  {
+   "name": "F00_000_00_FaceEyeline_00_FACE_baseColor.png",
+   "packed": true,
+   "available": true
+  },
+  {
+   "name": "F00_000_00_FaceMouth_00_FACE_baseColor.png",
+   "packed": true,
+   "available": true
+  },
+  {
+   "name": "front.png",
+   "packed": true,
+   "available": true
+  },
+  {
+   "name": "iris_v20.png",
+   "packed": true,
+   "available": true
+  },
+  {
+   "name": "side.png",
+   "packed": true,
+   "available": true
+  }
+ ],
+ "actions": [
+  "Q49 pressure | A01",
+  "Q49 pressure | C01",
+  "Q49 pressure | E09",
+  "Q49 skeleton | Squat and turn"
+ ],
+ "components": {
+  "A01": [
+   199227,
+   405761
+  ],
+  "A02": [
+   46022,
+   89124
+  ],
+  "A03": [
+   61638,
+   119953
+  ],
+  "A04": [
+   68516,
+   137024
+  ],
+  "A05": [
+   14390,
+   28784
+  ],
+  "A06": [
+   5935,
+   11870
+  ],
+  "A07": [
+   6643,
+   13286
+  ],
+  "A08": [
+   4714,
+   9420
+  ],
+  "A09": [
+   102064,
+   204128
+  ],
+  "A10": [
+   103171,
+   206338
+  ],
+  "B01": [
+   4294,
+   7916
+  ],
+  "B02": [
+   636,
+   1196
+  ],
+  "B03": [
+   2729,
+   4750
+  ],
+  "B04": [
+   1742,
+   2604
+  ],
+  "B05": [
+   15516,
+   28376
+  ],
+  "B06": [
+   13201,
+   21468
+  ],
+  "B07": [
+   6392,
+   11274
+  ],
+  "B08": [
+   7073,
+   12270
+  ],
+  "B09": [
+   7280,
+   11866
+  ],
+  "B10": [
+   44596,
+   89240
+  ],
+  "B11": [
+   27194,
+   54234
+  ],
+  "C01": [
+   45787,
+   90812
+  ],
+  "C02": [
+   40644,
+   80573
+  ],
+  "C03": [
+   2250,
+   4124
+  ],
+  "C04": [
+   2264,
+   3848
+  ],
+  "C05": [
+   3620,
+   7232
+  ],
+  "C06": [
+   2210,
+   4416
+  ],
+  "D01": [
+   552,
+   1048
+  ],
+  "D02": [
+   2148,
+   4272
+  ],
+  "D03": [
+   2148,
+   4272
+  ],
+  "D04": [
+   167,
+   312
+  ],
+  "D05": [
+   166,
+   312
+  ],
+  "D06": [
+   187,
+   314
+  ],
+  "D07": [
+   187,
+   328
+  ],
+  "D08": [
+   28564,
+   48090
+  ],
+  "D09": [
+   646,
+   1156
+  ],
+  "D10": [
+   54187,
+   108374
+  ],
+  "E01": [
+   2428,
+   4656
+  ],
+  "E02": [
+   5642,
+   10714
+  ],
+  "E03": [
+   6437,
+   12284
+  ],
+  "E04": [
+   5086,
+   10152
+  ],
+  "E05": [
+   926,
+   1748
+  ],
+  "E06": [
+   9663,
+   18514
+  ],
+  "E07": [
+   3866,
+   7484
+  ],
+  "E08": [
+   2682,
+   4716
+  ],
+  "E09": [
+   48116,
+   93303
+  ],
+  "E10": [
+   4166,
+   8312
+  ],
+  "E11": [
+   21130,
+   13718
+  ],
+  "E12": [
+   5829,
+   11634
+  ],
+  "E13": [
+   7844,
+   15680
+  ],
+  "F01": [
+   204218,
+   383054
+  ],
+  "F02": [
+   854,
+   1456
+  ],
+  "F03": [
+   181288,
+   181248
+  ],
+  "F04": [
+   1218,
+   2328
+  ],
+  "F05": [
+   584,
+   1160
+  ],
+  "F06": [
+   1254,
+   2496
+  ],
+  "F07": [
+   880,
+   1748
+  ],
+  "F08": [
+   880,
+   1748
+  ],
+  "F09": [
+   880,
+   1748
+  ],
+  "F10": [
+   880,
+   1748
+  ],
+  "F11": [
+   2418,
+   4828
+  ],
+  "F12": [
+   1567,
+   3126
+  ],
+  "G01": [
+   28010,
+   52058
+  ],
+  "G02": [
+   2722,
+   5396
+  ],
+  "G03": [
+   2722,
+   5396
+  ],
+  "G04": [
+   3864,
+   7648
+  ],
+  "G05": [
+   3864,
+   7648
+  ],
+  "G06": [
+   900,
+   1570
+  ],
+  "G07": [
+   34662,
+   69316
+  ],
+  "G08": [
+   95989,
+   102873
+  ],
+  "G09": [
+   13808,
+   27600
+  ],
+  "G10": [
+   2304,
+   4564
+  ],
+  "G11": [
+   2304,
+   4564
+  ],
+  "G12": [
+   3303,
+   6568
+  ],
+  "G13": [
+   3320,
+   6612
+  ],
+  "G14": [
+   20016,
+   40036
+  ],
+  "G15": [
+   19986,
+   39976
+  ],
+  "G16": [
+   3920,
+   7840
+  ],
+  "G17": [
+   3920,
+   7840
+  ],
+  "G18": [
+   3920,
+   7840
+  ],
+  "G19": [
+   3920,
+   7840
+  ],
+  "H01": [
+   6804,
+   12882
+  ],
+  "H02": [
+   1811,
+   3130
+  ],
+  "H03": [
+   43740,
+   87372
+  ],
+  "H04": [
+   14806,
+   14784
+  ],
+  "H05": [
+   42157,
+   84430
+  ],
+  "H06": [
+   335652,
+   663918
+  ],
+  "H07": [
+   39252,
+   78356
+  ],
+  "H08": [
+   119272,
+   237600
+  ],
+  "H09": [
+   199062,
+   398140
+  ],
+  "J01": [
+   1804,
+   3580
+  ],
+  "J02": [
+   1804,
+   3580
+  ],
+  "J03": [
+   9198,
+   9189
+  ],
+  "J04": [
+   9198,
+   9189
+  ],
+  "J05": [
+   1804,
+   3580
+  ],
+  "J06": [
+   2182,
+   4288
+  ],
+  "J07": [
+   1006,
+   1984
+  ],
+  "J08": [
+   1006,
+   1984
+  ],
+  "R01": [
+   3270,
+   6508
+  ],
+  "R02": [
+   3270,
+   6508
+  ],
+  "R03": [
+   7266,
+   14504
+  ],
+  "R04": [
+   7266,
+   14504
+  ],
+  "R05": [
+   32681,
+   65366
+  ],
+  "R06": [
+   4704,
+   9408
+  ]
+ }
+}
