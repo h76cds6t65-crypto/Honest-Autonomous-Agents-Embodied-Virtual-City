@@ -28,7 +28,10 @@ def readback(model,target):
         images.append(dict(name=image.name,packed=bool(image.packed_files),available=bool(image.packed_files) or p.is_file()))
     actions=sorted(a.name for a in bpy.data.actions if a.name.startswith(('Q49 pressure |','Q49 skeleton |')))
     assert len(actions)==4 and bpy.data.texts.get('Q49 | 播放內皮試驗.py')
-    result=dict(blender=bpy.app.version_string,model=model.name,model_sha256=hashlib.sha256(model.read_bytes()).hexdigest(),
+    example=bpy.data.texts['Q49 | 播放內皮試驗.py'].as_string()
+    assert example.strip()==(Path(__file__).resolve().parent/'demo.py').read_text().strip()
+    assert abs(scene['q49_skin_target_mm']-2)<1e-5 and abs(scene['q49_voxel_mm']-1.5)<1e-5
+    result=dict(demo_script_sha256=hashlib.sha256(example.encode()).hexdigest(),blender=bpy.app.version_string,model=model.name,model_sha256=hashlib.sha256(model.read_bytes()).hexdigest(),
                 wall_vertices=wall_size,libraries=files,images=images,actions=actions,components=sizes)
     target.write_text(json.dumps(result,ensure_ascii=False,indent=1)+'\n')
     print('READBACK',len(files),len(sizes),wall_size,[(i['name'],i['available']) for i in images],flush=True)

@@ -17,20 +17,25 @@ def sample_thickness(v,f,inside):
     x,y,z=v.T;x=abs(x)
     sets={'waist':(x<.072)&(z>.378)&(z<.403),
           'fingers_distal':(x>.220)&(z>.290)&(z<.338),
-          'axillary_nearby':((x-.078)**2+(y-.003)**2+(z-.480)**2<.014**2)}
+          'axillary_nearby':((x-.084)**2+(y+.007)**2+(z-.466)**2<.012**2)&(n[:,2]<-.35)}
     out={}
     for k,mask in sets.items():
         inds=np.flatnonzero(mask&(lengths>0))
         assert len(inds)>30,k
         inds=inds[np.linspace(0,len(inds)-1,min(800,len(inds)),dtype=int)]
-        distances=[];nearest=[]
+        distances=[];nearest=[];missed=[]
         for i in inds:
             nearest.append(inside.find_nearest(v[i])[3]*1000)
             hit,_,_,dist=inside.ray_cast(v[i],-n[i],.008)
             if hit is not None:distances.append(dist*1000)
+            else:
+                further,_,_,longdist=inside.ray_cast(v[i],-n[i],.03)
+                missed.append(dict(native_vertex=int(i),world_mm=(v[i]*1000).round(4).tolist(),
+                                  nearest_inner_mm=nearest[-1],ray_within_30mm=longdist*1000 if further is not None else None))
         out[k]=dict(native_vertices_sampled=len(inds),inward_ray_hits_within_8mm=len(distances),
                     normal_distance_mm_p10_p50_p90=np.percentile(distances,[10,50,90]).tolist() if distances else None,
-                    nearest_surface_mm_p10_p50_p90=np.percentile(nearest,[10,50,90]).tolist())
+                    nearest_surface_mm_p10_p50_p90=np.percentile(nearest,[10,50,90]).tolist(),
+                    nearest_surface_mm_extrema=[min(nearest),max(nearest)],normal_ray_misses=missed)
     return out
 
 def direct_case(path,skin,islands,measure):

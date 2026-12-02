@@ -59,6 +59,17 @@ def section(v,f,z):
     if not len(pairs):return np.empty((0,2,3))
     if not np.all(np.unique(pairs,return_counts=True)[1]==2):return section(v,f,z+2e-8)
     return np.asarray(points)[np.argsort(pairs,kind='stable')].reshape(-1,2,3)
+def chest_loop(segments):
+    from scipy.spatial import cKDTree
+    from scipy.sparse import coo_matrix
+    from scipy.sparse.csgraph import connected_components
+    pts=segments.reshape(-1,3)
+    pairs=np.vstack([np.arange(len(pts)).reshape(-1,2),cKDTree(pts).query_pairs(1e-6,output_type='ndarray')])
+    graph=coo_matrix((np.ones(len(pairs)),(pairs[:,0],pairs[:,1])),shape=(len(pts),len(pts)))
+    count,ids=connected_components(graph,directed=False)
+    central=[i for i in range(count) if pts[ids==i,0].min()<0<pts[ids==i,0].max()]
+    assert len(central)==1
+    return segments[ids[::2]==central[0]]
 def detail(cache):
     draw=painter(cache);im=Image.new('RGB',(1740,1020),PAPER);d=ImageDraw.Draw(im)
     label(d,44,32,'自成之境  /  Q 型龍娘 v49',23,True,MUTED)
@@ -68,11 +79,12 @@ def detail(cache):
     label(d,46,226,'胸部橫切面',29,True);label(d,46,280,'灰色為外側包絡面，青綠色為內皮。',21,False,MUTED)
     with np.load(cache/'poses/stand.npz') as a:
         for v,f,c,lw in [('outer','fo','#51686a',5),('inner','fi','#15857c',4),('vA02','fA02','#d99c94',1),('vA03','fA03','#d99c94',1),('vA01','fA01','#b55b61',1)]:
-            lines=section(a[v],a[f],.451237);lines=lines[np.abs(lines[:,:,0]).max(1)<.078]
+            lines=section(a[v],a[f],.451237)
+            if v in ('inner','outer'):lines=chest_loop(lines)
             for l in lines:
-                xy=l[:,:2]*4850+[432,577];d.line([tuple(p) for p in xy],fill=c,width=lw)
-    label(d,431,331,'前',17,False,MUTED,'mt');label(d,431,827,'後',17,False,MUTED,'mt')
-    d.line([57,910,154,910],fill=INK,width=4);label(d,105,925,'20 mm',17,False,MUTED,'mt')
+                xy=l[:,:2]*4400+[432,577];d.line([tuple(p) for p in xy],fill=c,width=lw)
+    label(d,431,322,'前',17,False,MUTED,'mt');label(d,431,806,'後',17,False,MUTED,'mt')
+    d.line([57,910,145,910],fill=INK,width=4);label(d,101,925,'20 mm',17,False,MUTED,'mt')
     label(d,209,897,'雙線採相同尺度，目標間距 2 mm。',21)
     label(d,900,226,'左腎局部變形',29,True);label(d,900,280,'同一視角與尺度。暖色標出位移較大的表面。',21,False,MUTED)
     traces={k:json.loads((cache/'pressure'/(k+'.json')).read_text()) for k in ('A01','C01','E09')}
