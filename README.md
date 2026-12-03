@@ -4,6 +4,7 @@
 
 ## 從這裡開始
 
+- [大型 GPT 龍娘 M 型 v13](assets/m-dragon/v13/) · [完整模型 ZIP](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/archive/refs/heads/downloads/m-dragon-v13.zip) · [104 件部件與 10 組系統](assets/m-dragon/v13/Components.md) · [角色預覽](assets/m-dragon/v13/views/Dragon_M_v13_Preview.png) · [左腎壓放](assets/m-dragon/v13/views/Dragon_M_v13_Pressure.png)
 - [Q 型龍娘 v49 骨架內皮與器官回彈 v06](assets/q-dragon/v49/organs/v06/) · [角色與 104 件總裝](assets/q-dragon/v49/organs/v06/systems/GPT_Dragon_Q_v49_SkinContainment_v06.blend) · [五視角預覽](assets/q-dragon/v49/organs/v06/views/Skin_poses_v06.png) · [彎腰壓放短片](assets/q-dragon/v49/organs/v06/views/Left_kidney_bend_v06.mp4) · [v06 完整模型下載（ZIP）](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/archive/refs/heads/downloads/q49-skin-v06.zip)
 - [Q 型龍娘 v49 器官模型 v05](assets/q-dragon/v49/organs/v05/) · [104 件單體](assets/q-dragon/v49/organs/v05/Components.md) · [完整裝配](assets/q-dragon/v49/organs/v05/systems/) · [六件器官的八視角圖錄](assets/q-dragon/v49/organs/v05/views/Tissue_Multiview_v05.pdf)
 - [Q 型龍娘 v49 器官模型 v04](assets/q-dragon/v49/organs/v04/) · [104 件單件索引](assets/q-dragon/v49/organs/v04/Components.md) · [角色與器官總裝](assets/q-dragon/v49/organs/v04/systems/) · [八視角圖錄](assets/q-dragon/v49/organs/v04/views/Organ_Multiview_v04.pdf)
