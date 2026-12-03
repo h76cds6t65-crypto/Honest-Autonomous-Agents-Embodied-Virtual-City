@@ -1,0 +1,17 @@
+name: Assemble M v13 native Blender files
+on:
+  push:
+    branches: ['build/m-dragon-v13']
+    paths: ['ready.txt']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+      - name: Verify the chunks and publish the seven native Git objects
+        run: python3 restore.py "$RUNNER_TEMP/m13-models" --publish

@@ -1,0 +1,154 @@
+[
+  {
+    "path": "Dragon_M_v13.blend",
+    "sha256": "ec5179906ab61ec678072f2546f98dfade2aba756a96fa17dc324cbabf27f879",
+    "git_blob": "9cb2db2f6ed5e32fde43234b7359e048fa5ae8cd",
+    "size": 98329501,
+    "chunks": [
+      [
+        "f37ffc05188c69a504ab70f9a3e7212682fc885150c8f44000b11f120e018f8c",
+        11534336
+      ],
+      [
+        "d573753ac5c3f32e2161c3a685537b9f1441ac5d2294b0e6f1bcdce70c4a6c65",
+        11534336
+      ],
+      [
+        "6221656e174f067d4908777be5b466fbecabbea1c5b77ae8b42ece08f30c51fd",
+        11534336
+      ],
+      [
+        "89b6c94e38a26758be18e34acb4fc2745b031d4bbf1a9b35e5d9c0bb55f0745b",
+        11534336
+      ],
+      [
+        "5fc730581634d1967ed43d9f132c4ccfdec9f7421d7dc0366fd3bced478f5f37",
+        11534336
+      ],
+      [
+        "76b0a3cf235518409ef8647435040ff4daa72c33121cc25171465cee6797b398",
+        11534336
+      ],
+      [
+        "fee94652eba247fa800242e8cfecc02a0f84f05c50ab871ccfdffd7b5b72bc52",
+        11534336
+      ],
+      [
+        "10c62ae867bfeafd65970eb9f825772bd3a29206b9e9169bb4d7869760625987",
+        11534336
+      ],
+      [
+        "774e32015636162ff0c3cfee38ae59b2d63e6b24e2ad8ade5e77e63caa62c27c",
+        6054813
+      ]
+    ]
+  },
+  {
+    "path": "parts/G08.blend",
+    "sha256": "f7b2021a795a1c81fb90c6f8046d2489e6f71d20e2b3267bf069e9b7ccceee45",
+    "git_blob": "45f2ccf79fc13ad7f7f95e23c95a098f32e87877",
+    "size": 13754570,
+    "chunks": [
+      [
+        "763282eeba947cd0e0cb24108cb1a4fed92b3f54312d455431da4ccd2e54d01b",
+        11534336
+      ],
+      [
+        "5f47ab955104253a422e9fbabd2e8a4de1a302a9f0bce4abd3c1d70dba632ea0",
+        2220234
+      ]
+    ]
+  },
+  {
+    "path": "parts/H06.blend",
+    "sha256": "161bc26907b25c1109f588641401d949d6719adec5e26c5e46199b7f44ae864d",
+    "git_blob": "86747a42ed612e59756bee2520913cd1e5434d1e",
+    "size": 16035569,
+    "chunks": [
+      [
+        "41ed27f1406c5c4a5c376f6ee5062916276823b72c422289561a86a75c788427",
+        11534336
+      ],
+      [
+        "35f3eef292828e986f326e2308540ec7b0bc8a228f8762f2d2b29c6a549321ed",
+        4501233
+      ]
+    ]
+  },
+  {
+    "path": "systems/A.blend",
+    "sha256": "312adc715d355cc0365166c7e73cd8a1f3f56df6941d5006bb3cfb3a504f1f9a",
+    "git_blob": "0e24170786e18df0213a0a3ed0276b41df3e4d3c",
+    "size": 29035726,
+    "chunks": [
+      [
+        "676641598494d739f085df4d2b2f81801ae32bb7a897a94fc9d2e3a09fa9f7c7",
+        11534336
+      ],
+      [
+        "ef2465312166a43f2a347f73e83b65c50bc46e5aab69a29a4b51cb239b21b064",
+        11534336
+      ],
+      [
+        "7a7d7e905ad25f31b48567360bac102edee402d1ba40557a4ab15987c25decb3",
+        5967054
+      ]
+    ]
+  },
+  {
+    "path": "systems/F.blend",
+    "sha256": "740e306633d7ae987883a4fd986b13010b3d640825f1d8f2130b4d75ac345663",
+    "git_blob": "53b14d49772c8814759f9bebff02e531c7e0f789",
+    "size": 17085538,
+    "chunks": [
+      [
+        "8328a26eca45b4f47a6967de637c1c596c6c457cdadd2724ac332edc95a8131c",
+        11534336
+      ],
+      [
+        "10c192dbed5e83353e57e42b1e1da28ac2b403c7f0550f30998fe5eebd3058d3",
+        5551202
+      ]
+    ]
+  },
+  {
+    "path": "systems/G.blend",
+    "sha256": "4fe2cdfd8b36be90d912cccccb944dec3780891bdd0707e6ab6382f63bc007b9",
+    "git_blob": "ee4e1c45cdecd51aea061a85aa0db06cb0c5cd8d",
+    "size": 19916294,
+    "chunks": [
+      [
+        "66b5d8aeaa748e0dc7748e70feb61975a012c4bb8f35a095a41b87c8461eaf0c",
+        11534336
+      ],
+      [
+        "7479aa6510beb93e3da5b74dec3443f9e7b9aabac3d9cd8a29ad3f707debf598",
+        8381958
+      ]
+    ]
+  },
+  {
+    "path": "systems/H.blend",
+    "sha256": "a3d44c170f64863370d6258d8164b9891ef457314175166b3959cab4f7396cba",
+    "git_blob": "f8476b775825b00429298c4aeed03068e25e30a5",
+    "size": 37829235,
+    "chunks": [
+      [
+        "56bb00db5cd3908731a4fe546b3015bb2c2b325a3ccbf56ef4ad52d570e154c7",
+        11534336
+      ],
+      [
+        "d1f738308ff586b312ae754a25dd89652d8cce5197fdbf9533caf4a6348aa8a0",
+        11534336
+      ],
+      [
+        "c868257dc637ef90f98f7e1a8c346224786b4c5af0d3fc9a4f0f57be0414b0b9",
+        11534336
+      ],
+      [
+        "432593727fdcff10f2fe627e995cbedde7f984fdf86c3d46721ca80f953ef9b4",
+        3226227
+      ]
+    ]
+  }
+]
