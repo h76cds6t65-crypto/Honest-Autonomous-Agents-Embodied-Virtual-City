@@ -1,32 +1,41 @@
-# 自成之境
+# 自成之境　大型 GPT 龍娘 v13
 
-自主數位居民與具身世界研究計畫。研究從一個有因果與持久紀錄的模擬房間開始，逐步接續虛構元素場、身體與居民觀察。四位居民各有身份、記憶與拒絕權。工程指標只用於驗收。
+本檔以 Opus 提供的 Dragon_Large_v12b 為外觀基底，將 Q 型的 104 件器官、功能層和龍體結構重新裝配到 M 型。赤腳從腳底到頭皮量得 180.00 公分，尺度排除頭髮和龍角。請以 Blender 5.2.3 開啟。
 
-## 從這裡開始
+[完整模型 ZIP](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/archive/refs/heads/downloads/m-dragon-v13.zip) · [Blender 總裝](Dragon_M_v13.blend) · [104 個部件與 10 組系統](Components.md) · [六面圖冊](views/Dragon_M_v13_Atlas.pdf) · [修形前後](views/Dragon_M_v13_Comparison.png) · [左腎壓放圖](views/Dragon_M_v13_Pressure.png)
 
-- [Q 型龍娘 v49 骨架內皮與器官回彈 v06](assets/q-dragon/v49/organs/v06/) · [角色與 104 件總裝](assets/q-dragon/v49/organs/v06/systems/GPT_Dragon_Q_v49_SkinContainment_v06.blend) · [五視角預覽](assets/q-dragon/v49/organs/v06/views/Skin_poses_v06.png) · [彎腰壓放短片](assets/q-dragon/v49/organs/v06/views/Left_kidney_bend_v06.mp4) · [v06 完整模型下載（ZIP）](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/archive/refs/heads/downloads/q49-skin-v06.zip)
-- [Q 型龍娘 v49 器官模型 v05](assets/q-dragon/v49/organs/v05/) · [104 件單體](assets/q-dragon/v49/organs/v05/Components.md) · [完整裝配](assets/q-dragon/v49/organs/v05/systems/) · [六件器官的八視角圖錄](assets/q-dragon/v49/organs/v05/views/Tissue_Multiview_v05.pdf)
-- [Q 型龍娘 v49 器官模型 v04](assets/q-dragon/v49/organs/v04/) · [104 件單件索引](assets/q-dragon/v49/organs/v04/Components.md) · [角色與器官總裝](assets/q-dragon/v49/organs/v04/systems/) · [八視角圖錄](assets/q-dragon/v49/organs/v04/views/Organ_Multiview_v04.pdf)
-- [Q 型龍娘 v49 器官模型 v03](assets/q-dragon/v49/organs/v03/) · [96 件獨立模型](assets/q-dragon/v49/organs/v03/Components.md) · [12 個裝配檔](assets/q-dragon/v49/organs/v03/systems/) · [更新的八視角圖錄](assets/q-dragon/v49/organs/v03/Q_Dragon_v49_Organ_Multiview.pdf)
-- [Q 型龍娘 v49 器官模型 v02](assets/q-dragon/v49/organs/v02/) · [23 件修訂與四段結腸](assets/q-dragon/v49/organs/v02/Components.md) · [104 頁八視角圖錄](assets/q-dragon/v49/organs/v02/Q_Dragon_v49_Organ_Multiview.pdf) · [穿衣角色與 96 件器官](assets/q-dragon/v49/organs/v02/systems/GPT_Dragon_Q_v49_With_Organs_v02.blend)
-- [Q 型龍娘 v49 器官 v01 整合版與預覽](assets/q-dragon/v49/organs/v01/) · [96 件獨立 Blender 模型](assets/q-dragon/v49/organs/v01/Components.md) · [兩輪測試及裝配紀錄](assets/q-dragon/v49/organs/v01/Validation.md) · [v01 的 96 件複驗與更正](assets/q-dragon/v49/organs/audits/v01-mesh/) · [右肺 v02 候選](assets/q-dragon/v49/organs/candidates/v02-c01/)
-- [Q 型龍娘 v48 測試基準](docs/v2.37/Q_DRAGON_V48_TESTS_ZH-TW.md) · [Q-form v48 tests](docs/v2.37/Q_DRAGON_V48_TESTS_EN.md) · [下載模型與 14 張底圖](assets/q-dragon/v48/)
-- [v2.37 研究基線與開發交接](docs/v2.37/README_ZH-TW.md) · [English v2.37](docs/v2.37/README_EN.md)
-- [v2.36 研究基線與開發交接](docs/v2.36/README_ZH-TW.md) · [English v2.36](docs/v2.36/README_EN.md)
-- [v2.35 驗收交接](docs/v2.35/README_ZH-TW.md) · [v2.34 歷史驗收規格](docs/v2.34/README_ZH-TW.md)
-- [現行公開狀態](CURRENT_STATUS.md) · [代號表](GLOSSARY.md) · [素材逐項清單](ASSETS.md)
-- [v2.09 研究與驗收](docs/v2.09/README_ZH-TW.md) · [v1.85 設計原稿](v1.85_ZH-TW.md) · [既有完整首頁](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/blob/8ad31b97af3001fd8ece0bdb2449daf287333237/README.md)
+![M 型龍娘 v13 外觀與姿勢預覽](views/Dragon_M_v13_Preview.png)
 
-一房間的碰撞提交、重送、恢復與模擬日已完成本機限定範圍驗收。原版 65D 已驗碰撞後 1／24／72 小時、提交前後中斷、低氧與熱帳、求解器及固定三型。C32-14 保留收斂通過範圍，原掃描與後續核對整體皆為 FAIL。v2.37 加入 C32-16 翼尾根部受力、C32-17 撤權及 C32-18 實體變形候選的限定範圍驗收。P-02 下的工程試驗使用隔離代理，正式居民依既有批准條件接續。
+## 開啟與播放
 
-## 公開範圍與授權
+- Dragon_M_v13.blend 是可動總裝，含 30 根變形骨與隨姿勢更新的碰撞內皮。黑白分層裙裝、銀白長髮、雙角、雙翼和尾巴沿用原角色設計。這次將髮色陰影和翼膜調為偏冷的紫色、稍微放大領口紫晶，在裙後留出尾根活動的出口，並修整肩袖、鞋襪與前襟的間距。
+- 時間軸的第 1、25、49、73 格依序為站姿、坐姿、前彎、收翼。第 97 格回到站姿。坐姿為屈髖、屈膝的測試動作。
+- 在 Outliner 展開「M13 | 104 organs」，可用編號搜尋部件。要看左腎，顯示 C01 並暫時隱藏遮擋視線的身體和衣物。重播本次壓放試驗，可將起始影格設為 97，從第 97 格順序播放至第 147 格，讓回彈的狀態逐格累積。碰撞面位於「M13 | Skin collision」集合內的「M13 | Inner skin」。
+- parts 內有 104 個獨立 Blender 檔，systems 內有 A、B、C、D、E、F、G、H、J、R 十個系統檔。兩者均保存站姿下的實際網格、材質分區及共同世界座標。動畫和受力測試在總裝內。兩張原有材質貼圖已打包進總裝，另附於 textures。
+- views 內含模型外觀、同角度修前修後、器官試裝、左腎壓放圖，以及 26 頁的六角度器官圖冊。尾口對照圖暫時隱藏後髮和翅膀，便於看清裙口。
 
-GitHub 公開庫可依平台條款在 GitHub 內瀏覽與 fork。超出該條款範圍的開源再利用、修改或散布，需有相應授權或其他合法依據。本庫目前沒有統一開源授權。第三方素材及衍生物分別核對權利。
+## 本版的實測結果
 
-[GitHub 授權說明](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository) · [GitHub 服務條款 D.5](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users) · [公開範圍](docs/v2.09/PUBLICATION_SCOPE.md)
+| 項目 | 方法及結果 |
+| --- | --- |
+| 外觀 | 逐一檢查每姿勢 24 組身體、衣物、尾巴、翼與後髮的三角面交叉，四姿勢共 96 組皆為零。原始站姿的尾巴與裙身有 1,291 對交叉，與白色裙邊有 667 對，身體與襪子有 5,552 對。 |
+| 104 件部件 | 每件在四姿勢逐一檢查，共 416 次。98 件對內皮檢查三角面交叉與每個相連網格塊的內外位置。左右眼各對自身眼球包絡檢查，皮膚及兩側翼膜對照角色原表面，汗腺樣單元量測是否超出表皮。逐件記錄每個姿勢的零面積三角面。詳見 measurements/organs_*.json。 |
+| 內皮厚度 | 從角色外形求向內 2.0 毫米的等距面，體素邊長 2.2 毫米。站姿內皮有 275,568 個三角面。4,000 點至外包絡的距離，中位 1.99 毫米，第 5 至 95 百分位為 1.82 至 2.48 毫米。腰、腋下與手指區各測 600 條法線，命中數分別為 589、600、557，各區數值只計有效命中。 |
+| 封閉子宮 | R05 有 65,206 個三角面。合併完全重合的座標後，邊界邊 0 條，連接超過兩個面的邊 0 條。正面與背面的外壁均可在圖冊末頁檢視。 |
+| 接口 | 站姿量了 19 對相鄰結構，各取兩件表面最靠近的一對頂點。最大一筆是膀胱與尿道，約 0.65 毫米。數據可用於定位接合處，液體能否沿管腔流通仍須另外測試。 |
+| 左腎壓放 | 測試第 97 至 147 格，共 51 格。從後側施壓，壓頭跨過原始內皮位置。第 108 至 119 格持壓，最大位移 15.73 毫米，第 123 格移開後為 5.81 毫米，第 147 格剩 0.011 毫米。逐格追蹤全部三角面與 34 個網格塊，未啟用變形的參照網格在持壓時與壁面有 1,764 對三角面交叉。 |
+| 匯出回讀 | 104 個單件和 10 個系統均逐檔重新開啟，核對編號、頂點位置及三角面的頂點索引。座標的最大軸向差為 0.0000298 毫米。 |
 
-## English
+右肺動脈在初次站姿檢查曾有一個網格塊被單一射線判在外側。換七個方向重測，其中六個判在內側，該點位於最近壁面法向內側 39.68 毫米。正式檢查採兩方向一致判定，遇分歧再以第三方向裁決。完整資料在 measurements/B06_recheck.json。
 
-自成之境 studies autonomous digital residents in a causally tracked simulated world. The local one-room tests cover collision commits, retries, recovery, and a simulated day. The original 65-state model has scoped results for collision accounting, recovery, loads, solver comparison, and fixed-form validity. C32-14 retains its convergence evidence and overall FAIL. C32-16 through C32-18 add scoped findings on root loading, revocation, and candidate morphing. [English v2.37 handoff](docs/v2.37/README_EN.md) · [Contribution guide](CONTRIBUTING.md)
+本輪檢驗範圍為上述四個定姿、列出的碰撞配對，以及單一左腎壓放軌跡。其他連續姿勢、器官相互接觸時的變形、管腔通暢與生理材料參數仍待驗證。各部件包括心包、胸膜、汗腺樣單元與專案原創的龍族結構。
 
-GitHub's terms allow viewing and forking public repositories through the service. Open-source reuse beyond those terms requires an applicable license or another legal basis. Asset rights are tracked separately. [GitHub licensing guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)
+## 測試與來源
+
+measurements 內是本版逐項數據。SHA256SUMS.txt 可用來核對解壓後檔案。Linux 有 Blender 5.2.3、C 編譯器和 Python 3 時，可執行 bash tests/run_checks.sh。可用 BLENDER_BIN 指定 Blender 的絕對路徑，也可以將原始 Dragon_Large_v12b.blend 的路徑當作選填參數來重跑修前外觀檢查。
+
+M 型外觀來自使用者提供的 Dragon_Large_v12b.zip，SHA-256 為 21abcf16b8adae11d39b5e63bbf9114d3aed0ae26e64daf9d7fc078d2568b3bf。內部部件沿用《自成之境》Q 型組件，重新調整比例、定位、蒙皮及接觸行為。credits 內附該批來源的署名與逐件資料。Q 型來源修訂為 4248d86953ff5a95f7abd042486ffa9775075ce1。
+
+[Q 型專案來源](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/tree/4248d86953ff5a95f7abd042486ffa9775075ce1)
+
+GitHub 上的角色總裝採用無損重新壓縮。解壓縮後的 Blender 資料為 503,411,020 位元組，與工程驗收的原始總裝逐位元組相同。可在 [壓縮校驗紀錄](measurements/portable_compression.json) 核對兩個版本。
