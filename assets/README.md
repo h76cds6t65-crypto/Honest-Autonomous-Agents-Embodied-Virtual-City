@@ -11,6 +11,8 @@
 
 [操作說明](m-dragon/v13/) · [104 件部件與 10 組系統](m-dragon/v13/Components.md) · [獨立器官六面圖冊](m-dragon/v13/views/Dragon_M_v13_Atlas.pdf)
 
+[穿衣外觀六面](m-dragon/reviews/v13-surface/figures/Dressed.png) · [白模、內皮與器官疊圖](m-dragon/reviews/v13-surface/figures/Layers.png) · [十系統六面圖冊](m-dragon/reviews/v13-surface/figures/Organ_Systems.pdf)
+
 ## 小型 Q 型的歷次模型
 
 | 版本 | 模型、圖冊與驗收 |
