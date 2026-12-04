@@ -1,5 +1,7 @@
 # 自成之境 · Honest Autonomous Agents & Embodied Virtual City
 
+[Project home](README.md) · [Dragon model catalog and downloads](assets/) · [M v13 bare-body and organ review](assets/m-dragon/reviews/v13-surface/)
+
 > **最新公開研究 / Latest public research [v2.37 繁體中文](docs/v2.37/README_ZH-TW.md) · [v2.37 English](docs/v2.37/README_EN.md)** (2026-11-17)
 >
 > C32-16 至 18 已完成隔離候選驗收，涵蓋翼尾根部受力、撤權後停止新推力，以及實體變形與掃掠碰撞。C32-14 兩輪整體仍為 FAIL。實體變形的正式選型待決。
@@ -87,6 +89,6 @@ The older formal R-01–R-149 text survives through cross-references and histori
 
 ## Research feedback
 
-Please [open a GitHub Issue](../../issues) citing a specific `R`, `#`, `NEW`, `D`, `Q` or `G` identifier, source location, reproducible/falsifiable scenario, expected behavior and scientific or technical evidence. Mark candidate changes as proposals, not approved new design.
+Please [open a GitHub Issue](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/issues) citing a specific `R`, `#`, `NEW`, `D`, `Q` or `G` identifier, source location, reproducible/falsifiable scenario, expected behavior and scientific or technical evidence. Mark candidate changes as proposals, not approved new design.
 
 **Earlier display title** Honest Autonomous Agents & Embodied Virtual City / 誠實的自主智能體與具身虛擬城市. The repository now uses the concise slug `Honest-Autonomous-Agents-Embodied-Virtual-City`; older GitHub links may redirect to it. This naming change does not alter the v1.85 technical baseline.
