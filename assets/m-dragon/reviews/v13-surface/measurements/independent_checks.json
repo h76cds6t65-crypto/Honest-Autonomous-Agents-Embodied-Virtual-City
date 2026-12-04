@@ -1,0 +1,253 @@
+{
+ "1 A01/A02": {
+  "blender_bvh": 0,
+  "double_precision_aabb": 0,
+  "only_double_aabb": [],
+  "only_blender": [],
+  "v13_predicate_on_extra": []
+ },
+ "1 A04/E09": {
+  "blender_bvh": 10721,
+  "double_precision_aabb": 10722,
+  "only_double_aabb": [
+   [
+    3100,
+    19204
+   ]
+  ],
+  "only_blender": [],
+  "v13_predicate_on_extra": [
+   true
+  ]
+ },
+ "25 Body/H09": {
+  "blender_bvh": 36,
+  "double_precision_aabb": 36,
+  "only_double_aabb": [],
+  "only_blender": [],
+  "v13_predicate_on_extra": []
+ },
+ "6 Inner/Outer": {
+  "blender_bvh": 16,
+  "double_precision_aabb": 16,
+  "only_double_aabb": [],
+  "only_blender": [],
+  "v13_predicate_on_extra": [],
+  "wall_witnesses": [
+   {
+    "xyz_m": [
+     0.026559365781033746,
+     0.13782984631725423,
+     1.4565455354517305
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 1.999660162255168
+   },
+   {
+    "xyz_m": [
+     0.026535442160436632,
+     0.13721691951656328,
+     1.4572028593807085
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 1.9998298957943916
+   },
+   {
+    "xyz_m": [
+     0.02620279177873492,
+     0.13692849515703073,
+     1.4582985230470233
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 1.9998233765363693
+   },
+   {
+    "xyz_m": [
+     0.026535442160436632,
+     0.13721691951656328,
+     1.4572028593807085
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 1.9998298957943916
+   },
+   {
+    "xyz_m": [
+     0.026208666187374375,
+     0.13831871536455856,
+     1.4569267694199668
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 1.9996732007712126
+   },
+   {
+    "xyz_m": [
+     0.025813360723546553,
+     0.1394187164298179,
+     1.4577812749155876
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 2.3404965177178383
+   },
+   {
+    "xyz_m": [
+     0.026208666187374375,
+     0.13831871536455856,
+     1.4569267694199668
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 1.9996732007712126
+   },
+   {
+    "xyz_m": [
+     0.025876283110180514,
+     0.13966088307096983,
+     1.4579681363338126
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 2.5453048292547464
+   },
+   {
+    "xyz_m": [
+     0.025874446912356838,
+     0.1382438298743972,
+     1.4596312970400735
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 2.643101615831256
+   },
+   {
+    "xyz_m": [
+     0.025773695456704843,
+     0.13779160428547454,
+     1.459408387059931
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 2.3198947310447693
+   },
+   {
+    "xyz_m": [
+     0.025919060817240998,
+     0.13963102887078482,
+     1.4583253393130438
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 2.6988775935024023
+   },
+   {
+    "xyz_m": [
+     0.02620279177873492,
+     0.13692849515703073,
+     1.4582985230470233
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 1.9998233765363693
+   },
+   {
+    "xyz_m": [
+     0.025918777874292382,
+     0.13911811794443593,
+     1.4575477851726706
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 2.2451241966336966
+   },
+   {
+    "xyz_m": [
+     0.025883443965086312,
+     0.13755180843884288,
+     1.4591005979793494
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 2.222971757873893
+   },
+   {
+    "xyz_m": [
+     0.025874446912356838,
+     0.1382438298743972,
+     1.4596312970400735
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 2.643101615831256
+   },
+   {
+    "xyz_m": [
+     0.025837736171931604,
+     0.1379906643907073,
+     1.4596546765019895
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 2.531845821067691
+   }
+  ]
+ },
+ "49 Inner/Outer": {
+  "blender_bvh": 5,
+  "double_precision_aabb": 5,
+  "only_double_aabb": [],
+  "only_blender": [],
+  "v13_predicate_on_extra": [],
+  "wall_witnesses": [
+   {
+    "xyz_m": [
+     0.03529498515099277,
+     -0.019850434142456096,
+     1.462955015169586
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 2.013665856793523
+   },
+   {
+    "xyz_m": [
+     0.03529498515099277,
+     -0.019850434142456096,
+     1.462955015169586
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 2.013665856793523
+   },
+   {
+    "xyz_m": [
+     0.03527540331718081,
+     -0.019760617981875,
+     1.46302263080931
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 1.9985188264399767
+   },
+   {
+    "xyz_m": [
+     0.03527540331718081,
+     -0.019760617981875,
+     1.46302263080931
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 1.9985188264399767
+   },
+   {
+    "xyz_m": [
+     0.035163813220919264,
+     -0.01984647907433379,
+     1.4631267276270024
+    ],
+    "nearest_native": "Wing_Bones.L",
+    "distance_mm": 2.163777593523264
+   }
+  ]
+ },
+ "1 Body / Body mouth patch": {
+  "blender_bvh": 2098,
+  "double_precision_aabb": 2098,
+  "bounds_m": [
+   [
+    -0.03,
+    -0.07,
+    1.61
+   ],
+   [
+    0.03,
+    0.004,
+    1.65
+   ]
+  ]
+ }
+}

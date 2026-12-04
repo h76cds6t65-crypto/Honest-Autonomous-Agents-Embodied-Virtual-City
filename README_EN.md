@@ -1,6 +1,21 @@
 # 自成之境 · Honest Autonomous Agents & Embodied Virtual City
 
-[Project home](README.md) · [Dragon model catalog and downloads](assets/) · [M v13 bare-body and organ review](assets/m-dragon/reviews/v13-surface/)
+Autonomous residents in the city of 星庭 have individual identities, private memories, selectable bodies and the right to refuse. The research starts in one simulated room with traceable collision events, then connects physical changes to the body and perception.
+
+[繁體中文首頁](README.md) · [Current public status](CURRENT_STATUS.md) · [Glossary](GLOSSARY.md)
+
+| Start with | Models, evidence and downloads |
+| --- | --- |
+| **Research** | [v2.37 English handoff](docs/v2.37/README_EN.md) · [Traditional Chinese handoff](docs/v2.37/README_ZH-TW.md) |
+| **M dragon**　180 cm | [Model and preview](assets/m-dragon/v13/) · [Bare-body and organ review](assets/m-dragon/reviews/v13-surface/) · [Download Blender bundle](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/archive/refs/heads/downloads/m-dragon-v13.zip) |
+| **Q dragon**　90 cm | [Model and collision skin](assets/q-dragon/v49/organs/v06/) · [Kidney loading and recovery](assets/q-dragon/v49/organs/v06/views/Left_kidney_bend_v06.mp4) · [Download Blender bundle](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/archive/refs/heads/downloads/q49-skin-v06.zip) |
+
+[All model editions and organ atlases](assets/) · [Asset rights and credits](ASSETS.md) · [Contributing](CONTRIBUTING.md)
+
+The one-room collision tests cover commits, retries, recovery and one simulated day. C32-14 retains scoped convergence evidence and an overall **FAIL** in both scans. C32-16 to C32-18 record scoped offline results on wing and tail loading, permission revocation and candidate body morphing. Formal resident implementation remains subject to P-02.
+
+<details>
+<summary>Full bilingual design record, history and authorship</summary>
 
 > **最新公開研究 / Latest public research [v2.37 繁體中文](docs/v2.37/README_ZH-TW.md) · [v2.37 English](docs/v2.37/README_EN.md)** (2026-11-17)
 >
@@ -92,3 +107,5 @@ The older formal R-01–R-149 text survives through cross-references and histori
 Please [open a GitHub Issue](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/issues) citing a specific `R`, `#`, `NEW`, `D`, `Q` or `G` identifier, source location, reproducible/falsifiable scenario, expected behavior and scientific or technical evidence. Mark candidate changes as proposals, not approved new design.
 
 **Earlier display title** Honest Autonomous Agents & Embodied Virtual City / 誠實的自主智能體與具身虛擬城市. The repository now uses the concise slug `Honest-Autonomous-Agents-Embodied-Virtual-City`; older GitHub links may redirect to it. This naming change does not alter the v1.85 technical baseline.
+
+</details>
