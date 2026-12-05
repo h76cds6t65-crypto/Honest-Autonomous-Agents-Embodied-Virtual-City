@@ -9,7 +9,7 @@
 | 想看什麼 | 從這裡開始 |
 | --- | --- |
 | **研究進度** | [v2.37 研究基線與交接](docs/v2.37/README_ZH-TW.md) · [English handoff](docs/v2.37/README_EN.md) |
-| **M 型龍娘**　180 cm | [外觀與模型](assets/m-dragon/v13/) · [白模、內皮與穿模實測](assets/m-dragon/reviews/v13-surface/) · [下載 Blender 套件](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/archive/refs/heads/downloads/m-dragon-v13.zip) |
+| **M 型龍娘**　180 cm | [v14 外觀與模型](assets/m-dragon/v14/) · [白模六面](assets/m-dragon/v14/views/White_Model.png) · [下載 Blender 套件](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/archive/refs/heads/downloads/m-dragon-v14.zip) |
 | **Q 型龍娘**　90 cm | [內皮與器官回彈](assets/q-dragon/v49/organs/v06/) · [彎腰壓放短片](assets/q-dragon/v49/organs/v06/views/Left_kidney_bend_v06.mp4) · [下載 Blender 套件](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/archive/refs/heads/downloads/q49-skin-v06.zip) |
 
 [全部模型版本、單件器官和圖冊](assets/) · [素材與署名](ASSETS.md) · [審查與貢獻](CONTRIBUTING.md)

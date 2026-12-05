@@ -4,12 +4,12 @@
 
 | 目前的模型 | 看外觀與實測 | 下載 |
 | --- | --- | --- |
-| [M 型 v13](m-dragon/v13/)　180 cm | [角色預覽](m-dragon/v13/views/Dragon_M_v13_Preview.png) · [白模與器官穿模複驗](m-dragon/reviews/v13-surface/) · [左腎壓放](m-dragon/v13/views/Dragon_M_v13_Pressure.png) | [完整 ZIP](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/archive/refs/heads/downloads/m-dragon-v13.zip) · [Blender 總裝](m-dragon/v13/Dragon_M_v13.blend) |
+| [M 型 v14](m-dragon/v14/)　180 cm | [修形前後](m-dragon/v14/views/Comparison.png) · [白模](m-dragon/v14/views/White_Model.png) · [骨架內皮](m-dragon/v14/views/Collision_Skin.png) | [完整 Blender ZIP](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/archive/refs/heads/downloads/m-dragon-v14.zip) |
 | [Q 型 v49／v06](q-dragon/v49/organs/v06/)　90 cm | [五視角預覽](q-dragon/v49/organs/v06/views/Skin_poses_v06.png) · [彎腰壓放短片](q-dragon/v49/organs/v06/views/Left_kidney_bend_v06.mp4) | [完整 ZIP](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/archive/refs/heads/downloads/q49-skin-v06.zip) · [Blender 總裝](q-dragon/v49/organs/v06/systems/GPT_Dragon_Q_v49_SkinContainment_v06.blend) |
 
-## 大型 M 型
+## 大型 M 型的歷次模型
 
-[操作說明](m-dragon/v13/) · [104 件部件與 10 組系統](m-dragon/v13/Components.md) · [獨立器官六面圖冊](m-dragon/v13/views/Dragon_M_v13_Atlas.pdf)
+[v13 操作說明](m-dragon/v13/) · [104 件部件與 10 組系統](m-dragon/v13/Components.md) · [獨立器官六面圖冊](m-dragon/v13/views/Dragon_M_v13_Atlas.pdf)
 
 [穿衣外觀六面](m-dragon/reviews/v13-surface/figures/Dressed.png) · [白模、內皮與器官疊圖](m-dragon/reviews/v13-surface/figures/Layers.png) · [十系統六面圖冊](m-dragon/reviews/v13-surface/figures/Organ_Systems.pdf)
 
