@@ -6,7 +6,9 @@ import bpy
 import numpy as np
 from mathutils import Quaternion
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from form import step, puff, hip_lining, throat, pharynx, diaphragm, liver, trachea
+from wing_openings import finish_openings
+from diaphragm_clearance import set_clearance
+from form import step, puff, hip_lining, throat, pharynx, diaphragm, liver, trachea, vessel, vascular_parameters
 
 output = Path(sys.argv[sys.argv.index('--') + 1]).resolve()
 sc = bpy.context.scene
@@ -61,6 +63,8 @@ for side in 'LR':
     fit(objs['Sleeve_Puff.' + side], puff)
 for code, fn in dict(H09=hip_lining, A04=diaphragm, A05=trachea, E09=liver, D09=throat, D08=pharynx).items():
     fit(org[code], fn)
+for code in [*vascular_parameters, "B10"]:
+    fit(org[code], lambda v, code=code: vessel(v, code))
 
 
 def dye(names, rgb, label):
@@ -165,5 +169,7 @@ for side, sign in [('L', 1), ('R', -1)]:
     mod.operation, mod.solver, mod.object = 'DIFFERENCE', 'EXACT', cut
 sc['M14 revision'] = 'Bare-body folds, tailored sleeves and bodice, wing sockets and sheets, thoracoabdominal fit'
 sc['M14 poses'] = '1 stand / 25 sit / 49 bow / 73 fold / 97 stand / 97–147 kidney probe'
+finish_openings(objs['Bodice'])
+set_clearance(org['A04'],1.75)
 print('SAVING', flush=True)
 bpy.ops.wm.save_as_mainfile(filepath=str(output), compress=True, relative_remap=False)

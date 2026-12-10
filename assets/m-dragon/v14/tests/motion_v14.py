@@ -27,6 +27,7 @@ for fr in range(int(first),int(last)+1):
         if fr in (1,25,49,73):r['body_inner']=e.check(body,i)
     else:
         r['pairs']={n+'/'+k:e.check(ms[n],ms[k]) for n in cloth for k in wing+spar}
+        r['bodice_body']=e.check(ms['Body'],ms['Bodice'])
         r['root']={s:e.check(ms[socket[j]],ms[spar[j]]) for j,s in enumerate('LR')}
         if fr in (1,25,49,73,97):
             r['sheet']={}

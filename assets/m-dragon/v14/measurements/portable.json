@@ -1,0 +1,17 @@
+{
+ "organs": 104,
+ "bones": 30,
+ "mesh_pose_comparisons": 112,
+ "mismatches": [],
+ "libraries": {
+  "//base/Dragon_M_v13.blend": 98329501,
+  "//base/Fit_A04.blend": 3341056,
+  "//base/Fit_E09.blend": 2038871,
+  "//base/Fit_H09.blend": 9810552,
+  "//base/Fit_Thorax.blend": 4216810
+ },
+ "packed_images": {
+  "lace_rose.png": "1652548ce516939bd2cc17e96acd704955f20e41ac5fb9f66d5abfb67b342b66",
+  "scale_net.png": "d2ec6fdc6a5570ac873ed7c5795b9018f66465df90443faf7f3887c5187f7436"
+ }
+}

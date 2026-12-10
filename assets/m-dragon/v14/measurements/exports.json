@@ -1,0 +1,626 @@
+{
+ "A01": {
+  "triangles": 386903,
+  "max_axis_error_mm": 3.725290298461914e-06,
+  "rebuilt": false,
+  "name": "A01 | 心臟"
+ },
+ "A02": {
+  "triangles": 88748,
+  "max_axis_error_mm": 1.862645149230957e-06,
+  "rebuilt": false,
+  "name": "A02 | 左肺"
+ },
+ "A03": {
+  "triangles": 119509,
+  "max_axis_error_mm": 3.725290298461914e-06,
+  "rebuilt": false,
+  "name": "A03 | 右肺"
+ },
+ "A04": {
+  "triangles": 137024,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": true,
+  "name": "A04 | 橫膈膜"
+ },
+ "A05": {
+  "triangles": 28774,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": true,
+  "name": "A05 | 氣管"
+ },
+ "A06": {
+  "triangles": 11856,
+  "max_axis_error_mm": 9.313225746154785e-07,
+  "rebuilt": false,
+  "name": "A06 | 左主支氣管"
+ },
+ "A07": {
+  "triangles": 13276,
+  "max_axis_error_mm": 9.313225746154785e-07,
+  "rebuilt": false,
+  "name": "A07 | 右主支氣管"
+ },
+ "A08": {
+  "triangles": 9420,
+  "max_axis_error_mm": 1.862645149230957e-06,
+  "rebuilt": false,
+  "name": "A08 | 心包"
+ },
+ "A09": {
+  "triangles": 204002,
+  "max_axis_error_mm": 1.862645149230957e-06,
+  "rebuilt": false,
+  "name": "A09 | 左胸膜與胸膜腔"
+ },
+ "A10": {
+  "triangles": 206268,
+  "max_axis_error_mm": 3.725290298461914e-06,
+  "rebuilt": false,
+  "name": "A10 | 右胸膜與胸膜腔"
+ },
+ "B01": {
+  "triangles": 7916,
+  "max_axis_error_mm": 3.725290298461914e-06,
+  "rebuilt": false,
+  "name": "B01 | 主動脈"
+ },
+ "B02": {
+  "triangles": 1196,
+  "max_axis_error_mm": 4.6566128730773926e-07,
+  "rebuilt": false,
+  "name": "B02 | 上腔靜脈"
+ },
+ "B03": {
+  "triangles": 4750,
+  "max_axis_error_mm": 9.313225746154785e-07,
+  "rebuilt": false,
+  "name": "B03 | 下腔靜脈"
+ },
+ "B04": {
+  "triangles": 2604,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "B04 | 肺動脈幹"
+ },
+ "B05": {
+  "triangles": 28376,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": true,
+  "name": "B05 | 左肺動脈"
+ },
+ "B06": {
+  "triangles": 21468,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": true,
+  "name": "B06 | 右肺動脈"
+ },
+ "B07": {
+  "triangles": 11274,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": true,
+  "name": "B07 | 左肺靜脈組"
+ },
+ "B08": {
+  "triangles": 12270,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": true,
+  "name": "B08 | 右肺靜脈組"
+ },
+ "B09": {
+  "triangles": 11866,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": true,
+  "name": "B09 | 冠狀血管網"
+ },
+ "B10": {
+  "triangles": 88958,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": true,
+  "name": "B10 | 組織微血管床樣板"
+ },
+ "B11": {
+  "triangles": 54148,
+  "max_axis_error_mm": 1.862645149230957e-06,
+  "rebuilt": false,
+  "name": "B11 | 肝門靜脈"
+ },
+ "C01": {
+  "triangles": 90812,
+  "max_axis_error_mm": 9.313225746154785e-07,
+  "rebuilt": false,
+  "name": "C01 | 左腎"
+ },
+ "C02": {
+  "triangles": 80573,
+  "max_axis_error_mm": 9.313225746154785e-07,
+  "rebuilt": false,
+  "name": "C02 | 右腎"
+ },
+ "C03": {
+  "triangles": 4124,
+  "max_axis_error_mm": 9.313225746154785e-07,
+  "rebuilt": false,
+  "name": "C03 | 左輸尿管"
+ },
+ "C04": {
+  "triangles": 3848,
+  "max_axis_error_mm": 9.313225746154785e-07,
+  "rebuilt": false,
+  "name": "C04 | 右輸尿管"
+ },
+ "C05": {
+  "triangles": 7232,
+  "max_axis_error_mm": 1.862645149230957e-06,
+  "rebuilt": false,
+  "name": "C05 | 膀胱"
+ },
+ "C06": {
+  "triangles": 4416,
+  "max_axis_error_mm": 4.6566128730773926e-07,
+  "rebuilt": false,
+  "name": "C06 | 尿道"
+ },
+ "D01": {
+  "triangles": 1048,
+  "max_axis_error_mm": 2.3283064365386963e-07,
+  "rebuilt": false,
+  "name": "D01 | 舌"
+ },
+ "D02": {
+  "triangles": 4272,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": true,
+  "name": "D02 | 左腮腺"
+ },
+ "D03": {
+  "triangles": 4272,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": true,
+  "name": "D03 | 右腮腺"
+ },
+ "D04": {
+  "triangles": 312,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "D04 | 左下頷下腺"
+ },
+ "D05": {
+  "triangles": 312,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "D05 | 右下頷下腺"
+ },
+ "D06": {
+  "triangles": 314,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "D06 | 左舌下腺"
+ },
+ "D07": {
+  "triangles": 328,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "D07 | 右舌下腺"
+ },
+ "D08": {
+  "triangles": 48090,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": true,
+  "name": "D08 | 咽"
+ },
+ "D09": {
+  "triangles": 1156,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": true,
+  "name": "D09 | 食道"
+ },
+ "D10": {
+  "triangles": 108004,
+  "max_axis_error_mm": 1.862645149230957e-06,
+  "rebuilt": false,
+  "name": "D10 | 胃"
+ },
+ "E01": {
+  "triangles": 4656,
+  "max_axis_error_mm": 1.862645149230957e-06,
+  "rebuilt": false,
+  "name": "E01 | 十二指腸"
+ },
+ "E02": {
+  "triangles": 10714,
+  "max_axis_error_mm": 7.450580596923828e-06,
+  "rebuilt": false,
+  "name": "E02 | 空腸"
+ },
+ "E03": {
+  "triangles": 12284,
+  "max_axis_error_mm": 3.725290298461914e-06,
+  "rebuilt": false,
+  "name": "E03 | 迴腸"
+ },
+ "E04": {
+  "triangles": 10152,
+  "max_axis_error_mm": 4.6566128730773926e-07,
+  "rebuilt": false,
+  "name": "E04 | 盲腸"
+ },
+ "E05": {
+  "triangles": 1748,
+  "max_axis_error_mm": 9.313225746154785e-07,
+  "rebuilt": false,
+  "name": "E05 | 闌尾"
+ },
+ "E06": {
+  "triangles": 18514,
+  "max_axis_error_mm": 7.450580596923828e-06,
+  "rebuilt": false,
+  "name": "E06 | 結腸"
+ },
+ "E07": {
+  "triangles": 7484,
+  "max_axis_error_mm": 9.313225746154785e-07,
+  "rebuilt": false,
+  "name": "E07 | 直腸"
+ },
+ "E08": {
+  "triangles": 4716,
+  "max_axis_error_mm": 9.313225746154785e-07,
+  "rebuilt": false,
+  "name": "E08 | 肛管與括約區"
+ },
+ "E09": {
+  "triangles": 93303,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": true,
+  "name": "E09 | 肝臟"
+ },
+ "E10": {
+  "triangles": 8312,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "E10 | 膽囊"
+ },
+ "E11": {
+  "triangles": 13622,
+  "max_axis_error_mm": 1.862645149230957e-06,
+  "rebuilt": false,
+  "name": "E11 | 胰臟"
+ },
+ "E12": {
+  "triangles": 11634,
+  "max_axis_error_mm": 9.313225746154785e-07,
+  "rebuilt": false,
+  "name": "E12 | 肝外膽道"
+ },
+ "E13": {
+  "triangles": 15680,
+  "max_axis_error_mm": 1.862645149230957e-06,
+  "rebuilt": false,
+  "name": "E13 | 主胰管"
+ },
+ "F01": {
+  "triangles": 383026,
+  "max_axis_error_mm": 3.725290298461914e-06,
+  "rebuilt": false,
+  "name": "F01 | 腦"
+ },
+ "F02": {
+  "triangles": 1456,
+  "max_axis_error_mm": 1.4551915228366852e-08,
+  "rebuilt": false,
+  "name": "F02 | 脊髓"
+ },
+ "F03": {
+  "triangles": 362496,
+  "max_axis_error_mm": 1.862645149230957e-06,
+  "rebuilt": false,
+  "name": "F03 | 自主神經路徑"
+ },
+ "F04": {
+  "triangles": 2328,
+  "max_axis_error_mm": 2.3283064365386963e-07,
+  "rebuilt": false,
+  "name": "F04 | 腦垂體"
+ },
+ "F05": {
+  "triangles": 1160,
+  "max_axis_error_mm": 1.1641532182693481e-07,
+  "rebuilt": false,
+  "name": "F05 | 松果體"
+ },
+ "F06": {
+  "triangles": 2496,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "F06 | 甲狀腺"
+ },
+ "F07": {
+  "triangles": 1748,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "F07 | 左上副甲狀腺"
+ },
+ "F08": {
+  "triangles": 1748,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "F08 | 左下副甲狀腺"
+ },
+ "F09": {
+  "triangles": 1748,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "F09 | 右上副甲狀腺"
+ },
+ "F10": {
+  "triangles": 1748,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "F10 | 右下副甲狀腺"
+ },
+ "F11": {
+  "triangles": 4828,
+  "max_axis_error_mm": 4.6566128730773926e-07,
+  "rebuilt": false,
+  "name": "F11 | 左腎上腺"
+ },
+ "F12": {
+  "triangles": 3126,
+  "max_axis_error_mm": 2.3283064365386963e-07,
+  "rebuilt": false,
+  "name": "F12 | 右腎上腺"
+ },
+ "G01": {
+  "triangles": 51150,
+  "max_axis_error_mm": 4.6566128730773926e-07,
+  "rebuilt": false,
+  "name": "G01 | 喉"
+ },
+ "G02": {
+  "triangles": 5396,
+  "max_axis_error_mm": 9.313225746154785e-07,
+  "rebuilt": false,
+  "name": "G02 | 左眼球"
+ },
+ "G03": {
+  "triangles": 5396,
+  "max_axis_error_mm": 9.313225746154785e-07,
+  "rebuilt": false,
+  "name": "G03 | 右眼球"
+ },
+ "G04": {
+  "triangles": 7648,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "G04 | 左內耳"
+ },
+ "G05": {
+  "triangles": 7648,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "G05 | 右內耳"
+ },
+ "G06": {
+  "triangles": 1570,
+  "max_axis_error_mm": 4.6566128730773926e-07,
+  "rebuilt": false,
+  "name": "G06 | 左鼻腔與嗅區"
+ },
+ "G07": {
+  "triangles": 69252,
+  "max_axis_error_mm": 4.6566128730773926e-07,
+  "rebuilt": false,
+  "name": "G07 | 右鼻腔與嗅區"
+ },
+ "G08": {
+  "triangles": 546812,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": true,
+  "name": "G08 | 皮膚功能層"
+ },
+ "G09": {
+  "triangles": 27600,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "G09 | 汗腺樣單元"
+ },
+ "G10": {
+  "triangles": 4564,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "G10 | 左耳道與中耳傳音單元"
+ },
+ "G11": {
+  "triangles": 4564,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "G11 | 右耳道與中耳傳音單元"
+ },
+ "G12": {
+  "triangles": 6568,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "G12 | 左淚腺"
+ },
+ "G13": {
+  "triangles": 6612,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "G13 | 右淚腺"
+ },
+ "G14": {
+  "triangles": 39674,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "G14 | 左淚囊與淚小管"
+ },
+ "G15": {
+  "triangles": 39708,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": true,
+  "name": "G15 | 右淚囊與淚小管"
+ },
+ "G16": {
+  "triangles": 7840,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "G16 | 左鼻淚管"
+ },
+ "G17": {
+  "triangles": 7840,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "G17 | 右鼻淚管"
+ },
+ "G18": {
+  "triangles": 7840,
+  "max_axis_error_mm": 9.313225746154785e-07,
+  "rebuilt": false,
+  "name": "G18 | 左耳咽管"
+ },
+ "G19": {
+  "triangles": 7840,
+  "max_axis_error_mm": 9.313225746154785e-07,
+  "rebuilt": false,
+  "name": "G19 | 右耳咽管"
+ },
+ "H01": {
+  "triangles": 12882,
+  "max_axis_error_mm": 9.313225746154785e-07,
+  "rebuilt": false,
+  "name": "H01 | 脾臟"
+ },
+ "H02": {
+  "triangles": 3130,
+  "max_axis_error_mm": 9.313225746154785e-07,
+  "rebuilt": false,
+  "name": "H02 | 胸腺"
+ },
+ "H03": {
+  "triangles": 87276,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "H03 | 淋巴結樣板"
+ },
+ "H04": {
+  "triangles": 29568,
+  "max_axis_error_mm": 9.313225746154785e-07,
+  "rebuilt": false,
+  "name": "H04 | 淋巴管網"
+ },
+ "H05": {
+  "triangles": 84320,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": true,
+  "name": "H05 | 紅骨髓樣板"
+ },
+ "H06": {
+  "triangles": 663890,
+  "max_axis_error_mm": 3.725290298461914e-06,
+  "rebuilt": false,
+  "name": "H06 | 胸廓與體腔定位樣板"
+ },
+ "H07": {
+  "triangles": 78356,
+  "max_axis_error_mm": 2.3283064365386963e-07,
+  "rebuilt": false,
+  "name": "H07 | 肌束與肌腱樣板"
+ },
+ "H08": {
+  "triangles": 237520,
+  "max_axis_error_mm": 3.725290298461914e-06,
+  "rebuilt": false,
+  "name": "H08 | 肋間肌樣板"
+ },
+ "H09": {
+  "triangles": 398025,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": true,
+  "name": "H09 | 腹膜與腸繫膜定位件"
+ },
+ "J01": {
+  "triangles": 3580,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": true,
+  "name": "J01 | 左翼根承力單元"
+ },
+ "J02": {
+  "triangles": 3580,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": true,
+  "name": "J02 | 右翼根承力單元"
+ },
+ "J03": {
+  "triangles": 4496,
+  "max_axis_error_mm": 7.450580596923828e-06,
+  "rebuilt": false,
+  "name": "J03 | 左翼膜功能層"
+ },
+ "J04": {
+  "triangles": 4496,
+  "max_axis_error_mm": 7.450580596923828e-06,
+  "rebuilt": false,
+  "name": "J04 | 右翼膜功能層"
+ },
+ "J05": {
+  "triangles": 3580,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "J05 | 尾根承力單元"
+ },
+ "J06": {
+  "triangles": 4288,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "J06 | 龍尾魔力器官預留件"
+ },
+ "J07": {
+  "triangles": 1984,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "J07 | 左角根定位件"
+ },
+ "J08": {
+  "triangles": 1984,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "J08 | 右角根定位件"
+ },
+ "R01": {
+  "triangles": 6508,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "R01 | 左卵巢"
+ },
+ "R02": {
+  "triangles": 6508,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "R02 | 右卵巢"
+ },
+ "R03": {
+  "triangles": 14504,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "R03 | 左子宮管"
+ },
+ "R04": {
+  "triangles": 14504,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": false,
+  "name": "R04 | 右子宮管"
+ },
+ "R05": {
+  "triangles": 65206,
+  "max_axis_error_mm": 1.862645149230957e-06,
+  "rebuilt": false,
+  "name": "R05 | 子宮"
+ },
+ "R06": {
+  "triangles": 9408,
+  "max_axis_error_mm": 4.6566128730773926e-07,
+  "rebuilt": false,
+  "name": "R06 | 陰道"
+ }
+}

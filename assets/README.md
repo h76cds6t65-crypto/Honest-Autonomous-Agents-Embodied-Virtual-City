@@ -4,7 +4,7 @@
 
 | 目前的模型 | 看外觀與實測 | 下載 |
 | --- | --- | --- |
-| [M 型 v14](m-dragon/v14/)　180 cm | [修形前後](m-dragon/v14/views/Comparison.png) · [白模](m-dragon/v14/views/White_Model.png) · [骨架內皮](m-dragon/v14/views/Collision_Skin.png) | [完整 Blender ZIP](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/archive/refs/heads/downloads/m-dragon-v14.zip) |
+| [M 型 v14](m-dragon/v14/)　180 cm | [外觀與分層](m-dragon/v14/views/Layers.png) · [104 件部件](m-dragon/v14/Components.md) · [實測與已知問題](m-dragon/v14/Review.md) | [完整 Blender ZIP](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/archive/refs/heads/downloads/m-dragon-v14.zip) |
 | [Q 型 v49／v06](q-dragon/v49/organs/v06/)　90 cm | [五視角預覽](q-dragon/v49/organs/v06/views/Skin_poses_v06.png) · [彎腰壓放短片](q-dragon/v49/organs/v06/views/Left_kidney_bend_v06.mp4) | [完整 ZIP](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/archive/refs/heads/downloads/q49-skin-v06.zip) · [Blender 總裝](q-dragon/v49/organs/v06/systems/GPT_Dragon_Q_v49_SkinContainment_v06.blend) |
 
 ## 大型 M 型的歷次模型

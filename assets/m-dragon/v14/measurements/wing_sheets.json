@@ -1,0 +1,122 @@
+{
+ "1": {
+  "M14 | Wing collision sheet.L": {
+   "area_over_4mm": 0.0,
+   "blender_two_sided": true,
+   "hits_positive_negative": [
+    346,
+    346
+   ],
+   "max_mm": 0.005110402980790241,
+   "median_mm": 0.0,
+   "rays_per_side": 346
+  },
+  "M14 | Wing collision sheet.R": {
+   "area_over_4mm": 0.0,
+   "blender_two_sided": true,
+   "hits_positive_negative": [
+    346,
+    346
+   ],
+   "max_mm": 0.004527330020209774,
+   "median_mm": 0.0,
+   "rays_per_side": 346
+  }
+ },
+ "25": {
+  "M14 | Wing collision sheet.L": {
+   "area_over_4mm": 0.0,
+   "blender_two_sided": true,
+   "hits_positive_negative": [
+    346,
+    346
+   ],
+   "max_mm": 0.0035138000384904444,
+   "median_mm": 0.0,
+   "rays_per_side": 346
+  },
+  "M14 | Wing collision sheet.R": {
+   "area_over_4mm": 0.0,
+   "blender_two_sided": true,
+   "hits_positive_negative": [
+    346,
+    346
+   ],
+   "max_mm": 0.005244383373792516,
+   "median_mm": 0.0,
+   "rays_per_side": 346
+  }
+ },
+ "49": {
+  "M14 | Wing collision sheet.L": {
+   "area_over_4mm": 0.0,
+   "blender_two_sided": true,
+   "hits_positive_negative": [
+    346,
+    346
+   ],
+   "max_mm": 0.005991123998683179,
+   "median_mm": 1.2165401130914688e-05,
+   "rays_per_side": 346
+  },
+  "M14 | Wing collision sheet.R": {
+   "area_over_4mm": 0.0,
+   "blender_two_sided": true,
+   "hits_positive_negative": [
+    346,
+    346
+   ],
+   "max_mm": 0.004535064817901002,
+   "median_mm": 1.4901161193847656e-05,
+   "rays_per_side": 346
+  }
+ },
+ "73": {
+  "M14 | Wing collision sheet.L": {
+   "area_over_4mm": 0.0,
+   "blender_two_sided": true,
+   "hits_positive_negative": [
+    346,
+    346
+   ],
+   "max_mm": 0.004589001036947593,
+   "median_mm": 0.0,
+   "rays_per_side": 346
+  },
+  "M14 | Wing collision sheet.R": {
+   "area_over_4mm": 0.0,
+   "blender_two_sided": true,
+   "hits_positive_negative": [
+    346,
+    346
+   ],
+   "max_mm": 0.004629299382941099,
+   "median_mm": 0.0,
+   "rays_per_side": 346
+  }
+ },
+ "97": {
+  "M14 | Wing collision sheet.L": {
+   "area_over_4mm": 0.0,
+   "blender_two_sided": true,
+   "hits_positive_negative": [
+    346,
+    346
+   ],
+   "max_mm": 0.005110402980790241,
+   "median_mm": 0.0,
+   "rays_per_side": 346
+  },
+  "M14 | Wing collision sheet.R": {
+   "area_over_4mm": 0.0,
+   "blender_two_sided": true,
+   "hits_positive_negative": [
+    346,
+    346
+   ],
+   "max_mm": 0.004527330020209774,
+   "median_mm": 0.0,
+   "rays_per_side": 346
+  }
+ }
+}
