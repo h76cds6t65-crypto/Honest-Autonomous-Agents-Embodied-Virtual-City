@@ -1,5 +1,5 @@
 """Store the editable master and its larger mesh libraries with relative paths."""
-import os, sys
+import os, sys, shutil
 from pathlib import Path
 import bpy
 import numpy as np
@@ -11,11 +11,12 @@ if Path(bpy.data.filepath).resolve() != full:
 sc = bpy.context.scene
 org = {o['component_id']:o for o in sc.objects if o.get('component_id')}
 assert len(org) == 104 and len(sc.objects['M13_Rig'].data.bones) == 30
-changed = {'Body', 'Sleeve_Puff.L', 'Sleeve_Puff.R', *(org[c].name for c in ['A04','A05','E09','H09','D08','D09'])}
+thoracic = ['A05','D09','B05','B06','B07','B08','B09','B10']
+changed = {'Body', 'Sleeve_Puff.L', 'Sleeve_Puff.R', *(org[c].name for c in ['A04','E09','H09','D08',*thoracic])}
 (release / 'base').mkdir(exist_ok=True, parents=True)
 basefile = release / 'base' / base.name
 if not basefile.exists():
-    os.link(base, basefile)
+    shutil.copyfile(base, basefile)
 with bpy.data.libraries.load(str(basefile), link=True) as (src, dst):
     available = set(src.meshes)
     groups = {}
@@ -37,7 +38,17 @@ for code in ['H09','A04','E09']:
     with bpy.data.libraries.load(str(path), link=True) as (src, dst):
         dst.meshes = [name]
     o.data = dst.meshes[0]
-assert {Path(lib.filepath).name for lib in bpy.data.libraries} == {basefile.name,'Fit_A04.blend','Fit_E09.blend','Fit_H09.blend'}
+path = release / 'base' / 'Fit_Thorax.blend'
+for code in thoracic:
+    org[code].data.name = 'M14 rest | ' + code
+if not path.exists():
+    bpy.data.libraries.write(str(path), {org[c].data for c in thoracic}, compress=True)
+with bpy.data.libraries.load(str(path), link=True) as (src, dst):
+    dst.meshes = ['M14 rest | ' + code for code in thoracic]
+for code, datablock in zip(thoracic, dst.meshes):
+    assert datablock is not None
+    org[code].data = datablock
+assert {Path(lib.filepath).name for lib in bpy.data.libraries} == {basefile.name,'Fit_A04.blend','Fit_E09.blend','Fit_H09.blend','Fit_Thorax.blend'}
 for lib in bpy.data.libraries:
     lib.filepath = '//base/' + Path(lib.filepath).name
 # save_as_mainfile retains the ordinary UI screens, scene selection and view-layer visibility

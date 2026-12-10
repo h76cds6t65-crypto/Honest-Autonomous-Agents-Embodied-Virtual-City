@@ -2,6 +2,8 @@
 
 每個編號的網格有物件級的來源和用途。人體基準經非均勻縮放、分側、局部定位及必要的管腔／功能樣板加工，再依 v49 的實際體形裝配。[逐物件來源表](src/component_geometry.json)
 
+大型 M 型的外觀起點是 Opus 製作的 Dragon_Large_v12b。專案的 v13 將 Q 型器官配到 M 型身體，v14 再修整白模、服裝、翼及內部配置。[大型模型 v13 的原始交接](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/tree/main/assets/m-dragon/v13)
+
 ## HuBMAP Human Reference Atlas
 
 以下七項 Visible Human 女性參考器官由 Kristen Browne、Heidi Schlehlein 製作，來源標示 CC BY 4.0。Q 型衍生檔保留有用的原始分區，並加入裝配轉換及專案的功能幾何。[授權全文](https://creativecommons.org/licenses/by/4.0/)
