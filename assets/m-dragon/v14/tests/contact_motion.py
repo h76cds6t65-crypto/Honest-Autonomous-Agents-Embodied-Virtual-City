@@ -6,6 +6,7 @@ from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from core import geo
+from kidney_seam_check import Seam
 from meshcheck import Engine,Mesh,controls
 args=sys.argv[sys.argv.index('--')+1:]
 native,lib,cc,out=map(Path,args[:4]);first,last=map(int,args[4:6])
@@ -31,10 +32,18 @@ bpy.ops.wm.read_factory_settings(use_empty=True)
 with bpy.data.libraries.load(str(native.resolve())) as(src,dst):
     names=[n for n in src.objects if n.startswith('M13 ') and ' | ' in n and len(n.split(' | ')[0])==7 and n[5:7].isdigit() and n[4:7] not in wall_exceptions]
     assert len(names)==98,len(names)
+    if args[6:]:
+        selected = set(args[6:])
+        names = [name for name in names if name[4:7] in selected]
+        assert {name[4:7] for name in names} == selected
     dst.objects=[*names,wallname]
 sc=bpy.context.scene
 for o in bpy.data.objects:sc.collection.objects.link(o)
 sc.render.use_simplify=True;sc.render.simplify_subdivision=2
+seam = None
+check_seam = set(args[6:]) == {'C02'}
+if check_seam:
+    (out/'seam').mkdir(exist_ok=True)
 for frame in range(first,last+1):
     sc.frame_set(frame)
     dg=bpy.context.evaluated_depsgraph_get();w,g,_=geo(bpy.data.objects[wallname],dg)
@@ -43,6 +52,11 @@ for frame in range(first,last+1):
     for name in sorted(names):
         o=bpy.data.objects[name];assert o['policy']=='inner_wall'
         v,f,_=geo(o,dg)
+        if check_seam:
+            if seam is None:
+                seam = Seam(f)
+            measured = seam.measure(v, f)
+            (out/'seam'/f'{frame:03d}.json').write_text(json.dumps(measured)+'\n')
         cross=eng.check(Mesh(eng,v,f),wall)
         indices=np.empty(len(v),'i')
         count=reps(len(v),len(f),f.ctypes.data,indices.ctypes.data)

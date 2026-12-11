@@ -5,6 +5,8 @@ import sys
 from pathlib import Path
 
 import bpy
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from core import geo
 
 base = Path(sys.argv[sys.argv.index('--') + 1]).resolve()
 
@@ -28,6 +30,7 @@ objects = {obj['component_id']: obj for obj in character.objects if obj.get('com
 assert len(objects) == len([obj for obj in character.objects if obj.get('component_id')]) == 104
 assert len(character.objects['M13_Rig'].data.bones) == 30
 assert objects['A04']['M14 diaphragm guard, local mm'] == 1.75
+assert len(objects['C02'].data.polygons) == 80574 and objects['C02'].get('M14 | right kidney closed patch')
 assert character.objects['Bodice'].modifiers.get('M14 | Open fabric edges')
 libraries = dependencies(base)
 assert set(libraries) == {'base/' + name + '.blend' for name in
@@ -36,12 +39,26 @@ textures = {img.name: hashlib.sha256(img.packed_file.data).hexdigest()
             for img in bpy.data.images if img.type == 'IMAGE' and img.packed_file}
 assert {'lace_rose.png', 'scale_net.png'} <= textures.keys()
 codes = set(objects)
+standing = json.loads((base/'measurements/right_kidney.json').read_text())['1']['world_mesh_sha256']
+
+def check_right_kidney(scene):
+    organ = next(o for o in scene.objects if o.get('component_id') == 'C02')
+    vertices, faces, slots = geo(organ)
+    assert len(vertices) == 40644 and len(faces) == 80574
+    digest = hashlib.sha256()
+    for data in (vertices, faces, slots):
+        digest.update(data.tobytes())
+    assert digest.hexdigest() == standing
+
+check_right_kidney(open_scene(base/'parts/C02.blend'))
 groups = {}
 for system in sorted((base / 'systems').glob('*.blend')):
     scene = open_scene(system)
     ids = sorted(obj['component_id'] for obj in scene.objects)
     assert ids == sorted(c for c in codes if c.startswith(system.stem))
     assert dependencies(base) == ['parts/' + c + '.blend' for c in ids]
+    if system.stem == 'C':
+        check_right_kidney(scene)
     groups[system.stem] = len(ids)
 assert len(groups) == 10 and sum(groups.values()) == len(codes)
-print(json.dumps(dict(parts=len(codes), bones=30, libraries=libraries, textures=textures, systems=groups)))
+print(json.dumps(dict(parts=len(codes), bones=30, libraries=libraries, textures=textures, systems=groups, right_kidney_standing_sha256=standing)))

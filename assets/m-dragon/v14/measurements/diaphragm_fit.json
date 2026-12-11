@@ -1,0 +1,88 @@
+{
+ "materials": {
+  "0": "muscle",
+  "1": "lining"
+ },
+ "frames": {
+  "1": {
+   "before_contact": {
+    "crossing_inner_wall": 1666,
+    "within_island_pairs": 274,
+    "between_island_pairs": 3107,
+    "within_island_by_material": {
+     "0/0": 186,
+     "1/1": 88
+    }
+   },
+   "contact": {
+    "crossing_inner_wall": 0,
+    "within_island_pairs": 27424,
+    "between_island_pairs": 22817,
+    "within_island_by_material": {
+     "0/0": 16262,
+     "1/1": 11162
+    }
+   }
+  },
+  "25": {
+   "before_contact": {
+    "crossing_inner_wall": 1642,
+    "within_island_pairs": 264,
+    "between_island_pairs": 3076,
+    "within_island_by_material": {
+     "0/0": 193,
+     "1/1": 71
+    }
+   },
+   "contact": {
+    "crossing_inner_wall": 0,
+    "within_island_pairs": 29703,
+    "between_island_pairs": 25857,
+    "within_island_by_material": {
+     "0/0": 17113,
+     "1/1": 12590
+    }
+   }
+  },
+  "49": {
+   "before_contact": {
+    "crossing_inner_wall": 1719,
+    "within_island_pairs": 415,
+    "between_island_pairs": 3074,
+    "within_island_by_material": {
+     "0/0": 290,
+     "1/1": 125
+    }
+   },
+   "contact": {
+    "crossing_inner_wall": 0,
+    "within_island_pairs": 35116,
+    "between_island_pairs": 29090,
+    "within_island_by_material": {
+     "0/0": 19887,
+     "1/1": 15229
+    }
+   }
+  },
+  "73": {
+   "before_contact": {
+    "crossing_inner_wall": 1666,
+    "within_island_pairs": 274,
+    "between_island_pairs": 3107,
+    "within_island_by_material": {
+     "0/0": 186,
+     "1/1": 88
+    }
+   },
+   "contact": {
+    "crossing_inner_wall": 0,
+    "within_island_pairs": 13564,
+    "between_island_pairs": 15281,
+    "within_island_by_material": {
+     "0/0": 10355,
+     "1/1": 3209
+    }
+   }
+  }
+ }
+}

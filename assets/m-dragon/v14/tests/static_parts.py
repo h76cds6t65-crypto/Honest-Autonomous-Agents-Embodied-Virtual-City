@@ -89,26 +89,27 @@ for code in sorted(meta):
 folder=package/'systems'
 folder.mkdir(exist_ok=True)
 for group in 'ABCDEFGHJR':
-    empty()
-    sc=bpy.context.scene
-    sc.name='M14 system '+group
-    lo,hi=[],[]
-    codes=[k for k in sorted(meta) if k.startswith(group)]
-    for code in codes:
-        o,=load_objects(file_part(code),True)
-        sc.collection.objects.link(o)
-
-        v=np.load(cache/'organs/1'/(code+'.npz'))['v']
-        lo.append(v.min(0));hi.append(v.max(0))
-    for lib in bpy.data.libraries:
-        lib.filepath='//../parts/'+Path(lib.filepath).name
-    low,high=np.min(lo,0),np.max(hi,0)
-    frame_view((low+high)*.5,(high-low).max())
     path=folder/(group+'.blend')
-    bpy.context.preferences.filepaths.save_version=0
-    bpy.ops.wm.save_as_mainfile(filepath=str(path),compress=True,relative_remap=False)
+    codes=[k for k in sorted(meta) if k.startswith(group)]
+    if not path.exists():
+        empty()
+        sc=bpy.context.scene
+        sc.name='M14 system '+group
+        lo,hi=[],[]
+        for code in codes:
+            o,=load_objects(file_part(code),True)
+            sc.collection.objects.link(o)
+            v=np.load(cache/'organs/1'/(code+'.npz'))['v']
+            lo.append(v.min(0));hi.append(v.max(0))
+        for lib in bpy.data.libraries:
+            lib.filepath='//../parts/'+Path(lib.filepath).name
+        low,high=np.min(lo,0),np.max(hi,0)
+        frame_view((low+high)*.5,(high-low).max())
+        bpy.context.preferences.filepaths.save_version=0
+        bpy.ops.wm.save_as_mainfile(filepath=str(path),compress=True,relative_remap=False)
     bpy.ops.wm.open_mainfile(filepath=str(path),load_ui=False)
     assert sorted(o['component_id'] for o in bpy.context.scene.objects)==codes
+    assert sorted(lib.filepath for lib in bpy.data.libraries)==['//../parts/'+c+'.blend' for c in codes]
     for o in bpy.context.scene.objects:
         code=o['component_id']
         a=np.load(cache/'organs/1'/(code+'.npz'))

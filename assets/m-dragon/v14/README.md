@@ -2,15 +2,17 @@
 
 [下載完整 Blender 套件](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/archive/refs/heads/downloads/m-dragon-v14.zip) · [選取 104 件部件與 10 組系統](Components.md) · [實測結果與已知穿模](Review.md)
 
-![同鏡位比較 v13 與 v14 的翼根、後袖與裙裝](views/Comparison.png)
+![M 型龍娘的穿衣外觀、獨立白模，以及內皮包覆器官的側視圖](views/Overview.png)
 
 這是《自成之境》的 180 公分龍娘，以 Opus 的大型角色為基底。銀白長髮、紫翼和黑白裙裝沿用原設計。v14 收短後袖，在上衣兩側剪出隨骨架活動的翼根開口，並修順膝後、臀部、唇內和趾間的折痕。Q 型的 104 件器官、功能層與龍體結構已依大型身體重新裝配。
 
 | 想看哪一層 | 預覽 |
 | --- | --- |
-| 白模與穿衣外觀 | [白模六面](views/White_Model.png) · [穿衣六面](views/Dressed.png) |
+| 白模與穿衣外觀 | [白模六面](views/White_Model.png) · [穿衣六面](views/Dressed.png) · [翼根與裙裝修形前後](views/Comparison.png) · [白模自交位置](views/White_Intersections.png) |
 | 內皮怎麼包住器官 | [同鏡位分層](views/Layers.png) · [碰撞內皮與翼膜](views/Collision_Skin.png) |
 | 器官與系統 | [整體六面](views/Organ_Assembly.png) · [十系統六面圖冊](views/Organ_Systems.pdf) · [逐件六面圖](Components.md) |
+
+在這段 97 格動作中，98 件內部部件共完成 9,506 次內皮包覆檢查，錄得 31 對穿越內皮的三角面。白模與部分器官自身仍有摺面交叉，詳見[驗收與位置圖](Review.md)。
 
 ## 在 Blender 裡檢查
 
