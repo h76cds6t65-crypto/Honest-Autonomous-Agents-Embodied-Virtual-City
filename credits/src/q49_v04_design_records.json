@@ -1,0 +1,342 @@
+{
+ "A05": {
+  "name": "氣管",
+  "objects": [
+   {
+    "name": "Working_airway_wall_A05",
+    "role": "airway_wall",
+    "source": "Q49 original geometry"
+   }
+  ]
+ },
+ "A06": {
+  "name": "左主支氣管",
+  "objects": [
+   {
+    "name": "Working_airway_wall_A06",
+    "role": "airway_wall",
+    "source": "Q49 original geometry"
+   }
+  ]
+ },
+ "A07": {
+  "name": "右主支氣管",
+  "objects": [
+   {
+    "name": "Working_airway_wall_A07",
+    "role": "airway_wall",
+    "source": "Q49 original geometry"
+   }
+  ]
+ },
+ "A09": {
+  "name": "左胸膜與胸膜腔",
+  "objects": [
+   {
+    "name": "Pleural_sac_with_hilar_reflection",
+    "role": "pleural_wall",
+    "source": "Native Q49/HuBMAP lung envelope with independently cut hilar reflection"
+   }
+  ]
+ },
+ "A10": {
+  "name": "右胸膜與胸膜腔",
+  "objects": [
+   {
+    "name": "Pleural_sac_with_hilar_reflection",
+    "role": "pleural_wall",
+    "source": "Native Q49/HuBMAP lung envelope with independently cut hilar reflection"
+   }
+  ]
+ },
+ "D10": {
+  "name": "胃",
+  "objects": [
+   {
+    "name": "Gastric_wall_with_cardia_and_pylorus",
+    "role": "gastric_wall",
+    "source": "BodyParts3D FJ2564 in native Q mount with original open inlet and outlet"
+   }
+  ]
+ },
+ "G12": {
+  "name": "左淚腺",
+  "objects": [
+   {
+    "name": "Lacrimal_gland_FJ1299",
+    "role": "lacrimal_gland",
+    "source": "BodyParts3D FJ1299 / CC BY 4.0 / registered to Q sclera"
+   },
+   {
+    "name": "Excretory_duct_1",
+    "role": "tear_duct",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Excretory_duct_2",
+    "role": "tear_duct",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Excretory_duct_3",
+    "role": "tear_duct",
+    "source": "Q49 original geometry"
+   }
+  ]
+ },
+ "G13": {
+  "name": "右淚腺",
+  "objects": [
+   {
+    "name": "Lacrimal_gland_FJ1350",
+    "role": "lacrimal_gland",
+    "source": "BodyParts3D FJ1350 / CC BY 4.0 / registered to Q sclera"
+   },
+   {
+    "name": "Excretory_duct_1",
+    "role": "tear_duct",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Excretory_duct_2",
+    "role": "tear_duct",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Excretory_duct_3",
+    "role": "tear_duct",
+    "source": "Q49 original geometry"
+   }
+  ]
+ },
+ "G14": {
+  "name": "左淚囊與淚小管",
+  "objects": [
+   {
+    "name": "Canaliculi_and_lacrimal_sac_wall",
+    "role": "tear_sac",
+    "source": "Q original branching wall with BodyParts3D FJ1309 aspect ratio"
+   }
+  ]
+ },
+ "G15": {
+  "name": "右淚囊與淚小管",
+  "objects": [
+   {
+    "name": "Canaliculi_and_lacrimal_sac_wall",
+    "role": "tear_sac",
+    "source": "Q original branching wall with BodyParts3D FJ1360 aspect ratio"
+   }
+  ]
+ },
+ "G16": {
+  "name": "左鼻淚管",
+  "objects": [
+   {
+    "name": "Nasolacrimal_duct_wall",
+    "role": "tear_duct",
+    "source": "Q original open wall with BodyParts3D FJ1302 aspect ratio"
+   }
+  ]
+ },
+ "G17": {
+  "name": "右鼻淚管",
+  "objects": [
+   {
+    "name": "Nasolacrimal_duct_wall",
+    "role": "tear_duct",
+    "source": "Q original open wall with BodyParts3D FJ1353 aspect ratio"
+   }
+  ]
+ },
+ "G18": {
+  "name": "左耳咽管",
+  "objects": [
+   {
+    "name": "Pharyngotympanic_wall",
+    "role": "auditory_tube",
+    "source": "Q49 original geometry"
+   }
+  ]
+ },
+ "G19": {
+  "name": "右耳咽管",
+  "objects": [
+   {
+    "name": "Pharyngotympanic_wall",
+    "role": "auditory_tube",
+    "source": "Q49 original geometry"
+   }
+  ]
+ },
+ "R01": {
+  "name": "左卵巢",
+  "objects": [
+   {
+    "name": "Cortical_follicle_1",
+    "role": "follicle",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Cortical_follicle_2",
+    "role": "follicle",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Cortical_follicle_3",
+    "role": "follicle",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Cortical_follicle_4",
+    "role": "follicle",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Cortical_follicle_5",
+    "role": "follicle",
+    "source": "Q49 original geometry"
+   }
+  ]
+ },
+ "R02": {
+  "name": "右卵巢",
+  "objects": [
+   {
+    "name": "Cortical_follicle_1",
+    "role": "follicle",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Cortical_follicle_2",
+    "role": "follicle",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Cortical_follicle_3",
+    "role": "follicle",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Cortical_follicle_4",
+    "role": "follicle",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Cortical_follicle_5",
+    "role": "follicle",
+    "source": "Q49 original geometry"
+   }
+  ]
+ },
+ "R03": {
+  "name": "左子宮管",
+  "objects": [
+   {
+    "name": "Uterine_tube_wall_L",
+    "role": "pelvic_wall",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Fimbrial_fold_1",
+    "role": "pelvic_fold",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Fimbrial_fold_2",
+    "role": "pelvic_fold",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Fimbrial_fold_3",
+    "role": "pelvic_fold",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Fimbrial_fold_4",
+    "role": "pelvic_fold",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Fimbrial_fold_5",
+    "role": "pelvic_fold",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Fimbrial_fold_6",
+    "role": "pelvic_fold",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Fimbrial_fold_7",
+    "role": "pelvic_fold",
+    "source": "Q49 original geometry"
+   }
+  ]
+ },
+ "R04": {
+  "name": "右子宮管",
+  "objects": [
+   {
+    "name": "Uterine_tube_wall_R",
+    "role": "pelvic_wall",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Fimbrial_fold_1",
+    "role": "pelvic_fold",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Fimbrial_fold_2",
+    "role": "pelvic_fold",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Fimbrial_fold_3",
+    "role": "pelvic_fold",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Fimbrial_fold_4",
+    "role": "pelvic_fold",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Fimbrial_fold_5",
+    "role": "pelvic_fold",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Fimbrial_fold_6",
+    "role": "pelvic_fold",
+    "source": "Q49 original geometry"
+   },
+   {
+    "name": "Fimbrial_fold_7",
+    "role": "pelvic_fold",
+    "source": "Q49 original geometry"
+   }
+  ]
+ },
+ "R05": {
+  "name": "子宮",
+  "objects": [
+   {
+    "name": "Uterus_cervix_continuous_tissue",
+    "role": "pelvic_wall",
+    "source": "Q49 original geometry"
+   }
+  ]
+ },
+ "R06": {
+  "name": "陰道",
+  "objects": [
+   {
+    "name": "Vaginal_canal_and_folds",
+    "role": "pelvic_wall",
+    "source": "Q49 original geometry"
+   }
+  ]
+ }
+}

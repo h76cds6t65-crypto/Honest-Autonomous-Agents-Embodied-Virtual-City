@@ -132,9 +132,9 @@
   "name": "C01 | 左腎"
  },
  "C02": {
-  "triangles": 80573,
-  "max_axis_error_mm": 9.313225746154785e-07,
-  "rebuilt": false,
+  "triangles": 80574,
+  "max_axis_error_mm": 0.0,
+  "rebuilt": true,
   "name": "C02 | 右腎"
  },
  "C03": {

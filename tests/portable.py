@@ -6,7 +6,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from core import geo
 full,portable,out=map(lambda s:Path(s).resolve(),sys.argv[sys.argv.index('--')+1:])
 required={'Body','Skirt','Bodice','Sleeve_Puff.L','Sleeve_Puff.R','Wing_Membrane.L','Wing_Membrane.R','M13 | Inner skin','M13 | Outer envelope','M14 | Wing collision sheet.L','M14 | Wing collision sheet.R'}
-codes={'B05','B06','B07','B08','B09','B10','H09','A04','A05','D08','D09','E09','R05','C01','G08','J03','J04'}
+codes={'B05','B06','B07','B08','B09','B10','H09','A04','A05','D08','D09','E09','R05','C01','C02','G08','J03','J04'}
 def inspect(path):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     sc=bpy.context.scene

@@ -1,0 +1,118 @@
+{
+ "1": {
+  "vertices": 40644,
+  "original_faces": 80573,
+  "repaired_faces": 80574,
+  "added_face_vertex_indices": [
+   24899,
+   24901,
+   24884
+  ],
+  "edge_lengths_mm": [
+   0.41842933550416866,
+   0.07068530951525505,
+   0.4291268727715272
+  ],
+  "added_area_mm2": 0.014753351975521719,
+  "original_vertices_faces_material_ids_identical": true,
+  "welded_edges": {
+   "islands": 19,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "winding_conflicts": 0
+  },
+  "within_island_pairs": 0,
+  "between_island_pairs": 18392,
+  "original_self_pairs": 18392,
+  "retested_neighbours": 103,
+  "changed_pair_counts": {},
+  "world_mesh_sha256": "601a5a89aa06913d51d762fa652d560adde36c8e1c236332f3df7e554ba6b506"
+ },
+ "25": {
+  "vertices": 40644,
+  "original_faces": 80573,
+  "repaired_faces": 80574,
+  "added_face_vertex_indices": [
+   24899,
+   24901,
+   24884
+  ],
+  "edge_lengths_mm": [
+   0.4159779868011876,
+   0.05898022868603656,
+   0.4207559746731107
+  ],
+  "added_area_mm2": 0.012266551568175466,
+  "original_vertices_faces_material_ids_identical": true,
+  "welded_edges": {
+   "islands": 19,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "winding_conflicts": 0
+  },
+  "within_island_pairs": 0,
+  "between_island_pairs": 18518,
+  "original_self_pairs": 18518,
+  "retested_neighbours": 103,
+  "changed_pair_counts": {},
+  "world_mesh_sha256": "c79ce6de1f340ab5f6630579fa2b12900add409930ab759b42c48a19fe702d8e"
+ },
+ "49": {
+  "vertices": 40644,
+  "original_faces": 80573,
+  "repaired_faces": 80574,
+  "added_face_vertex_indices": [
+   24899,
+   24901,
+   24884
+  ],
+  "edge_lengths_mm": [
+   0.41200582966016996,
+   0.03654557118781945,
+   0.4077582351995588
+  ],
+  "added_area_mm2": 0.0074315303227221975,
+  "original_vertices_faces_material_ids_identical": true,
+  "welded_edges": {
+   "islands": 19,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "winding_conflicts": 0
+  },
+  "within_island_pairs": 0,
+  "between_island_pairs": 19161,
+  "original_self_pairs": 19161,
+  "retested_neighbours": 103,
+  "changed_pair_counts": {},
+  "world_mesh_sha256": "09dbc671879b311b247775af1cd8ec77a10069b5c0189ca45941030e254a8f5d"
+ },
+ "73": {
+  "vertices": 40644,
+  "original_faces": 80573,
+  "repaired_faces": 80574,
+  "added_face_vertex_indices": [
+   24899,
+   24901,
+   24884
+  ],
+  "edge_lengths_mm": [
+   0.41842933550416866,
+   0.07068530951525505,
+   0.4291268727715272
+  ],
+  "added_area_mm2": 0.014753351975521719,
+  "original_vertices_faces_material_ids_identical": true,
+  "welded_edges": {
+   "islands": 19,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "winding_conflicts": 0
+  },
+  "within_island_pairs": 0,
+  "between_island_pairs": 18392,
+  "original_self_pairs": 18392,
+  "retested_neighbours": 103,
+  "changed_pair_counts": {},
+  "world_mesh_sha256": "601a5a89aa06913d51d762fa652d560adde36c8e1c236332f3df7e554ba6b506"
+ }
+}

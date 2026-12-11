@@ -293,6 +293,7 @@ def atlas():
         pdf.bookmarkPage(g)
         pdf.addOutlineEntry(g + ' ' + title, g)
         pdf.showPage()
+        geom.cache_clear()
     pdf.save()
 if __name__ == '__main__':
     for task in sys.argv[5:]:

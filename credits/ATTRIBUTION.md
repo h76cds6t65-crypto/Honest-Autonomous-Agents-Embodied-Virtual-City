@@ -1,6 +1,6 @@
 # 資料來源與修改署名
 
-每個編號的網格有物件級的來源和用途。人體基準經非均勻縮放、分側、局部定位及必要的管腔／功能樣板加工，再依 v49 的實際體形裝配。[逐物件來源表](src/component_geometry.json)
+每個編號的網格有物件級的來源和用途。人體基準經非均勻縮放、分側、局部定位及必要的管腔／功能樣板加工，再依 v49 的實際體形裝配。[最初 96 件的逐物件來源表](src/component_geometry.json) · [v04 的修訂與新增部件來源](src/q49_v04_design_records.json)
 
 大型 M 型的外觀起點是 Opus 製作的 Dragon_Large_v12b。專案的 v13 將 Q 型器官配到 M 型身體，v14 再修整白模、服裝、翼及內部配置。[大型模型 v13 的原始交接](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/tree/main/assets/m-dragon/v13)
 
@@ -23,6 +23,8 @@
 BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.
 
 本版使用 `isa_BP3D_4.0_obj_99.zip` 的 4.0 版細分 OBJ 與部位對照。使用其胃、腸段、部分循環管道、腦分區與其他具名結構，加以組合、縮放並重訂角色座標。資料庫授權頁於 2025-02-27 更新為 CC BY 4.0。2013 年封存 OBJ 檔頭仍保留當年的 CC BY-SA 2.1 Japan 字樣。[現行授權與指定署名](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html) · [原始下載](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+左右淚腺 G12、G13 的腺體分別使用 BodyParts3D FJ1299、FJ1350，加接專案製作的排出管。G14、G15 的淚囊與淚小管、G16、G17 的鼻淚管依原始設計程式建構管壁，截面比例參考 FJ1309、FJ1360、FJ1302、FJ1353。G18、G19 的耳咽管為專案依曲線生成的幾何。M 型沿用這些 Q 型部件進行重新配位。[Q 型 v04 幾何產生程式](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/blob/main/assets/q-dragon/v49/organs/v04/src/design_parts.py)
 
 ## 角色、功能幾何與閱讀資料
 

@@ -8,6 +8,7 @@ from mathutils import Quaternion
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from wing_openings import finish_openings
 from diaphragm_clearance import set_clearance
+from kidney_seam import close_patch
 from form import step, puff, hip_lining, throat, pharynx, diaphragm, liver, trachea, vessel, vascular_parameters
 
 output = Path(sys.argv[sys.argv.index('--') + 1]).resolve()
@@ -171,5 +172,6 @@ sc['M14 revision'] = 'Bare-body folds, tailored sleeves and bodice, wing sockets
 sc['M14 poses'] = '1 stand / 25 sit / 49 bow / 73 fold / 97 stand / 97–147 kidney probe'
 finish_openings(objs['Bodice'])
 set_clearance(org['A04'],1.75)
+close_patch(org['C02'])
 print('SAVING', flush=True)
 bpy.ops.wm.save_as_mainfile(filepath=str(output), compress=True, relative_remap=False)

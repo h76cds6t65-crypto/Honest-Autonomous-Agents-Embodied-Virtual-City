@@ -12,7 +12,7 @@ sc = bpy.context.scene
 org = {o['component_id']:o for o in sc.objects if o.get('component_id')}
 assert len(org) == 104 and len(sc.objects['M13_Rig'].data.bones) == 30
 thoracic = ['A05','D09','B05','B06','B07','B08','B09','B10']
-changed = {'Body', 'Sleeve_Puff.L', 'Sleeve_Puff.R', *(org[c].name for c in ['A04','E09','H09','D08',*thoracic])}
+changed = {'Body', 'Sleeve_Puff.L', 'Sleeve_Puff.R', *(org[c].name for c in ['A04','E09','H09','D08','C02',*thoracic])}
 (release / 'base').mkdir(exist_ok=True, parents=True)
 basefile = release / 'base' / base.name
 if not basefile.exists():
