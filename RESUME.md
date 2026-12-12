@@ -14,7 +14,9 @@
 
 **進行中，尚未放行**。[可動候選](assets/m-dragon/v14/Dragon_M_v14_A04.blend) 已由 [建置程式](assets/m-dragon/v14/a04/build_live.py) 從下列主檔獨立重建，存檔後以 Blender 5.2.3 讀回取樣。SHA-256 為 `48d3ba4f00c88ceb07d17d5d61942f325cc4f4decd63cffadd990d4a27982ba3`。須保留同層 `base/`。只更動 A04 的接觸節點，先求原位移，再於 Weld 前分攤一次。原下載版保留。
 
-目前先查有無 [同步檢查程式](assets/m-dragon/v14/a04/audit.py) 的完整輸出。沒有完整時序時，要從該試驗起始格順播。繼續比較第 1–97 格、第 44–49 格每四分之一格、四姿勢其餘 103 件與鄰接交叉。同步追蹤第 97–147 格原有左腎壓放時 A04、C01 與內皮的關係，另重建 A04 局部壓入、持壓與放開的對照，存檔重開後再測。公開可重跑模型、同鏡位對照與逐格證據。若前次候選未取回，獨立重建的數字另列。
+已重新開啟 [9828af5 的可動候選](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/commit/9828af5bc7fcb74458ae828e7df46ebcc1dc3b89)。A04 在 [1–97 格](assets/m-dragon/v14/a04/results/motion.json) 逐格檢查，穿越與外側連通塊為 0。[左腎壓放 97–147 格同步量測](assets/m-dragon/v14/a04/results/kidney.json) 顯示 A04 與 C01 均無內皮越界或互穿，C01 各格的位移和縮短量符合主檔舊表。A04 相對初始格的最大位移 0.32565 mm。此處只記同步變化，待無負載對照判讀。
+
+先檢查 [四姿勢比較](assets/m-dragon/v14/a04/poses.py)、每四分之一格與 [無負載對照](assets/m-dragon/v14/a04/neutral.py) 的輸出。若沒有完整紀錄，依序重跑缺的試驗，再核對另一組 A04 局部壓放。重建的試驗使用單獨的壓頭配置，預試曾在持壓第 108 格測出 485 對穿越。需從第 97 格依序重播，驗收回彈、存檔並公布切面與數據。這些步驟仍在進行中，原始對照要保留。
 
 ## 已確認的起點
 
