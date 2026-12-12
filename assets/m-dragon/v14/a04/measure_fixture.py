@@ -6,7 +6,7 @@ from audit import Check, bpy, geo, np, hashlib, save, WALL, digest
 from build_fixture import CONTROL, PROBE, FIXTURE, FIELD
 
 
-def replay(model, libs, out, cache):
+def replay(model, libs, out, cache, sparse=False):
     assert model.name == FIXTURE
     bpy.ops.wm.open_mainfile(filepath=str(model.resolve()),use_scripts=False,load_ui=False)
     sc = bpy.context.scene
@@ -24,7 +24,7 @@ def replay(model, libs, out, cache):
     ck = Check(libs)
     rows = []
     sha = hashlib.sha256(model.read_bytes()).hexdigest()
-    for fr in range(97,148):
+    for fr in ((97,108,114) if sparse else range(97,148)):
         sc.frame_set(fr)
         dg = bpy.context.evaluated_depsgraph_get()
         pad = geo(probe,dg)
@@ -66,6 +66,8 @@ def replay(model, libs, out, cache):
 
 
 if __name__=='__main__':
-    model,libs,out,cache=map(Path,sys.argv[sys.argv.index('--')+1:])
+    args=sys.argv[sys.argv.index('--')+1:]
+    model,libs,out,cache=map(Path,args[:4])
+    assert args[4:] in ([],['--sparse'])
     cache.mkdir(parents=True,exist_ok=True)
-    replay(model,libs,out,cache)
+    replay(model,libs,out,cache,sparse=bool(args[4:]))

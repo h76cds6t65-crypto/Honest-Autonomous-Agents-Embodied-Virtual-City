@@ -1,0 +1,117 @@
+{
+ "input_sha256": "f2ae9e35a5d8a1d75cad96aa784edb2fbde613f35f66139941caeb40bf77ab2c",
+ "initial_geometry_sha256": "0437bb8f59f67a0b27d5db2e2e82e664c39e85bbaf292e859919493903abe116",
+ "frames": [
+  {
+   "frame": 97,
+   "probe_y_min_mm": 695.9583129882812,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.0,
+    "delta_y_min_mm": 0.0,
+    "folds": {
+     "within": 17023,
+     "between": 15514,
+     "islands": 8,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding_conflicts": 0
+    }
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.0,
+    "delta_y_min_mm": 0.0,
+    "folds": {
+     "within": 17023,
+     "between": 15514,
+     "islands": 8,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding_conflicts": 0
+    }
+   }
+  },
+  {
+   "frame": 108,
+   "probe_y_min_mm": 36.000064849853516,
+   "fixture_overlaps_original_skin": true,
+   "probe_center_mm": [
+    -44.999996185302734,
+    145.39993286132812,
+    1250.0
+   ],
+   "fixed_shape_cross": 971,
+   "contact_only": {
+    "cross": 485,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 20.136170480004715,
+    "delta_y_min_mm": -17.727013677358627,
+    "folds": {
+     "within": 20057,
+     "between": 17684,
+     "islands": 8,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding_conflicts": 0
+    }
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 26.91692388268612,
+    "delta_y_min_mm": -26.904616504907608,
+    "folds": {
+     "within": 10772,
+     "between": 8896,
+     "islands": 8,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding_conflicts": 0
+    }
+   }
+  },
+  {
+   "frame": 114,
+   "probe_y_min_mm": 36.000064849853516,
+   "fixed_shape_cross": 971,
+   "contact_only": {
+    "cross": 496,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 20.175112217092124,
+    "delta_y_min_mm": -17.725713551044464,
+    "folds": {
+     "within": 20120,
+     "between": 17500,
+     "islands": 8,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding_conflicts": 0
+    }
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 26.562608547952518,
+    "delta_y_min_mm": -26.562564074993134,
+    "folds": {
+     "within": 11321,
+     "between": 9375,
+     "islands": 8,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding_conflicts": 0
+    }
+   }
+  }
+ ]
+}

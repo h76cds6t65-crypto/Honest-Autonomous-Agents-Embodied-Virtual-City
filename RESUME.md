@@ -18,6 +18,8 @@
 
 [第 44–49 格每四分之一格](assets/m-dragon/v14/a04/results/motion.json) 共 21 個時點（含 6 個重複整格），均無穿越或外側連通塊。[四姿勢比較](assets/m-dragon/v14/a04/results/poses.json) 的其餘 103 件 × 4 均逐項吻合，A04 配對交叉計數皆不變。前彎同塊自交由 29,179 降至 **21,936** 對。與舊摘要相差 2 對，採此次存檔複測值，差異成因未核定。[三視角對照](assets/m-dragon/v14/a04/views/A04_folds.png)
 
+**恢復紀錄**。本輪環境重開後已從提交 [ccef1ab](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/commit/ccef1aba77e3b12e34336fe81548d82b475a2911) 復原兩份模型及三組完整結果，原 v14 的 211 個檔案按舊清單核對相符。新增 [檢查程式](assets/m-dragon/v14/a04/checkpoint.py) 與 [分段重跑程式](assets/m-dragon/v14/a04/replay.py)。在 v14 根目錄執行 `python3 a04/checkpoint.py` 會列出缺項。尚未完成的整段模擬從起始格重播，不能從最後一張圖推算回彈。此次另存 [跳格實驗](assets/m-dragon/v14/a04/results/sparse.json)，第 108、114 格分別得到 485、496 對，順播相同兩格為 454、654 對。差值有正有負，跳格不併入正式驗收。
+
 先檢查 [無負載對照](assets/m-dragon/v14/a04/neutral.py) 與 [獨立壓放場景](assets/m-dragon/v14/Pressure_A04.blend) 是否已有完整結果，缺少時用 [檢測程式](assets/m-dragon/v14/a04/measure_fixture.py) 從第 97 格順播至 147。局部壓頭的 X、Z 軸心與前端深度由本輪另選，前次設定未取回。預試在第 108 格由接觸修正與分攤後仍測到 485 對穿越。待對照與回彈核實，再同步更新下載版、校驗清單與圖表。
 
 ## 已確認的起點
