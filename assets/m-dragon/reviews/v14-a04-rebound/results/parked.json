@@ -1,0 +1,1194 @@
+{
+ "input_sha256": "f2ae9e35a5d8a1d75cad96aa784edb2fbde613f35f66139941caeb40bf77ab2c",
+ "initial_geometry_sha256": "0437bb8f59f67a0b27d5db2e2e82e664c39e85bbaf292e859919493903abe116",
+ "frames": [
+  {
+   "frame": 97,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0,
+    "delta_y_min_mm": 0.0
+   },
+   "distributed": {
+    "peak_mm": 0.0,
+    "delta_y_min_mm": 0.0
+   }
+  },
+  {
+   "frame": 98,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 99,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 100,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 101,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 102,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 103,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 104,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 105,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 106,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 107,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 108,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 109,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 110,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 111,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 112,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 113,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 114,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 115,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 116,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 117,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 118,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 119,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 120,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 121,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 122,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 123,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 124,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 125,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 126,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 127,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 128,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 129,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 130,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 131,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 132,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 133,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 134,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 135,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 136,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 137,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 138,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 139,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 140,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 141,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 142,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 143,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 144,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 145,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 146,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 147,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 148,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 149,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 150,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 151,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 152,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 153,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 154,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 155,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 156,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 157,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 158,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 159,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 160,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 161,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 162,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 163,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 164,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 165,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 166,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 167,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 168,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 169,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 170,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 171,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 172,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 173,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 174,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 175,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 176,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 177,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 178,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 179,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 180,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 181,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 182,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 183,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 184,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 185,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 186,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 187,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 188,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 189,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 190,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 191,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 192,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 193,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 194,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 195,
+   "probe_y_min_mm": 695.9583129882812,
+   "contact_only": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  }
+ ]
+}
