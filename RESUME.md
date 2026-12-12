@@ -12,7 +12,7 @@
 
 ## 下一步
 
-**本輪進行中 · 第 162–169 格回升定位**。已核對主線 aec8d95 與下載版，v14 目錄一致，上一輪的 249 項校驗與 13 組證據檢查通過。先用已發布的獨立場景從 97 格順播，逐格比對 99 格舊紀錄。另查接觸前後位置、原有 21 點、峰值換點與收回壓頭的對照。未見完整新數據前，保留成因待查。若中斷，先查看主線 `assets/m-dragon/reviews/` 下的回彈診斷記錄及最新提交，缺失的時序從頭重跑。
+**本輪進行中 · 第 162–169 格回升定位**。已核對主線 aec8d95 與下載版，v14 目錄一致，上一輪的 249 項校驗與 13 組證據檢查通過。[量測程式與中斷後的執行方法](assets/m-dragon/reviews/v14-a04-rebound/README.md)已保存。先用已發布的獨立場景從 97 格順播，逐格比對 99 格舊紀錄。另查接觸前後位置、原有 21 點、峰值換點與收回壓頭的對照。未見完整新數據前，保留成因待查。若中斷，先查看主線 `assets/m-dragon/reviews/` 下的回彈診斷記錄及最新提交，缺失的時序從頭重跑。
 
 **上一輪已完成，保留候選與失敗對照。** [模型選擇、數據、四張圖與重播步驟](assets/m-dragon/v14/a04/README.md) · [校驗清單](assets/m-dragon/v14/SHA256SUMS.txt)。[主線套件 420b764](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/commit/420b764aa3d4add5178ef9c422db7d9edc7a041c) 與 [下載分支 4d7227b](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/commit/4d7227ba2089795d81e7d3b6b7ca8a5fb71f122d) 已同步，含 249 個清單項目及清單本身。兩邊的 v14 Git 目錄雜湊均為 `7688e0b01ed531550e98b4418aa2658056fb7501`。
 
