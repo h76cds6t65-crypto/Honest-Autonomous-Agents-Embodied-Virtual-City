@@ -1,6 +1,8 @@
 """Read-only recovery check for the saved M14 A04 experiments. Standard Python 3."""
 from pathlib import Path
 import argparse
+import csv
+from collections import Counter
 import hashlib
 import json
 import math
@@ -8,7 +10,7 @@ import sys
 
 ROOT=Path(__file__).resolve().parents[1]
 MODELS=('Dragon_M_v14.blend','Dragon_M_v14_A04.blend','Pressure_A04.blend')
-STEPS=('scene','motion','poses','kidney','neutral','local','sparse','screen','residual','extended')
+STEPS=('scene','motion','poses','kidney','neutral','local','sparse','screen','residual','extended','recovery','moving','pairs')
 HOLD=(97,108,114,119,120,147)
 SEQ=list(range(97,148))
 
@@ -50,7 +52,7 @@ def inspect(stage,d,inputs,root):
             need(b['within']<a['within'] and not any(b[k] for k in ('zero_area','nonmanifold','boundary','winding_conflicts')),'check fold or mesh regression')
             same.append((a['within'],b['within']))
         return f'412 other-mesh comparisons. Within-block pairs {same}'
-    need(d['input_sha256']==(fixture if stage in ('local','sparse','residual','extended') else live),'model digest mismatch')
+    need(d['input_sha256']==(fixture if stage in ('local','sparse','residual','extended','recovery') else live),'model digest mismatch')
     if stage=='scene':
         need(d['components']==len(set(d['component_ids']))==104 and d['bones']==30 and len(d['libraries'])==5 and len(d['packed_images'])==2,'scene inventory changed')
         return '104 components, 30 bones, 5 libraries, 2 textures'
@@ -73,6 +75,35 @@ def inspect(stage,d,inputs,root):
                 if key=='distributed':
                     flagged.update(new)
         return f'6 samples against 103 frozen meshes. New pairs to review {sorted(flagged)}'
+    if stage=='recovery':
+        ids=d['ids']
+        need(d['vertices']==68516 and ids==sorted(set(ids)) and all(0<=i<d['vertices'] for i in ids),'invalid tracked vertices')
+        need(set(d['frames'])=={'147','171','195'},'missing recovery snapshot')
+        for k,v in d['frames'].items():
+            need(len(v['tracked_mm'])==len(ids) and v['tracked_max_mm']==max(v['tracked_mm'],default=0)
+                 and all(0<=a<=v['max_mm'] for a in v['tracked_mm']),'inconsistent tracked displacements')
+            need(0<=v['above_0_1_mm']<=d['vertices'] and v['max_gap_to_control_mm']>=0,'invalid recovery values')
+        start=d['frames']['147']
+        need(start['above_0_1_mm']==len(ids) and all(v>.1 for v in start['tracked_mm']),'wrong selection at 147')
+        return f"{len(ids)} vertices tracked. At 195, maximum gap to control {d['frames']['195']['max_gap_to_control_mm']:.6f} mm"
+    if stage=='pairs':
+        need(d['fixture_sha256']==fixture and set(d['frames'])=={'114','147'},'wrong pair set')
+        for row in d['frames'].values():
+            need(set(row)=={'H08','F03'},'missing neighbor')
+            for part in row.values():
+                need(part['common']+part['added']==part['distributed'] and
+                     part['common']+part['removed']==part['contact_only'],'face pair counts disagree')
+        return 'H08 and F03, same-frame triangle differences at 114 and 147'
+    if stage=='moving':
+        need(d['fixture_sha256']==fixture,'wrong probe fixture')
+        table=frames(d['frames'],SEQ)
+        need([fr for fr,r in table.items() if 'wall_and_probe_sha256' in r]==list(HOLD),'missing wall comparison')
+        for code,n in (('H08',245),('F03',20)):
+            need(all(r[code]['peak_mm']>=0 for r in table.values()),'invalid neighbor displacement')
+            for fr in HOLD:
+                part=table[fr][code]
+                need(part['blocks']==n and all(part[k]>=0 for k in ('contact_only','distributed','cross','outside')),'invalid neighbor measurements')
+        return 'H08 and F03, 51 frames each. Six wall and probe comparisons'
     if stage=='residual':
         need(d['vertices']==68516 and set(map(int,d['frames']))==set(HOLD),'incomplete residual samples')
         for r in d['frames'].values():
@@ -121,6 +152,29 @@ def finite(node):
         return all(finite(v) for v in node)
     return not isinstance(node,float) or math.isfinite(node)
 
+def check_pairs(path,d,screen):
+    need(sha(path)==d['changes_sha256'],'face list digest mismatch')
+    expected=Counter()
+    for fr,row in d['frames'].items():
+        for code,v in row.items():
+            for key in ('added','removed'):
+                expected[fr,code,key]=v[key]
+            for label in ('contact_only','distributed'):
+                need(v[label]==screen['frames'][fr][label][code],'face counts differ from screen')
+    seen=set()
+    actual=Counter()
+    with path.open(newline='') as stream:
+        for r in csv.DictReader(stream):
+            fr,code,key=r['frame'],r['neighbor'],r['change']
+            i,j=int(r['A04_triangle']),int(r['neighbor_triangle'])
+            tag=(fr,code,i,j)
+            need(tag not in seen and 0<=i<137024 and j>=0,'duplicate or invalid triangle pair')
+            seen.add(tag)
+            need(all(math.isfinite(float(r[c+'_mm'])) for c in 'xyz'),'nonfinite witness point')
+            actual[fr,code,key]+=1
+    need(actual==expected,'wrong number of added or removed face pairs')
+
+
 def check(root,results,hashes=True):
     issues=[]
     if hashes:
@@ -135,10 +189,19 @@ def check(root,results,hashes=True):
                 if not path.is_file() or sha(path)!=digest:
                     issues.append('hash '+name)
             required=set(MODELS)|{'a04/results/'+k+'.json' for k in STEPS}
+            required.update('a04/'+p for p in (
+                'README.md','audit.py','checkpoint.py','replay.py','test_checkpoint.py',
+                'build_live.py','build_fixture.py','measure_fixture.py','collect.py','neutral.py',
+                'open_scene.py','poses.py','figures.py','residual.py','recovery.py',
+                'moving_neighbors.py','neighbor_screen.py','pairs.py','results/pairs.csv','views/A04_section.png',
+                'views/A04_folds.png','views/C01_A04_motion.png','views/A04_recovery.png'))
+            required.update({'measurements/pressure.json','measurements/portable.json',
+                             'tests/cc.c','tests/draw.c','tests/intersect.cpp','tests/contact_motion.py'})
+            required.update(k[2:] for k in json.loads((root/'a04/results/scene.json').read_text())['libraries'] if k.startswith('//base/'))
             for name in sorted(required-set(files)):
                 issues.append('missing from manifest '+name)
             print('Manifest entries',len(files),'issues',len(issues))
-        except (OSError,ValueError) as exc:
+        except (OSError,ValueError,KeyError,TypeError,AttributeError) as exc:
             issues.append('manifest '+str(exc))
     try:
         inputs=tuple(sha(root/n) for n in MODELS)
@@ -158,9 +221,23 @@ def check(root,results,hashes=True):
                         need(abs(d['frames'][str(k)][group]['max_mm']-loaded['local']['frames'][k-97][group]['peak_mm'])<1e-8,'residual comparison')
             if stage=='extended' and 'local' in loaded:
                 need(d['frames'][:51]==loaded['local']['frames'],'the extended replay has a different 97-147 prefix')
+            if stage=='recovery' and 'extended' in loaded:
+                for k,v in d['frames'].items():
+                    peak=loaded['extended']['frames'][int(k)-97]['distributed']['peak_mm']
+                    need(abs(peak-v['max_mm'])<1e-8,'recovery and extended peaks differ')
+                if 'residual' in loaded:
+                    need(len(d['ids'])==loaded['residual']['frames']['147']['distributed']['above_0_1_mm'],'mismatched recovery selection')
+            if stage=='moving' and 'local' in loaded and 'screen' in loaded:
+                need(all(abs(a['probe_y_min_mm']-b['probe_y_min_mm'])<1e-5
+                         for a,b in zip(d['frames'],loaded['local']['frames'])),'probe path mismatch')
+                for code in ('H08','F03'):
+                    for key in ('contact_only','distributed'):
+                        need(d['frames'][0][code][key]==loaded['screen']['frames']['97'][key][code],'different starting geometry')
+            if stage=='pairs' and 'screen' in loaded:
+                check_pairs(results/'pairs.csv',d,loaded['screen'])
             loaded[stage]=d
             print('RECORDED',stage,summary)
-        except (OSError,ValueError,KeyError,IndexError,TypeError,AttributeError) as exc:
+        except (OSError,ValueError,KeyError,IndexError,TypeError,AttributeError,csv.Error) as exc:
             issues.append(stage+' '+str(exc))
     return issues
 

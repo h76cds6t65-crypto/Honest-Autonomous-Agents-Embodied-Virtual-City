@@ -2,6 +2,10 @@
 
 [下載完整 Blender 套件](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/archive/refs/heads/downloads/m-dragon-v14.zip) · [選取 104 件部件與 10 組系統](Components.md) · [實測結果與已知穿模](Review.md)
 
+**A04 橫膈膜新試驗**　[可動候選、切面與 99 格壓放結果](a04/README.md) · [中斷後接續](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/blob/main/RESUME.md)
+
+原總裝保留。另開 `Dragon_M_v14_A04.blend` 看全身動作，開 `Pressure_A04.blend` 看局部壓放。前彎同塊自交減少 7,243 對，仍有 21,936 對。局部退讓仍有鄰件交叉，未套用至全身。
+
 ![M 型龍娘的穿衣外觀、獨立白模，以及內皮包覆器官的側視圖](views/Overview.png)
 
 這是《自成之境》的 180 公分龍娘，以 Opus 的大型角色為基底。銀白長髮、紫翼和黑白裙裝沿用原設計。v14 收短後袖，在上衣兩側剪出隨骨架活動的翼根開口，並修順膝後、臀部、唇內和趾間的折痕。Q 型的 104 件器官、功能層與龍體結構已依大型身體重新裝配。

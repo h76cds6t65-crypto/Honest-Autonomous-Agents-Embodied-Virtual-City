@@ -12,15 +12,34 @@
 
 ## 下一步
 
-**進行中，尚未放行**。[可動候選](assets/m-dragon/v14/Dragon_M_v14_A04.blend) 已由 [建置程式](assets/m-dragon/v14/a04/build_live.py) 從下列主檔獨立重建，存檔後以 Blender 5.2.3 讀回取樣。SHA-256 為 `48d3ba4f00c88ceb07d17d5d61942f325cc4f4decd63cffadd990d4a27982ba3`。須保留同層 `base/`。只更動 A04 的接觸節點，先求原位移，再於 Weld 前分攤一次。原下載版保留。
+**本輪量測已完成，保留候選與失敗對照。** [模型選擇、數據、四張圖與重播步驟](assets/m-dragon/v14/a04/README.md) · [校驗清單](assets/m-dragon/v14/SHA256SUMS.txt)。目前先核對下載分支是否已同步。目標為 249 個清單項目及清單本身，v14 Git 目錄雜湊為 `7688e0b01ed531550e98b4418aa2658056fb7501`。
 
-已重新開啟 [9828af5 的可動候選](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/commit/9828af5bc7fcb74458ae828e7df46ebcc1dc3b89)。A04 在 [1–97 格](assets/m-dragon/v14/a04/results/motion.json) 逐格檢查，穿越與外側連通塊為 0。[左腎壓放 97–147 格同步量測](assets/m-dragon/v14/a04/results/kidney.json) 顯示 A04 與 C01 均無內皮越界或互穿，C01 各格的位移和縮短量符合主檔舊表。A04 相對初始格的最大位移 0.32565 mm。[無負載對照](assets/m-dragon/v14/a04/results/neutral.json) 最大位移 0.000122 mm。共享內皮下的幾何變化無法證明器官間的傳力。
+接著檢查第 147 格仍與對照不同的 20 對面。從 [逐對交點](assets/m-dragon/v14/a04/results/pairs.csv) 篩選第 147 格，H08 肋間肌樣板有 9 對新增、7 對消失，F03 自主神經路徑有 2 對新增、2 對消失。先用相同編號在第 171、195 格追蹤，再檢查第 162–169 格最大位移回升發生在哪幾個頂點。檢查交點附近的局部切面、連通塊和接合用途，再決定如何改形。保留現有版本與壓頭路徑作對照。
 
-[第 44–49 格每四分之一格](assets/m-dragon/v14/a04/results/motion.json) 共 21 個時點（含 6 個重複整格），均無穿越或外側連通塊。[四姿勢比較](assets/m-dragon/v14/a04/results/poses.json) 的其餘 103 件 × 4 均逐項吻合，A04 配對交叉計數皆不變。前彎同塊自交由 29,179 降至 **21,936** 對。與舊摘要相差 2 對，採此次存檔複測值，差異成因未核定。[三視角對照](assets/m-dragon/v14/a04/views/A04_folds.png)
+後續再看 H06 胸廓定位樣板、其他鄰件和多處壓頭行程。四姿勢的同塊自交、不同塊交叉、其他器官受壓、整體穿模及反作用力仍各自待解。共同退讓只用於獨立試驗，在內皮、相鄰結構和回彈一起查清前，不直接套用到 104 件部件。
 
-**恢復紀錄**。本輪環境重開後已從提交 [ccef1ab](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/commit/ccef1aba77e3b12e34336fe81548d82b475a2911) 復原兩份模型及三組完整結果，原 v14 的 211 個檔案按舊清單核對相符。新增 [檢查程式](assets/m-dragon/v14/a04/checkpoint.py) 與 [分段重跑程式](assets/m-dragon/v14/a04/replay.py)。在 v14 根目錄執行 `python3 a04/checkpoint.py` 會列出缺項。尚未完成的整段模擬從起始格重播，不能從最後一張圖推算回彈。此次另存 [跳格實驗](assets/m-dragon/v14/a04/results/sparse.json)，第 108、114 格分別得到 485、496 對，順播相同兩格為 454、654 對。差值有正有負，跳格不併入正式驗收。
+### 恢復與驗證
 
-[獨立壓放場景](assets/m-dragon/v14/Pressure_A04.blend) 的壓頭位置由本輪另選，前次設定未取回。[第 97–147 格順播](assets/m-dragon/v14/a04/results/local.json) 由 15 格穿越降至 0 格，但第 147 格最大殘留由 0.0446 增到 0.8337 mm，[21 個頂點仍超過 0.1 mm](assets/m-dragon/v14/a04/results/residual.json)。[六格固定鄰件篩檢](assets/m-dragon/v14/a04/results/screen.json) 未出現新組合，原有九組相交仍在，H08 於第 114 格增 271 對。先確認延長至第 195 格的重播，前 51 格須與原檔一致，再同步更新下載版、校驗清單與圖表。
+在專案根目錄核對兩個遠端版本。下載分支的根目錄應和主線 v14 子目錄一致。若進度又前移，先看新提交與下方歷史基準的差異。
+
+```sh
+git fetch origin refs/heads/main:refs/remotes/origin/main refs/heads/downloads/m-dragon-v14:refs/remotes/origin/downloads/m-dragon-v14
+git rev-parse origin/main:assets/m-dragon/v14 'origin/downloads/m-dragon-v14^{tree}'
+python3 assets/m-dragon/v14/a04/checkpoint.py
+python3 assets/m-dragon/v14/a04/test_checkpoint.py
+```
+
+只拿到整包時，解壓後在含 `base/` 的目錄執行 `python3 a04/checkpoint.py`。需要重新求值時，按[重播說明](assets/m-dragon/v14/a04/README.md)使用獨立輸出目錄。重用完成且校驗相符的階段。缺格或上游資料變動時，重跑受影響的完整時序。壓放從第 97 格開始，直接跳到第 108、114 格所得 485、496 對，與順播 454、654 對不同。
+
+這次實際在環境重開後，從 [ccef1ab](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/commit/ccef1aba77e3b12e34336fe81548d82b475a2911) 讀回兩份模型及三組結果，舊清單 211 項相符。左腎同步試驗重跑的 JSON 完全一致。另測試完整階段重用、刪除跳格診斷副本第 114 格再執行，復原檔與原檔逐位元組相同。12 項接續測試通過。這些步驟可協助找回已保存進度，未送出的內容仍有遺失風險。
+
+### 本輪已核對的範圍
+
+- [可動候選](assets/m-dragon/v14/Dragon_M_v14_A04.blend) SHA-256 為 `48d3ba4f00c88ceb07d17d5d61942f325cc4f4decd63cffadd990d4a27982ba3`。保留同層 `base/`。Blender 5.2.3 開檔可讀取 104 件、30 根骨、五個相依模型庫與兩張封裝貼圖。只更動 A04 的接觸節點，在 Weld 前分攤一次位移。原總裝、單件及系統檔均保留。
+- [動作](assets/m-dragon/v14/a04/results/motion.json)共 112 個不同時點，含 1–97 整格與第 44–49 格間的 15 個額外時點，A04 對內皮無穿越或整塊外移。第 45、48 格已包含。[四姿勢](assets/m-dragon/v14/a04/results/poses.json)其餘 103 件共 412 次比對相符。A04 配對交叉數維持原值。前彎同塊自交由 29,179 降至 21,936 對，和前次摘要相差 2 對，差異成因未核定。未宣稱重跑原版 9,506 筆。
+- [左腎 C01 壓放](assets/m-dragon/v14/a04/results/kidney.json)第 97–147 格與 A04 同步測，兩者都無內皮穿越、外側連通塊或彼此穿越。左腎峰值縮短 15.728 mm。A04 最大位移為 0.32565 mm，[壓頭收回的對照](assets/m-dragon/v14/a04/results/neutral.json)為 0.000122 mm。只能確認幾何反應。
+- [單獨壓 A04](assets/m-dragon/v14/Pressure_A04.blend) SHA-256 為 `f2ae9e35a5d8a1d75cad96aa784edb2fbde613f35f66139941caeb40bf77ab2c`。前次完整場景未取回，本輪另選位置。[51 格](assets/m-dragon/v14/a04/results/local.json)中穿越內皮由 15 格降至 0 格，最大位移由 20.52 增至 26.55 mm。第 147 格最大殘留由 0.04458 增至 0.83366 mm。[99 格順播](assets/m-dragon/v14/a04/results/extended.json)前 51 格一致，第 195 格兩組全體最大殘留均為 0.04393 mm。第 147 格超過 0.1 mm 的 [21 點](assets/m-dragon/v14/a04/results/recovery.json)，到第 195 格最大殘留 0.000740 mm。
+- [固定鄰件篩檢](assets/m-dragon/v14/a04/results/screen.json)六格對 103 件，原九組相交仍在，無新增組合。[H08、F03 按原設定逐格重算](assets/m-dragon/v14/a04/results/moving.json)各 51 格位移均為 0，六格交叉和固定時相同。第 114 格 H08 淨增 271 對，其實有 5,126 對新增、4,855 對消失。F03 淨增 51 對。[相交面差異](assets/m-dragon/v14/a04/results/pairs.json)供定位。尚未雙向求解器官間受力。
 
 ## 已確認的起點
 

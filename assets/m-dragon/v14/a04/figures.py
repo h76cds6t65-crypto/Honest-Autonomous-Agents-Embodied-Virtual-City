@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'tests'))
 import plates as p
 
-# CLI = python figures.py cache results views draw.so poses [section] [kidney]
+# CLI = python figures.py cache results views draw.so poses [section] [kidney] [recovery]
 cache, results, out = map(Path,sys.argv[1:4])
 p.meta['organs']={'A04':{'colors':[[.38,.22,.17],[.75,.66,.56]]}}
 p.field=(239,237,234)
@@ -178,6 +178,55 @@ def kidney():
     canvas.save(out/'C01_A04_motion.png',optimize=True)
 
 
+def recovery():
+    rows=read('extended')['frames']
+    track=read('recovery')
+    assert [r['frame'] for r in rows]==list(range(97,196))
+    display=track['frames']
+    canvas,brush=header(1120,'M  /  v14     •     A04    橫膈膜     /     延長回彈觀察',
+        '放開壓頭後，哪些位移還留著？',
+        '兩圖量測相對第 97 格的最大頂點位移。下圖放大最後 49 格。每格的最大值可能出現在不同頂點。')
+    for i,(lo,hi,ceiling,marks,title) in enumerate((
+            (97,195,30,(97,108,119,133,147,159,171,183,195),'壓入、持壓與放開（mm）'),
+            (147,195,1,(147,153,159,162,169,177,183,189,195),'放開後的局部殘留（mm）'))):
+        top=292+i*345
+        bottom=top+224
+        def x(k):
+            return round(142+1340*(k-lo)/(hi-lo))
+        def y(v):
+            return round(bottom-224*v/ceiling)
+        label(canvas,52,top-66,title,25,ink,True)
+        if not i:
+            for xx,k,col in [(825,'原接觸修正與一次分攤',rose),(1220,'加入共同退讓',teal)]:
+                brush.line((xx,top-52,xx+42,top-52),fill=col,width=5)
+                label(canvas,xx+53,top-64,k,22,col,True)
+            brush.rectangle((x(108),top,x(119),bottom),fill='#e6e4df')
+            label(canvas,x(108)+17,top+103,'持壓',20,muted)
+        else:
+            v0,v1=[rows[j-97]['distributed']['peak_mm'] for j in (162,169)]
+            label(canvas,832,top-64,f'第 162 至 169 格，最大值從 {v0:.3f} 回升至 {v1:.3f} mm',22,teal,True)
+            brush.rectangle((x(162),top,x(169),bottom),fill='#e0efeb')
+        for n in range(6):
+            val=ceiling*n/5
+            brush.line((x(lo),y(val),x(hi),y(val)),fill='#d6d3d3',width=2)
+            label(canvas,74,y(val)-9,format(val,'.1f' if i else '.0f'),19,muted)
+        for key,col in [('contact_only',rose),('distributed',teal)]:
+            pts=[(x(row['frame']),y(row[key]['peak_mm'])) for row in rows[lo-97:hi-96]]
+            brush.line(pts,fill=col,width=4)
+            for a,b in pts:
+                brush.ellipse((a-3,b-3,a+3,b+3),fill=col)
+        for k in marks:
+            label(canvas,x(k)-17,bottom+14,str(k),19,muted)
+        label(canvas,x(hi)+33,bottom+14,'格',18,muted)
+    brush.line((50,936,1530,936),fill=line,width=2)
+    a,b,c=[display[str(k)]['above_0_1_mm'] for k in (147,171,195)]
+    label(canvas,50,962,f'共同退讓組超過 0.1 mm 的頂點數，在第 147、171、195 格分別為 {a}、{b}、{c} 個。',25,ink,True)
+    w=display['195']
+    label(canvas,50,1015,f'第 147 格的同一批 {a} 點，至第 195 格的最大殘留為 {w["tracked_max_mm"]:.6f} mm。全體最大值為 {w["max_mm"]:.5f} mm。',22,teal,True)
+    label(canvas,50,1062,'0.1 mm 只用來追蹤尾端分布。這組資料沒有設定生理合格線，也沒有量測回彈力。',20,muted)
+    canvas.save(out/'A04_recovery.png',optimize=True)
+
+
 if __name__=='__main__':
     for task in sys.argv[5:]:
-        {'poses':poses,'section':section,'kidney':kidney}[task]()
+        {'poses':poses,'section':section,'kidney':kidney,'recovery':recovery}[task]()

@@ -11,7 +11,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('output',type=Path,help='new or partially completed working directory')
     p.add_argument('--only',nargs='+',choices=STEPS)
-    p.add_argument('--figures',action='store_true',help='also create the three measurement plates')
+    p.add_argument('--figures',action='store_true',help='also create the measurement plates')
     p.add_argument('--draw-python',default=sys.executable,help='Python with numpy, scipy and Pillow')
     args=p.parse_args()
     base,live,fixture=(ROOT/k for k in MODELS)
@@ -42,14 +42,19 @@ def main():
     inputs.update(dict(zip(MODELS,hashes)))
     wanted=set(args.only or STEPS)
     if args.figures:
-        wanted.update(('poses','local','neutral'))
+        wanted.update(('poses','local','neutral','recovery'))
     if 'neutral' in wanted:
         wanted.add('kidney')
+    if 'recovery' in wanted:
+        wanted.add('extended')
+    if {'moving','pairs'} & wanted:
+        wanted.add('screen')
     if {'screen','residual','extended'} & wanted:
         wanted.add('local')
     need_cache={
         'local':[cache/f'local_{i}.npz' for i in HOLD],
         'kidney':[cache/f'kidney_{i}_A04.npz' for i in (97,108,113,114,119,147)],
+        'extended':[work/'extended'/f'local_{i}.npz' for i in (97,147,171,195)],
         'poses':[cache/(phase+'_49.npz') for phase in ('baseline','candidate')]}
     for stage in STEPS:
         if stage not in wanted:
@@ -65,9 +70,18 @@ def main():
             if stage=='neutral':
                 used.append(results/'kidney.json')
                 used.extend(need_cache['kidney'])
-            elif stage in ('screen','residual','extended'):
+            elif stage in ('screen','residual','extended','moving','pairs'):
                 used.append(results/'local.json')
                 used.extend(need_cache['local'])
+            if stage in ('moving','pairs'):
+                used.append(results/'screen.json')
+            if stage=='pairs':
+                used.append(results/'pairs.csv')
+                if sha(used[-1])!=evidence['changes_sha256']:
+                    raise ValueError('face pair list digest mismatch')
+            if stage=='recovery':
+                used.append(results/'extended.json')
+                used.extend(need_cache['extended'])
             if stage=='extended':
                 if evidence['frames'][:51]!=json.loads((results/'local.json').read_text())['frames']:
                     raise ValueError('extended run differs from the first 51 samples')
@@ -104,6 +118,12 @@ def main():
             run(sys.executable,here/'residual.py',cache,results)
         elif stage=='extended':
             bpy_job('measure_fixture.py',fixture,work,target,work/'extended','--extend')
+        elif stage=='recovery':
+            run(sys.executable,here/'recovery.py',work/'extended',results)
+        elif stage=='moving':
+            bpy_job('moving_neighbors.py',live,work,cache,results)
+        elif stage=='pairs':
+            bpy_job('pairs.py',live,work,cache,results)
         record=records()
         tmp=receipt.with_suffix('.tmp')
         tmp.write_text(json.dumps(record,indent=1)+'\n')
@@ -111,7 +131,7 @@ def main():
         print('RECORDED',stage,record['summary'],flush=True)
     if args.figures:
         run('cc','-O3','-fPIC','-shared',tests/'draw.c','-lm','-o',work/'draw.so')
-        run(args.draw_python,here/'figures.py',cache,results,work/'views',work/'draw.so','poses','section','kidney')
+        run(args.draw_python,here/'figures.py',cache,results,work/'views',work/'draw.so','poses','section','kidney','recovery')
 
 if __name__=='__main__':
     main()
