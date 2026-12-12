@@ -1,0 +1,312 @@
+{
+ "model_sha256": "48d3ba4f00c88ceb07d17d5d61942f325cc4f4decd63cffadd990d4a27982ba3",
+ "fixture_sha256": "f2ae9e35a5d8a1d75cad96aa784edb2fbde613f35f66139941caeb40bf77ab2c",
+ "source_pairs_sha256": "0566eac46f097891ea4e263c8fa7c0d985953f90210796599a5d8121bf6d548b",
+ "source_sequence_sha256": "8218e39fbe9a6ae408720478a3de6aaac179d0252bcf9161bc5460b98456b809",
+ "fixed_neighbors_at": 97,
+ "frames": {
+  "147": {
+   "contact_only": {
+    "peak_mm": 0.04458485511973426,
+    "peak_vertex": 43786,
+    "within": 17033,
+    "between": 15520
+   },
+   "distributed": {
+    "peak_mm": 0.8336618743817606,
+    "peak_vertex": 8053,
+    "within": 16980,
+    "between": 15530
+   },
+   "H08": {
+    "contact_only": 12151,
+    "distributed": 12153,
+    "common": 12144,
+    "added": 9,
+    "removed": 7,
+    "still_different": 16,
+    "different_outside_147": []
+   },
+   "F03": {
+    "contact_only": 8376,
+    "distributed": 8376,
+    "common": 8374,
+    "added": 2,
+    "removed": 2,
+    "still_different": 4,
+    "different_outside_147": []
+   }
+  },
+  "171": {
+   "contact_only": {
+    "peak_mm": 0.043933452985122586,
+    "peak_vertex": 43786,
+    "within": 17023,
+    "between": 15514
+   },
+   "distributed": {
+    "peak_mm": 0.42010790002795056,
+    "peak_vertex": 4758,
+    "within": 17020,
+    "between": 15511
+   },
+   "H08": {
+    "contact_only": 12151,
+    "distributed": 12151,
+    "common": 12151,
+    "added": 0,
+    "removed": 0,
+    "still_different": 0,
+    "different_outside_147": []
+   },
+   "F03": {
+    "contact_only": 8376,
+    "distributed": 8376,
+    "common": 8376,
+    "added": 0,
+    "removed": 0,
+    "still_different": 0,
+    "different_outside_147": []
+   }
+  },
+  "195": {
+   "contact_only": {
+    "peak_mm": 0.043933452985122586,
+    "peak_vertex": 43786,
+    "within": 17023,
+    "between": 15514
+   },
+   "distributed": {
+    "peak_mm": 0.043933452985122586,
+    "peak_vertex": 43786,
+    "within": 17025,
+    "between": 15511
+   },
+   "H08": {
+    "contact_only": 12151,
+    "distributed": 12151,
+    "common": 12151,
+    "added": 0,
+    "removed": 0,
+    "still_different": 0,
+    "different_outside_147": []
+   },
+   "F03": {
+    "contact_only": 8376,
+    "distributed": 8376,
+    "common": 8376,
+    "added": 0,
+    "removed": 0,
+    "still_different": 0,
+    "different_outside_147": []
+   }
+  }
+ },
+ "trace_order": [
+  147,
+  171,
+  195
+ ],
+ "trace": [
+  {
+   "neighbor": "F03",
+   "A04_triangle": 106469,
+   "neighbor_triangle": 220237,
+   "states": [
+    "removed",
+    "both",
+    "both"
+   ]
+  },
+  {
+   "neighbor": "F03",
+   "A04_triangle": 106920,
+   "neighbor_triangle": 220236,
+   "states": [
+    "added",
+    "neither",
+    "neither"
+   ]
+  },
+  {
+   "neighbor": "F03",
+   "A04_triangle": 107130,
+   "neighbor_triangle": 217759,
+   "states": [
+    "removed",
+    "both",
+    "both"
+   ]
+  },
+  {
+   "neighbor": "F03",
+   "A04_triangle": 107131,
+   "neighbor_triangle": 217758,
+   "states": [
+    "added",
+    "neither",
+    "neither"
+   ]
+  },
+  {
+   "neighbor": "H08",
+   "A04_triangle": 6833,
+   "neighbor_triangle": 18576,
+   "states": [
+    "removed",
+    "both",
+    "both"
+   ]
+  },
+  {
+   "neighbor": "H08",
+   "A04_triangle": 8263,
+   "neighbor_triangle": 18326,
+   "states": [
+    "added",
+    "neither",
+    "neither"
+   ]
+  },
+  {
+   "neighbor": "H08",
+   "A04_triangle": 23939,
+   "neighbor_triangle": 18399,
+   "states": [
+    "removed",
+    "both",
+    "both"
+   ]
+  },
+  {
+   "neighbor": "H08",
+   "A04_triangle": 23940,
+   "neighbor_triangle": 17294,
+   "states": [
+    "added",
+    "neither",
+    "neither"
+   ]
+  },
+  {
+   "neighbor": "H08",
+   "A04_triangle": 79590,
+   "neighbor_triangle": 211269,
+   "states": [
+    "added",
+    "neither",
+    "neither"
+   ]
+  },
+  {
+   "neighbor": "H08",
+   "A04_triangle": 79590,
+   "neighbor_triangle": 211380,
+   "states": [
+    "added",
+    "neither",
+    "neither"
+   ]
+  },
+  {
+   "neighbor": "H08",
+   "A04_triangle": 79643,
+   "neighbor_triangle": 151662,
+   "states": [
+    "added",
+    "neither",
+    "neither"
+   ]
+  },
+  {
+   "neighbor": "H08",
+   "A04_triangle": 80659,
+   "neighbor_triangle": 150944,
+   "states": [
+    "removed",
+    "both",
+    "both"
+   ]
+  },
+  {
+   "neighbor": "H08",
+   "A04_triangle": 80812,
+   "neighbor_triangle": 151663,
+   "states": [
+    "removed",
+    "both",
+    "both"
+   ]
+  },
+  {
+   "neighbor": "H08",
+   "A04_triangle": 81673,
+   "neighbor_triangle": 151495,
+   "states": [
+    "added",
+    "neither",
+    "neither"
+   ]
+  },
+  {
+   "neighbor": "H08",
+   "A04_triangle": 84973,
+   "neighbor_triangle": 153912,
+   "states": [
+    "removed",
+    "both",
+    "both"
+   ]
+  },
+  {
+   "neighbor": "H08",
+   "A04_triangle": 85737,
+   "neighbor_triangle": 153729,
+   "states": [
+    "added",
+    "neither",
+    "neither"
+   ]
+  },
+  {
+   "neighbor": "H08",
+   "A04_triangle": 85738,
+   "neighbor_triangle": 153894,
+   "states": [
+    "added",
+    "neither",
+    "neither"
+   ]
+  },
+  {
+   "neighbor": "H08",
+   "A04_triangle": 85741,
+   "neighbor_triangle": 153893,
+   "states": [
+    "removed",
+    "both",
+    "both"
+   ]
+  },
+  {
+   "neighbor": "H08",
+   "A04_triangle": 86552,
+   "neighbor_triangle": 111052,
+   "states": [
+    "added",
+    "neither",
+    "neither"
+   ]
+  },
+  {
+   "neighbor": "H08",
+   "A04_triangle": 87245,
+   "neighbor_triangle": 111213,
+   "states": [
+    "removed",
+    "both",
+    "both"
+   ]
+  }
+ ]
+}
