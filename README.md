@@ -2,7 +2,7 @@
 
 自主數位居民與具身世界研究計畫。星庭的四位居民各有身分、私有記憶、可選的身體形態與拒絕權。研究從一間能追溯碰撞與受力的模擬房間開始，逐步連到身體、感官與自主生活。工程指標只用於驗收。
 
-[English overview](README_EN.md) · [現行公開狀態](CURRENT_STATUS.md) · [代號表](GLOSSARY.md)
+[M 型工作接續與驗證進度](RESUME.md) · [English overview](README_EN.md) · [現行公開狀態](CURRENT_STATUS.md) · [代號表](GLOSSARY.md)
 
 ## 研究與角色模型
 
