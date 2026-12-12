@@ -1,0 +1,130 @@
+{
+ "mode": "direction",
+ "input_sha256": "2e3bb19d01260be425e0f14433dd6b357d4acde793cba8acdb61682de9a96773",
+ "frame": 195,
+ "differing_vertices_overall": 1379,
+ "pair_changes": [
+  [
+   "within",
+   "added",
+   82264,
+   82339
+  ],
+  [
+   "within",
+   "added",
+   82264,
+   82340
+  ],
+  [
+   "within",
+   "added",
+   82265,
+   82339
+  ],
+  [
+   "within",
+   "added",
+   82265,
+   82340
+  ]
+ ],
+ "all_involved_vertices": [
+  41170,
+  41407,
+  41416,
+  41547,
+  41556,
+  41592,
+  41724,
+  41755
+ ],
+ "changed_involved_vertices": [
+  41407,
+  41755
+ ],
+ "coordinates": [
+  {
+   "vertex": 41407,
+   "axis": "y",
+   "control_m": 0.05317705124616623,
+   "other_m": 0.05317704752087593,
+   "delta_mm": -3.725290298461914e-06,
+   "one_float32_step": true
+  },
+  {
+   "vertex": 41755,
+   "axis": "x",
+   "control_m": -0.06147179380059242,
+   "other_m": -0.061471786350011826,
+   "delta_mm": 7.450580596923828e-06,
+   "one_float32_step": false
+  }
+ ],
+ "control_with_changes": [
+  [
+   "within",
+   "added",
+   82264,
+   82339
+  ],
+  [
+   "within",
+   "added",
+   82264,
+   82340
+  ],
+  [
+   "within",
+   "added",
+   82265,
+   82339
+  ],
+  [
+   "within",
+   "added",
+   82265,
+   82340
+  ]
+ ],
+ "other_with_changes_undone": [],
+ "one_vertex_at_a_time": [
+  {
+   "vertex": 41407,
+   "changes": []
+  },
+  {
+   "vertex": 41755,
+   "changes": [
+    [
+     "within",
+     "added",
+     82264,
+     82339
+    ],
+    [
+     "within",
+     "added",
+     82264,
+     82340
+    ],
+    [
+     "within",
+     "added",
+     82265,
+     82339
+    ],
+    [
+     "within",
+     "added",
+     82265,
+     82340
+    ]
+   ]
+  }
+ ],
+ "subsets": [],
+ "copy_reproduces_full_delta": true,
+ "undo_restores_control_pairs": true,
+ "note": "Only vertices in the symmetric difference were exchanged in memory. Pair comparison uses the original strict scan on all faces. This is not a model repair."
+}

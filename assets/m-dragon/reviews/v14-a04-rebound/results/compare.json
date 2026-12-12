@@ -1,0 +1,648 @@
+{
+ "input_original": "f2ae9e35a5d8a1d75cad96aa784edb2fbde613f35f66139941caeb40bf77ab2c",
+ "input_direction": "2e3bb19d01260be425e0f14433dd6b357d4acde793cba8acdb61682de9a96773",
+ "unchanged_control_frames": 99,
+ "summary": {
+  "distributed": {
+   "cross_frames": [],
+   "outside_frames": [],
+   "peak_mm": 26.545150047903928,
+   "first_peak_frame": 108,
+   "last_over_0_1": 176,
+   "max_after_147_mm": 0.8294675431754142,
+   "rise_162_to_169_mm": 0.35849739262777564
+  },
+  "direction": {
+   "cross_frames": [],
+   "outside_frames": [],
+   "peak_mm": 26.545150047903928,
+   "first_peak_frame": 108,
+   "last_over_0_1": 143,
+   "max_after_147_mm": 0.06459764963407759,
+   "rise_162_to_169_mm": -3.0242301081208345e-05
+  }
+ },
+ "frames": {
+  "97": {
+   "contact_only": {
+    "max_mm": 0.0,
+    "peak_vertex": 0,
+    "rms_mm": 0.0,
+    "over_0_1": 0,
+    "original_21_max_mm": 0.0,
+    "gap_to_control_mm": 0.0,
+    "within": {
+     "count": 17023,
+     "added": 0,
+     "removed": 0
+    },
+    "between": {
+     "count": 15514,
+     "added": 0,
+     "removed": 0
+    }
+   },
+   "distributed": {
+    "max_mm": 0.0,
+    "peak_vertex": 0,
+    "rms_mm": 0.0,
+    "over_0_1": 0,
+    "original_21_max_mm": 0.0,
+    "gap_to_control_mm": 0.0,
+    "within": {
+     "count": 17023,
+     "added": 0,
+     "removed": 0
+    },
+    "between": {
+     "count": 15514,
+     "added": 0,
+     "removed": 0
+    }
+   },
+   "direction": {
+    "max_mm": 0.0,
+    "peak_vertex": 0,
+    "rms_mm": 0.0,
+    "over_0_1": 0,
+    "original_21_max_mm": 0.0,
+    "gap_to_control_mm": 0.0,
+    "within": {
+     "count": 17023,
+     "added": 0,
+     "removed": 0
+    },
+    "between": {
+     "count": 15514,
+     "added": 0,
+     "removed": 0
+    }
+   }
+  },
+  "108": {
+   "contact_only": {
+    "max_mm": 20.052510927678096,
+    "peak_vertex": 46192,
+    "rms_mm": 1.7084599468227524,
+    "over_0_1": 3706,
+    "original_21_max_mm": 11.172749784223639,
+    "gap_to_control_mm": 0.0,
+    "within": {
+     "count": 19812,
+     "added": 0,
+     "removed": 0
+    },
+    "between": {
+     "count": 17225,
+     "added": 0,
+     "removed": 0
+    }
+   },
+   "distributed": {
+    "max_mm": 26.545150047903928,
+    "peak_vertex": 46192,
+    "rms_mm": 4.339996741734105,
+    "over_0_1": 23586,
+    "original_21_max_mm": 20.154274402894867,
+    "gap_to_control_mm": 24.724098773396985,
+    "within": {
+     "count": 11944,
+     "added": 2398,
+     "removed": 10266
+    },
+    "between": {
+     "count": 9911,
+     "added": 1968,
+     "removed": 9282
+    }
+   },
+   "direction": {
+    "max_mm": 26.545150047903928,
+    "peak_vertex": 46192,
+    "rms_mm": 4.340001097582251,
+    "over_0_1": 23586,
+    "original_21_max_mm": 20.13626713193897,
+    "gap_to_control_mm": 24.724474973647297,
+    "within": {
+     "count": 11929,
+     "added": 2389,
+     "removed": 10272
+    },
+    "between": {
+     "count": 9906,
+     "added": 1962,
+     "removed": 9281
+    }
+   }
+  },
+  "114": {
+   "contact_only": {
+    "max_mm": 20.36514734207083,
+    "peak_vertex": 11939,
+    "rms_mm": 1.7640965188045654,
+    "over_0_1": 3904,
+    "original_21_max_mm": 12.718760498143547,
+    "gap_to_control_mm": 0.0,
+    "within": {
+     "count": 21893,
+     "added": 0,
+     "removed": 0
+    },
+    "between": {
+     "count": 17390,
+     "added": 0,
+     "removed": 0
+    }
+   },
+   "distributed": {
+    "max_mm": 26.533498780432744,
+    "peak_vertex": 46192,
+    "rms_mm": 4.2691114681046205,
+    "over_0_1": 23586,
+    "original_21_max_mm": 19.338021113398717,
+    "gap_to_control_mm": 26.855794596819152,
+    "within": {
+     "count": 13184,
+     "added": 3424,
+     "removed": 12133
+    },
+    "between": {
+     "count": 10942,
+     "added": 2951,
+     "removed": 9399
+    }
+   },
+   "direction": {
+    "max_mm": 26.533498780432744,
+    "peak_vertex": 46192,
+    "rms_mm": 4.269114702707596,
+    "over_0_1": 23586,
+    "original_21_max_mm": 19.33509727277652,
+    "gap_to_control_mm": 26.855854357052984,
+    "within": {
+     "count": 13176,
+     "added": 3416,
+     "removed": 12133
+    },
+    "between": {
+     "count": 10937,
+     "added": 2945,
+     "removed": 9398
+    }
+   }
+  },
+  "119": {
+   "contact_only": {
+    "max_mm": 20.517611558665728,
+    "peak_vertex": 11939,
+    "rms_mm": 1.7739690664532899,
+    "over_0_1": 3921,
+    "original_21_max_mm": 13.128675930303775,
+    "gap_to_control_mm": 0.0,
+    "within": {
+     "count": 23415,
+     "added": 0,
+     "removed": 0
+    },
+    "between": {
+     "count": 17228,
+     "added": 0,
+     "removed": 0
+    }
+   },
+   "distributed": {
+    "max_mm": 26.531249456951823,
+    "peak_vertex": 46192,
+    "rms_mm": 4.258773208538939,
+    "over_0_1": 23586,
+    "original_21_max_mm": 19.16908160520085,
+    "gap_to_control_mm": 27.35195695095239,
+    "within": {
+     "count": 13441,
+     "added": 3682,
+     "removed": 13656
+    },
+    "between": {
+     "count": 11074,
+     "added": 3084,
+     "removed": 9238
+    }
+   },
+   "direction": {
+    "max_mm": 26.531249456951823,
+    "peak_vertex": 46192,
+    "rms_mm": 4.258777300272662,
+    "over_0_1": 23586,
+    "original_21_max_mm": 19.168390611894242,
+    "gap_to_control_mm": 27.351968621798147,
+    "within": {
+     "count": 13439,
+     "added": 3678,
+     "removed": 13654
+    },
+    "between": {
+     "count": 11073,
+     "added": 3082,
+     "removed": 9237
+    }
+   }
+  },
+  "120": {
+   "contact_only": {
+    "max_mm": 14.760363282951761,
+    "peak_vertex": 11939,
+    "rms_mm": 1.241471513482679,
+    "over_0_1": 3671,
+    "original_21_max_mm": 9.968373854920205,
+    "gap_to_control_mm": 0.0,
+    "within": {
+     "count": 17163,
+     "added": 0,
+     "removed": 0
+    },
+    "between": {
+     "count": 15086,
+     "added": 0,
+     "removed": 0
+    }
+   },
+   "distributed": {
+    "max_mm": 20.41797625433476,
+    "peak_vertex": 46192,
+    "rms_mm": 3.189451740553584,
+    "over_0_1": 22945,
+    "original_21_max_mm": 12.349607061399647,
+    "gap_to_control_mm": 20.669390487165003,
+    "within": {
+     "count": 13368,
+     "added": 3176,
+     "removed": 6971
+    },
+    "between": {
+     "count": 11539,
+     "added": 3280,
+     "removed": 6827
+    }
+   },
+   "direction": {
+    "max_mm": 20.41797625433476,
+    "peak_vertex": 46192,
+    "rms_mm": 3.189452242804464,
+    "over_0_1": 22945,
+    "original_21_max_mm": 12.348785808515036,
+    "gap_to_control_mm": 20.66940378483655,
+    "within": {
+     "count": 13375,
+     "added": 3175,
+     "removed": 6963
+    },
+    "between": {
+     "count": 11537,
+     "added": 3281,
+     "removed": 6830
+    }
+   }
+  },
+  "147": {
+   "contact_only": {
+    "max_mm": 0.04458485511973426,
+    "peak_vertex": 43786,
+    "rms_mm": 0.0010841677073307769,
+    "over_0_1": 0,
+    "original_21_max_mm": 0.008528631314143158,
+    "gap_to_control_mm": 0.0,
+    "within": {
+     "count": 17033,
+     "added": 0,
+     "removed": 0
+    },
+    "between": {
+     "count": 15520,
+     "added": 0,
+     "removed": 0
+    }
+   },
+   "distributed": {
+    "max_mm": 0.8336618743817606,
+    "peak_vertex": 8053,
+    "rms_mm": 0.0064766234870044315,
+    "over_0_1": 21,
+    "original_21_max_mm": 0.8336618743817606,
+    "gap_to_control_mm": 0.8336947784616422,
+    "within": {
+     "count": 16980,
+     "added": 154,
+     "removed": 207
+    },
+    "between": {
+     "count": 15530,
+     "added": 74,
+     "removed": 64
+    }
+   },
+   "direction": {
+    "max_mm": 0.06411060838146194,
+    "peak_vertex": 2632,
+    "rms_mm": 0.002729781115661499,
+    "over_0_1": 0,
+    "original_21_max_mm": 0.03478444688517354,
+    "gap_to_control_mm": 0.06410780237531356,
+    "within": {
+     "count": 17007,
+     "added": 40,
+     "removed": 66
+    },
+    "between": {
+     "count": 15513,
+     "added": 20,
+     "removed": 27
+    }
+   }
+  },
+  "171": {
+   "contact_only": {
+    "max_mm": 0.043933452985122586,
+    "peak_vertex": 43786,
+    "rms_mm": 0.00018326419177110256,
+    "over_0_1": 0,
+    "original_21_max_mm": 0.00011920928955078125,
+    "gap_to_control_mm": 0.0,
+    "within": {
+     "count": 17023,
+     "added": 0,
+     "removed": 0
+    },
+    "between": {
+     "count": 15514,
+     "added": 0,
+     "removed": 0
+    }
+   },
+   "distributed": {
+    "max_mm": 0.42010790002795056,
+    "peak_vertex": 4758,
+    "rms_mm": 0.0017985196595588122,
+    "over_0_1": 1,
+    "original_21_max_mm": 0.42010790002795056,
+    "gap_to_control_mm": 0.42010790002795056,
+    "within": {
+     "count": 17020,
+     "added": 20,
+     "removed": 23
+    },
+    "between": {
+     "count": 15511,
+     "added": 1,
+     "removed": 4
+    }
+   },
+   "direction": {
+    "max_mm": 0.05727996720180994,
+    "peak_vertex": 7807,
+    "rms_mm": 0.00023773410333360827,
+    "over_0_1": 0,
+    "original_21_max_mm": 0.00012219860752565208,
+    "gap_to_control_mm": 0.05727996720180994,
+    "within": {
+     "count": 17023,
+     "added": 6,
+     "removed": 6
+    },
+    "between": {
+     "count": 15514,
+     "added": 0,
+     "removed": 0
+    }
+   }
+  },
+  "195": {
+   "contact_only": {
+    "max_mm": 0.043933452985122586,
+    "peak_vertex": 43786,
+    "rms_mm": 0.00018319621350182302,
+    "over_0_1": 0,
+    "original_21_max_mm": 0.00011920928955078125,
+    "gap_to_control_mm": 0.0,
+    "within": {
+     "count": 17023,
+     "added": 0,
+     "removed": 0
+    },
+    "between": {
+     "count": 15514,
+     "added": 0,
+     "removed": 0
+    }
+   },
+   "distributed": {
+    "max_mm": 0.043933452985122586,
+    "peak_vertex": 43786,
+    "rms_mm": 0.00018324403053268946,
+    "over_0_1": 0,
+    "original_21_max_mm": 0.0007402743308767212,
+    "gap_to_control_mm": 0.0007402743308767212,
+    "within": {
+     "count": 17025,
+     "added": 2,
+     "removed": 0
+    },
+    "between": {
+     "count": 15511,
+     "added": 0,
+     "removed": 3
+    }
+   },
+   "direction": {
+    "max_mm": 0.043933452985122586,
+    "peak_vertex": 43786,
+    "rms_mm": 0.00018319961744379538,
+    "over_0_1": 0,
+    "original_21_max_mm": 3.725290298461914e-06,
+    "gap_to_control_mm": 0.0001292627421982398,
+    "within": {
+     "count": 17027,
+     "added": 4,
+     "removed": 0
+    },
+    "between": {
+     "count": 15514,
+     "added": 0,
+     "removed": 0
+    }
+   }
+  }
+ },
+ "changes_195": [
+  {
+   "branch": "distributed",
+   "kind": "within",
+   "change": "added",
+   "triangles": [
+    130308,
+    131219
+   ],
+   "vertices": [
+    64735,
+    64774,
+    64795,
+    64932,
+    64983,
+    65034
+   ],
+   "includes_tracked": false,
+   "max_vertex_gap_mm": 7.450580596923828e-06
+  },
+  {
+   "branch": "distributed",
+   "kind": "within",
+   "change": "added",
+   "triangles": [
+    130308,
+    131220
+   ],
+   "vertices": [
+    64735,
+    64795,
+    64932,
+    64983,
+    65034,
+    65188
+   ],
+   "includes_tracked": false,
+   "max_vertex_gap_mm": 7.450580596923828e-06
+  },
+  {
+   "branch": "distributed",
+   "kind": "between",
+   "change": "removed",
+   "triangles": [
+    51117,
+    122054
+   ],
+   "vertices": [
+    25377,
+    25392,
+    25497,
+    60449,
+    60554,
+    60618
+   ],
+   "includes_tracked": false,
+   "max_vertex_gap_mm": 7.450580596923828e-06
+  },
+  {
+   "branch": "distributed",
+   "kind": "between",
+   "change": "removed",
+   "triangles": [
+    51120,
+    122054
+   ],
+   "vertices": [
+    25392,
+    25497,
+    25539,
+    60449,
+    60554,
+    60618
+   ],
+   "includes_tracked": false,
+   "max_vertex_gap_mm": 7.450580596923828e-06
+  },
+  {
+   "branch": "distributed",
+   "kind": "between",
+   "change": "removed",
+   "triangles": [
+    51776,
+    122054
+   ],
+   "vertices": [
+    25497,
+    25539,
+    25715,
+    60449,
+    60554,
+    60618
+   ],
+   "includes_tracked": false,
+   "max_vertex_gap_mm": 7.450580596923828e-06
+  },
+  {
+   "branch": "direction",
+   "kind": "within",
+   "change": "added",
+   "triangles": [
+    82264,
+    82339
+   ],
+   "vertices": [
+    41170,
+    41407,
+    41416,
+    41547,
+    41556,
+    41755
+   ],
+   "includes_tracked": false,
+   "max_vertex_gap_mm": 7.450580596923828e-06
+  },
+  {
+   "branch": "direction",
+   "kind": "within",
+   "change": "added",
+   "triangles": [
+    82264,
+    82340
+   ],
+   "vertices": [
+    41407,
+    41416,
+    41547,
+    41556,
+    41592,
+    41755
+   ],
+   "includes_tracked": false,
+   "max_vertex_gap_mm": 7.450580596923828e-06
+  },
+  {
+   "branch": "direction",
+   "kind": "within",
+   "change": "added",
+   "triangles": [
+    82265,
+    82339
+   ],
+   "vertices": [
+    41170,
+    41407,
+    41416,
+    41556,
+    41724,
+    41755
+   ],
+   "includes_tracked": false,
+   "max_vertex_gap_mm": 7.450580596923828e-06
+  },
+  {
+   "branch": "direction",
+   "kind": "within",
+   "change": "added",
+   "triangles": [
+    82265,
+    82340
+   ],
+   "vertices": [
+    41407,
+    41416,
+    41556,
+    41592,
+    41724,
+    41755
+   ],
+   "includes_tracked": false,
+   "max_vertex_gap_mm": 7.450580596923828e-06
+  }
+ ]
+}

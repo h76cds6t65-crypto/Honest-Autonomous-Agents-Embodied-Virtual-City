@@ -1,0 +1,962 @@
+{
+ "input_sha256": "48d3ba4f00c88ceb07d17d5d61942f325cc4f4decd63cffadd990d4a27982ba3",
+ "original": "f2ae9e35a5d8a1d75cad96aa784edb2fbde613f35f66139941caeb40bf77ab2c",
+ "direction": "2e3bb19d01260be425e0f14433dd6b357d4acde793cba8acdb61682de9a96773",
+ "fixed_at": 97,
+ "other_meshes": 103,
+ "note": "Only rows with at least one intersection shown. Each triple = total, added, removed vs contact_only at that frame. Frozen neighbors, no force feedback.",
+ "frames": {
+  "97": {
+   "B01": {
+    "control": 1040,
+    "original": [
+     1040,
+     0,
+     0
+    ],
+    "direction": [
+     1040,
+     0,
+     0
+    ]
+   },
+   "B11": {
+    "control": 571,
+    "original": [
+     571,
+     0,
+     0
+    ],
+    "direction": [
+     571,
+     0,
+     0
+    ]
+   },
+   "D09": {
+    "control": 527,
+    "original": [
+     527,
+     0,
+     0
+    ],
+    "direction": [
+     527,
+     0,
+     0
+    ]
+   },
+   "F03": {
+    "control": 8376,
+    "original": [
+     8376,
+     0,
+     0
+    ],
+    "direction": [
+     8376,
+     0,
+     0
+    ]
+   },
+   "H01": {
+    "control": 2933,
+    "original": [
+     2933,
+     0,
+     0
+    ],
+    "direction": [
+     2933,
+     0,
+     0
+    ]
+   },
+   "H04": {
+    "control": 3057,
+    "original": [
+     3057,
+     0,
+     0
+    ],
+    "direction": [
+     3057,
+     0,
+     0
+    ]
+   },
+   "H06": {
+    "control": 8372,
+    "original": [
+     8372,
+     0,
+     0
+    ],
+    "direction": [
+     8372,
+     0,
+     0
+    ]
+   },
+   "H07": {
+    "control": 6720,
+    "original": [
+     6720,
+     0,
+     0
+    ],
+    "direction": [
+     6720,
+     0,
+     0
+    ]
+   },
+   "H08": {
+    "control": 12151,
+    "original": [
+     12151,
+     0,
+     0
+    ],
+    "direction": [
+     12151,
+     0,
+     0
+    ]
+   }
+  },
+  "108": {
+   "B01": {
+    "control": 1040,
+    "original": [
+     1040,
+     0,
+     0
+    ],
+    "direction": [
+     1040,
+     0,
+     0
+    ]
+   },
+   "B11": {
+    "control": 571,
+    "original": [
+     574,
+     15,
+     12
+    ],
+    "direction": [
+     574,
+     15,
+     12
+    ]
+   },
+   "D09": {
+    "control": 527,
+    "original": [
+     527,
+     0,
+     0
+    ],
+    "direction": [
+     527,
+     0,
+     0
+    ]
+   },
+   "F03": {
+    "control": 8376,
+    "original": [
+     8427,
+     1938,
+     1887
+    ],
+    "direction": [
+     8427,
+     1938,
+     1887
+    ]
+   },
+   "H01": {
+    "control": 2933,
+    "original": [
+     2933,
+     0,
+     0
+    ],
+    "direction": [
+     2933,
+     0,
+     0
+    ]
+   },
+   "H04": {
+    "control": 3057,
+    "original": [
+     3058,
+     243,
+     242
+    ],
+    "direction": [
+     3058,
+     243,
+     242
+    ]
+   },
+   "H06": {
+    "control": 8372,
+    "original": [
+     8178,
+     3229,
+     3423
+    ],
+    "direction": [
+     8178,
+     3229,
+     3423
+    ]
+   },
+   "H07": {
+    "control": 6720,
+    "original": [
+     6726,
+     90,
+     84
+    ],
+    "direction": [
+     6726,
+     90,
+     84
+    ]
+   },
+   "H08": {
+    "control": 12151,
+    "original": [
+     12422,
+     5126,
+     4855
+    ],
+    "direction": [
+     12422,
+     5126,
+     4855
+    ]
+   }
+  },
+  "114": {
+   "B01": {
+    "control": 1040,
+    "original": [
+     1040,
+     0,
+     0
+    ],
+    "direction": [
+     1040,
+     0,
+     0
+    ]
+   },
+   "B11": {
+    "control": 571,
+    "original": [
+     574,
+     15,
+     12
+    ],
+    "direction": [
+     574,
+     15,
+     12
+    ]
+   },
+   "D09": {
+    "control": 527,
+    "original": [
+     527,
+     0,
+     0
+    ],
+    "direction": [
+     527,
+     0,
+     0
+    ]
+   },
+   "F03": {
+    "control": 8376,
+    "original": [
+     8427,
+     1938,
+     1887
+    ],
+    "direction": [
+     8427,
+     1938,
+     1887
+    ]
+   },
+   "H01": {
+    "control": 2933,
+    "original": [
+     2933,
+     0,
+     0
+    ],
+    "direction": [
+     2933,
+     0,
+     0
+    ]
+   },
+   "H04": {
+    "control": 3057,
+    "original": [
+     3058,
+     243,
+     242
+    ],
+    "direction": [
+     3058,
+     243,
+     242
+    ]
+   },
+   "H06": {
+    "control": 8372,
+    "original": [
+     8178,
+     3229,
+     3423
+    ],
+    "direction": [
+     8178,
+     3229,
+     3423
+    ]
+   },
+   "H07": {
+    "control": 6720,
+    "original": [
+     6726,
+     90,
+     84
+    ],
+    "direction": [
+     6726,
+     90,
+     84
+    ]
+   },
+   "H08": {
+    "control": 12151,
+    "original": [
+     12422,
+     5126,
+     4855
+    ],
+    "direction": [
+     12422,
+     5126,
+     4855
+    ]
+   }
+  },
+  "119": {
+   "B01": {
+    "control": 1040,
+    "original": [
+     1040,
+     0,
+     0
+    ],
+    "direction": [
+     1040,
+     0,
+     0
+    ]
+   },
+   "B11": {
+    "control": 571,
+    "original": [
+     574,
+     15,
+     12
+    ],
+    "direction": [
+     574,
+     15,
+     12
+    ]
+   },
+   "D09": {
+    "control": 527,
+    "original": [
+     527,
+     0,
+     0
+    ],
+    "direction": [
+     527,
+     0,
+     0
+    ]
+   },
+   "F03": {
+    "control": 8376,
+    "original": [
+     8427,
+     1938,
+     1887
+    ],
+    "direction": [
+     8427,
+     1938,
+     1887
+    ]
+   },
+   "H01": {
+    "control": 2933,
+    "original": [
+     2933,
+     0,
+     0
+    ],
+    "direction": [
+     2933,
+     0,
+     0
+    ]
+   },
+   "H04": {
+    "control": 3057,
+    "original": [
+     3058,
+     243,
+     242
+    ],
+    "direction": [
+     3058,
+     243,
+     242
+    ]
+   },
+   "H06": {
+    "control": 8372,
+    "original": [
+     8178,
+     3229,
+     3423
+    ],
+    "direction": [
+     8178,
+     3229,
+     3423
+    ]
+   },
+   "H07": {
+    "control": 6720,
+    "original": [
+     6726,
+     90,
+     84
+    ],
+    "direction": [
+     6726,
+     90,
+     84
+    ]
+   },
+   "H08": {
+    "control": 12151,
+    "original": [
+     12422,
+     5126,
+     4855
+    ],
+    "direction": [
+     12422,
+     5126,
+     4855
+    ]
+   }
+  },
+  "120": {
+   "B01": {
+    "control": 1040,
+    "original": [
+     1040,
+     0,
+     0
+    ],
+    "direction": [
+     1040,
+     0,
+     0
+    ]
+   },
+   "B11": {
+    "control": 571,
+    "original": [
+     573,
+     9,
+     7
+    ],
+    "direction": [
+     573,
+     9,
+     7
+    ]
+   },
+   "D09": {
+    "control": 527,
+    "original": [
+     527,
+     0,
+     0
+    ],
+    "direction": [
+     527,
+     0,
+     0
+    ]
+   },
+   "F03": {
+    "control": 8376,
+    "original": [
+     8390,
+     1521,
+     1507
+    ],
+    "direction": [
+     8390,
+     1521,
+     1507
+    ]
+   },
+   "H01": {
+    "control": 2933,
+    "original": [
+     2933,
+     0,
+     0
+    ],
+    "direction": [
+     2933,
+     0,
+     0
+    ]
+   },
+   "H04": {
+    "control": 3057,
+    "original": [
+     3054,
+     191,
+     194
+    ],
+    "direction": [
+     3054,
+     191,
+     194
+    ]
+   },
+   "H06": {
+    "control": 8372,
+    "original": [
+     8176,
+     2959,
+     3155
+    ],
+    "direction": [
+     8176,
+     2959,
+     3155
+    ]
+   },
+   "H07": {
+    "control": 6720,
+    "original": [
+     6722,
+     67,
+     65
+    ],
+    "direction": [
+     6722,
+     67,
+     65
+    ]
+   },
+   "H08": {
+    "control": 12151,
+    "original": [
+     12250,
+     4518,
+     4419
+    ],
+    "direction": [
+     12250,
+     4518,
+     4419
+    ]
+   }
+  },
+  "147": {
+   "B01": {
+    "control": 1040,
+    "original": [
+     1040,
+     0,
+     0
+    ],
+    "direction": [
+     1040,
+     0,
+     0
+    ]
+   },
+   "B11": {
+    "control": 571,
+    "original": [
+     571,
+     0,
+     0
+    ],
+    "direction": [
+     571,
+     0,
+     0
+    ]
+   },
+   "D09": {
+    "control": 527,
+    "original": [
+     527,
+     0,
+     0
+    ],
+    "direction": [
+     527,
+     0,
+     0
+    ]
+   },
+   "F03": {
+    "control": 8376,
+    "original": [
+     8376,
+     2,
+     2
+    ],
+    "direction": [
+     8376,
+     2,
+     2
+    ]
+   },
+   "H01": {
+    "control": 2933,
+    "original": [
+     2933,
+     0,
+     0
+    ],
+    "direction": [
+     2933,
+     0,
+     0
+    ]
+   },
+   "H04": {
+    "control": 3057,
+    "original": [
+     3057,
+     0,
+     0
+    ],
+    "direction": [
+     3057,
+     0,
+     0
+    ]
+   },
+   "H06": {
+    "control": 8372,
+    "original": [
+     8375,
+     8,
+     5
+    ],
+    "direction": [
+     8375,
+     8,
+     5
+    ]
+   },
+   "H07": {
+    "control": 6720,
+    "original": [
+     6720,
+     0,
+     0
+    ],
+    "direction": [
+     6720,
+     0,
+     0
+    ]
+   },
+   "H08": {
+    "control": 12151,
+    "original": [
+     12153,
+     9,
+     7
+    ],
+    "direction": [
+     12153,
+     9,
+     7
+    ]
+   }
+  },
+  "171": {
+   "B01": {
+    "control": 1040,
+    "original": [
+     1040,
+     0,
+     0
+    ],
+    "direction": [
+     1040,
+     0,
+     0
+    ]
+   },
+   "B11": {
+    "control": 571,
+    "original": [
+     571,
+     0,
+     0
+    ],
+    "direction": [
+     571,
+     0,
+     0
+    ]
+   },
+   "D09": {
+    "control": 527,
+    "original": [
+     527,
+     0,
+     0
+    ],
+    "direction": [
+     527,
+     0,
+     0
+    ]
+   },
+   "F03": {
+    "control": 8376,
+    "original": [
+     8376,
+     0,
+     0
+    ],
+    "direction": [
+     8376,
+     0,
+     0
+    ]
+   },
+   "H01": {
+    "control": 2933,
+    "original": [
+     2933,
+     0,
+     0
+    ],
+    "direction": [
+     2933,
+     0,
+     0
+    ]
+   },
+   "H04": {
+    "control": 3057,
+    "original": [
+     3057,
+     0,
+     0
+    ],
+    "direction": [
+     3057,
+     0,
+     0
+    ]
+   },
+   "H06": {
+    "control": 8372,
+    "original": [
+     8372,
+     0,
+     0
+    ],
+    "direction": [
+     8372,
+     0,
+     0
+    ]
+   },
+   "H07": {
+    "control": 6720,
+    "original": [
+     6720,
+     0,
+     0
+    ],
+    "direction": [
+     6720,
+     0,
+     0
+    ]
+   },
+   "H08": {
+    "control": 12151,
+    "original": [
+     12151,
+     0,
+     0
+    ],
+    "direction": [
+     12151,
+     0,
+     0
+    ]
+   }
+  },
+  "195": {
+   "B01": {
+    "control": 1040,
+    "original": [
+     1040,
+     0,
+     0
+    ],
+    "direction": [
+     1040,
+     0,
+     0
+    ]
+   },
+   "B11": {
+    "control": 571,
+    "original": [
+     571,
+     0,
+     0
+    ],
+    "direction": [
+     571,
+     0,
+     0
+    ]
+   },
+   "D09": {
+    "control": 527,
+    "original": [
+     527,
+     0,
+     0
+    ],
+    "direction": [
+     527,
+     0,
+     0
+    ]
+   },
+   "F03": {
+    "control": 8376,
+    "original": [
+     8376,
+     0,
+     0
+    ],
+    "direction": [
+     8376,
+     0,
+     0
+    ]
+   },
+   "H01": {
+    "control": 2933,
+    "original": [
+     2933,
+     0,
+     0
+    ],
+    "direction": [
+     2933,
+     0,
+     0
+    ]
+   },
+   "H04": {
+    "control": 3057,
+    "original": [
+     3057,
+     0,
+     0
+    ],
+    "direction": [
+     3057,
+     0,
+     0
+    ]
+   },
+   "H06": {
+    "control": 8372,
+    "original": [
+     8372,
+     0,
+     0
+    ],
+    "direction": [
+     8372,
+     0,
+     0
+    ]
+   },
+   "H07": {
+    "control": 6720,
+    "original": [
+     6720,
+     0,
+     0
+    ],
+    "direction": [
+     6720,
+     0,
+     0
+    ]
+   },
+   "H08": {
+    "control": 12151,
+    "original": [
+     12151,
+     0,
+     0
+    ],
+    "direction": [
+     12151,
+     0,
+     0
+    ]
+   }
+  }
+ }
+}
