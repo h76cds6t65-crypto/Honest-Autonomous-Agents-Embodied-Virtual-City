@@ -1,0 +1,364 @@
+{
+ "component": "A04",
+ "previous_download_commit": "c313c3898a4758b390de5db0bbabfa2c14960937",
+ "previous_table_sha256": "813ea977fc91555d66574e85dcb066d5f949a287d8037f9ab75b5d6586012c77",
+ "rest_fit": {
+  "width_and_depth_factor": 0.95,
+  "vertical_scale": 1,
+  "local_clearance_mm": 1.75,
+  "pivot": "centre of fitted rest mesh bounding box"
+ },
+ "dependencies": {
+  "mesh": "A04 | M rest pose",
+  "mesh_used_by": [
+   "M13 A04 | 橫膈膜"
+  ],
+  "object_used_by": [
+   [
+    "Collection",
+    "A | 心肺與呼吸"
+   ],
+   [
+    "Scene",
+    "Scene"
+   ]
+  ]
+ },
+ "poses": {
+  "1": {
+   "A04": {
+    "vertices": 68516,
+    "triangles": 137024,
+    "triangles_and_material_indices_identical": true,
+    "old_world_mesh_sha256": "03a2b864e225c63213eabbd63825b32b0f04374c213a2e3cc39774b01e96a0cc",
+    "new_world_mesh_sha256": "e732b2749001e960b4f3851a03ae11cc3989b547bd2625b88f5dd677049ccbe2",
+    "vertex_displacement_mm_median": 3.125744917396295,
+    "vertex_displacement_mm_max": 6.450960625252139
+   },
+   "other_meshes_identical": 103,
+   "other_organ_pairs_checked": 103,
+   "new_positive_pairs": [],
+   "cleared_pairs": [],
+   "neighbors_with_intersection": {
+    "before": {
+     "A04/B01": 1004,
+     "A04/B11": 997,
+     "A04/D09": 514,
+     "A04/F03": 8333,
+     "A04/H01": 3053,
+     "A04/H04": 2941,
+     "A04/H06": 7225,
+     "A04/H07": 6390,
+     "A04/H08": 13995
+    },
+    "after": {
+     "A04/B01": 1040,
+     "A04/B11": 571,
+     "A04/D09": 527,
+     "A04/F03": 8376,
+     "A04/H01": 2933,
+     "A04/H04": 3057,
+     "A04/H06": 8372,
+     "A04/H07": 6720,
+     "A04/H08": 12151
+    }
+   },
+   "within_island_self_pairs": {
+    "before": 27424,
+    "after": 21541
+   }
+  },
+  "25": {
+   "A04": {
+    "vertices": 68516,
+    "triangles": 137024,
+    "triangles_and_material_indices_identical": true,
+    "old_world_mesh_sha256": "52023ac705b92cfc095c572e1ff3800539e0e3c1eaba41a16f25480f7050b767",
+    "new_world_mesh_sha256": "3bbb32185467676210c778bf7e7f1a08235dc3ef8546d9cb397c559456859b5b",
+    "vertex_displacement_mm_median": 3.11138575453644,
+    "vertex_displacement_mm_max": 6.08854773594221
+   },
+   "other_meshes_identical": 103,
+   "other_organ_pairs_checked": 103,
+   "new_positive_pairs": [],
+   "cleared_pairs": [],
+   "neighbors_with_intersection": {
+    "before": {
+     "A04/B01": 1004,
+     "A04/B11": 619,
+     "A04/D09": 514,
+     "A04/F03": 8329,
+     "A04/H01": 3079,
+     "A04/H04": 2941,
+     "A04/H06": 7207,
+     "A04/H07": 6390,
+     "A04/H08": 14227
+    },
+    "after": {
+     "A04/B01": 1040,
+     "A04/B11": 531,
+     "A04/D09": 527,
+     "A04/F03": 8376,
+     "A04/H01": 3014,
+     "A04/H04": 3057,
+     "A04/H06": 8341,
+     "A04/H07": 6721,
+     "A04/H08": 12171
+    }
+   },
+   "within_island_self_pairs": {
+    "before": 29703,
+    "after": 24092
+   }
+  },
+  "49": {
+   "A04": {
+    "vertices": 68516,
+    "triangles": 137024,
+    "triangles_and_material_indices_identical": true,
+    "old_world_mesh_sha256": "c6637480a2501b3e6292e3ddc7740446c8e563a14327b6ee3204dc7bcc7978ad",
+    "new_world_mesh_sha256": "52d0b48aa36cac0dfe53f363ea34e900db5714576054e272d07fa434aecb7aae",
+    "vertex_displacement_mm_median": 3.0948035248563714,
+    "vertex_displacement_mm_max": 5.263120174208317
+   },
+   "other_meshes_identical": 103,
+   "other_organ_pairs_checked": 103,
+   "new_positive_pairs": [],
+   "cleared_pairs": [
+    "A04/A10"
+   ],
+   "neighbors_with_intersection": {
+    "before": {
+     "A04/A10": 98,
+     "A04/B01": 1000,
+     "A04/B11": 211,
+     "A04/D09": 542,
+     "A04/F03": 8337,
+     "A04/H01": 3194,
+     "A04/H04": 3051,
+     "A04/H06": 7358,
+     "A04/H07": 6561,
+     "A04/H08": 14228
+    },
+    "after": {
+     "A04/B01": 1009,
+     "A04/B11": 416,
+     "A04/D09": 534,
+     "A04/F03": 8386,
+     "A04/H01": 3093,
+     "A04/H04": 3134,
+     "A04/H06": 8388,
+     "A04/H07": 6859,
+     "A04/H08": 12320
+    }
+   },
+   "within_island_self_pairs": {
+    "before": 35116,
+    "after": 29179
+   }
+  },
+  "73": {
+   "A04": {
+    "vertices": 68516,
+    "triangles": 137024,
+    "triangles_and_material_indices_identical": true,
+    "old_world_mesh_sha256": "c359c20492e980378dd567812f5b801a600c7ac59a1198c7605db215a5bba21e",
+    "new_world_mesh_sha256": "cda80f5c4c5a898ed32671e6ca4e254c8f10bf9b60c66a1ed554b462ad484a6a",
+    "vertex_displacement_mm_median": 3.169482572817486,
+    "vertex_displacement_mm_max": 5.077746156563631
+   },
+   "other_meshes_identical": 103,
+   "other_organ_pairs_checked": 103,
+   "new_positive_pairs": [],
+   "cleared_pairs": [],
+   "neighbors_with_intersection": {
+    "before": {
+     "A04/B01": 1004,
+     "A04/B11": 997,
+     "A04/D09": 514,
+     "A04/F03": 8333,
+     "A04/H01": 3053,
+     "A04/H04": 2941,
+     "A04/H06": 7225,
+     "A04/H07": 6390,
+     "A04/H08": 13995
+    },
+    "after": {
+     "A04/B01": 1040,
+     "A04/B11": 571,
+     "A04/D09": 527,
+     "A04/F03": 8376,
+     "A04/H01": 2933,
+     "A04/H04": 3057,
+     "A04/H06": 8372,
+     "A04/H07": 6720,
+     "A04/H08": 12151
+    }
+   },
+   "within_island_self_pairs": {
+    "before": 13564,
+    "after": 7772
+   }
+  }
+ },
+ "motion": {
+  "frames": 97,
+  "strict_parts": 98,
+  "table_rows": 9506,
+  "newly_tested_A04_frames": 97,
+  "other_parts_with_previous_97_frame_results": 97,
+  "all_98_rerun_frames": [
+   45,
+   46,
+   47,
+   48
+  ],
+  "old_at_flagged_frames": {
+   "45": [
+    13,
+    8,
+    0
+   ],
+   "48": [
+    18,
+    8,
+    0
+   ]
+  },
+  "new_at_flagged_frames": {
+   "45": [
+    0,
+    8,
+    0
+   ],
+   "48": [
+    0,
+    8,
+    0
+   ]
+  },
+  "crossing_triangle_pairs": 0,
+  "outside_components": 0,
+  "quarter_frame_check": {
+   "range": [
+    44,
+    49
+   ],
+   "interval_frames": 0.25,
+   "samples": 21,
+   "non_integer_samples": 15,
+   "fields": [
+    "crossing_triangle_pairs",
+    "connected_components",
+    "outside_components"
+   ],
+   "results": {
+    "44.00": [
+     0,
+     8,
+     0
+    ],
+    "44.25": [
+     0,
+     8,
+     0
+    ],
+    "44.50": [
+     0,
+     8,
+     0
+    ],
+    "44.75": [
+     0,
+     8,
+     0
+    ],
+    "45.00": [
+     0,
+     8,
+     0
+    ],
+    "45.25": [
+     0,
+     8,
+     0
+    ],
+    "45.50": [
+     0,
+     8,
+     0
+    ],
+    "45.75": [
+     0,
+     8,
+     0
+    ],
+    "46.00": [
+     0,
+     8,
+     0
+    ],
+    "46.25": [
+     0,
+     8,
+     0
+    ],
+    "46.50": [
+     0,
+     8,
+     0
+    ],
+    "46.75": [
+     0,
+     8,
+     0
+    ],
+    "47.00": [
+     0,
+     8,
+     0
+    ],
+    "47.25": [
+     0,
+     8,
+     0
+    ],
+    "47.50": [
+     0,
+     8,
+     0
+    ],
+    "47.75": [
+     0,
+     8,
+     0
+    ],
+    "48.00": [
+     0,
+     8,
+     0
+    ],
+    "48.25": [
+     0,
+     8,
+     0
+    ],
+    "48.50": [
+     0,
+     8,
+     0
+    ],
+    "48.75": [
+     0,
+     8,
+     0
+    ],
+    "49.00": [
+     0,
+     8,
+     0
+    ]
+   }
+  }
+ }
+}

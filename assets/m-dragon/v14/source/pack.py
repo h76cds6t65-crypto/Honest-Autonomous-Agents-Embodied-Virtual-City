@@ -1,6 +1,7 @@
 """Store the editable master and its larger mesh libraries with relative paths."""
 import os, sys, shutil
 from pathlib import Path
+from tempfile import TemporaryDirectory
 import bpy
 import numpy as np
 from mathutils import Vector
@@ -33,7 +34,13 @@ for code in ['H09','A04','E09']:
     o = org[code]
     name = o.data.name
     path = release / 'base' / ('Fit_' + code + '.blend')
-    if not path.exists():
+    # Rebuilding into an existing release must refresh the corrected rest library.
+    if code == 'A04':
+        with TemporaryDirectory(dir=path.parent) as staging:
+            staged = Path(staging) / path.name
+            bpy.data.libraries.write(str(staged), {o.data}, compress=True)
+            os.replace(staged, path)
+    elif not path.exists():
         bpy.data.libraries.write(str(path), {o.data}, compress=True)
     with bpy.data.libraries.load(str(path), link=True) as (src, dst):
         dst.meshes = [name]

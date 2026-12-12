@@ -31,6 +31,12 @@ def inspect(path):
 # has different Library bookkeeping and is used only for the coordinate comparison.
 bpy.ops.wm.open_mainfile(filepath=str(portable),load_ui=False,use_scripts=False)
 sc=bpy.context.scene
+diaphragm=next(o for o in sc.objects if o.get('component_id')=='A04')
+users=bpy.data.user_map(subset=[diaphragm,diaphragm.data])
+assert set(users[diaphragm.data])=={diaphragm}
+other=sorted([u.bl_rna.identifier,u.name] for u in users[diaphragm] if u!=diaphragm)
+assert all(kind in ('Scene','Collection') for kind,name in other)
+dependencies=dict(mesh=diaphragm.data.name,mesh_used_by=[diaphragm.name],object_used_by=other)
 ids=sorted(o.get('component_id') for o in sc.objects if o.get('component_id'))
 assert len(ids)==len(set(ids))==104
 assert sc.objects[next(o.name for o in sc.objects if o.get('component_id')=='A04')]['M14 diaphragm guard, local mm']==1.75
@@ -44,6 +50,6 @@ for lib in bpy.data.libraries:
 images={i.name:hashlib.sha256(i.packed_file.data).hexdigest() for i in bpy.data.images if i.type=='IMAGE' and i.packed_file}
 old=inspect(full);new=inspect(portable)
 mismatches=[k for k in old if old[k]!=new.get(k)]
-data=dict(organs=len(ids),bones=30,mesh_pose_comparisons=len(old),mismatches=mismatches,libraries=libs,packed_images=images)
+data=dict(organs=len(ids),bones=30,mesh_pose_comparisons=len(old),mismatches=mismatches,libraries=libs,packed_images=images,diaphragm_dependencies=dependencies)
 out.write_text(json.dumps(data,ensure_ascii=False,indent=1)+'\n')
 assert not mismatches,mismatches

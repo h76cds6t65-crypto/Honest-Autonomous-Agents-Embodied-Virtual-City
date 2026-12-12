@@ -64,6 +64,14 @@ for side in 'LR':
     fit(objs['Sleeve_Puff.' + side], puff)
 for code, fn in dict(H09=hip_lining, A04=diaphragm, A05=trachea, E09=liver, D09=throat, D08=pharynx).items():
     fit(org[code], fn)
+# Fit both diaphragm tissue layers about their shared transverse centre.
+mesh = org['A04'].data
+rest = coords(org['A04']).astype(np.float64)
+center_xy = (rest[:, :2].max(axis=0) + rest[:, :2].min(axis=0)) * .5
+rest[:, :2] = center_xy + .95 * (rest[:, :2] - center_xy)
+mesh.vertices.foreach_set('co', np.ascontiguousarray(rest, 'f').ravel())
+mesh.update()
+
 for code in [*vascular_parameters, "B10"]:
     fit(org[code], lambda v, code=code: vessel(v, code))
 
