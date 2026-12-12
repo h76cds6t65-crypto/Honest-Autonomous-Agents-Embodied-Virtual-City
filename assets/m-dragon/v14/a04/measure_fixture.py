@@ -6,7 +6,7 @@ from audit import Check, bpy, geo, np, hashlib, save, WALL, digest
 from build_fixture import CONTROL, PROBE, FIXTURE, FIELD
 
 
-def replay(model, libs, out, cache, sparse=False):
+def replay(model, libs, out, cache, sparse=False, end=147):
     assert model.name == FIXTURE
     bpy.ops.wm.open_mainfile(filepath=str(model.resolve()),use_scripts=False,load_ui=False)
     sc = bpy.context.scene
@@ -19,12 +19,14 @@ def replay(model, libs, out, cache, sparse=False):
     assert (sc.frame_start,sc.frame_end)==(97,147) and sc.render.fps/sc.render.fps_base==24.
     assert all(lib.filepath.startswith('//') and Path(bpy.path.abspath(lib.filepath)).resolve().is_relative_to(model.parent.resolve()) and Path(bpy.path.abspath(lib.filepath)).is_file()
                for lib in bpy.data.libraries)
+    assert end in (147,195) and (not sparse or end==147)
+    sc.frame_end=end
     for o in (ref,obj,probe,sc.objects[WALL]):
         o.hide_set(False)
     ck = Check(libs)
     rows = []
     sha = hashlib.sha256(model.read_bytes()).hexdigest()
-    for fr in ((97,108,114) if sparse else range(97,148)):
+    for fr in ((97,108,114) if sparse else range(97,end+1)):
         sc.frame_set(fr)
         dg = bpy.context.evaluated_depsgraph_get()
         pad = geo(probe,dg)
@@ -53,7 +55,7 @@ def replay(model, libs, out, cache, sparse=False):
             displacement = (v.astype('d')-rest[0])*1000
             r = dict(**ck.boundary(m),peak_mm=float(np.linalg.norm(displacement,axis=1).max()),
                      delta_y_min_mm=float(displacement[:,1].min()))
-            if fr in (97,108,114,119,120,147):
+            if fr in (97,108,114,119,120,147,171,195):
                 r['folds']=ck.folds(m)[0]
                 data[stage]=v
             row[stage]=r
@@ -68,6 +70,6 @@ def replay(model, libs, out, cache, sparse=False):
 if __name__=='__main__':
     args=sys.argv[sys.argv.index('--')+1:]
     model,libs,out,cache=map(Path,args[:4])
-    assert args[4:] in ([],['--sparse'])
+    assert args[4:] in ([],['--sparse'],['--extend'])
     cache.mkdir(parents=True,exist_ok=True)
-    replay(model,libs,out,cache,sparse=bool(args[4:]))
+    replay(model,libs,out,cache,sparse='--sparse' in args,end=195 if '--extend' in args else 147)

@@ -11,7 +11,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('output',type=Path,help='new or partially completed working directory')
     p.add_argument('--only',nargs='+',choices=STEPS)
-    p.add_argument('--figures',action='store_true',help='also create the two measurement plates')
+    p.add_argument('--figures',action='store_true',help='also create the three measurement plates')
     p.add_argument('--draw-python',default=sys.executable,help='Python with numpy, scipy and Pillow')
     args=p.parse_args()
     base,live,fixture=(ROOT/k for k in MODELS)
@@ -42,10 +42,10 @@ def main():
     inputs.update(dict(zip(MODELS,hashes)))
     wanted=set(args.only or STEPS)
     if args.figures:
-        wanted.update(('poses','local'))
+        wanted.update(('poses','local','neutral'))
     if 'neutral' in wanted:
         wanted.add('kidney')
-    if 'screen' in wanted:
+    if {'screen','residual','extended'} & wanted:
         wanted.add('local')
     need_cache={
         'local':[cache/f'local_{i}.npz' for i in HOLD],
@@ -65,9 +65,12 @@ def main():
             if stage=='neutral':
                 used.append(results/'kidney.json')
                 used.extend(need_cache['kidney'])
-            elif stage=='screen':
+            elif stage in ('screen','residual','extended'):
                 used.append(results/'local.json')
                 used.extend(need_cache['local'])
+            if stage=='extended':
+                if evidence['frames'][:51]!=json.loads((results/'local.json').read_text())['frames']:
+                    raise ValueError('extended run differs from the first 51 samples')
             return {'inputs':inputs,'outputs':{str(f.relative_to(work)):sha(f) for f in used},'summary':summary}
         if receipt.exists():
             try:
@@ -97,6 +100,10 @@ def main():
             bpy_job('measure_fixture.py',fixture,work,target,work/'jump','--sparse')
         elif stage=='screen':
             bpy_job('neighbor_screen.py',live,work,cache,results)
+        elif stage=='residual':
+            run(sys.executable,here/'residual.py',cache,results)
+        elif stage=='extended':
+            bpy_job('measure_fixture.py',fixture,work,target,work/'extended','--extend')
         record=records()
         tmp=receipt.with_suffix('.tmp')
         tmp.write_text(json.dumps(record,indent=1)+'\n')
@@ -104,7 +111,7 @@ def main():
         print('RECORDED',stage,record['summary'],flush=True)
     if args.figures:
         run('cc','-O3','-fPIC','-shared',tests/'draw.c','-lm','-o',work/'draw.so')
-        run(args.draw_python,here/'figures.py',cache,results,work/'views',work/'draw.so','poses','section')
+        run(args.draw_python,here/'figures.py',cache,results,work/'views',work/'draw.so','poses','section','kidney')
 
 if __name__=='__main__':
     main()

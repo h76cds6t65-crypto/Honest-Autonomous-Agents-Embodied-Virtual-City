@@ -8,7 +8,7 @@ import sys
 
 ROOT=Path(__file__).resolve().parents[1]
 MODELS=('Dragon_M_v14.blend','Dragon_M_v14_A04.blend','Pressure_A04.blend')
-STEPS=('scene','motion','poses','kidney','neutral','local','sparse','screen')
+STEPS=('scene','motion','poses','kidney','neutral','local','sparse','screen','residual','extended')
 HOLD=(97,108,114,119,120,147)
 SEQ=list(range(97,148))
 
@@ -50,7 +50,7 @@ def inspect(stage,d,inputs,root):
             need(b['within']<a['within'] and not any(b[k] for k in ('zero_area','nonmanifold','boundary','winding_conflicts')),'check fold or mesh regression')
             same.append((a['within'],b['within']))
         return f'412 other-mesh comparisons. Within-block pairs {same}'
-    need(d['input_sha256']==(fixture if stage in ('local','sparse') else live),'model digest mismatch')
+    need(d['input_sha256']==(fixture if stage in ('local','sparse','residual','extended') else live),'model digest mismatch')
     if stage=='scene':
         need(d['components']==len(set(d['component_ids']))==104 and d['bones']==30 and len(d['libraries'])==5 and len(d['packed_images'])==2,'scene inventory changed')
         return '104 components, 30 bones, 5 libraries, 2 textures'
@@ -73,7 +73,17 @@ def inspect(stage,d,inputs,root):
                 if key=='distributed':
                     flagged.update(new)
         return f'6 samples against 103 frozen meshes. New pairs to review {sorted(flagged)}'
-    table=frames(d['frames'],[97,108,114] if stage=='sparse' else SEQ)
+    if stage=='residual':
+        need(d['vertices']==68516 and set(map(int,d['frames']))==set(HOLD),'incomplete residual samples')
+        for r in d['frames'].values():
+            for key in ('contact_only','distributed'):
+                v=r[key]
+                need(0<=v['above_0_5_mm']<=v['above_0_1_mm']<=d['vertices'],'bad threshold counts')
+                need(0<=v['median_mm']<=v['p95_mm']<=v['p99_mm']<=v['max_mm'],'invalid quantiles')
+        v=d['frames']['147']['distributed']
+        return f"Frame 147 residual {v['max_mm']:.6f} mm, {v['above_0_1_mm']} vertices over 0.1 mm"
+    wanted={'sparse':[97,108,114],'extended':list(range(97,196))}.get(stage,SEQ)
+    table=frames(d['frames'],wanted)
     if stage=='kidney':
         original=frames(json.loads((root/'measurements/pressure.json').read_text()),SEQ)
         counts([r['A04'] for r in table.values()],8)
@@ -93,6 +103,9 @@ def inspect(stage,d,inputs,root):
     need(crossed>0,'no positive control')
     if stage=='sparse':
         return '97, 108, 114 only. Diagnostic, excluded from sequential results'
+    if stage=='extended':
+        need(all(abs(table[i]['probe_y_min_mm']-table[147]['probe_y_min_mm'])<.001 for i in range(148,196)),'probe still moving')
+        return f"99 consecutive frames. Last residual {table[195]['distributed']['peak_mm']:.6f} mm"
     for fr in HOLD:
         for key in ('contact_only','distributed'):
             need('within' in table[fr][key]['folds'],'missing within-block sample')
@@ -131,11 +144,22 @@ def check(root,results,hashes=True):
         inputs=tuple(sha(root/n) for n in MODELS)
     except OSError as exc:
         return issues+[str(exc)]
+    loaded={}
     for stage in STEPS:
         try:
             d=json.loads((results/(stage+'.json')).read_text())
             need(finite(d),'nonfinite number')
-            print('RECORDED',stage,inspect(stage,d,inputs,root))
+            summary=inspect(stage,d,inputs,root)
+            if stage=='neutral' and 'kidney' in loaded:
+                need(all(r['loaded_peak_mm']==k['A04']['peak_mm'] for r,k in zip(d['frames'],loaded['kidney']['frames'])),'loaded run mismatch')
+            if stage=='residual' and 'local' in loaded:
+                for k in HOLD:
+                    for group in ('contact_only','distributed'):
+                        need(abs(d['frames'][str(k)][group]['max_mm']-loaded['local']['frames'][k-97][group]['peak_mm'])<1e-8,'residual comparison')
+            if stage=='extended' and 'local' in loaded:
+                need(d['frames'][:51]==loaded['local']['frames'],'the extended replay has a different 97-147 prefix')
+            loaded[stage]=d
+            print('RECORDED',stage,summary)
         except (OSError,ValueError,KeyError,IndexError,TypeError,AttributeError) as exc:
             issues.append(stage+' '+str(exc))
     return issues

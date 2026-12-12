@@ -96,6 +96,7 @@ def cut(v,f,x):
 def section():
     data=read('local')['frames']
     fr=114
+    assert [r['frame'] for r in data]==list(range(97,148))
     row=data[fr-97]
     assert row['frame']==fr
     raw=np.load(cache/f'local_{fr}.npz')
@@ -103,7 +104,7 @@ def section():
     x=-45.
     canvas,brush=header(1030,'M  /  v14     •     A04    局部壓放     /     持壓第 114 格',
         '同一壓頭下，橫膈膜如何退讓',
-        '從右側看 X = −45 mm 的切面，圖右是背側。兩圖為同一格、同一內皮和相同倍率，下方讀數來自完整三維網格。')
+        '右側切面 X = −45 mm，圖右是背側。兩圖為同一格、同一內皮和相同倍率，下方讀數來自完整三維網格。')
     wall=cut(raw['wall'],raw['wall_faces'],x)
     probe=cut(raw['probe'],raw['probe_faces'],x)
     rest=cut(start['distributed'],start['faces'],x)
@@ -136,6 +137,47 @@ def section():
     label(canvas,50,971,'輪廓取自三角面與切平面的交線。這項試驗使用指定位移，未校準壓力、材料或器官間傳力。',20,muted)
     canvas.save(out/'A04_section.png',optimize=True)
 
+def kidney():
+    active=read('kidney')['frames']
+    neutral=read('neutral')['frames']
+    assert [r['frame'] for r in active]==[r['frame'] for r in neutral]==list(range(97,148))
+    canvas,brush=header(1050,'M  /  v14     •     C01 左腎與 A04 橫膈膜     /     第 97–147 格',
+        '左腎受壓時，橫膈膜也有微小位移',
+        '兩圖共用時間軸，縱軸刻度不同。灰帶標示壓頭保持最深位置的第 108 至 119 格。每一點皆取自順播量測。')
+    def x(fr):
+        return round(156+(fr-97)*26.6)
+    for index,(title,series,maximum,color) in enumerate([
+            ('左腎沿前後方向縮短量（mm）',[r['C01']['shortening_y_mm'] for r in active],16,blue),
+            ('橫膈膜相對第 97 格的最大頂點位移（mm）',[r['A04']['peak_mm'] for r in active],.4,teal)]):
+        top=285+index*330
+        bottom=top+207
+        def y(v):
+            return int(round(bottom-207*v/maximum))
+        peak=max(series)
+        label(canvas,52,top-62,title,24,ink,True)
+        label(canvas,845,top-60,f'峰值 {peak:.4f} mm     ·     第 147 格 {series[-1]:.5f} mm',22,color,True)
+        brush.rectangle((x(108),top,x(119),bottom),fill='#eae7e1')
+        for n in range(5):
+            v=maximum*n/4
+            brush.line((x(97),y(v),x(147),y(v)),fill='#d8d5d5',width=2)
+            label(canvas,85,y(v)-10,format(v,'.1f' if index else '.0f'),19,muted)
+        if index:
+            pts=[(x(r['frame']),y(r['no_load_peak_mm'])) for r in neutral]
+            brush.line(pts,fill=rose,width=3)
+        pts=[(x(97+n),y(v)) for n,v in enumerate(series)]
+        brush.line(pts,fill=color,width=4)
+        for px,py in pts:
+            brush.ellipse((px-3,py-3,px+3,py+3),fill=color)
+        for fr in (97,104,108,114,119,126,133,140,147):
+            label(canvas,x(fr)-18,bottom+15,str(fr),19,muted)
+        label(canvas,x(147)+32,bottom+15,'格',18,muted)
+    brushed=max(r['no_load_peak_mm'] for r in neutral)
+    label(canvas,50,898,f'粉紅線為壓頭固定在遠處的對照，最大位移 {brushed:.6f} mm，在圖上貼近零線。',22,rose,True)
+    brush.line((50,949,1530,949),fill=line,width=2)
+    label(canvas,50,980,'量測的是模型上的幾何變化。兩件器官共用變形的內皮，這組數據無法證明左腎直接向橫膈膜傳力。',21,muted)
+    canvas.save(out/'C01_A04_motion.png',optimize=True)
+
+
 if __name__=='__main__':
     for task in sys.argv[5:]:
-        {'poses':poses,'section':section}[task]()
+        {'poses':poses,'section':section,'kidney':kidney}[task]()
