@@ -5,7 +5,7 @@ Each invocation opens the original scene and replays frames 97 to 195.
 import sys
 from pathlib import Path
 import numpy as np
-import json, hashlib
+import json
 root,lab=map(lambda s:Path(s).resolve(),sys.argv[1:3])
 mode=sys.argv[3]
 sys.path.insert(0,str(root/'a04'))
@@ -20,6 +20,10 @@ def observe(group):
     dest=n['Set Position'].inputs['Geometry']
     prev=dest.links[0].from_socket
     assert prev.node.name=='Group Input'
+    capture=group.nodes.new('GeometryNodeCaptureAttribute')
+    capture.domain='POINT'
+    group.links.new(prev,capture.inputs['Geometry'])
+    prev=capture.outputs['Geometry']
     for key,name,port in [('goal','Switch.001','Output'),('history','Sample Index.001','Value'),
                           ('recovered','Vector Math.015','Vector'),('guard','Switch.003','Output'),
                           ('raw','Vector Math.022','Vector'),('shared','Vector Math.025','Vector'),
@@ -33,7 +37,9 @@ def observe(group):
         prop.domain='POINT'
         prop.inputs['Name'].default_value='dbg_'+key
         group.links.new(prev,prop.inputs['Geometry'])
-        group.links.new(field,prop.inputs['Value'])
+        capture.capture_items.new('VECTOR' if field.type=='VECTOR' else 'FLOAT',key)
+        group.links.new(field,capture.inputs[key])
+        group.links.new(capture.outputs[key],prop.inputs['Value'])
         prev=prop.outputs['Geometry']
     group.links.new(prev,dest)
 
@@ -99,10 +105,12 @@ def run():
             fixed=ck.mesh(rest)
         if mode=='normal':
             ck.wall(w)
+            if fr==97:
+                still=ck.tree
             row['fixed_shape_cross']=ck.e.check(fixed,ck.surface)
             if fr==108:
                 center=.5*(pad[0].min(0)+pad[0].max(0))
-                hit=ck.tree.ray_cast((center[0],.8,center[2]),(0,-1,0))[0]
+                hit=still.ray_cast((center[0],.8,center[2]),(0,-1,0))[0]
                 row['fixture_overlaps_original_skin']=bool(pad[0][:,1].min()<hit.y<pad[0][:,1].max())
                 row['probe_center_mm']=(center*1000).tolist()
         else:
