@@ -1,0 +1,131 @@
+{
+ "half_weight": 0.5,
+ "iterations": [
+  0,
+  1,
+  4,
+  12
+ ],
+ "frames": {
+  "1": {
+   "0": {
+    "crossing_inner_wall": 0,
+    "within_island_pairs": 21541,
+    "between_island_pairs": 19190,
+    "islands": 8,
+    "boundary_edges": 0
+   },
+   "1": {
+    "crossing_inner_wall": 0,
+    "within_island_pairs": 17024,
+    "between_island_pairs": 15515,
+    "islands": 8,
+    "boundary_edges": 0
+   },
+   "4": {
+    "crossing_inner_wall": 17,
+    "within_island_pairs": 12624,
+    "between_island_pairs": 12567,
+    "islands": 8,
+    "boundary_edges": 0
+   },
+   "12": {
+    "crossing_inner_wall": 169,
+    "within_island_pairs": 9183,
+    "between_island_pairs": 9446,
+    "islands": 8,
+    "boundary_edges": 0
+   }
+  },
+  "25": {
+   "0": {
+    "crossing_inner_wall": 0,
+    "within_island_pairs": 24092,
+    "between_island_pairs": 21657,
+    "islands": 8,
+    "boundary_edges": 0
+   },
+   "1": {
+    "crossing_inner_wall": 0,
+    "within_island_pairs": 18460,
+    "between_island_pairs": 16148,
+    "islands": 8,
+    "boundary_edges": 0
+   },
+   "4": {
+    "crossing_inner_wall": 42,
+    "within_island_pairs": 13976,
+    "between_island_pairs": 12894,
+    "islands": 8,
+    "boundary_edges": 0
+   },
+   "12": {
+    "crossing_inner_wall": 330,
+    "within_island_pairs": 9937,
+    "between_island_pairs": 9807,
+    "islands": 8,
+    "boundary_edges": 0
+   }
+  },
+  "49": {
+   "0": {
+    "crossing_inner_wall": 0,
+    "within_island_pairs": 29179,
+    "between_island_pairs": 24147,
+    "islands": 8,
+    "boundary_edges": 0
+   },
+   "1": {
+    "crossing_inner_wall": 0,
+    "within_island_pairs": 21937,
+    "between_island_pairs": 18140,
+    "islands": 8,
+    "boundary_edges": 0
+   },
+   "4": {
+    "crossing_inner_wall": 239,
+    "within_island_pairs": 16026,
+    "between_island_pairs": 14360,
+    "islands": 8,
+    "boundary_edges": 0
+   },
+   "12": {
+    "crossing_inner_wall": 1031,
+    "within_island_pairs": 11423,
+    "between_island_pairs": 11198,
+    "islands": 8,
+    "boundary_edges": 0
+   }
+  },
+  "73": {
+   "0": {
+    "crossing_inner_wall": 0,
+    "within_island_pairs": 7772,
+    "between_island_pairs": 8065,
+    "islands": 8,
+    "boundary_edges": 0
+   },
+   "1": {
+    "crossing_inner_wall": 0,
+    "within_island_pairs": 7472,
+    "between_island_pairs": 7746,
+    "islands": 8,
+    "boundary_edges": 0
+   },
+   "4": {
+    "crossing_inner_wall": 17,
+    "within_island_pairs": 6912,
+    "between_island_pairs": 6933,
+    "islands": 8,
+    "boundary_edges": 0
+   },
+   "12": {
+    "crossing_inner_wall": 147,
+    "within_island_pairs": 5703,
+    "between_island_pairs": 5684,
+    "islands": 8,
+    "boundary_edges": 0
+   }
+  }
+ }
+}

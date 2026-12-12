@@ -6,7 +6,7 @@
  "frames": {
   "1": {
    "before_contact": {
-    "crossing_inner_wall": 1666,
+    "crossing_inner_wall": 1540,
     "within_island_pairs": 274,
     "between_island_pairs": 3107,
     "within_island_by_material": {
@@ -16,19 +16,19 @@
    },
    "contact": {
     "crossing_inner_wall": 0,
-    "within_island_pairs": 27424,
-    "between_island_pairs": 22817,
+    "within_island_pairs": 21541,
+    "between_island_pairs": 19190,
     "within_island_by_material": {
-     "0/0": 16262,
-     "1/1": 11162
+     "0/0": 13355,
+     "1/1": 8186
     }
    }
   },
   "25": {
    "before_contact": {
-    "crossing_inner_wall": 1642,
+    "crossing_inner_wall": 1564,
     "within_island_pairs": 264,
-    "between_island_pairs": 3076,
+    "between_island_pairs": 3085,
     "within_island_by_material": {
      "0/0": 193,
      "1/1": 71
@@ -36,37 +36,37 @@
    },
    "contact": {
     "crossing_inner_wall": 0,
-    "within_island_pairs": 29703,
-    "between_island_pairs": 25857,
+    "within_island_pairs": 24092,
+    "between_island_pairs": 21657,
     "within_island_by_material": {
-     "0/0": 17113,
-     "1/1": 12590
+     "0/0": 14150,
+     "1/1": 9942
     }
    }
   },
   "49": {
    "before_contact": {
-    "crossing_inner_wall": 1719,
-    "within_island_pairs": 415,
-    "between_island_pairs": 3074,
+    "crossing_inner_wall": 1597,
+    "within_island_pairs": 413,
+    "between_island_pairs": 3088,
     "within_island_by_material": {
-     "0/0": 290,
-     "1/1": 125
+     "0/0": 289,
+     "1/1": 124
     }
    },
    "contact": {
     "crossing_inner_wall": 0,
-    "within_island_pairs": 35116,
-    "between_island_pairs": 29090,
+    "within_island_pairs": 29179,
+    "between_island_pairs": 24147,
     "within_island_by_material": {
-     "0/0": 19887,
-     "1/1": 15229
+     "0/0": 16365,
+     "1/1": 12814
     }
    }
   },
   "73": {
    "before_contact": {
-    "crossing_inner_wall": 1666,
+    "crossing_inner_wall": 1540,
     "within_island_pairs": 274,
     "between_island_pairs": 3107,
     "within_island_by_material": {
@@ -76,11 +76,11 @@
    },
    "contact": {
     "crossing_inner_wall": 0,
-    "within_island_pairs": 13564,
-    "between_island_pairs": 15281,
+    "within_island_pairs": 7772,
+    "between_island_pairs": 8065,
     "within_island_by_material": {
-     "0/0": 10355,
-     "1/1": 3209
+     "0/0": 6585,
+     "1/1": 1187
     }
    }
   }

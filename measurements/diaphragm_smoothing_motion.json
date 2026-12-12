@@ -1,0 +1,113 @@
+{
+ "first": 44,
+ "last": 49,
+ "subdivisions": 4,
+ "metric": "transverse triangle pairs with the inner wall",
+ "samples": {
+  "44.00": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  },
+  "44.25": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  },
+  "44.50": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  },
+  "44.75": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  },
+  "45.00": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  },
+  "45.25": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  },
+  "45.50": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  },
+  "45.75": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  },
+  "46.00": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  },
+  "46.25": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  },
+  "46.50": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  },
+  "46.75": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  },
+  "47.00": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  },
+  "47.25": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  },
+  "47.50": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  },
+  "47.75": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  },
+  "48.00": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  },
+  "48.25": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  },
+  "48.50": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  },
+  "48.75": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  },
+  "49.00": {
+   "published_fit_wall_pairs": 0,
+   "one_pass_wall_pairs": 0,
+   "native_weld_control_matches": true
+  }
+ }
+}

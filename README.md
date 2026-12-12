@@ -12,7 +12,7 @@
 | 內皮怎麼包住器官 | [同鏡位分層](views/Layers.png) · [碰撞內皮與翼膜](views/Collision_Skin.png) |
 | 器官與系統 | [整體六面](views/Organ_Assembly.png) · [十系統六面圖冊](views/Organ_Systems.pdf) · [逐件六面圖](Components.md) |
 
-在這段 97 格動作中，98 件內部部件共完成 9,506 次內皮包覆檢查，錄得 31 對穿越內皮的三角面。白模與部分器官自身仍有摺面交叉，詳見[驗收與位置圖](Review.md)。
+第 1 至 97 格的總表涵蓋 98 件內部部件，共 9,506 筆。穿越內皮的三角面對與整塊越界數均為 0。橫膈膜在前彎時仍有自身摺疊，白模在坐姿也有自交。[橫膈膜修形前後](views/Diaphragm_Repair.png) · [完整驗收](Review.md)
 
 ## 在 Blender 裡檢查
 

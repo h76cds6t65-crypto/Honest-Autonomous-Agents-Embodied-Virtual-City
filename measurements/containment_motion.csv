@@ -4314,7 +4314,7 @@ frame,component_id,crossing_triangle_pairs,connected_components,outside_componen
 45,A01,0,34,0
 45,A02,0,166,0
 45,A03,0,183,0
-45,A04,13,8,0
+45,A04,0,8,0
 45,A05,0,1,0
 45,A06,0,1,0
 45,A07,0,1,0
@@ -4608,7 +4608,7 @@ frame,component_id,crossing_triangle_pairs,connected_components,outside_componen
 48,A01,0,34,0
 48,A02,0,166,0
 48,A03,0,183,0
-48,A04,18,8,0
+48,A04,0,8,0
 48,A05,0,1,0
 48,A06,0,1,0
 48,A07,0,1,0

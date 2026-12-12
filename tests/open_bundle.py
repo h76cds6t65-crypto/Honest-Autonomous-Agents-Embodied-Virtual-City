@@ -39,26 +39,36 @@ textures = {img.name: hashlib.sha256(img.packed_file.data).hexdigest()
             for img in bpy.data.images if img.type == 'IMAGE' and img.packed_file}
 assert {'lace_rose.png', 'scale_net.png'} <= textures.keys()
 codes = set(objects)
-standing = json.loads((base/'measurements/right_kidney.json').read_text())['1']['world_mesh_sha256']
+kidney = json.loads((base/'measurements/right_kidney.json').read_text())['1']
+diaphragm = json.loads((base/'measurements/diaphragm_revision.json').read_text())['poses']['1']['A04']
+expected_parts = {
+    'C02': (40644, 80574, kidney['world_mesh_sha256']),
+    'A04': (diaphragm['vertices'], diaphragm['triangles'], diaphragm['new_world_mesh_sha256']),
+}
 
-def check_right_kidney(scene):
-    organ = next(o for o in scene.objects if o.get('component_id') == 'C02')
+
+def check_part(scene, code):
+    organ = next(o for o in scene.objects if o.get('component_id') == code)
     vertices, faces, slots = geo(organ)
-    assert len(vertices) == 40644 and len(faces) == 80574
+    n_vertices, n_faces, expected = expected_parts[code]
+    assert (len(vertices), len(faces)) == (n_vertices, n_faces)
     digest = hashlib.sha256()
     for data in (vertices, faces, slots):
         digest.update(data.tobytes())
-    assert digest.hexdigest() == standing
+    assert digest.hexdigest() == expected, code
 
-check_right_kidney(open_scene(base/'parts/C02.blend'))
+
+for code in expected_parts:
+    check_part(open_scene(base/'parts'/(code + '.blend')), code)
 groups = {}
 for system in sorted((base / 'systems').glob('*.blend')):
     scene = open_scene(system)
     ids = sorted(obj['component_id'] for obj in scene.objects)
     assert ids == sorted(c for c in codes if c.startswith(system.stem))
     assert dependencies(base) == ['parts/' + c + '.blend' for c in ids]
-    if system.stem == 'C':
-        check_right_kidney(scene)
+    for code in expected_parts:
+        if code in ids:
+            check_part(scene, code)
     groups[system.stem] = len(ids)
 assert len(groups) == 10 and sum(groups.values()) == len(codes)
-print(json.dumps(dict(parts=len(codes), bones=30, libraries=libraries, textures=textures, systems=groups, right_kidney_standing_sha256=standing)))
+print(json.dumps(dict(parts=len(codes), bones=30, libraries=libraries, textures=textures, systems=groups, standing_sha256={c:v[2] for c,v in expected_parts.items()})))

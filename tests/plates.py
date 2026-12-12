@@ -96,6 +96,9 @@ def geom(k):
     mode, n, fr = k
     with np.load(cache / mode / str(fr) / (n + '.npz')) as z:
         v, f, mi = (z['v'], z['f'], z['mi'])
+    return prepare_geometry(v, f, mi)
+
+def prepare_geometry(v, f, mi):
     face_n = np.cross(v[f[:, 1]] - v[f[:, 0]], v[f[:, 2]] - v[f[:, 0]])
     normals = np.column_stack([sum((np.bincount(f[:, j], weights=face_n[:, i], minlength=len(v)) for j in range(3))) for i in range(3)]).astype('f')
     normals /= np.maximum(np.linalg.norm(normals, axis=1), 1e-20)[:, None]
@@ -141,12 +144,12 @@ class Camera:
         q[:, 1] = q[:, 1] * self.scale + self.hh / 2
         return np.ascontiguousarray(q, 'f')
 
-    def paint(self, keys, override=None, mask=False, facegroups=None):
+    def paint(self, keys, override=None, mask=False, facegroups=None, geometry=None):
         z = np.full((self.hh, self.hw), -1000.0, 'f')
         im = np.empty((self.hh, self.hw, 3), 'u1')
         im[:] = field
         for k in keys:
-            v, f, mi, n = geom(k)
+            v, f, mi, n = geometry[k] if geometry is not None else geom(k)
             p = self.project(v)
             rgb = colors(k, override or {})
             if facegroups and k in facegroups:
@@ -226,7 +229,7 @@ def main_views(names=None):
             'Organ_Assembly',
             '器官在身體裡的位置',
             'M 型 v14\u3000／\u3000頭頸至骨盆的裝配。鏡頭繞同一組世界座標轉動。',
-            organ_keys(1),
+            organ_keys(1) if names is None or 'Organ_Assembly' in names else [],
             '遮擋結構及龍體外層已隱藏。十系統圖冊收錄全部 104 件，圖中以檢視色區分。',
             (0, -0.005, 1.408),
             0.82
@@ -235,7 +238,7 @@ def main_views(names=None):
             'Dressed',
             '銀髮、裙裝與翼尾',
             'M 型 v14\u3000／\u3000六個方向觀察衣裝比例、肩袖和後髮的剪影。',
-            dress_keys(),
+            dress_keys() if names is None or 'Dressed' in names else [],
             '站姿第 1 格\u3000｜\u3000漫射材質檢視，省略透明角膜與眼睛高光。色彩取自此版模型的漫射材質。',
             (0, 0.1, 0.958),
             2.13
