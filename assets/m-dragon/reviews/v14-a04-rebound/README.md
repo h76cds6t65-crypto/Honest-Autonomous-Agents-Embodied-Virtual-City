@@ -22,3 +22,16 @@ python3.13 capture.py ../../v14 "$RUN" parked
 ## 第一次停止的原因
 
 [首次執行至第 108 格](results/first_attempt.json)即被結果比對攔下。新程式用受壓後的內皮判斷壓頭是否進入原始內皮，`fixture_overlaps_original_skin` 因而為假。該格其他欄位與原量測一致。已修正為保留第 97 格的內皮並從頭重播，另將診斷欄位合併擷取。舊版固定壓頭模式不使用該判斷，保留獨立對照。
+
+## 獨立的方向試驗
+
+在試驗物件壓縮前記錄當格骨架位置。小幅位移時，用同一片內皮同時計算壓縮前與壓縮後的朝向。兩方向夾角小於 90 度時才混合，範圍沿用節點原有局部餘量 1.75 mm。沿用原有壓頭、距離、回復時間、第二次接觸修正與分攤方式。這是幾何候選，尚未正式採用。
+
+第一次[候選建置](first_direction.py)在第 97 格未通過原程式的逐點相等斷言，當時存檔 SHA-256 為 `1bbb1bdc3113b83037c3a54f094037b741be0e82b58421d45a8daff4e9f2d236`。另存[第二次建置程式](build_direction.py)，讓位移嚴格等於零時繞過額外正規化。存檔雜湊為 `2e3bb19d01260be425e0f14433dd6b357d4acde793cba8acdb61682de9a96773`，重開後通過起始格的原始相等斷言。兩次試驗都不覆蓋原檔。仍在連續檢驗。
+
+```sh
+mkdir -p "$RUN/candidate"
+cp -R ../../v14/base "$RUN/candidate/"
+python3.13 build_direction.py ../../v14 "$RUN/candidate"
+python3.13 ../../v14/a04/measure_fixture.py -- "$RUN/candidate/Pressure_A04.blend" "$RUN" "$RUN/candidate/extended.json" "$RUN/candidate/cache" --extend
+```
