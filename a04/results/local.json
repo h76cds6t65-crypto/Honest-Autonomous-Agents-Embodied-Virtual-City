@@ -1,0 +1,1077 @@
+{
+ "input_sha256": "f2ae9e35a5d8a1d75cad96aa784edb2fbde613f35f66139941caeb40bf77ab2c",
+ "initial_geometry_sha256": "0437bb8f59f67a0b27d5db2e2e82e664c39e85bbaf292e859919493903abe116",
+ "frames": [
+  {
+   "frame": 97,
+   "probe_y_min_mm": 695.9583129882812,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.0,
+    "delta_y_min_mm": 0.0,
+    "folds": {
+     "within": 17023,
+     "between": 15514,
+     "islands": 8,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding_conflicts": 0
+    }
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.0,
+    "delta_y_min_mm": 0.0,
+    "folds": {
+     "within": 17023,
+     "between": 15514,
+     "islands": 8,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding_conflicts": 0
+    }
+   }
+  },
+  {
+   "frame": 98,
+   "probe_y_min_mm": 627.5691528320312,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 99,
+   "probe_y_min_mm": 470.82196044921875,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 100,
+   "probe_y_min_mm": 298.3483581542969,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 101,
+   "probe_y_min_mm": 182.77993774414062,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 102,
+   "probe_y_min_mm": 128.4329071044922,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 103,
+   "probe_y_min_mm": 89.49130249023438,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   }
+  },
+  {
+   "frame": 104,
+   "probe_y_min_mm": 63.387550354003906,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.0001222553780780877,
+    "delta_y_min_mm": -2.9802322387695312e-05
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.567898154258728,
+    "delta_y_min_mm": -0.567898154258728
+   }
+  },
+  {
+   "frame": 105,
+   "probe_y_min_mm": 47.554141998291016,
+   "fixed_shape_cross": 641,
+   "contact_only": {
+    "cross": 46,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 10.158986302569613,
+    "delta_y_min_mm": -9.569123387336731
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 15.56009940641867,
+    "delta_y_min_mm": -15.560023486614227
+   }
+  },
+  {
+   "frame": 106,
+   "probe_y_min_mm": 39.42350387573242,
+   "fixed_shape_cross": 881,
+   "contact_only": {
+    "cross": 262,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 17.41586081472152,
+    "delta_y_min_mm": -16.289927065372467
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 23.29521507502532,
+    "delta_y_min_mm": -23.29515665769577
+   }
+  },
+  {
+   "frame": 107,
+   "probe_y_min_mm": 36.42801284790039,
+   "fixed_shape_cross": 954,
+   "contact_only": {
+    "cross": 373,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 19.835268990132484,
+    "delta_y_min_mm": -18.553871661424637
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 26.142015989256517,
+    "delta_y_min_mm": -26.141958311200142
+   }
+  },
+  {
+   "frame": 108,
+   "probe_y_min_mm": 36.000064849853516,
+   "fixture_overlaps_original_skin": true,
+   "probe_center_mm": [
+    -44.999996185302734,
+    145.39993286132812,
+    1250.0
+   ],
+   "fixed_shape_cross": 971,
+   "contact_only": {
+    "cross": 454,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 20.052510927678096,
+    "delta_y_min_mm": -18.70270073413849,
+    "folds": {
+     "within": 19812,
+     "between": 17225,
+     "islands": 8,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding_conflicts": 0
+    }
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 26.545150047903928,
+    "delta_y_min_mm": -26.54508873820305,
+    "folds": {
+     "within": 11944,
+     "between": 9911,
+     "islands": 8,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding_conflicts": 0
+    }
+   }
+  },
+  {
+   "frame": 109,
+   "probe_y_min_mm": 36.000064849853516,
+   "fixed_shape_cross": 971,
+   "contact_only": {
+    "cross": 482,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 20.022701304487807,
+    "delta_y_min_mm": -18.50125566124916
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 26.541769179841932,
+    "delta_y_min_mm": -26.541704311966896
+   }
+  },
+  {
+   "frame": 110,
+   "probe_y_min_mm": 36.000064849853516,
+   "fixed_shape_cross": 971,
+   "contact_only": {
+    "cross": 506,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 20.08502562858357,
+    "delta_y_min_mm": -18.322870135307312
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 26.539166061276095,
+    "delta_y_min_mm": -26.539098471403122
+   }
+  },
+  {
+   "frame": 111,
+   "probe_y_min_mm": 36.000064849853516,
+   "fixed_shape_cross": 971,
+   "contact_only": {
+    "cross": 551,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 20.141459767637993,
+    "delta_y_min_mm": -18.188945949077606
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 26.53715852220246,
+    "delta_y_min_mm": -26.5370886772871
+   }
+  },
+  {
+   "frame": 112,
+   "probe_y_min_mm": 36.000064849853516,
+   "fixed_shape_cross": 971,
+   "contact_only": {
+    "cross": 593,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 20.230844428323522,
+    "delta_y_min_mm": -18.0748850107193
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 26.535610529419586,
+    "delta_y_min_mm": -26.53553895652294
+   }
+  },
+  {
+   "frame": 113,
+   "probe_y_min_mm": 36.000064849853516,
+   "fixed_shape_cross": 971,
+   "contact_only": {
+    "cross": 615,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 20.30188656218004,
+    "delta_y_min_mm": -17.992567270994186
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 26.53441788756169,
+    "delta_y_min_mm": -26.534345000982285
+   }
+  },
+  {
+   "frame": 114,
+   "probe_y_min_mm": 36.000064849853516,
+   "fixed_shape_cross": 971,
+   "contact_only": {
+    "cross": 654,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 20.36514734207083,
+    "delta_y_min_mm": -17.929576337337494,
+    "folds": {
+     "within": 21893,
+     "between": 17390,
+     "islands": 8,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding_conflicts": 0
+    }
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 26.533498780432744,
+    "delta_y_min_mm": -26.533424854278564,
+    "folds": {
+     "within": 13184,
+     "between": 10942,
+     "islands": 8,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding_conflicts": 0
+    }
+   }
+  },
+  {
+   "frame": 115,
+   "probe_y_min_mm": 36.000064849853516,
+   "fixed_shape_cross": 971,
+   "contact_only": {
+    "cross": 689,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 20.410199981590523,
+    "delta_y_min_mm": -17.88102835416794
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 26.53278993114801,
+    "delta_y_min_mm": -26.532715186476707
+   }
+  },
+  {
+   "frame": 116,
+   "probe_y_min_mm": 36.000064849853516,
+   "fixed_shape_cross": 971,
+   "contact_only": {
+    "cross": 692,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 20.447015396119898,
+    "delta_y_min_mm": -17.84360036253929
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 26.53224482924902,
+    "delta_y_min_mm": -26.532169431447983
+   }
+  },
+  {
+   "frame": 117,
+   "probe_y_min_mm": 36.000064849853516,
+   "fixed_shape_cross": 971,
+   "contact_only": {
+    "cross": 706,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 20.476307511170887,
+    "delta_y_min_mm": -17.8147591650486
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 26.531822451037122,
+    "delta_y_min_mm": -26.531746610999107
+   }
+  },
+  {
+   "frame": 118,
+   "probe_y_min_mm": 36.000064849853516,
+   "fixed_shape_cross": 971,
+   "contact_only": {
+    "cross": 715,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 20.4994218225272,
+    "delta_y_min_mm": -17.794471234083176
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 26.531498777899518,
+    "delta_y_min_mm": -26.53142251074314
+   }
+  },
+  {
+   "frame": 119,
+   "probe_y_min_mm": 36.000064849853516,
+   "fixed_shape_cross": 971,
+   "contact_only": {
+    "cross": 745,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 20.517611558665728,
+    "delta_y_min_mm": -17.777707427740097,
+    "folds": {
+     "within": 23415,
+     "between": 17228,
+     "islands": 8,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding_conflicts": 0
+    }
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 26.531249456951823,
+    "delta_y_min_mm": -26.531172916293144,
+    "folds": {
+     "within": 13441,
+     "between": 11074,
+     "islands": 8,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding_conflicts": 0
+    }
+   }
+  },
+  {
+   "frame": 120,
+   "probe_y_min_mm": 49.22916793823242,
+   "fixed_shape_cross": 597,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 14.760363282951761,
+    "delta_y_min_mm": -12.946352362632751,
+    "folds": {
+     "within": 17163,
+     "between": 15086,
+     "islands": 8,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding_conflicts": 0
+    }
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 20.41797625433476,
+    "delta_y_min_mm": -20.417876541614532,
+    "folds": {
+     "within": 13368,
+     "between": 11539,
+     "islands": 8,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding_conflicts": 0
+    }
+   }
+  },
+  {
+   "frame": 121,
+   "probe_y_min_mm": 83.50939178466797,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 11.295417743530038,
+    "delta_y_min_mm": -9.96851921081543
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 15.706300250119972,
+    "delta_y_min_mm": -15.706170350313187
+   }
+  },
+  {
+   "frame": 122,
+   "probe_y_min_mm": 130.72994995117188,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 8.715239316870772,
+    "delta_y_min_mm": -7.6734088361263275
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 12.074889515450637,
+    "delta_y_min_mm": -12.074720114469528
+   }
+  },
+  {
+   "frame": 123,
+   "probe_y_min_mm": 182.77993774414062,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 6.733226799218346,
+    "delta_y_min_mm": -5.904499441385269
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 9.276070717059959,
+    "delta_y_min_mm": -9.275849908590317
+   }
+  },
+  {
+   "frame": 124,
+   "probe_y_min_mm": 232.9161834716797,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 5.193416340829467,
+    "delta_y_min_mm": -4.541143774986267
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 7.118960105879242,
+    "delta_y_min_mm": -7.118672132492065
+   }
+  },
+  {
+   "frame": 125,
+   "probe_y_min_mm": 279.8648376464844,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 4.010242368316949,
+    "delta_y_min_mm": -3.4903697669506073
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 5.456447359537576,
+    "delta_y_min_mm": -5.456071346998215
+   }
+  },
+  {
+   "frame": 126,
+   "probe_y_min_mm": 323.7196350097656,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 3.0758907458975173,
+    "delta_y_min_mm": -2.6805028319358826
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 4.19650671532294,
+    "delta_y_min_mm": -4.19650599360466
+   }
+  },
+  {
+   "frame": 127,
+   "probe_y_min_mm": 364.5743408203125,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 2.3739110035185615,
+    "delta_y_min_mm": -2.056315541267395
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 3.2331803867894444,
+    "delta_y_min_mm": -3.233179450035095
+   }
+  },
+  {
+   "frame": 128,
+   "probe_y_min_mm": 402.5225830078125,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 1.828281978442892,
+    "delta_y_min_mm": -1.5752315521240234
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 2.6660319471272227,
+    "delta_y_min_mm": -2.4915412068367004
+   }
+  },
+  {
+   "frame": 129,
+   "probe_y_min_mm": 437.6581726074219,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 1.4041498096407354,
+    "delta_y_min_mm": -1.2044459581375122
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 2.439329625138767,
+    "delta_y_min_mm": -1.9203051924705505
+   }
+  },
+  {
+   "frame": 130,
+   "probe_y_min_mm": 470.0747375488281,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 1.0822169737372036,
+    "delta_y_min_mm": -0.9186714887619019
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 2.26618439950091,
+    "delta_y_min_mm": -1.4800392091274261
+   }
+  },
+  {
+   "frame": 131,
+   "probe_y_min_mm": 499.8660888671875,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.8341050912748963,
+    "delta_y_min_mm": -0.7023699581623077
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 2.1324646418558544,
+    "delta_y_min_mm": -1.361750066280365
+   }
+  },
+  {
+   "frame": 132,
+   "probe_y_min_mm": 527.1258544921875,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.6428521816726932,
+    "delta_y_min_mm": -0.5400478839874268
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 2.034435893217179,
+    "delta_y_min_mm": -1.284286379814148
+   }
+  },
+  {
+   "frame": 133,
+   "probe_y_min_mm": 551.94775390625,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.4954250872536832,
+    "delta_y_min_mm": -0.4149414598941803
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 1.9033938774874224,
+    "delta_y_min_mm": -1.1686980724334717
+   }
+  },
+  {
+   "frame": 134,
+   "probe_y_min_mm": 574.4254150390625,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.38188780543454826,
+    "delta_y_min_mm": -0.3185160458087921
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 1.6567522209530903,
+    "delta_y_min_mm": -0.9535178542137146
+   }
+  },
+  {
+   "frame": 135,
+   "probe_y_min_mm": 594.6527709960938,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.29843221601557407,
+    "delta_y_min_mm": -0.2442002296447754
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 1.5685769936441867,
+    "delta_y_min_mm": -0.7620155811309814
+   }
+  },
+  {
+   "frame": 136,
+   "probe_y_min_mm": 612.7233276367188,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.22685898473923896,
+    "delta_y_min_mm": -0.186920166015625
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 1.3383827728837239,
+    "delta_y_min_mm": -0.6823614239692688
+   }
+  },
+  {
+   "frame": 137,
+   "probe_y_min_mm": 628.7308959960938,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.17482643359399103,
+    "delta_y_min_mm": -0.14277547597885132
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 1.3139264267676833,
+    "delta_y_min_mm": -0.6569325923919678
+   }
+  },
+  {
+   "frame": 138,
+   "probe_y_min_mm": 642.7691650390625,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.1347666997708748,
+    "delta_y_min_mm": -0.10875239968299866
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 1.2392926573279002,
+    "delta_y_min_mm": -0.657644122838974
+   }
+  },
+  {
+   "frame": 139,
+   "probe_y_min_mm": 654.9320068359375,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.10382448622617797,
+    "delta_y_min_mm": -0.08252635598182678
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 1.0455598264838917,
+    "delta_y_min_mm": -0.6573759019374847
+   }
+  },
+  {
+   "frame": 140,
+   "probe_y_min_mm": 665.3128051757812,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.08004116542601737,
+    "delta_y_min_mm": -0.06274133920669556
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 1.0456130550204967,
+    "delta_y_min_mm": -0.6573759019374847
+   }
+  },
+  {
+   "frame": 141,
+   "probe_y_min_mm": 674.0054321289062,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.06167880988631519,
+    "delta_y_min_mm": -0.048354268074035645
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.9754260142103642,
+    "delta_y_min_mm": -0.560566782951355
+   }
+  },
+  {
+   "frame": 142,
+   "probe_y_min_mm": 681.1036376953125,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.05715939627675894,
+    "delta_y_min_mm": -0.03727152943611145
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.8929104554955746,
+    "delta_y_min_mm": -0.5475953221321106
+   }
+  },
+  {
+   "frame": 143,
+   "probe_y_min_mm": 686.7011108398438,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.05716068354022263,
+    "delta_y_min_mm": -0.02872571349143982
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.8698004946183354,
+    "delta_y_min_mm": -0.534839928150177
+   }
+  },
+  {
+   "frame": 144,
+   "probe_y_min_mm": 690.8917236328125,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.05716068354022263,
+    "delta_y_min_mm": -0.02230703830718994
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.856598285078077,
+    "delta_y_min_mm": -0.5262680351734161
+   }
+  },
+  {
+   "frame": 145,
+   "probe_y_min_mm": 693.7688598632812,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.05727480701206027,
+    "delta_y_min_mm": -0.01706555485725403
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.8466833761905163,
+    "delta_y_min_mm": -0.519823282957077
+   }
+  },
+  {
+   "frame": 146,
+   "probe_y_min_mm": 695.4264526367188,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.04479537787927668,
+    "delta_y_min_mm": -0.015657395124435425
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.839281197381067,
+    "delta_y_min_mm": -0.5150102078914642
+   }
+  },
+  {
+   "frame": 147,
+   "probe_y_min_mm": 695.9583129882812,
+   "fixed_shape_cross": 0,
+   "contact_only": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.04458485511973426,
+    "delta_y_min_mm": -0.015869736671447754,
+    "folds": {
+     "within": 17033,
+     "between": 15520,
+     "islands": 8,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding_conflicts": 0
+    }
+   },
+   "distributed": {
+    "cross": 0,
+    "blocks": 8,
+    "outside": 0,
+    "peak_mm": 0.8336618743817606,
+    "delta_y_min_mm": -0.5114078521728516,
+    "folds": {
+     "within": 16980,
+     "between": 15530,
+     "islands": 8,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding_conflicts": 0
+    }
+   }
+  }
+ ]
+}
