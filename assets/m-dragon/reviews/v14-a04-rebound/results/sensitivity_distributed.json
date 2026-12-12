@@ -1,0 +1,229 @@
+{
+ "mode": "distributed",
+ "input_sha256": "f2ae9e35a5d8a1d75cad96aa784edb2fbde613f35f66139941caeb40bf77ab2c",
+ "frame": 195,
+ "differing_vertices_overall": 1884,
+ "pair_changes": [
+  [
+   "within",
+   "added",
+   130308,
+   131219
+  ],
+  [
+   "within",
+   "added",
+   130308,
+   131220
+  ],
+  [
+   "between",
+   "removed",
+   51117,
+   122054
+  ],
+  [
+   "between",
+   "removed",
+   51120,
+   122054
+  ],
+  [
+   "between",
+   "removed",
+   51776,
+   122054
+  ]
+ ],
+ "all_involved_vertices": [
+  25377,
+  25392,
+  25497,
+  25539,
+  25715,
+  60449,
+  60554,
+  60618,
+  64735,
+  64774,
+  64795,
+  64932,
+  64983,
+  65034,
+  65188
+ ],
+ "changed_involved_vertices": [
+  25497,
+  64983,
+  65034
+ ],
+ "coordinates": [
+  {
+   "vertex": 25497,
+   "axis": "y",
+   "control_m": 0.06271447986364365,
+   "other_m": 0.06271448731422424,
+   "delta_mm": 7.450580596923828e-06,
+   "one_float32_step": true
+  },
+  {
+   "vertex": 64983,
+   "axis": "x",
+   "control_m": 0.06711094081401825,
+   "other_m": 0.06711093336343765,
+   "delta_mm": -7.450580596923828e-06,
+   "one_float32_step": true
+  },
+  {
+   "vertex": 65034,
+   "axis": "x",
+   "control_m": 0.06712721288204193,
+   "other_m": 0.06712720543146133,
+   "delta_mm": -7.450580596923828e-06,
+   "one_float32_step": true
+  }
+ ],
+ "control_with_changes": [
+  [
+   "within",
+   "added",
+   130308,
+   131219
+  ],
+  [
+   "within",
+   "added",
+   130308,
+   131220
+  ],
+  [
+   "between",
+   "removed",
+   51117,
+   122054
+  ],
+  [
+   "between",
+   "removed",
+   51120,
+   122054
+  ],
+  [
+   "between",
+   "removed",
+   51776,
+   122054
+  ]
+ ],
+ "other_with_changes_undone": [],
+ "one_vertex_at_a_time": [
+  {
+   "vertex": 25497,
+   "changes": [
+    [
+     "between",
+     "removed",
+     51117,
+     122054
+    ],
+    [
+     "between",
+     "removed",
+     51120,
+     122054
+    ],
+    [
+     "between",
+     "removed",
+     51776,
+     122054
+    ]
+   ]
+  },
+  {
+   "vertex": 64983,
+   "changes": []
+  },
+  {
+   "vertex": 65034,
+   "changes": []
+  }
+ ],
+ "subsets": [
+  {
+   "vertices": [
+    25497,
+    64983
+   ],
+   "changes": [
+    [
+     "between",
+     "removed",
+     51117,
+     122054
+    ],
+    [
+     "between",
+     "removed",
+     51120,
+     122054
+    ],
+    [
+     "between",
+     "removed",
+     51776,
+     122054
+    ]
+   ]
+  },
+  {
+   "vertices": [
+    25497,
+    65034
+   ],
+   "changes": [
+    [
+     "between",
+     "removed",
+     51117,
+     122054
+    ],
+    [
+     "between",
+     "removed",
+     51120,
+     122054
+    ],
+    [
+     "between",
+     "removed",
+     51776,
+     122054
+    ]
+   ]
+  },
+  {
+   "vertices": [
+    64983,
+    65034
+   ],
+   "changes": [
+    [
+     "within",
+     "added",
+     130308,
+     131219
+    ],
+    [
+     "within",
+     "added",
+     130308,
+     131220
+    ]
+   ]
+  }
+ ],
+ "copy_reproduces_full_delta": true,
+ "undo_restores_control_pairs": true,
+ "note": "Only vertices in the symmetric difference were exchanged in memory. Pair comparison uses the original strict scan on all faces. This is not a model repair."
+}
