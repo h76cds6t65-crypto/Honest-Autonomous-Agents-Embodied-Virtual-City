@@ -16,7 +16,9 @@
 
 已重新開啟 [9828af5 的可動候選](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/commit/9828af5bc7fcb74458ae828e7df46ebcc1dc3b89)。A04 在 [1–97 格](assets/m-dragon/v14/a04/results/motion.json) 逐格檢查，穿越與外側連通塊為 0。[左腎壓放 97–147 格同步量測](assets/m-dragon/v14/a04/results/kidney.json) 顯示 A04 與 C01 均無內皮越界或互穿，C01 各格的位移和縮短量符合主檔舊表。A04 相對初始格的最大位移 0.32565 mm。此處只記同步變化，待無負載對照判讀。
 
-先檢查 [四姿勢比較](assets/m-dragon/v14/a04/poses.py)、每四分之一格與 [無負載對照](assets/m-dragon/v14/a04/neutral.py) 的輸出。若沒有完整紀錄，依序重跑缺的試驗，再核對另一組 A04 局部壓放。重建的試驗使用單獨的壓頭配置，預試曾在持壓第 108 格測出 485 對穿越。需從第 97 格依序重播，驗收回彈、存檔並公布切面與數據。這些步驟仍在進行中，原始對照要保留。
+[第 44–49 格每四分之一格](assets/m-dragon/v14/a04/results/motion.json) 共 21 個時點（含 6 個重複整格），均無穿越或外側連通塊。[四姿勢比較](assets/m-dragon/v14/a04/results/poses.json) 的其餘 103 件 × 4 均逐項吻合，A04 配對交叉計數皆不變。前彎同塊自交由 29,179 降至 **21,936** 對。與舊摘要相差 2 對，採此次存檔複測值，差異成因未核定。[三視角對照](assets/m-dragon/v14/a04/views/A04_folds.png)
+
+先檢查 [無負載對照](assets/m-dragon/v14/a04/neutral.py) 與 [獨立壓放場景](assets/m-dragon/v14/Pressure_A04.blend) 是否已有完整結果，缺少時用 [檢測程式](assets/m-dragon/v14/a04/measure_fixture.py) 從第 97 格順播至 147。局部壓頭的 X、Z 軸心與前端深度由本輪另選，前次設定未取回。預試在第 108 格由接觸修正與分攤後仍測到 485 對穿越。待對照與回彈核實，再同步更新下載版、校驗清單與圖表。
 
 ## 已確認的起點
 
