@@ -1,6 +1,6 @@
 # 自成之境｜M 型龍娘工作接續
 
-**2026-12-12（臺灣）· v14 · M 型房間試裝與觸覺研究 · 橫膈膜 A04 回彈複驗**  
+**2026-12-13（臺灣）· v14 · M 型房間試裝與觸覺研究 · 橫膈膜 A04 回彈複驗**  
 [模型與下載](assets/m-dragon/v14/README.md) · [已發布驗收](assets/m-dragon/v14/Review.md) · [版本歷程](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/commits/main/RESUME.md)
 
 ## 中斷後先確認
@@ -11,6 +11,8 @@
 4. 新對話可直接從本頁的「下一步」開始。若只拿到一個連結，請用 [main 上的固定入口](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/blob/main/RESUME.md)。本頁協助恢復，平台中斷或尚未寫出的工作仍可能遺失。
 
 ## 下一步
+
+**進行中｜v0.6 整臂接觸試驗。** 已從封存的 v0.5 壓縮檔重新解開，核對 65 筆檔案校驗值，局部試驗與重啟對照重跑一致。先檢查實際肩、肘、腕骨和頂點標號傳遞，再判定手指、掌面與衣物的先後。尚未驗收前保留 v0.5 為可重現起點，新資料另存私下工作包。
 
 **下一項｜用 v14 肩、肘、腕帶動掌面，找出最先接觸牆或桌面的部位。** 已完成 M 型試裝與第一輪局部離線試驗。先在原工作空間找 `月光書房與臥房_M14_v05_觸覺試驗.zip`，比對 SHA-256 `5a42b713a29c27ce27a1cdec777546718a97365500f29d93189e93e5b745914c`，讀 README、REPRODUCE、`tests/report.json`，從完整解壓目錄執行 `python -B code/replay_check.py`。此階段房間和人物整合副本不公開。若還沒找到完成包，保留原 v0.4、前輪 v14 和[先前站坐量測](assets/m-dragon/reviews/v14-room-fit/README.md)，不得把 v13 的間隙當作新版結論。
 
