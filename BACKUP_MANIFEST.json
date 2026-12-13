@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-13",
+  "repository": "https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City",
+  "branch": "archive/20261213-public",
+  "archive_commit": "902165e564ac7169ca5531a10c6637b09c2b9771",
+  "baseline_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
+  "heads": {
+    "build/m-dragon-v13": {
+      "commit": "b1cdb1486ca2e63b4d425de1d5f1ceda792ac027",
+      "tree": "20fa61ca4c6c4ec424e33d26772a7167cbd81333",
+      "files": 29,
+      "bytes": 231994881
+    },
+    "docs/v1.78-public-collaboration": {
+      "commit": "8822288ad80d5a22b640a388ff8d8949dbc6dece",
+      "tree": "31d29be10e350ed77a1ad61f4bed5792538a767c",
+      "files": 55,
+      "bytes": 298522
+    },
+    "downloads/m-dragon-v13": {
+      "commit": "bc0dde342d3a7fe94b3e0bb527a9907d6cc5cb77",
+      "tree": "3a906965ed4bab8e9a6b2d8c480bf46e95392cef",
+      "files": 156,
+      "bytes": 372625062
+    },
+    "downloads/m-dragon-v14": {
+      "commit": "5894b612da898a1084aee7c3230f44c2f20bdae8",
+      "tree": "f9e68dae2c0604deffd033b0c591b219139b0943",
+      "files": 251,
+      "bytes": 290773812
+    },
+    "downloads/q49-skin-v06": {
+      "commit": "4248d86953ff5a95f7abd042486ffa9775075ce1",
+      "tree": "24ce400395957c8adc06e699efe8285d92d5ebc5",
+      "files": 165,
+      "bytes": 178716573
+    },
+    "main": {
+      "commit": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
+      "tree": "5bc254aa8fa8dc36a110a22421baaab94d6982da",
+      "files": 1126,
+      "bytes": 1049521141
+    },
+    "objects/m-dragon-v13": {
+      "commit": "5b5158798c0825e91a00c89f58395603df96e575",
+      "tree": "b67e695f42c357598d707aa7fb73f3a23a5cf71a",
+      "files": 7,
+      "bytes": 231986433
+    }
+  },
+  "coverage": {
+    "original_commits": 207,
+    "objects": 2341,
+    "unique_blobs": 1315,
+    "unique_bytes": 1142367265,
+    "path_count": 1789,
+    "lfs_pointers": 0
+  },
+  "index": {
+    "path": "manifests/20261213-public.json",
+    "bytes": 338893,
+    "sha256": "3d5ae66b951cb13c61337e9cf52ce9e620aa8590bbcac379cdf133f2d3773926",
+    "paths": "files[branch] -> [path, mode, git_blob_oid]",
+    "blob": "blobs[git_blob_oid] -> [bytes, sha256, lfs_pointer]",
+    "history": "git rev-list --objects --no-object-names <original head commits>"
+  },
+  "public": {
+    "remote": "REMOTE_VERIFIED",
+    "restore": "RESTORE_VERIFIED",
+    "method": "fresh single-branch bare clone, git fsck, all parent trees and reachable objects, export and read each file",
+    "report": "validation/20261213-restore.json"
+  },
+  "private": {
+    "locator": "owner-controlled restricted archive; use catalog.json and restore.py",
+    "status": "PARTIAL",
+    "evidence": "MoonStudy v0.5 + v0.6 restored; full receipt pending"
+  },
+  "excluded": [
+    "unavailable chats or attachments",
+    "unretained candidates",
+    "unverified service metadata or release attachments"
+  ],
+  "scope_complete": false,
+  "cleanup_authorized": false
+}

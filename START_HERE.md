@@ -1,0 +1,22 @@
+# 自成之境｜從這裡接續
+
+自主數位居民與具身世界研究計畫，以星庭的一間房間起步。希望居民能依自身記憶、身體狀況與觀察做決定，也能拒絕。工程測試分數不作為居民的人生目標。P-02 沿用，現階段只做經允許的隔離研究。
+
+## 換對話、換模型或接手程式
+
+1. 先讀本頁，再讀 [LATEST.json](LATEST.json) 和 [WORK_IN_PROGRESS.md](WORK_IN_PROGRESS.md)。核對遠端 `main` 的完整提交號、工作樹與該版標明的證據提交。交接文件的提交可以比證據新。
+2. 先確定要接的工作。有 M 型、房間、觸覺或器官時，接讀 [RESUME.md](RESUME.md) 與其中的失敗對照。研究規格從 [CURRENT_STATUS.md](CURRENT_STATUS.md)、[v2.37](docs/v2.37/README_ZH-TW.md) 及其歷史引用往回找。舊版的 [雙語入口](START_HERE_ZH-TW.md) 和原文保留。
+3. 從 [工程狀態](PROJECT_STATUS.md) 找到測試範圍，從 [證據](VERIFICATION_INDEX.md) 找到能重跑的版本。材料不全就按 [恢復流程](RECOVERY_GUIDE.md) 檢查。把「可取得」「實際跑過」「通過哪一項」分開。
+4. 每輪動工前寫下目標、輸入提交與校驗值、首個缺測案例。長跑按格、事件或時間段保存中間結果，記下最後一筆成功回讀的位置。只在新候選副本動手。依序實作、測試、驗收、優化、上傳、從固定提交讀回、更新交接。有失敗就保留輸入及結果。若進行中斷，先查遠端是否已提交過該批。
+
+## 現在能從哪裡重啟
+
+- 公開歷史的獨立還原點為 [2026-12-13 封存提交](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/commit/902165e564ac7169ca5531a10c6637b09c2b9771)。包括原有七條分支。若只取 `main` 的 ZIP，會漏掉其他分支及歷史物件。
+- 研究文件到 v2.37，Q 型到 v49 內皮 v06，M 型到 v14 與 A04 分支試驗。月光書房能重播到 v0.6。v0.7 留有過程紀錄，沒有可驗收的完整成果包。
+- 公開資料不足以還原所有私人原件。持有人可在授權的私人封存內查 `catalog.json` 與 `restore.py`，對照公開封存 SHA。公開文件不放私人位置、憑證、對話原文與未獲散布許可的素材。缺權限時仍能先做公開還原與 A04 複驗。
+
+## 導覽
+
+[研究順序](ROADMAP.md) · [模組與路徑](ARCHITECTURE.md) · [決議及理由](DECISION_LOG.md) · [已知缺陷](KNOWN_ISSUES.md) · [缺件](MISSING_ASSETS.md) · [變更](CHANGELOG.md)
+
+[資產索引](ASSET_MANIFEST.json) · [原素材表](ASSETS.md) · [署名與權利](LICENSE_REGISTRY.md) · [備份索引](BACKUP_MANIFEST.json) · [清理限制](STORAGE_CLEANUP.md)

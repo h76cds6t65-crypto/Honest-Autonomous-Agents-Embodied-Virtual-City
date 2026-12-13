@@ -1,0 +1,32 @@
+Manifest entries 250 issues 0
+RECORDED scene 104 components, 30 bones, 5 libraries, 2 textures
+RECORDED motion 97 whole frames + 15 extra fractions, 0 wall crossings
+RECORDED poses 412 other-mesh comparisons. Within-block pairs [(21541, 17023), (24092, 18458), (29179, 21936), (7772, 7468)]
+RECORDED kidney 51 synchronous frames, original kidney response reproduced
+RECORDED neutral 51 frames, 6 vertex comparisons. Unloaded peak 0.000122 mm
+RECORDED local 51 frames. Contact-only crossings in 15. Trial peak 26.5452 mm, final 0.8337 mm
+RECORDED sparse 97, 108, 114 only. Diagnostic, excluded from sequential results
+RECORDED screen 6 samples against 103 frozen meshes. New pairs to review []
+RECORDED residual Frame 147 residual 0.833662 mm, 21 vertices over 0.1 mm
+RECORDED extended 99 consecutive frames. Last residual 0.043933 mm
+RECORDED recovery 21 vertices tracked. At 195, maximum gap to control 0.000740 mm
+RECORDED moving H08 and F03, 51 frames each. Six wall and probe comparisons
+RECORDED pairs H08 and F03, same-frame triangle differences at 114 and 147
+Evidence complete for the listed scope. See a04/README.md for open defects.
+test_duplicate_sample (test_checkpoint.RecoveryTests.test_duplicate_sample) ... ok
+test_fractional_crossing (test_checkpoint.RecoveryTests.test_fractional_crossing) ... ok
+test_incomplete_face_table (test_checkpoint.RecoveryTests.test_incomplete_face_table) ... ok
+test_intact (test_checkpoint.RecoveryTests.test_intact) ... ok
+test_interrupted_json (test_checkpoint.RecoveryTests.test_interrupted_json) ... ok
+test_missing_last_sample (test_checkpoint.RecoveryTests.test_missing_last_sample) ... ok
+test_missing_stage (test_checkpoint.RecoveryTests.test_missing_stage) ... ok
+test_nonfinite (test_checkpoint.RecoveryTests.test_nonfinite) ... ok
+test_probe_mismatch (test_checkpoint.RecoveryTests.test_probe_mismatch) ... ok
+test_same_prefix_required (test_checkpoint.RecoveryTests.test_same_prefix_required) ... ok
+test_tracked_vertices (test_checkpoint.RecoveryTests.test_tracked_vertices) ... ok
+test_wrong_fixture (test_checkpoint.RecoveryTests.test_wrong_fixture) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.613s
+
+OK

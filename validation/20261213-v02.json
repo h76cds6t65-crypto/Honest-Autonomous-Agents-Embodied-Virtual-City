@@ -1,0 +1,24 @@
+{
+  "original": "a0a8c851dbff17df058ee5f73f7c9014d68580fe",
+  "updated": "60ef5ff96cb3bf609f0f6dface8b196b848dd610",
+  "baseline": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
+  "manifest": "assets/q-dragon/v49/organs/v02/SHA256SUMS.txt",
+  "original_matches": 162,
+  "baseline_matches": 160,
+  "changed": [
+    {
+      "path": "assets/q-dragon/v49/organs/v02/src/atlas_extract.py",
+      "manifest_sha256": "29db534a5e60fb782a42cfdb26a43bedb749d28637dba937788e87430d4a81ad",
+      "original_bytes": 1742,
+      "current_sha256": "426468bdab7cd50ad717cbdf3786ce705fbb9d7dea5ce5de053b2ff12fb92d59",
+      "current_bytes": 1768
+    },
+    {
+      "path": "assets/q-dragon/v49/organs/v02/src/multiview.py",
+      "manifest_sha256": "9a677bf9baea5183b3042a557ca8b373be17d60f01907b1caf62a3b3ec86ad13",
+      "original_bytes": 9030,
+      "current_sha256": "675f857127e1025d82b880408d9c4fb2d9e9946b936f8178006b98b4b97fb014",
+      "current_bytes": 9074
+    }
+  ]
+}
