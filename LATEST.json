@@ -10,23 +10,22 @@
   "verified_public_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "archived Git trees, A04 evidence and offline room replays",
+  "last_verified_scope": "Public historical trees, A04, W34 and C32 scoped replays, room replay and restricted catalog restoration including offline bundles",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "保全原件。從 v0.6 第 109 格恢復右袖與身體的回歸測試，另存候選，開檔後複驗 147 格。",
+  "next": "保留 v0.6，先複查右袖第 109 格，再逐格核對三段動作的身體、袖間及自交。補件與權利待查並行。",
   "public_restore": "RESTORE_VERIFIED",
-  "private_complete": false,
   "project_complete": false,
   "cleanup_authorized": false,
   "verification": "VERIFICATION_INDEX.md",
   "manifest": "BACKUP_MANIFEST.json",
   "recovery": "RECOVERY_GUIDE.md",
   "publication": "Use git rev-parse HEAD and git log -1 -- LATEST.json to identify this handoff. Evidence commits precede the record.",
-  "verified_handoff": "26a54b96e8c072b47714cc2ef763b701997ff3e4",
+  "verified_handoff": "484d7c0692cad3a20f6065b0af6ef1ffaf526ba5",
   "offline_reruns": [
     "W34-01..10",
     "C32-08",
@@ -39,5 +38,20 @@
     "UNRESOLVED": 90,
     "CROSSING": 51
   },
-  "checks": "validation/20261213-offline.json"
+  "checks": "validation/20261213-offline.json",
+  "private_inventory_restore": "RESTORE_VERIFIED",
+  "private_inventory_size": 1191,
+  "all_history_recovered": false,
+  "independent_custody_confirmed": false,
+  "backup_check": {
+    "path": "validation/20261213-recovery.json",
+    "bytes": 1404,
+    "sha256": "220111e7b98df102ffc2d53357eca62d6541d77e2531b8afe2f92458bd4953b1"
+  },
+  "cleanup_counts": {
+    "A": 0,
+    "B": 694,
+    "C": 497,
+    "license_pending": 480
+  }
 }

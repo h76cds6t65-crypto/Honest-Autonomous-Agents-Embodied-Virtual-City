@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-13",
+  "visibility": "aggregate only",
+  "source": "restricted inventory at intake",
+  "source_paths": 1191,
+  "unique_sha256": 962,
+  "source_bytes": 6245583902,
+  "public_archive": "902165e564ac7169ca5531a10c6637b09c2b9771",
+  "public_handoff": "484d7c0692cad3a20f6065b0af6ef1ffaf526ba5",
+  "requires_public_blobs": 289,
+  "remote_status": "REMOTE_VERIFIED",
+  "restore_status": "RESTORE_VERIFIED",
+  "volume_count": 388,
+  "checks": [
+    "Read remote objects at pinned commits. Verified lengths, object IDs and content hashes.",
+    "Wrote and reread every original path in temporary directories.",
+    "Restored all 1191 paths in one empty directory. Re-enumerated the tree and compared length, SHA-256 and Git blob ID.",
+    "Created two Git bundles. Reimported both into fresh repositories and ran strict fsck. Repeated the full restore from those bundles.",
+    "Downloaded the private receipt and regenerated the cleanup table. Matched the saved CSV byte for byte."
+  ],
+  "cleanup_counts": {
+    "A": 0,
+    "B": 694,
+    "C": 497,
+    "license_pending": 480
+  },
+  "cleanup_authorized": false,
+  "all_history_recovered": false,
+  "independent_custody_confirmed": false,
+  "not_covered": [
+    "unavailable chat exports and missing versions",
+    "unverified third-party rights",
+    "full scientific and scene acceptance",
+    "independently retained off-site copy"
+  ]
+}

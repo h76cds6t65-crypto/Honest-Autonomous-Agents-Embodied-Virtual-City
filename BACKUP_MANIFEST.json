@@ -73,8 +73,16 @@
   },
   "private": {
     "locator": "owner-controlled restricted archive; use catalog.json and restore.py",
-    "status": "PARTIAL",
-    "evidence": "MoonStudy v0.5 + v0.6 restored; full receipt pending"
+    "status": "RESTORE_VERIFIED",
+    "evidence": {
+      "path": "validation/20261213-recovery.json",
+      "bytes": 1404,
+      "sha256": "220111e7b98df102ffc2d53357eca62d6541d77e2531b8afe2f92458bd4953b1"
+    },
+    "remote": "REMOTE_VERIFIED",
+    "scope": "1191 inventoried paths only",
+    "lookup": "Authorized holders use START_HERE.md, LATEST.json and RESTORE_RECEIPT.json in the restricted archive. The public repository contains aggregate evidence only.",
+    "independent_offsite_copy": "NOT_RUN"
   },
   "excluded": [
     "unavailable chats or attachments",

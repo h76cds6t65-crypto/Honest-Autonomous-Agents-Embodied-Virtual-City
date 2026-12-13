@@ -1,5 +1,7 @@
 # 工程狀態與驗收邊界
 
+[本批保全](validation/20261213-recovery.json) 已由兩庫及測試用離線包分別恢復。已知缺件及未核授權不因還原而結案。工程測試沿用下表。
+
 以下分級表示本輪持有的證據。`VERIFIED_OFFLINE` 只表示在指定條件實際執行，可包含觀察到的失敗。`REPORTED_UNVERIFIED` 表示有既往報告，本輪未獨立重做。`NOT_RUN` 只針對指定試驗。歷史的 PASS、FAIL、PASS_WITH_SCOPE 與原始報告照存。
 
 | 工程 | 證據等級 | 已有依據與局限 |

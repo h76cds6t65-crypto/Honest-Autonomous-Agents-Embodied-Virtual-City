@@ -11,6 +11,8 @@
 
 ## 現在能從哪裡重啟
 
+2026-12-13 已在獨立空目錄還原 [本批已盤點的 1,191 筆來源](validation/20261213-recovery.json)，再以離線包復驗。持有人請從私人封存的三份同名接續文件找到 `RESTORE_RECEIPT.json` 的固定資料提交。原始對話、v0.7 與部分權利證據仍有缺口，[不可自動清理](STORAGE_CLEANUP.md)。
+
 - 公開歷史的獨立還原點為 [2026-12-13 封存提交](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/commit/902165e564ac7169ca5531a10c6637b09c2b9771)。包括原有七條分支。若只取 `main` 的 ZIP，會漏掉其他分支及歷史物件。
 - 研究文件到 v2.37，Q 型到 v49 內皮 v06，M 型到 v14 與 A04 分支試驗。月光書房能重播到 v0.6。v0.7 留有過程紀錄，沒有可驗收的完整成果包。
 - 公開資料不足以還原所有私人原件。持有人可在授權的私人封存內查 `catalog.json` 與 `restore.py`，對照公開封存 SHA。公開文件不放私人位置、憑證、對話原文與未獲散布許可的素材。缺權限時仍能先做公開還原與 A04 複驗。
