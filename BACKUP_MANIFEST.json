@@ -90,5 +90,19 @@
     "unverified service metadata or release attachments"
   ],
   "scope_complete": false,
-  "cleanup_authorized": false
+  "cleanup_authorized": false,
+  "incremental": [
+    {
+      "date": "2026-12-14",
+      "scope": "right sleeve proxy studies 01 and 02",
+      "public_evidence": {
+        "path": "validation/20261214-sleeve.json",
+        "sha256": "34638192630b56f1110cf038a2492824f190cff0f44a65da29acde92b83fc314",
+        "bytes": 1700
+      },
+      "restricted_files": "See the incremental backup records in the owner-authorized private handoff.",
+      "remote": "REMOTE_VERIFIED",
+      "restore": "Study 01 replayed. Study 02 comparison checked independently of the command-line launcher."
+    }
+  ]
 }

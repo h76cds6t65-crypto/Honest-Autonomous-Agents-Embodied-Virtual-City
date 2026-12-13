@@ -1,0 +1,77 @@
+{
+  "as_of": "2026-12-14",
+  "baseline": "v0.6",
+  "scope": "Right sleeve control meshes and recorded elbow and wrist positions. Four proxy settings. No Blender modifier evaluation.",
+  "inputs": "owner-authorized archive; see research instructions in the restricted handoff",
+  "source_frames": 147,
+  "settings": [
+    "run-linear-0",
+    "run-linear-1",
+    "run-dual-0",
+    "run-dual-1"
+  ],
+  "observations": 588,
+  "body_comparisons_per_frame": 8,
+  "between_sleeve_pairs_per_frame": 28,
+  "sleeve_self_comparisons_per_frame": 8,
+  "coverage_of_original": {
+    "available": 780,
+    "missing": 396,
+    "total": 1176,
+    "recorded_crossing_cells": 56
+  },
+  "original_wide_sleeve_109": 1446,
+  "proxy_109_by_setting": [
+    242,
+    256,
+    240,
+    248
+  ],
+  "tested_change": "Transfer the right puff sleeve weights associated with the left upper arm to the right upper arm in memory only.",
+  "unanimous_increase_frames": {
+    "body": [
+      84,
+      88,
+      125,
+      168,
+      169
+    ],
+    "self": [
+      85,
+      86,
+      87,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101
+    ]
+  },
+  "some_increase_frames": 111,
+  "no_increase_with_some_improvement": 36,
+  "between_count_change_frames": [],
+  "priority_regressions": [
+    109,
+    125,
+    90
+  ],
+  "proxy_checks": "VERIFIED_OFFLINE",
+  "proxy_replay": {
+    "tests": 10,
+    "runs_identical_after_download": 4
+  },
+  "comparison_checks": {
+    "mutations_rejected": 12,
+    "reverse_order_matches": true
+  },
+  "decision": "Do not adopt the candidate. Keep the original scene and failure cases.",
+  "next_scene_check": "NOT_RUN"
+}

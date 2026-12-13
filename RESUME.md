@@ -1,5 +1,11 @@
 # 自成之境｜M 型龍娘工作接續
 
+### 2026-12-14　保留 v0.6 原權重
+
+[右袖對照](validation/20261214-sleeve.json) 已完成四組控制網格試算與重跑。右肩泡袖有左上臂權重，候選試著把該部分轉到右上臂。147 格中有 111 格至少一種設定的身體交叉或泡袖自交增加。候選未寫回，下一輪先核對 Blender 5.2.3 LTS 的 109、125、90 格。原 v0.7 仍是中途報告。
+
+原有接續原文與早期未完成項保留如下。較新結論優先查 [WORK_IN_PROGRESS.md](WORK_IN_PROGRESS.md) 與 [證據索引](VERIFICATION_INDEX.md)。
+
 **2026-12-13（臺灣）· v14 · M 型房間試裝與觸覺研究 · 橫膈膜 A04 回彈複驗**  
 [模型與下載](assets/m-dragon/v14/README.md) · [已發布驗收](assets/m-dragon/v14/Review.md) · [版本歷程](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/commits/main/RESUME.md)
 

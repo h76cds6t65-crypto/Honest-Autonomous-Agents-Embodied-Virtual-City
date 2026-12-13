@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "timezone": "Asia/Taipei",
   "branch": "main",
   "read_first": [
@@ -17,7 +17,7 @@
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "保留 v0.6，先複查右袖第 109 格，再逐格核對三段動作的身體、袖間及自交。補件與權利待查並行。",
+  "next": "先以 Blender 5.2.3 LTS 重開原 v0.6。依序檢查 109、125、90 格，再跑完整 147 格。權重候選未採用。補件與權利追溯並行。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -25,13 +25,15 @@
   "manifest": "BACKUP_MANIFEST.json",
   "recovery": "RECOVERY_GUIDE.md",
   "publication": "Use git rev-parse HEAD and git log -1 -- LATEST.json to identify this handoff. Evidence commits precede the record.",
-  "verified_handoff": "484d7c0692cad3a20f6065b0af6ef1ffaf526ba5",
+  "verified_handoff": "24fb1301c2c7230d7974bc524c6d719b8cd97a28",
   "offline_reruns": [
     "W34-01..10",
     "C32-08",
     "C32-03 regression",
     "v0.5 + v0.6 playback",
-    "v0.6 sleeve evidence coverage"
+    "v0.6 sleeve evidence coverage",
+    "v0.6 control mesh proxy reruns across four settings",
+    "right puff sleeve frame comparison and negative controls"
   ],
   "sleeve_status": {
     "CLEAR_AT_SAMPLE": 6,
@@ -53,5 +55,12 @@
     "B": 694,
     "C": 497,
     "license_pending": 480
-  }
+  },
+  "sleeve_control_mesh_check": {
+    "path": "validation/20261214-sleeve.json",
+    "sha256": "34638192630b56f1110cf038a2492824f190cff0f44a65da29acde92b83fc314",
+    "bytes": 1700
+  },
+  "blender_5_2_3_reopen": "NOT_RUN",
+  "model_changed": false
 }

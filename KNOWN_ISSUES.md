@@ -13,3 +13,7 @@
 ## v02 的舊清單
 
 `assets/q-dragon/v49/organs/v02/SHA256SUMS.txt` 在 [原始提交](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/commit/a0a8c851dbff17df058ee5f73f7c9014d68580fe) 的 162 項均符。[v03 的修改](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/commit/60ef5ff96cb3bf609f0f6dface8b196b848dd610) 為兩支程式增加組裝或輸出路徑參數。該目錄的舊清單在封存日主線為 160/162。兩支程式均可從歷史還原，原清單維持不動。新舊值見 [對照表](validation/20261213-v02.json)。
+
+## 2026-12-14 泡袖與寬袖的判定差異
+
+泡袖權重修改在部分姿勢增加交叉。寬袖第 109 格是另一個問題。保留兩項對照，不能用泡袖自交下降代替寬袖驗收。簡化試算使用未套用完整修改器的控制網格。其交叉對數不代表接觸面積、力或主觀感受。詳見[逐項說明](WORK_IN_PROGRESS.md)。

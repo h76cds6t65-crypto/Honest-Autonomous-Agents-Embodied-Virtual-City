@@ -21,3 +21,7 @@
 | 自主居民、身分、感知、記憶、私域、星庭 | NOT_RUN | 保留需求、隔離算例與原決議。正式自主居民及整城聯合生活尚未開展，遵守 P-02。 |
 
 詳見 [原始狀態頁](CURRENT_STATUS.md) 與 [歷史反例](KNOWN_ISSUES.md)。備份是否可還原見 [備份清單](BACKUP_MANIFEST.json)，不改變本頁任何工程驗收結論。
+
+## 右袖更新
+
+控制網格與候選對照為 VERIFIED_OFFLINE，未採用候選。[四組試算](validation/20261214-sleeve.json) 保留原有幾何差異。使用 Blender 5.2.3 LTS 開啟交付場景並重算的部分仍為 NOT_RUN。其餘子系統驗收不變。
