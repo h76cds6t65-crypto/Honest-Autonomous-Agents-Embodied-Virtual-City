@@ -1,0 +1,113 @@
+{
+  "as_of": "2026-12-14",
+  "version": "v0.6",
+  "source": "archived interaction and body/sleeve reports",
+  "engineering_status": "VERIFIED_OFFLINE",
+  "scope": "Comparison and synthetic checkpoint controls only. No new Blender frames.",
+  "phases": {
+    "CLEAR": {
+      "CROSSING": 22,
+      "CLEAR_AT_SAMPLE": 2,
+      "UNRESOLVED": 33
+    },
+    "BEGIN": {
+      "CROSSING": 2,
+      "CLEAR_AT_SAMPLE": 1,
+      "UNRESOLVED": 0
+    },
+    "HOLD": {
+      "CROSSING": 16,
+      "CLEAR_AT_SAMPLE": 1,
+      "UNRESOLVED": 25
+    },
+    "SLIDE": {
+      "CROSSING": 11,
+      "CLEAR_AT_SAMPLE": 2,
+      "UNRESOLVED": 29
+    },
+    "END": {
+      "CROSSING": 0,
+      "CLEAR_AT_SAMPLE": 0,
+      "UNRESOLVED": 3
+    }
+  },
+  "events": {
+    "lace": {
+      "begins": 1,
+      "ends": 1,
+      "contacts": 29,
+      "direct": 0
+    },
+    "finger": {
+      "begins": 1,
+      "ends": 1,
+      "contacts": 29,
+      "direct": 29
+    },
+    "desk": {
+      "begins": 1,
+      "ends": 1,
+      "contacts": 29,
+      "direct": 29
+    }
+  },
+  "body_sleeve_cells": 780,
+  "missing_cells": 396,
+  "overlap": 75,
+  "external_clear_with_internal_intersection": [
+    9,
+    10,
+    49,
+    109,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169
+  ],
+  "phase_errors_rejected": 15,
+  "reference_records_matched": 3120,
+  "recovery": {
+    "source_zip_bytes": 25489902,
+    "sha256": "da3fd9bf35e449c706abec36ce69597509ca5ee19c688f1105c6b816b45928eb",
+    "member_digests_verified": 45,
+    "mode": "in-memory from fixed remote data"
+  },
+  "checkpoint": {
+    "scope": "synthetic fixture and in-memory storage only",
+    "simulated_records_before_cut": 139,
+    "expected_measurements_per_real_stage": 147,
+    "stages": [
+      "initial",
+      "reopen"
+    ],
+    "counts_per_record": 44,
+    "simulated_counts": 12936,
+    "rejected_mutations": 18,
+    "duplicate_replay": "MATCH",
+    "permutation": "MATCH",
+    "simulated_storage": {
+      "simulated_checks": 6,
+      "simulated_rejections": 4,
+      "storage": "in-memory fixture for runner functions",
+      "real_node_fs": "NOT_RUN"
+    },
+    "node_fs": "NOT_RUN",
+    "blender": "NOT_RUN",
+    "real_records": 0
+  },
+  "scene_acceptance": false
+}

@@ -10,7 +10,7 @@
   "verified_public_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "Public historical trees, A04, W34 and C32 scoped replays, room replay and restricted catalog restoration including offline bundles",
+  "last_verified_scope": "Public and protected recovery evidence, v0.6 control-cage comparisons and archived event phases. No new evaluated Blender meshes.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
@@ -25,7 +25,7 @@
   "manifest": "BACKUP_MANIFEST.json",
   "recovery": "RECOVERY_GUIDE.md",
   "publication": "Use git rev-parse HEAD and git log -1 -- LATEST.json to identify this handoff. Evidence commits precede the record.",
-  "verified_handoff": "24fb1301c2c7230d7974bc524c6d719b8cd97a28",
+  "verified_handoff": "11fe4e9eaf56284ee583dfa5f8675e9d33bb15c8",
   "offline_reruns": [
     "W34-01..10",
     "C32-08",
@@ -33,7 +33,9 @@
     "v0.5 + v0.6 playback",
     "v0.6 sleeve evidence coverage",
     "v0.6 control mesh proxy reruns across four settings",
-    "right puff sleeve frame comparison and negative controls"
+    "right puff sleeve frame comparison and negative controls",
+    "v0.6 signal phases and internal crossings",
+    "synthetic frame journal recovery"
   ],
   "sleeve_status": {
     "CLEAR_AT_SAMPLE": 6,
@@ -62,5 +64,16 @@
     "bytes": 1700
   },
   "blender_5_2_3_reopen": "NOT_RUN",
-  "model_changed": false
+  "model_changed": false,
+  "contact_phase_evidence": {
+    "path": "validation/20261214-phase.json",
+    "bytes": 2313,
+    "sha256": "a6f7a3c77483419944d56bbbcbb80cd8b415a9145b8f6135d8f47f545dd57b58"
+  },
+  "next_frames": [
+    109,
+    125,
+    90
+  ],
+  "real_blender_frames_this_batch": 0
 }

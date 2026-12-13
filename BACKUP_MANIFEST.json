@@ -103,6 +103,18 @@
       "restricted_files": "See the incremental backup records in the owner-authorized private handoff.",
       "remote": "REMOTE_VERIFIED",
       "restore": "Study 01 replayed. Study 02 comparison checked independently of the command-line launcher."
+    },
+    {
+      "date": "2026-12-14",
+      "scope": "archived contact signal audit and synthetic frame journal",
+      "public_evidence": {
+        "path": "validation/20261214-phase.json",
+        "bytes": 2313,
+        "sha256": "a6f7a3c77483419944d56bbbcbb80cd8b415a9145b8f6135d8f47f545dd57b58"
+      },
+      "restricted_files": "Use the protected handoff and incremental backup records",
+      "remote": "REMOTE_VERIFIED",
+      "restore": "Rechecked the original ZIP and all 45 checksums. Core in-memory tests repeated on downloaded sources. No new scene validation."
     }
   ]
 }
