@@ -1,0 +1,53 @@
+{
+  "source_sha256": "da3fd9bf35e449c706abec36ce69597509ca5ee19c688f1105c6b816b45928eb",
+  "scope": "archived body versus right sleeve reports only; no new Blender computation",
+  "frames": 147,
+  "fully_sampled": 15,
+  "cells": 1176,
+  "reported": 780,
+  "missing": 396,
+  "overlapping_checks": 75,
+  "states": {
+    "CLEAR_AT_SAMPLE": 6,
+    "UNRESOLVED": 90,
+    "CROSSING": 51
+  },
+  "by_clip": {
+    "lace": {
+      "CLEAR_AT_SAMPLE": 1,
+      "UNRESOLVED": 31,
+      "CROSSING": 17
+    },
+    "finger": {
+      "CLEAR_AT_SAMPLE": 3,
+      "UNRESOLVED": 44,
+      "CROSSING": 2
+    },
+    "desk": {
+      "CROSSING": 32,
+      "CLEAR_AT_SAMPLE": 2,
+      "UNRESOLVED": 15
+    }
+  },
+  "frame109": {
+    "clip": "finger",
+    "step": 48,
+    "frame": 109,
+    "scope": "8/8",
+    "state": "CROSSING",
+    "Sleeve_Band.R": 0,
+    "Sleeve_Cuff.R": 0,
+    "Sleeve_CuffFrill.R": 0,
+    "Sleeve_Bows.R": 0,
+    "Sleeve_Flower.R": 0,
+    "Sleeve_Puff.R": 0,
+    "Sleeve_PuffFrill.R": 0,
+    "Sleeve_Bishop.R": 1446
+  },
+  "unmeasured": [
+    "sleeve to sleeve",
+    "self-intersection",
+    "continuous sweep",
+    "contact force"
+  ]
+}

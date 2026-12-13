@@ -25,5 +25,19 @@
   "verification": "VERIFICATION_INDEX.md",
   "manifest": "BACKUP_MANIFEST.json",
   "recovery": "RECOVERY_GUIDE.md",
-  "publication": "Use git rev-parse HEAD and git log -1 -- LATEST.json to identify this handoff. Evidence commits precede the record."
+  "publication": "Use git rev-parse HEAD and git log -1 -- LATEST.json to identify this handoff. Evidence commits precede the record.",
+  "verified_handoff": "26a54b96e8c072b47714cc2ef763b701997ff3e4",
+  "offline_reruns": [
+    "W34-01..10",
+    "C32-08",
+    "C32-03 regression",
+    "v0.5 + v0.6 playback",
+    "v0.6 sleeve evidence coverage"
+  ],
+  "sleeve_status": {
+    "CLEAR_AT_SAMPLE": 6,
+    "UNRESOLVED": 90,
+    "CROSSING": 51
+  },
+  "checks": "validation/20261213-offline.json"
 }

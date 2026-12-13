@@ -1,0 +1,103 @@
+{
+  "source": "Fresh restoration from private archive. Raw inputs restricted.",
+  "runtime": "Linux x86_64 / CPython 3.12.16 / SQLite 3.53.1",
+  "wheels_hashes": 15,
+  "pip_check": "No broken requirements found.",
+  "runs": {
+    "w34_10_fresh": {
+      "verdict": "PASS_WITH_SCOPE",
+      "terminal": [
+        "W34-10 PASS_WITH_SCOPE (39/39 checks)"
+      ],
+      "checks": 39
+    },
+    "w34_09": {
+      "verdict": "PASS_WITH_SCOPE",
+      "terminal": [
+        "before_contact: 20/20 checks",
+        "after_contact: 21/21 checks",
+        "W34-09 PASS_WITH_SCOPE"
+      ],
+      "checks": 41
+    },
+    "w34_08": {
+      "verdict": "PASS_WITH_SCOPE",
+      "terminal": [
+        "W34-08 PASS_WITH_SCOPE (20/20 day and replay checks)"
+      ],
+      "checks": 20
+    },
+    "w34_07": {
+      "verdict": "PASS_WITH_SCOPE",
+      "terminal": [
+        "W34-01 PASS_WITH_SCOPE (15/15 checks)",
+        "W34-07 PASS_WITH_SCOPE (14/14 no-witness checks)"
+      ],
+      "checks": 14
+    },
+    "w34_06": {
+      "verdict": "PASS_WITH_SCOPE",
+      "terminal": [
+        "W34-06 PASS_WITH_SCOPE (16/16 recovery checks)"
+      ],
+      "checks": 16
+    },
+    "w34_05": {
+      "verdict": "PASS_WITH_SCOPE",
+      "terminal": [
+        "W34-05 PASS_WITH_SCOPE (12/12 interruption checks)"
+      ],
+      "checks": 12
+    },
+    "w34_04": {
+      "verdict": "PASS_WITH_SCOPE",
+      "terminal": [
+        "W34-04 PASS_WITH_SCOPE (16/16 interruption checks)"
+      ],
+      "checks": 16
+    },
+    "w34_03": {
+      "verdict": "PASS_WITH_SCOPE",
+      "terminal": [
+        "W34-03 PASS_WITH_SCOPE (18/18 conflict checks)"
+      ],
+      "checks": 18
+    },
+    "w34_02": {
+      "verdict": "PASS_WITH_SCOPE",
+      "terminal": [
+        "W34-02 PASS_WITH_SCOPE (48/48 checks)"
+      ],
+      "checks": 48
+    },
+    "w34_01": {
+      "verdict": "PASS_WITH_SCOPE",
+      "terminal": [
+        "W34-01 PASS_WITH_SCOPE (15/15 checks)"
+      ],
+      "checks": 15
+    },
+    "w34_10_archived": {
+      "verdict": "PASS_WITH_SCOPE",
+      "terminal": [
+        "W34-10 PASS_WITH_SCOPE (39/39 checks)"
+      ],
+      "checks": 39
+    },
+    "c32_03_regression": {
+      "verdict": "PASS_WITH_SCOPE",
+      "terminal": [
+        "C32-03 PASS_WITH_SCOPE (37/37 checks)"
+      ],
+      "checks": 37
+    },
+    "c32_08": {
+      "verdict": "PASS_WITH_SCOPE",
+      "terminal": [
+        "C32-08 PASS_WITH_SCOPE (32/32 checks)"
+      ],
+      "checks": 32
+    }
+  },
+  "limits": "Single-host proxy experiments. No new C32-14 result, full-body test or Blender simulation."
+}

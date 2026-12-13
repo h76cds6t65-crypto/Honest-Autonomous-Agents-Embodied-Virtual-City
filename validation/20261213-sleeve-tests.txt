@@ -1,0 +1,11 @@
+test_duplicate (test_sleeve_evidence.Evidence.test_duplicate) ... ok
+test_invalid (test_sleeve_evidence.Evidence.test_invalid) ... ok
+test_missing_sample (test_sleeve_evidence.Evidence.test_missing_sample) ... ok
+test_shared_count (test_sleeve_evidence.Evidence.test_shared_count) ... ok
+test_unknown_not_zero (test_sleeve_evidence.Evidence.test_unknown_not_zero) ... ok
+test_wide_sleeve (test_sleeve_evidence.Evidence.test_wide_sleeve) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+OK
