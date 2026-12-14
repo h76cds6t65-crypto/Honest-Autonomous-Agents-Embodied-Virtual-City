@@ -1,0 +1,109 @@
+{
+  "as_of": "2026-12-14",
+  "time_zone": "Asia/Taipei",
+  "public_snapshot": {
+    "branch": "archive/20261214-recovery",
+    "commit": "864138c0fbae2b6d5f9e98eb4290db66e4bb8a03",
+    "tree": "a87fcd0cf8700665d7c988ac383d561c21660c5c",
+    "files": 1158,
+    "bytes": 1050138533,
+    "remote_status": "REMOTE_VERIFIED",
+    "checksums": {
+      "path": "validation/20261214-public.sha256",
+      "bytes": 132413,
+      "sha256": "22deba8fc3fe50e6192e7f41bd1ece2dd10deb7b1a6a25d46f307a500d5a1fc4",
+      "commit": "7ad85abbdaa42d5a9657fafab312342e9448c9e9"
+    },
+    "unchanged_paths": 1123,
+    "changed_or_added_paths_read_back": 35,
+    "changed_or_added_bytes": 639870,
+    "removed_paths": 0,
+    "ancestor": "902165e564ac7169ca5531a10c6637b09c2b9771",
+    "commits_ahead": 6,
+    "commits_behind": 0
+  },
+  "method": "Compared complete recursive Git trees against the earlier verified inventories. Reused prior SHA-256 only for the same path, Git blob and length. Downloaded all additions and modifications at the pinned commits, compared Git object IDs and sizes, and computed SHA-256. Both resulting checksum lists matched the earlier digests and were read back byte for byte from their own commits. No new bulk archive upload.",
+  "scope": "The checksum lists describe the two checkpoint trees only. Subsequent tests, receipts and handoff edits are separate commits on main. Branches can move. Verify commit IDs.",
+  "baseline": {
+    "date": "2026-12-13",
+    "remote": "REMOTE_VERIFIED",
+    "restore": "RESTORE_VERIFIED",
+    "scope": "inventoried sources only",
+    "paths": 1191,
+    "bytes": 6245583902,
+    "unique_content": 962,
+    "isolated_bundle_restore": true
+  },
+  "fresh_full_restore": {
+    "status": "NOT_RUN",
+    "reason": "Interrupted by loss of the workspace during a new transfer. The earlier full export and isolated bundle drill remain separate evidence. This review does not recertify every source from scratch."
+  },
+  "integrity_review": {
+    "paths": 1191,
+    "bytes": 6245583902,
+    "recipes": 962,
+    "via_zip_member": 451,
+    "unique_public_blobs": 289,
+    "standalone": 4,
+    "volume_count": 388,
+    "block_count": 2987,
+    "blocks_referenced": 2987,
+    "volume_gaps_or_overlaps": 0,
+    "missing_dependencies": 0,
+    "check": "Catalogue relationships, hashes against retained manifests and remote tree IDs, slice bounds and coverage. No fresh decompression of the full data set."
+  },
+  "native_replay": {
+    "scope": "Prior native run before disconnection, transcribed results only. Raw temporary logs were not retained. No fresh scene evaluation.",
+    "runtime": "Node.js v24.24.0",
+    "sleeve_comparison": "MATCH",
+    "rejected_sleeve_cases": 12,
+    "signal_replay": "MATCH",
+    "rejected_signal_cases": 15,
+    "room_checksums_matched": 45,
+    "archived_intersections": "9/15 sampled",
+    "journal_filesystem": "VERIFIED_OFFLINE",
+    "synthetic_only": true,
+    "cut": 139,
+    "entries": 294,
+    "ignored_pending": 1,
+    "rejections": 4,
+    "counts": 12936,
+    "entry_index_sha256": "d1d89b056d9e7745b114a3f0df93443559290ad9738f5d49f4288e3546fe9ea8",
+    "restore_unit_tests": 12,
+    "cleanup_csv_regenerated": "MATCH"
+  },
+  "restart_audit": {
+    "status": "VERIFIED_OFFLINE",
+    "scope": "In-memory JavaScript, synthetic data. Test body and journal core evaluated with SHA-256, then repeated after readback. Node CLI for the new drivers was not rerun.",
+    "fixture_only": true,
+    "sha256": "d1d89b056d9e7745b114a3f0df93443559290ad9738f5d49f4288e3546fe9ea8",
+    "cuts": 295,
+    "resumptions": 295,
+    "duplicate_resends": 294,
+    "single_missing": 294,
+    "changed_counts": 294,
+    "conflicts_rejected": 294,
+    "real_scene_records": 0,
+    "engineering_accepted": false
+  },
+  "blender_5_2_3_reopen": "NOT_RUN",
+  "first_missing": "initial-109",
+  "priority": [
+    109,
+    125,
+    90
+  ],
+  "new_measured_frames": 0,
+  "scene_accepted": false,
+  "all_history_recovered": false,
+  "independent_offsite_custody": "NOT_RUN",
+  "cleanup_classes": {
+    "A": 0,
+    "B": 694,
+    "C": 497,
+    "license_pending_within_C": 480
+  },
+  "cleanup_authorized": false,
+  "prior_evidence": "validation/20261213-recovery.json",
+  "protected_material": "Use the authorized private handoff for the matching commit, checksum list and test sources. No private location or source paths in this record."
+}
