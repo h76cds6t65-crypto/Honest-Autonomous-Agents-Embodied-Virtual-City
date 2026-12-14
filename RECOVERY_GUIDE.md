@@ -2,6 +2,31 @@
 
 先閱讀 [START_HERE.md](START_HERE.md)、[LATEST.json](LATEST.json)、[WORK_IN_PROGRESS.md](WORK_IN_PROGRESS.md)。從乾淨目錄開始，保留現有工作樹。命令示範使用 POSIX shell、Git、Python 3.11 以上。打開外部原始碼、手稿、模型前先檢查來源，勿執行不明嵌入腳本。
 
+## 2026-12-14　從固定提交恢復
+
+兩庫均保留 `archive/20261214-recovery`。分支可能移動，核對完整提交號後才能採信。下列清單列出當時的工作樹。清單本身、補測程式和接續說明另存於後續 `main` 提交。請在空目錄使用 Git、GNU coreutils 和 Python 3.11 以上版本，保留歷史，不用淺層複製。命令出錯即停止，保留現場。
+
+以此段取得公開工作樹與舊七分支歷史。需要原始七樹輸出時再用下方歷史流程。
+
+```sh
+set -eu
+git clone -c core.autocrlf=false --no-checkout --branch main https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City.git public-1214
+test "$(git -C public-1214 rev-parse refs/remotes/origin/archive/20261214-recovery)" = 864138c0fbae2b6d5f9e98eb4290db66e4bb8a03
+git -C public-1214 fsck --full --strict --no-dangling
+git -C public-1214 merge-base --is-ancestor 902165e564ac7169ca5531a10c6637b09c2b9771 864138c0fbae2b6d5f9e98eb4290db66e4bb8a03
+git -C public-1214 show 7ad85abbdaa42d5a9657fafab312342e9448c9e9:validation/20261214-public.sha256 > public-1214.sha256
+printf '%s  %s\n' 22deba8fc3fe50e6192e7f41bd1ece2dd10deb7b1a6a25d46f307a500d5a1fc4 public-1214.sha256 | sha256sum --strict -c -
+git -C public-1214 checkout --detach 864138c0fbae2b6d5f9e98eb4290db66e4bb8a03
+test "$(git -C public-1214 rev-parse HEAD^{tree})" = a87fcd0cf8700665d7c988ac383d561c21660c5c
+test "$(git -C public-1214 ls-files -z | tr -cd '\000' | wc -c)" -eq 1158
+(cd public-1214 && sha256sum --strict --quiet -c ../public-1214.sha256)
+python3 -B public-1214/tools/restore_snapshot.py --git public-1214
+```
+
+預期 1,158 個公開檔案。原七個分支的 1,789 筆目錄項可能有共同內容，不能和工作樹筆數相加。只有公開權限時，可依下方第 2、3 節取得歷史副本並核對 A04。具備私人權限的持有人請保留 `public-1214`，在同層依私人恢復指南取得配對資料。單取 ZIP 會漏掉歷史物件。
+
+[逐檔清單](validation/20261214-public.sha256) · [新核對紀錄](validation/20261214-restore.json) · [上次完整還原](validation/20261213-recovery.json)
+
 ## 1　取得說明和公開歷史
 
 ```sh

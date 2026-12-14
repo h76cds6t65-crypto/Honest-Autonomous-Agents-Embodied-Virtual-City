@@ -1,5 +1,11 @@
 # 自成之境｜從這裡接續
 
+## 2026-12-14　換機或中斷後先核對版本
+
+先讀本頁、[LATEST.json](LATEST.json) 和 [WORK_IN_PROGRESS.md](WORK_IN_PROGRESS.md)。核對遠端 `main` 與 [固定還原點](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/commit/864138c0fbae2b6d5f9e98eb4290db66e4bb8a03)。依 [恢復流程](RECOVERY_GUIDE.md) 取得 1,158 個公開檔案與七分支歷史。授權持有人再讀私人同名入口取得配對檔案。新的 [SHA-256 清單](validation/20261214-public.sha256) 核對的是固定提交，後續的驗證收據與說明在主線。
+
+[本次核對](validation/20261214-restore.json) 已檢查完整檔案樹並讀回增量。上次完整還原的範圍為 1,191 個已盤點來源。這次重新下載時工作區中斷，沒有再次完整匯出。保留全部原件，[清理判定](STORAGE_CLEANUP.md) 不變。研究從月光書房 v0.6 接續，首個缺測為 `initial-109`。
+
 ### 2026-12-14　保留 v0.6 原權重
 
 [右袖對照](validation/20261214-sleeve.json) 已完成四組控制網格試算與重跑。右肩泡袖有左上臂權重，候選試著把該部分轉到右上臂。147 格中有 111 格至少一種設定的身體交叉或泡袖自交增加。候選未寫回，下一輪先核對 Blender 5.2.3 LTS 的 109、125、90 格。原 v0.7 仍是中途報告。

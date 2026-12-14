@@ -10,7 +10,7 @@
   "verified_public_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "Public and protected recovery evidence, v0.6 control-cage comparisons and archived event phases. No new evaluated Blender meshes.",
+  "last_verified_scope": "Paired tree and delta verification, prior full restore of 1191 paths, all synthetic restart boundaries. No new Blender scene measurements.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
@@ -25,7 +25,7 @@
   "manifest": "BACKUP_MANIFEST.json",
   "recovery": "RECOVERY_GUIDE.md",
   "publication": "Use git rev-parse HEAD and git log -1 -- LATEST.json to identify this handoff. Evidence commits precede the record.",
-  "verified_handoff": "11fe4e9eaf56284ee583dfa5f8675e9d33bb15c8",
+  "verified_handoff": "3187828c3db9303e653dc87fc85b0515529a175b",
   "offline_reruns": [
     "W34-01..10",
     "C32-08",
@@ -35,7 +35,9 @@
     "v0.6 control mesh proxy reruns across four settings",
     "right puff sleeve frame comparison and negative controls",
     "v0.6 signal phases and internal crossings",
-    "synthetic frame journal recovery"
+    "synthetic frame journal recovery",
+    "native Node.js archived-data comparisons and synthetic filesystem test before interruption",
+    "295 synthetic journal cut positions and 294 omissions, drifts and conflicts after remote readback"
   ],
   "sleeve_status": {
     "CLEAR_AT_SAMPLE": 6,
@@ -75,5 +77,45 @@
     125,
     90
   ],
-  "real_blender_frames_this_batch": 0
+  "real_blender_frames_this_batch": 0,
+  "recovery_checkpoint": {
+    "as_of": "2026-12-14",
+    "branch": "archive/20261214-recovery",
+    "commit": "864138c0fbae2b6d5f9e98eb4290db66e4bb8a03",
+    "tree": "a87fcd0cf8700665d7c988ac383d561c21660c5c",
+    "files": 1158,
+    "bytes": 1050138533,
+    "remote_status": "REMOTE_VERIFIED",
+    "checksums": {
+      "path": "validation/20261214-public.sha256",
+      "bytes": 132413,
+      "sha256": "22deba8fc3fe50e6192e7f41bd1ece2dd10deb7b1a6a25d46f307a500d5a1fc4",
+      "commit": "7ad85abbdaa42d5a9657fafab312342e9448c9e9"
+    },
+    "unchanged_paths": 1123,
+    "changed_or_added_paths_read_back": 35,
+    "changed_or_added_bytes": 639870,
+    "removed_paths": 0,
+    "ancestor": "902165e564ac7169ca5531a10c6637b09c2b9771",
+    "commits_ahead": 6,
+    "commits_behind": 0,
+    "evidence": {
+      "path": "validation/20261214-restore.json",
+      "bytes": 4378,
+      "sha256": "965a7e77849928193630b3a2ce25492ecb0a05c89d9d0a6ce4420b17943c46b3",
+      "commit": "da129788ae5021ff0b939b02c6d3e1336aef4393"
+    },
+    "new_full_restore": "NOT_RUN",
+    "baseline_restore": "RESTORE_VERIFIED",
+    "baseline_scope": "2026-12-13 inventoried originals only. Both repositories required."
+  },
+  "latest_verified_evidence_commit": "da129788ae5021ff0b939b02c6d3e1336aef4393",
+  "restart_test": {
+    "engineering": "VERIFIED_OFFLINE",
+    "scope": "Synthetic JavaScript records. All 295 cut positions, one omission and one count change at each of 294 slots. No new Blender samples.",
+    "first_unmeasured": "initial-109",
+    "archive": "validation/20261214-restore.json",
+    "driver_native_retest": "NOT_RUN"
+  },
+  "previous_verified_handoff": "11fe4e9eaf56284ee583dfa5f8675e9d33bb15c8"
 }

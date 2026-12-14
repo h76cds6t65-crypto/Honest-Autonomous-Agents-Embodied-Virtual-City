@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "repository": "https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City",
   "branch": "archive/20261213-public",
   "archive_commit": "902165e564ac7169ca5531a10c6637b09c2b9771",
@@ -115,6 +115,49 @@
       "restricted_files": "Use the protected handoff and incremental backup records",
       "remote": "REMOTE_VERIFIED",
       "restore": "Rechecked the original ZIP and all 45 checksums. Core in-memory tests repeated on downloaded sources. No new scene validation."
+    },
+    {
+      "date": "2026-12-14",
+      "scope": "Pinned recovery trees and M14 restart coverage",
+      "public_evidence": {
+        "path": "validation/20261214-restore.json",
+        "bytes": 4378,
+        "sha256": "965a7e77849928193630b3a2ce25492ecb0a05c89d9d0a6ce4420b17943c46b3",
+        "commit": "da129788ae5021ff0b939b02c6d3e1336aef4393"
+      },
+      "remote": "REMOTE_VERIFIED",
+      "new_full_restore": "NOT_RUN"
     }
-  ]
+  ],
+  "recovery_checkpoint": {
+    "as_of": "2026-12-14",
+    "branch": "archive/20261214-recovery",
+    "commit": "864138c0fbae2b6d5f9e98eb4290db66e4bb8a03",
+    "tree": "a87fcd0cf8700665d7c988ac383d561c21660c5c",
+    "files": 1158,
+    "bytes": 1050138533,
+    "remote_status": "REMOTE_VERIFIED",
+    "checksums": {
+      "path": "validation/20261214-public.sha256",
+      "bytes": 132413,
+      "sha256": "22deba8fc3fe50e6192e7f41bd1ece2dd10deb7b1a6a25d46f307a500d5a1fc4",
+      "commit": "7ad85abbdaa42d5a9657fafab312342e9448c9e9"
+    },
+    "unchanged_paths": 1123,
+    "changed_or_added_paths_read_back": 35,
+    "changed_or_added_bytes": 639870,
+    "removed_paths": 0,
+    "ancestor": "902165e564ac7169ca5531a10c6637b09c2b9771",
+    "commits_ahead": 6,
+    "commits_behind": 0,
+    "evidence": {
+      "path": "validation/20261214-restore.json",
+      "bytes": 4378,
+      "sha256": "965a7e77849928193630b3a2ce25492ecb0a05c89d9d0a6ce4420b17943c46b3",
+      "commit": "da129788ae5021ff0b939b02c6d3e1336aef4393"
+    },
+    "new_full_restore": "NOT_RUN",
+    "baseline_restore": "RESTORE_VERIFIED",
+    "baseline_scope": "2026-12-13 inventoried originals only. Both repositories required."
+  }
 }
