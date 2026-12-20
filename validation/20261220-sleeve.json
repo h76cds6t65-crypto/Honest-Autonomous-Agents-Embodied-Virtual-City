@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-20",
+  "project": "自成之境",
+  "scene": "M14 v0.6",
+  "runtime": "Blender 5.2.3 LTS (e13b728c6880)",
+  "evidence": "VERIFIED_OFFLINE",
+  "baseline": {
+    "previous_records": 198,
+    "new_records": 96,
+    "initial": 147,
+    "reopen": 147,
+    "distinct_records": 294,
+    "duplicates": 0,
+    "remaining": 0,
+    "matching_count_pairs": 6468,
+    "comparisons_per_frame": 44,
+    "archived_body_values_matched": 780,
+    "negative_controls_rejected": 11,
+    "status": "PASS",
+    "scope": "Complete three clips and equal integer counts on reopen. No claim of geometry or contact acceptance."
+  },
+  "geometry": {
+    "comparisons": 1323,
+    "raw_signature_difference": 98,
+    "frames_with_raw_difference": 68,
+    "historical_pairs_with_exact_oriented_surface_match": 52,
+    "unresolved": 46,
+    "unresolved_frames": 43,
+    "scope": "Exact world float32 coordinates and oriented triangle coordinate multisets. Coincident vertices can mask connectivity differences.",
+    "diagnostics": {
+      "bijections_attempted": 36,
+      "bijections_verified": 36,
+      "coverage": {
+        "different": 0,
+        "identical_raw": 1225,
+        "oriented_surface_matches": 52,
+        "unresolved": 46
+      },
+      "diagnostic_runs": 8,
+      "observations": 180,
+      "oriented_difference": 0,
+      "raw_difference": 218,
+      "same_frame_comparisons": 372
+    },
+    "diagnostic_scope": "Supplemental isolated evaluations only. Bijections apply to the diagnostic arrays tested."
+  },
+  "crossing_frames": {
+    "body": 89,
+    "self": 147,
+    "between": 147,
+    "body_by_clip": {
+      "lace": 38,
+      "finger": 19,
+      "desk": 32
+    },
+    "externally_clear": 57,
+    "body_crossing_while_externally_clear": 33,
+    "scope": "Count each pose once. A pair of triangles is a geometric observation. No force or sensation is inferred."
+  },
+  "desk_two_layers": {
+    "before": {
+      "body": 5165,
+      "self": 686,
+      "between": 0
+    },
+    "after": {
+      "body": 3317,
+      "self": 6190,
+      "between": 466
+    }
+  },
+  "desk_scope": "49 poses, band and upper frill before and after final shrinkwrap. Triangle pairs summed per pose.",
+  "frame_125": {
+    "local_trials": 840,
+    "clear_body": 82,
+    "clear_without_increase": 0,
+    "smallest_sum_of_increases": 12,
+    "rigid_trials": 788,
+    "rigid_clear_body": 0,
+    "accepted": false
+  },
+  "static_puff": {
+    "frames": [
+      88,
+      89,
+      90,
+      91,
+      92
+    ],
+    "before": [
+      94,
+      0,
+      100,
+      6,
+      6
+    ],
+    "after": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reapplications": 9,
+    "negative_controls_rejected": 3,
+    "other_counts_equal": 43,
+    "threshold_mm": 0.1,
+    "nearby_pairs_over_1mm": [
+      7178,
+      547
+    ],
+    "scope": "Static puff versus body. Changes of correction vectors for mutually nearest points at 88 to 89 and 89 to 90 are a proxy. Material tracking and continuous collision detection remain open.",
+    "status": "PASS_WITH_SCOPE",
+    "deployed": false
+  },
+  "visual_variant": {
+    "mesh_controls_matching": 82,
+    "material_bindings_changed": 14,
+    "sampled_frames": [
+      25,
+      85,
+      90,
+      91,
+      109,
+      125,
+      145
+    ],
+    "matching_counts": 308,
+    "raw_signature_difference_frames": [
+      85,
+      91,
+      145
+    ],
+    "complete_pair_run": "NOT_RUN",
+    "includes_static_patch": false
+  },
+  "garment_acceptance": "FAIL",
+  "continuous_collision_test": "NOT_RUN",
+  "baseline_changed": false,
+  "project_complete": false,
+  "independent_host_replay": "NOT_RUN"
+}
