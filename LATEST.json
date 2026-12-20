@@ -1,23 +1,24 @@
 {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "timezone": "Asia/Taipei",
   "branch": "main",
   "read_first": [
     "START_HERE.md",
     "LATEST.json",
-    "WORK_IN_PROGRESS.md"
+    "WORK_IN_PROGRESS.md",
+    "RECOVERY_GUIDE.md"
   ],
   "verified_public_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "M14 v0.6 294 paired-stage records. MITNC text read back. Tissue fixture rebuilt from pinned sources on the same host. Earlier fixed inventory remains separately scoped.",
+  "last_verified_scope": "M14 original 294 unchanged. Isolated right sleeve 23 frames plus 9 alternate-thread repeats. Synthetic foot and FEM only. See current for open failures.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "先在 125 格袖帶與荷葉邊定位摺線和間距，對照 109 格肘部。並以軟組織試件定位首次接觸時刻，檢查瞬時力與衝量，通過後再接衣物傳力。",
+  "next": "先在隔離副本排查第 90 格蝴蝶結對泡袖、131 和 160 格泡袖自交，對照 107～109 格荷葉邊形變與肩部體積。控制退步後補足其餘 124 格八件全項與重開。足部接著測後足、前足鉸接和足趾對足弓的影響，軟組織續查初觸反力。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -75,15 +76,14 @@
     "sha256": "a6f7a3c77483419944d56bbbcbb80cd8b415a9145b8f6135d8f47f545dd57b58"
   },
   "next_frames": [
-    125,
-    109,
-    88,
-    89,
     90,
-    91,
-    92
+    131,
+    160,
+    107,
+    108,
+    109
   ],
-  "real_blender_frames_this_batch": 48,
+  "real_blender_frames_this_batch": 23,
   "recovery_checkpoint": {
     "as_of": "2026-12-14",
     "branch": "archive/20261214-recovery",
@@ -115,7 +115,7 @@
     "baseline_restore": "RESTORE_VERIFIED",
     "baseline_scope": "2026-12-13 inventoried originals only. Both repositories required."
   },
-  "latest_verified_evidence_commit": "e3ce5c1e02c71ea24f35f728439a9635cbdfd872",
+  "latest_verified_evidence_commit": "e9b637a436651f46467b42c339a96f27a87e47e7",
   "restart_test": {
     "engineering": "VERIFIED_OFFLINE",
     "scope": "Synthetic JavaScript records. All 295 cut positions, one omission and one count change at each of 294 slots. No new Blender samples.",
@@ -131,7 +131,7 @@
     "CROSSING": 51
   },
   "sleeve_status_scope": "Body versus 8 right sleeve parts at discrete samples only. Self and inter-part positives persist at all 147 poses.",
-  "new_stage_records": 96,
+  "new_stage_records": 0,
   "paired_frames_total": 147,
   "research_evidence": {
     "path": "research/tissue/results/physics.json",
@@ -152,7 +152,7 @@
     "commit": "c7463fb6b8f73465606f1e8425fddd007813fc73"
   },
   "current": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "license_identifier": "LicenseRef-MITNC-1.0",
     "license_scope": "Eligible published original portions only. No change to third-party or private rights.",
     "license_commit": "ffb8cb440c0dbd26087489801fbbae678f316970",
@@ -185,6 +185,63 @@
       "garment penetration, self-intersections and cross-layer interaction",
       "large-strain and anatomy calibration",
       "resident integration"
-    ]
+    ],
+    "scope": "Incremental, same-host verification. Fixed baseline catalog fields retain their original dates.",
+    "sleeve_candidate": {
+      "applied": false,
+      "partial_5_metrics_frames": 147,
+      "all_44_frames": 23,
+      "remaining_all_44": 124,
+      "matched_counts": 1012,
+      "additional_repeats": 9,
+      "additional_counts": 396,
+      "thread_raw_equal": 76,
+      "thread_relabelled": 5,
+      "regression_frames": [
+        90,
+        131,
+        160
+      ],
+      "shape_warning": [
+        107,
+        108,
+        109
+      ],
+      "acceptance": "FAIL"
+    },
+    "synthetic_foot": {
+      "status": "PASS_WITH_SCOPE",
+      "upstream": "b995bd48d308169952dcdb6736ffc3e80d6711f3",
+      "tap_pass": 74,
+      "unavailable_files": 8,
+      "editor": "BLOCKED",
+      "glb_bones": 7,
+      "toe_controls": 5,
+      "sampled_panel": [
+        3373,
+        0
+      ],
+      "sampled_frames": 61,
+      "load_N": 320,
+      "max_compression_mm": 5.007595495686472,
+      "calibrated": false,
+      "applied_to_residents": false
+    },
+    "tissue_onset": {
+      "impulse_improvements": 20,
+      "comparisons": 20,
+      "plate_force_monotonicity": "FAIL",
+      "references_Hz": [
+        7680,
+        15360
+      ]
+    },
+    "robotic": {
+      "license": "LICENSE_PENDING",
+      "offline_consistency": "PASS",
+      "deployed": false
+    },
+    "cleanup_this_round": 0,
+    "next": "先在隔離副本排查第 90 格蝴蝶結對泡袖、131 和 160 格泡袖自交，對照 107～109 格荷葉邊形變與肩部體積。控制退步後補足其餘 124 格八件全項與重開。足部接著測後足、前足鉸接和足趾對足弓的影響，軟組織續查初觸反力。"
   }
 }

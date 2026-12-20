@@ -1,5 +1,11 @@
 # 在沒有前一段聊天的情況下恢復
 
+## 2026-12-21　增量還原
+
+從 main 取得提交 `e9b637a436651f46467b42c339a96f27a87e47e7`，依 [BACKUP_MANIFEST.json](BACKUP_MANIFEST.json) 核對 21 個變動檔案，再執行 python3 -B tools/check_license.py。保留既有依賴和上游版本，選新目錄按各試驗說明重跑。逐位元比對不含耗時和 RSS。接觸測試使用下載分支原有檢查器。原場景及完整實驗封存另受原權利限制。
+
+[右臂重播](validation/20261221-arm.md) · [足部與 Humanoit](research/foot/README.md) · [軟組織](research/tissue/README.md) · [可選網路防護](research/deployment/README.md)
+
 ## 2026-12-20　恢復主線新增研究
 
 舊封存只含各自日期的內容。主線核對 [BACKUP_MANIFEST.json](BACKUP_MANIFEST.json) 的 incremental 與版本號。以空目錄取公開提交 `e3ce5c1e02c71ea24f35f728439a9635cbdfd872`，執行 `python3 -B tools/check_license.py`。依[壓放研究](research/tissue/README.md)重算並執行 verify.py。比對 5 份報告及逐步紀錄、參數雜湊，執行時間獨立記錄。原場景和授權限制另查持有人保全紀錄。

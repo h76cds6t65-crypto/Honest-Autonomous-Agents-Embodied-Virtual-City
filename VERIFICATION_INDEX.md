@@ -1,5 +1,11 @@
 # 驗證索引
 
+## 2026-12-21　接續索引
+
+[右臂重播](validation/20261221-arm.md) · [足部與 Humanoit](research/foot/README.md) · [軟組織](research/tissue/README.md) · [可選網路防護](research/deployment/README.md)
+
+右袖候選已核對 23 格，服裝仍未通過。足部為獨立試件，角色載入仍缺私人資產。詳見 [最新進度](LATEST.json)。
+
 ## 2026-12-20　目前證據
 
 [逐格彙整](validation/20261220-sleeve.json) · [獨立軟組織試件](research/tissue/README.md) · [TITS 來源查核](research/tissue/SOURCES.md) · [授權與例外](RIGHTS.md)

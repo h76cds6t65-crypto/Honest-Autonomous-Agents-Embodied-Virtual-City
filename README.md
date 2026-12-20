@@ -1,5 +1,9 @@
 # 自成之境 · Honest Autonomous Agents & Embodied Virtual City
 
+**2026-12-21**　[右臂重播](validation/20261221-arm.md) · [足部與 Humanoit](research/foot/README.md) · [軟組織](research/tissue/README.md) · [可選網路防護](research/deployment/README.md)
+
+本輪僅驗證隔離候選與合成試件，原居民未更換。
+
 [三維軟組織壓放實驗](research/tissue/README.md) · [TITS 來源核對](research/tissue/SOURCES.md) · [月光書房 294 筆量測彙整](validation/20261220-sleeve.json)
 
 **接續工程**　先讀 [START_HERE.md](START_HERE.md) → [LATEST.json](LATEST.json) → [WORK_IN_PROGRESS.md](WORK_IN_PROGRESS.md)。[重建歷史版本](RECOVERY_GUIDE.md) · [工程狀態](PROJECT_STATUS.md) · [備份核對](BACKUP_MANIFEST.json) · [保留的失敗](KNOWN_ISSUES.md)

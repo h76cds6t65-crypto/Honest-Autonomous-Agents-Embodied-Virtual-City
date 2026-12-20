@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "repository": "https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City",
   "branch": "archive/20261213-public",
   "archive_commit": "902165e564ac7169ca5531a10c6637b09c2b9771",
@@ -385,6 +385,144 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-21",
+      "scope": "Foot prototype and offline tools, tissue substep and arm evidence. Fixed source dependencies listed in each README. No private characters included.",
+      "remote": "REMOTE_VERIFIED",
+      "restore": "RESTORE_VERIFIED",
+      "replay": "Fresh directories on same host, seven foot outputs, six FEM reports, trace and parameters, offline list consistency. External character and independent host NOT_RUN.",
+      "commit": "e9b637a436651f46467b42c339a96f27a87e47e7",
+      "parent": "78b5441ee94335de9acedc7c93414e3879c147cf",
+      "tree": "30b94a72ae432edec582828c2539b5a808a94c6c",
+      "files": [
+        {
+          "path": "LICENSE_REGISTRY.md",
+          "bytes": 5162,
+          "sha256": "44db58576acd537e78d3eda63498ec2fca7d34b89957ebeb61f9e76c31982b02",
+          "sha": "6b7c44dacef5dc05f031d3dd8287384987622efc"
+        },
+        {
+          "path": "research/deployment/README.md",
+          "bytes": 1869,
+          "sha256": "ecb9b5d91709ed82a74fae065174d6d09a4dc728a6c15fc74973c424ace25f87",
+          "sha": "b8c93474fc0d37356676ecd5790c024f56cfb28b"
+        },
+        {
+          "path": "research/deployment/offline.json",
+          "bytes": 261,
+          "sha256": "fb7a58db4c79753155aca8d6309c5c0eeb25075b97ba6329fd0af9ead737b6dd",
+          "sha": "5bf863f2b8a02370e578d684bde81e2f85b43d49"
+        },
+        {
+          "path": "research/deployment/robotic_review.py",
+          "bytes": 2077,
+          "sha256": "aa556bcd2a62ad8adcbd2a17555aca3b2e0c4e26b97b7384e5e988fb1edf43c2",
+          "sha": "d6301b25fc48a1fbc81f85d19a8065d6a6e75bf3"
+        },
+        {
+          "path": "research/foot/README.md",
+          "bytes": 6055,
+          "sha256": "c8f54e74ddf8ead122cd542c03e49c5719a7af6af6e7750f21e554557ccf4d7d",
+          "sha": "e6fb263b262d5b6bd02d3516216fbfef91c46f47"
+        },
+        {
+          "path": "research/foot/crossings.py",
+          "bytes": 2273,
+          "sha256": "a615beb2602f2d9d41eca4f9d92a1a35eb6870874ca1c86b99cbb59bdfa62bd9",
+          "sha": "61275e1b3a24d77b032173ba4f74db5a05b1598a"
+        },
+        {
+          "path": "research/foot/environment.json",
+          "bytes": 3054,
+          "sha256": "8f61d556a3a835153e4b76886fd85cfe2c5d398b8f758e5ccc30c627e3bf4a3d",
+          "sha": "b91c673332c181bceaa3e2c9897da58be9a3aacd"
+        },
+        {
+          "path": "research/foot/launch.py",
+          "bytes": 3099,
+          "sha256": "8f1da6832e7da40608b57d366fa369bbdcead8832d2f873132abf0d0a94dd059",
+          "sha": "4d3d62b75a9ab246e399f49ab6cb10d842182a81"
+        },
+        {
+          "path": "research/foot/results.json",
+          "bytes": 10331,
+          "sha256": "69a5787f3a11e245054d85ce5f49de363dc4ddbf62c2dddce8149419806ea709",
+          "sha": "f904b0345de59848f2cc82e05d81e247ddf54225"
+        },
+        {
+          "path": "research/foot/roundtrip.py",
+          "bytes": 4820,
+          "sha256": "72f5262476fd1f55cbfd9e2157e4462059617a78be8ea5b8f0188958a6b7deb3",
+          "sha": "cf62baf8e74b270b4021c3b7612d0fa05dfa4db6"
+        },
+        {
+          "path": "research/foot/run.sh",
+          "bytes": 588,
+          "sha256": "976f08d4e69f87ab0a3649fada3b03ce33ec91145d5a6d82db8cfbcd66c2019d",
+          "sha": "0bed982248a043f8d72e86f63d4cf57b1fea821c"
+        },
+        {
+          "path": "research/foot/sole.py",
+          "bytes": 5950,
+          "sha256": "e8172ddd4e11d8fa8da5958ff3c6d6905b234f5859a1bf4b63773a5e68b9d239",
+          "sha": "2c9940bde03f437d5065d2aea8ec0aa83ba11c46"
+        },
+        {
+          "path": "research/foot/trial.mjs",
+          "bytes": 5753,
+          "sha256": "7262f0e1b3c17da9c3d303d7449401e84973a7d77b0d8b42dbbaf236502eb03d",
+          "sha": "81a1950ac6e31d85002c76177ab4e938630df014"
+        },
+        {
+          "path": "research/foot/verify.py",
+          "bytes": 3750,
+          "sha256": "7927adf800a7897755fb65e3009809171eac2040fc50ab67ed74a1f775944570",
+          "sha": "f8523866bc4bc6ea955aaf7d88d07f71cce34649"
+        },
+        {
+          "path": "research/tissue/README.md",
+          "bytes": 8447,
+          "sha256": "34750e39309541655b76c5e50fdbd9ff30e0414a1254261a199e11a8f19c8157",
+          "sha": "5b790ae1a242384d93c4b23e667d2f925b77b5d8"
+        },
+        {
+          "path": "research/tissue/onset.py",
+          "bytes": 3100,
+          "sha256": "cbf0be0c2d110d7e289d474a7f648687d74baa0788c663afc307b587e422707d",
+          "sha": "5e3d22836b105358958aafccd897732a7e0b242d"
+        },
+        {
+          "path": "research/tissue/results/onset.json",
+          "bytes": 11166,
+          "sha256": "86073d501404de8e4167e1812751b7fc02e3589d6c2fbd7ca0f6ec2a4888dbec",
+          "sha": "bda5b42f48df7a25ff02adbfa24aa7530ae075bd"
+        },
+        {
+          "path": "research/tissue/run.sh",
+          "bytes": 485,
+          "sha256": "c5b7586c2f59fb2c86e882e0a3869e9d6bb0dfc9db9facbdaa41128516cd8231",
+          "sha": "a3159b774d2afa24a545e088ce4a094787aa62eb"
+        },
+        {
+          "path": "research/tissue/verify.py",
+          "bytes": 1517,
+          "sha256": "4d00ef1f9e4984b759e2babfd06cd8479a58542fef5d7abf95dcb8479b9964fa",
+          "sha": "9d2689e86d79d33d52b8adefb25848df4cc0374f"
+        },
+        {
+          "path": "validation/20261221-arm.json",
+          "bytes": 3259,
+          "sha256": "72d7e3b66301d8bb6c5b0f8daa69812cebf3e6ecb435416d9b7710a47fec7a05",
+          "sha": "bea5ba23855a941691a22e4a4356b88096e42449"
+        },
+        {
+          "path": "validation/20261221-arm.md",
+          "bytes": 2722,
+          "sha256": "ffb68e93c56d87f32ae5761f13994a129ee8e93496e9d817952db404451c539b",
+          "sha": "44f947eefc3e7d5dcdc7653f2d12f2b9f0e521b4"
+        }
+      ]
     }
   ],
   "recovery_checkpoint": {
