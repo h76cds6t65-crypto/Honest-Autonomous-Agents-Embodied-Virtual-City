@@ -1,0 +1,80 @@
+{
+  "folded_negative_bound": 3.0,
+  "invalid_inputs_rejected": 6,
+  "one_way_slip": [
+    {
+      "dissipated_J": 0.0,
+      "external_work_J": 0.0,
+      "k_N_m": 400.0,
+      "mu": 0.0,
+      "peak_N": 0.0,
+      "residual_J": 0.0,
+      "total_slide_mm": 5.9999999999999964
+    },
+    {
+      "dissipated_J": 0.000793754496272757,
+      "external_work_J": 0.0008502169756887775,
+      "k_N_m": 400.0,
+      "mu": 0.3,
+      "peak_N": 0.32346867736549206,
+      "residual_J": 0.0,
+      "total_slide_mm": 3.2292042553570086
+    }
+  ],
+  "scatter_control": "PASS",
+  "slow_fast_N": [
+    0.6410887183572305,
+    0.8602873355587962
+  ],
+  "uniaxial_neo_hookean": [
+    {
+      "det": 1.0000000000000002,
+      "energy_Pa": 280.0000000000002,
+      "stress_Pa": -3049.999999999999,
+      "stretch": 0.8,
+      "tangent_Pa": -2399.9999999999995
+    },
+    {
+      "det": 1.0000000000000002,
+      "energy_Pa": 64.44444444444474,
+      "stress_Pa": -1338.2716049382711,
+      "stretch": 0.9,
+      "tangent_Pa": -1199.9999999999998
+    },
+    {
+      "det": 1.0000000000000002,
+      "energy_Pa": 2.4326530612244213,
+      "stress_Pa": -244.93127863390285,
+      "stretch": 0.98,
+      "tangent_Pa": -240.00000000000023
+    },
+    {
+      "det": 1.0,
+      "energy_Pa": 0.0,
+      "stress_Pa": 0.0,
+      "stretch": 1.0,
+      "tangent_Pa": 0.0
+    },
+    {
+      "det": 1.0,
+      "energy_Pa": 2.3686274509806537,
+      "stress_Pa": 235.32487504805877,
+      "stretch": 1.02,
+      "tangent_Pa": 240.00000000000023
+    },
+    {
+      "det": 0.9999999999999999,
+      "energy_Pa": 56.363636363636616,
+      "stress_Pa": 1094.2148760330585,
+      "stretch": 1.1,
+      "tangent_Pa": 1200.0000000000011
+    },
+    {
+      "det": 1.0,
+      "energy_Pa": 213.33333333333292,
+      "stress_Pa": 2022.2222222222217,
+      "stretch": 1.2,
+      "tangent_Pa": 2399.9999999999995
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "faults": {
+    "corrupt_weights": "fallback_unstable",
+    "exception": "fallback_inference_failure",
+    "input_corruption": "fallback_malformed_result",
+    "nan": "fallback_bad prediction",
+    "out_of_domain": "fallback_out_of_domain",
+    "wrong_shape": "fallback_bad prediction",
+    "zero_contacts": "fallback_infeasible"
+  },
+  "identity": "Project-only recurrent contact proposal, synthetic labels",
+  "is_original_TITS": false,
+  "model_float64_sha256": "43fb9baaf228bc3042d5284d249e5be4d0a75f12441e830fea977148b2c977b9",
+  "model_shapes": [
+    [
+      32,
+      9
+    ],
+    [
+      32,
+      32
+    ],
+    [
+      41,
+      25
+    ]
+  ],
+  "physics_uncached": {
+    "events": {
+      "off": 480
+    },
+    "max_displacement_difference_mm": 0.0,
+    "max_nodal_force_difference_N": 0.0
+  },
+  "production_default": "physics_cached",
+  "recurrent": {
+    "events": {
+      "accepted": 479,
+      "fallback_infeasible": 1
+    },
+    "max_displacement_difference_mm": 0.0,
+    "max_nodal_force_difference_N": 0.0
+  },
+  "rows": 5760,
+  "test_case": [
+    0.0008,
+    0.1,
+    0.5,
+    0.08
+  ],
+  "train_cases": [
+    [
+      0.00045,
+      0.07,
+      0.28,
+      0.12
+    ],
+    [
+      0.00045,
+      0.07,
+      0.61,
+      0.06
+    ],
+    [
+      0.00045,
+      0.14,
+      0.28,
+      0.12
+    ],
+    [
+      0.00045,
+      0.14,
+      0.61,
+      0.06
+    ],
+    [
+      0.0007,
+      0.07,
+      0.28,
+      0.12
+    ],
+    [
+      0.0007,
+      0.07,
+      0.61,
+      0.06
+    ],
+    [
+      0.0007,
+      0.14,
+      0.28,
+      0.12
+    ],
+    [
+      0.0007,
+      0.14,
+      0.61,
+      0.06
+    ],
+    [
+      0.00095,
+      0.07,
+      0.28,
+      0.12
+    ],
+    [
+      0.00095,
+      0.07,
+      0.61,
+      0.06
+    ],
+    [
+      0.00095,
+      0.14,
+      0.28,
+      0.12
+    ],
+    [
+      0.00095,
+      0.14,
+      0.61,
+      0.06
+    ]
+  ]
+}

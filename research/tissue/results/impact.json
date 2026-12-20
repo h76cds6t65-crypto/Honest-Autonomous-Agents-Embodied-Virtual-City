@@ -1,0 +1,88 @@
+{
+  "liner": {
+    "liner_N_per_m3": 1750000.0,
+    "monotone_impulse": true,
+    "monotone_pointwise": false,
+    "rate_reference": 3840,
+    "trials": {
+      "120": {
+        "max_cumulative_impulse_difference_Ns": 0.002806552772270317,
+        "max_force_difference_common_120Hz_bins_N": 0.08776688474217587,
+        "max_point_force_difference_N": 0.007552013859698614,
+        "time_at_max_s": 0.7083333333333334,
+        "total_impulse_Ns": 0.35609049612604765
+      },
+      "240": {
+        "max_cumulative_impulse_difference_Ns": 0.001382159865921113,
+        "max_force_difference_common_120Hz_bins_N": 0.043376317679293536,
+        "max_point_force_difference_N": 0.02712555414201758,
+        "time_at_max_s": 0.14583333333333334,
+        "total_impulse_Ns": 0.3559468928477344
+      },
+      "480": {
+        "max_cumulative_impulse_difference_Ns": 0.0006391167319720776,
+        "max_force_difference_common_120Hz_bins_N": 0.021688699605995815,
+        "max_point_force_difference_N": 0.01466875093105463,
+        "time_at_max_s": 0.14583333333333334,
+        "total_impulse_Ns": 0.35591896841161
+      },
+      "960": {
+        "max_cumulative_impulse_difference_Ns": 0.00027482171740518454,
+        "max_force_difference_common_120Hz_bins_N": 0.009917140628288829,
+        "max_point_force_difference_N": 0.00810295787279569,
+        "time_at_max_s": 0.15208333333333332,
+        "total_impulse_Ns": 0.35590498549417177
+      },
+      "1920": {
+        "max_cumulative_impulse_difference_Ns": 9.157865692950802e-05,
+        "max_force_difference_common_120Hz_bins_N": 0.003461836010586472,
+        "max_point_force_difference_N": 0.003405724106195579,
+        "time_at_max_s": 0.15208333333333332,
+        "total_impulse_Ns": 0.3558963375560448
+      }
+    }
+  },
+  "plate": {
+    "liner_N_per_m3": 0.0,
+    "monotone_impulse": true,
+    "monotone_pointwise": false,
+    "rate_reference": 3840,
+    "trials": {
+      "120": {
+        "max_cumulative_impulse_difference_Ns": 0.0044614809871245395,
+        "max_force_difference_common_120Hz_bins_N": 0.14236397925117086,
+        "max_point_force_difference_N": 0.01631261531710293,
+        "time_at_max_s": 0.7083333333333334,
+        "total_impulse_Ns": 0.5334495089430085
+      },
+      "240": {
+        "max_cumulative_impulse_difference_Ns": 0.0021855926096185307,
+        "max_force_difference_common_120Hz_bins_N": 0.06846251720335501,
+        "max_point_force_difference_N": 0.028266938588310142,
+        "time_at_max_s": 0.15,
+        "total_impulse_Ns": 0.5333963695004892
+      },
+      "480": {
+        "max_cumulative_impulse_difference_Ns": 0.0010120683846489935,
+        "max_force_difference_common_120Hz_bins_N": 0.031782849895679255,
+        "max_point_force_difference_N": 0.22963498998537746,
+        "time_at_max_s": 0.14375,
+        "total_impulse_Ns": 0.533316728319732
+      },
+      "960": {
+        "max_cumulative_impulse_difference_Ns": 0.0004352179273460035,
+        "max_force_difference_common_120Hz_bins_N": 0.013582504870672724,
+        "max_point_force_difference_N": 0.17833030971176073,
+        "time_at_max_s": 0.14375,
+        "total_impulse_Ns": 0.5332769605267283
+      },
+      "1920": {
+        "max_cumulative_impulse_difference_Ns": 0.00014500384835172385,
+        "max_force_difference_common_120Hz_bins_N": 0.004518952621208744,
+        "max_point_force_difference_N": 0.07271958090165445,
+        "time_at_max_s": 0.14427083333333332,
+        "total_impulse_Ns": 0.533254043834395
+      }
+    }
+  }
+}
