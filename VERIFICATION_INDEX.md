@@ -1,5 +1,15 @@
 # 驗證索引
 
+## 2026-12-20　目前證據
+
+[逐格彙整](validation/20261220-sleeve.json) · [獨立軟組織試件](research/tissue/README.md) · [TITS 來源查核](research/tissue/SOURCES.md) · [授權與例外](RIGHTS.md)
+
+原始授權僅換一行署名，4 項篡改對照均拒絕。軟組織重新取得公開提交後在同一主機的空白目錄重算。5 份確定性報告、逐步資料、參數、圖表均一致。耗時另計。跨主機與 GPU 為 NOT_RUN。
+
+---
+
+以下依原日期保留。舊文中的缺測數和待辦順序以本頁上方為準。
+
 ## 2026-12-14　固定版本、還原範圍及中斷測試
 
 [核對紀錄](validation/20261214-restore.json) · [逐檔 SHA-256](validation/20261214-public.sha256) · [重建指令](RECOVERY_GUIDE.md)

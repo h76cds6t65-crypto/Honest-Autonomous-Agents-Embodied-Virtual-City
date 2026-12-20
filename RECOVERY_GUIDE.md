@@ -1,5 +1,13 @@
 # 在沒有前一段聊天的情況下恢復
 
+## 2026-12-20　恢復主線新增研究
+
+舊封存只含各自日期的內容。主線核對 [BACKUP_MANIFEST.json](BACKUP_MANIFEST.json) 的 incremental 與版本號。以空目錄取公開提交 `e3ce5c1e02c71ea24f35f728439a9635cbdfd872`，執行 `python3 -B tools/check_license.py`。依[壓放研究](research/tissue/README.md)重算並執行 verify.py。比對 5 份報告及逐步紀錄、參數雜湊，執行時間獨立記錄。原場景和授權限制另查持有人保全紀錄。
+
+---
+
+以下依原日期保留。舊文中的缺測數和待辦順序以本頁上方為準。
+
 先閱讀 [START_HERE.md](START_HERE.md)、[LATEST.json](LATEST.json)、[WORK_IN_PROGRESS.md](WORK_IN_PROGRESS.md)。從乾淨目錄開始，保留現有工作樹。命令示範使用 POSIX shell、Git、Python 3.11 以上。打開外部原始碼、手稿、模型前先檢查來源，勿執行不明嵌入腳本。
 
 ## 2026-12-14　從固定提交恢復

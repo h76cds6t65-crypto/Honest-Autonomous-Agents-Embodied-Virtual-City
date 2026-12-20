@@ -1,5 +1,7 @@
 # 自成之境 · Honest Autonomous Agents & Embodied Virtual City
 
+[Independent 3D viscoelastic benchmark](research/tissue/README.md) · [TITS source review](research/tissue/SOURCES.md) · [294 measurement records, aggregate results](validation/20261220-sleeve.json)
+
 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) applies to published original contributions the project originator is authorized to license. Custom SPDX identifier `LicenseRef-MITNC-1.0`. This source-available license permits commercial use, modification and redistribution subject to notice, flow-down and the exclusions in Section 2.
 
 Third-party materials, resident identities and settings, personal records, external weights and unresolved assets are excluded. Existing grants remain in place. Check [scope](RIGHTS.md#english) and [attributions](LICENSE_REGISTRY.md) before sharing.

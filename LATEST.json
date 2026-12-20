@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-20",
   "timezone": "Asia/Taipei",
   "branch": "main",
   "read_first": [
@@ -10,14 +10,14 @@
   "verified_public_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "Paired tree and delta verification, prior full restore of 1191 paths, all synthetic restart boundaries. No new Blender scene measurements.",
+  "last_verified_scope": "M14 v0.6 294 paired-stage records. MITNC text read back. Tissue fixture rebuilt from pinned sources on the same host. Earlier fixed inventory remains separately scoped.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "先以 Blender 5.2.3 LTS 重開原 v0.6。依序檢查 109、125、90 格，再跑完整 147 格。權重候選未採用。補件與權利追溯並行。",
+  "next": "先在 125 格袖帶與荷葉邊定位摺線和間距，對照 109 格肘部。並以軟組織試件定位首次接觸時刻，檢查瞬時力與衝量，通過後再接衣物傳力。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -37,12 +37,14 @@
     "v0.6 signal phases and internal crossings",
     "synthetic frame journal recovery",
     "native Node.js archived-data comparisons and synthetic filesystem test before interruption",
-    "295 synthetic journal cut positions and 294 omissions, drifts and conflicts after remote readback"
+    "295 synthetic journal cut positions and 294 omissions, drifts and conflicts after remote readback",
+    "M14 paired measurement replay and separate isolated patch diagnostics",
+    "3D physical fixture and recurrent proposal, clean readback rerun"
   ],
   "sleeve_status": {
-    "CLEAR_AT_SAMPLE": 6,
-    "UNRESOLVED": 90,
-    "CROSSING": 51
+    "CLEAR_AT_SAMPLE": 58,
+    "UNRESOLVED": 0,
+    "CROSSING": 89
   },
   "checks": "validation/20261213-offline.json",
   "private_inventory_restore": "RESTORE_VERIFIED",
@@ -65,7 +67,7 @@
     "sha256": "34638192630b56f1110cf038a2492824f190cff0f44a65da29acde92b83fc314",
     "bytes": 1700
   },
-  "blender_5_2_3_reopen": "NOT_RUN",
+  "blender_5_2_3_reopen": "PASS_WITH_SCOPE",
   "model_changed": false,
   "contact_phase_evidence": {
     "path": "validation/20261214-phase.json",
@@ -73,11 +75,15 @@
     "sha256": "a6f7a3c77483419944d56bbbcbb80cd8b415a9145b8f6135d8f47f545dd57b58"
   },
   "next_frames": [
-    109,
     125,
-    90
+    109,
+    88,
+    89,
+    90,
+    91,
+    92
   ],
-  "real_blender_frames_this_batch": 0,
+  "real_blender_frames_this_batch": 48,
   "recovery_checkpoint": {
     "as_of": "2026-12-14",
     "branch": "archive/20261214-recovery",
@@ -109,13 +115,76 @@
     "baseline_restore": "RESTORE_VERIFIED",
     "baseline_scope": "2026-12-13 inventoried originals only. Both repositories required."
   },
-  "latest_verified_evidence_commit": "da129788ae5021ff0b939b02c6d3e1336aef4393",
+  "latest_verified_evidence_commit": "e3ce5c1e02c71ea24f35f728439a9635cbdfd872",
   "restart_test": {
     "engineering": "VERIFIED_OFFLINE",
     "scope": "Synthetic JavaScript records. All 295 cut positions, one omission and one count change at each of 294 slots. No new Blender samples.",
-    "first_unmeasured": "initial-109",
+    "first_unmeasured": null,
     "archive": "validation/20261214-restore.json",
-    "driver_native_retest": "NOT_RUN"
+    "driver_native_retest": "NOT_RUN",
+    "historical_scope": "2026-12-14 synthetic suite only, subsequent Blender measurements recorded separately."
   },
-  "previous_verified_handoff": "11fe4e9eaf56284ee583dfa5f8675e9d33bb15c8"
+  "previous_verified_handoff": "11fe4e9eaf56284ee583dfa5f8675e9d33bb15c8",
+  "historical_sleeve_status_20261214": {
+    "CLEAR_AT_SAMPLE": 6,
+    "UNRESOLVED": 90,
+    "CROSSING": 51
+  },
+  "sleeve_status_scope": "Body versus 8 right sleeve parts at discrete samples only. Self and inter-part positives persist at all 147 poses.",
+  "new_stage_records": 96,
+  "paired_frames_total": 147,
+  "research_evidence": {
+    "path": "research/tissue/results/physics.json",
+    "bytes": 21971,
+    "sha256": "45e578ac4617dbfec7130af5b0d514892aad5179a51edfb6b2b52a494d2a0b24",
+    "commit": "e3ce5c1e02c71ea24f35f728439a9635cbdfd872"
+  },
+  "licensing": {
+    "path": "LICENSE",
+    "bytes": 5202,
+    "sha256": "59d48c69865cc78093b8a45a655f65eef2ddf95d123e003dd6e0b68deed7df76",
+    "commit": "ffb8cb440c0dbd26087489801fbbae678f316970"
+  },
+  "scene_report": {
+    "path": "validation/20261220-sleeve.json",
+    "bytes": 3619,
+    "sha256": "59eca0b6c1a88fa4aae915b452ac47b8c47f473694dbdb3295e921edcf2d1bab",
+    "commit": "c7463fb6b8f73465606f1e8425fddd007813fc73"
+  },
+  "current": {
+    "date": "2026-12-20",
+    "license_identifier": "LicenseRef-MITNC-1.0",
+    "license_scope": "Eligible published original portions only. No change to third-party or private rights.",
+    "license_commit": "ffb8cb440c0dbd26087489801fbbae678f316970",
+    "upstream_commit": "c60939f0d38bcd3368c16680de33d2cf96adb87a",
+    "project_license_sha256": "59d48c69865cc78093b8a45a655f65eef2ddf95d123e003dd6e0b68deed7df76",
+    "unified_world_complete": false,
+    "agent_development": "P-02 unchanged",
+    "initial": 147,
+    "reopen": 147,
+    "total": 294,
+    "matching_integer_pairs": 6468,
+    "missing": 0,
+    "signature_differences": 98,
+    "raw_difference_frames": 68,
+    "oriented_surface_matches": 52,
+    "unresolved_mesh_pairs": 46,
+    "unresolved_frames": 43,
+    "body_crossing_frames": 89,
+    "garment_result": "FAIL",
+    "static_puff": "PASS_WITH_SCOPE",
+    "static_patch_applied_to_scene": false,
+    "visual_variant": "Moonlace A, separate material candidate only",
+    "original_TITS": "NOT_RUN",
+    "independent_prototype": "PASS_WITH_SCOPE",
+    "gpu": "NOT_RUN",
+    "independent_host": "NOT_RUN",
+    "neural_default": false,
+    "unresolved": [
+      "instantaneous contact force convergence",
+      "garment penetration, self-intersections and cross-layer interaction",
+      "large-strain and anatomy calibration",
+      "resident integration"
+    ]
+  }
 }

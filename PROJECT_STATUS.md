@@ -14,7 +14,8 @@
 | WORLD × MAG | REPORTED_UNVERIFIED | C32-15～18 涵蓋單軸尺度、翼尾根、撤權、橢球掃掠。有限資源、結構質能轉換與真實網格變形仍有待驗。 |
 | Q 型 | REPORTED_UNVERIFIED | [v48 原件](assets/q-dragon/v48/ATTRIBUTION.md) → [v49 內皮 v06](assets/q-dragon/v49/organs/v06/README.md)。104 件、16 個固定姿勢及 13 格動作共 3,016 組曾做範圍檢查。指端四點法線厚度仍未核定。 |
 | M 型 v14 | VERIFIED_OFFLINE | 本輪核對下載版 250 筆雜湊、A04 證據與 12 項恢復測試。前彎仍有 21,936 對同塊自交。全身重算、鄰件動態及衣料未驗收。 |
-| 月光書房與臥房 | VERIFIED_OFFLINE | 由私人遠端還原 v0.5、v0.6，重播既存探針及三段事件。v0.6 完整八件抽樣重現 9/15 交叉。合併其餘五件記錄後，147 格至少 51 格交叉、6 格完整未見交叉、90 格待判。無新 Blender 5.2.3 求解、壓力或生理校準。 |
+| 月光書房與臥房 | VERIFIED_OFFLINE | 2026-12-20 月光書房 v0.6 初開和重開均已量測。89／147 格身體交叉，46 組網格簽章待查。衣物驗收 FAIL。[對照](validation/20261220-sleeve.json) |
+| 軟組織與神經提議 | VERIFIED_OFFLINE | [合成材料試件](research/tissue/) PASS_WITH_SCOPE。瞬時力誤差、真實衣物、解剖校準與神經加速仍待解決。原版 TITS 未執行。 |
 | v0.7 袖、掌、布、杯 | REPORTED_UNVERIFIED | 中途報告仍有袖件交叉，交付包缺失。接續用 v0.6。 |
 | 歷史外觀 | VERIFIED_OFFLINE | 從 v2.02 包核對七張來源圖、三型九筆關聯和主文內九張圖片。只驗證檔案來源。 |
 | 三角色各 Q／S／M 的全套可動模型 | REPORTED_UNVERIFIED | 歷史三視圖、素體、補繪、建模、測試是不同資產。已能檢查的資料見[索引](ASSET_MANIFEST.json)，九套完整可動模型尚無驗收依據。 |

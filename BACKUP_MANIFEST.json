@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-20",
   "repository": "https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City",
   "branch": "archive/20261213-public",
   "archive_commit": "902165e564ac7169ca5531a10c6637b09c2b9771",
@@ -127,6 +127,264 @@
       },
       "remote": "REMOTE_VERIFIED",
       "new_full_restore": "NOT_RUN"
+    },
+    {
+      "date": "2026-12-20",
+      "scope": "M14 count and geometric evidence, public aggregate only",
+      "public_evidence": {
+        "path": "validation/20261220-sleeve.json",
+        "bytes": 3619,
+        "sha256": "59eca0b6c1a88fa4aae915b452ac47b8c47f473694dbdb3295e921edcf2d1bab",
+        "commit": "c7463fb6b8f73465606f1e8425fddd007813fc73"
+      },
+      "remote": "REMOTE_VERIFIED"
+    },
+    {
+      "date": "2026-12-20",
+      "scope": "MITNC license and notice review at the pinned migration revision",
+      "remote": "REMOTE_VERIFIED",
+      "public_evidence": {
+        "path": "LICENSE",
+        "bytes": 5202,
+        "sha256": "59d48c69865cc78093b8a45a655f65eef2ddf95d123e003dd6e0b68deed7df76",
+        "commit": "ffb8cb440c0dbd26087489801fbbae678f316970"
+      },
+      "readback": {
+        "commit": "ffb8cb440c0dbd26087489801fbbae678f316970",
+        "parent": "c7463fb6b8f73465606f1e8425fddd007813fc73",
+        "tree": "6d3cf117651d29d4c1f0abf579a6ed75a8ef8341",
+        "files": [
+          {
+            "path": "AGENTS.md",
+            "sha": "3903b2b471552f595231427e15f915cb4b9b909d",
+            "sha256": "f1697614bb6b5dc90d24709d2c2d3a5ecfda0c4a640af1e818f260f2d4311315",
+            "bytes": 1196
+          },
+          {
+            "path": "CHANGELOG.md",
+            "sha": "86c34a832c3ddbb672203158d70ecb1512511314",
+            "sha256": "ac21eba8b043fa8258fa18a4ec0970f1d8f99a003d1a4e2cc65ed346008db7c1",
+            "bytes": 2732
+          },
+          {
+            "path": "CONTRIBUTING.md",
+            "sha": "888dde1b615bcfcb8897810c60a55fbf37dfa2fa",
+            "sha256": "294bc2e801510d44c420c0758b2b90eaaaf0b69feb7e545b1e3c0b451a90af5e",
+            "bytes": 6188
+          },
+          {
+            "path": "LICENSE",
+            "sha": "14740ab483b9efde8ce68f8e0f8cb75772826150",
+            "sha256": "59d48c69865cc78093b8a45a655f65eef2ddf95d123e003dd6e0b68deed7df76",
+            "bytes": 5202
+          },
+          {
+            "path": "LICENSE_REGISTRY.md",
+            "sha": "5589cc4f493750ff77381ece28102f1ba3a40276",
+            "sha256": "91b830f531f040bbbafd00222baf060232b159c533a66bec80f553c5e2e4ed68",
+            "bytes": 4078
+          },
+          {
+            "path": "README.md",
+            "sha": "74e51bf7f0ae91a9b20fb2fb9c9982b8af46943e",
+            "sha256": "3c6fcc922bac24b170e0afefd2e39abde59bfe21c6ba7dffb5b0f9fd6dadc653",
+            "bytes": 4504
+          },
+          {
+            "path": "README_EN.md",
+            "sha": "88d6e8c40c9a86b42b66ca01d2551a716feba419",
+            "sha256": "120c611389478124df3733e61bcc11c035665029548b79e0713465de9c4b85bf",
+            "bytes": 12718
+          },
+          {
+            "path": "RIGHTS.md",
+            "sha": "cc9d0d7c330db692c2f13bae38c4a20626901c5e",
+            "sha256": "d7a1cd47913150aa34a53713eda82561d664cc8c4a9a05ffeadf12cefa838ccc",
+            "bytes": 3650
+          },
+          {
+            "path": "START_HERE.md",
+            "sha": "e4e7e355e828d02b88fa488b0cb6dc248a493b5b",
+            "sha256": "96ebbe58f524181c9173f37aae011309ea12a99afe2feb55c537ad46190aaeba",
+            "bytes": 4907
+          },
+          {
+            "path": "START_HERE_EN.md",
+            "sha": "b5e2786d0b89f99d8914903be60515de3cc8de9c",
+            "sha256": "2870f2c5eb43921d6522df546954a1bb8101ee75f1ed8f7e9c5deecb391e473b",
+            "bytes": 49581
+          },
+          {
+            "path": "START_HERE_ZH-TW.md",
+            "sha": "1dc55fcc11dc5c8bb3cdd0904a0488eeb5b25dba",
+            "sha256": "435fecfc7350d35ca3cefda8cee3a9f7af943caa012cd98c0464ae166d04b2f9",
+            "bytes": 47464
+          },
+          {
+            "path": "docs/v2.09/PUBLICATION_SCOPE.md",
+            "sha": "ab85a5761b73b0e1230287616bb2b05977c81f5d",
+            "sha256": "4221edd3e4e13cae734b87a752144a1cd1bdc38f0563418099b33a1cffc7f5bc",
+            "bytes": 5002
+          },
+          {
+            "path": "rights/inventory.json",
+            "sha": "dc93465d2c44a60f0fdaf8fe1947d9ef8db4d3cb",
+            "sha256": "36f2c78e79cb53513ca2f66273951f3cffcc9c82c928b179d86524c5635b93e0",
+            "bytes": 4688
+          },
+          {
+            "path": "tools/check_license.py",
+            "sha": "02bf06fdcee3e6eb6601f606ec55fe27197b43dd",
+            "sha256": "5fa24caf437f6324545efee37b144cfe16f5ffa17d934126acc5b147acd39fa0",
+            "bytes": 1910
+          },
+          {
+            "path": "v1.85_EN.md",
+            "sha": "84148eaa668d79eee1e1726b1092ad0944c5b1bd",
+            "sha256": "a2bec9eb7b64ad59ca15e2e76b66ccb3f56327b905ba00d764ba9aba5fccb150",
+            "bytes": 87480
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "scope": "Tissue fixture only. Exact replay of five deterministic reports and plot. Timing varies.",
+      "public_evidence": {
+        "path": "research/tissue/results/physics.json",
+        "bytes": 21971,
+        "sha256": "45e578ac4617dbfec7130af5b0d514892aad5179a51edfb6b2b52a494d2a0b24",
+        "commit": "e3ce5c1e02c71ea24f35f728439a9635cbdfd872"
+      },
+      "remote": "REMOTE_VERIFIED",
+      "restore": "RESTORE_VERIFIED",
+      "readback": {
+        "commit": "e3ce5c1e02c71ea24f35f728439a9635cbdfd872",
+        "parent": "ffb8cb440c0dbd26087489801fbbae678f316970",
+        "tree": "d546e54d33f19dfb2bd407af94ddae5515e3ace4",
+        "files": [
+          {
+            "path": "research/tissue/README.md",
+            "sha": "bbafdd313ff0f69f6ab1b62f1cac2fea1f65f421",
+            "sha256": "57e5efdc7d488c9745f5a0259b5d73051842e8a65faae48c71d7f7c16003d6e6",
+            "bytes": 7362
+          },
+          {
+            "path": "research/tissue/SOURCES.md",
+            "sha": "c66681680c55eaaa56d4b970e2abee034dfe3b47",
+            "sha256": "48aae86a0d280fda89890ab1fe910afbaeff1a96975de81801460059f8e10ade",
+            "bytes": 4930
+          },
+          {
+            "path": "research/tissue/arm.py",
+            "sha": "1076a5cb411e0007f74a4a26c0d25a5a272962e1",
+            "sha256": "15c000ac35f922908fce8cc7cc894ba841f8324ad78d816c698ae4100ef1658d",
+            "bytes": 2361
+          },
+          {
+            "path": "research/tissue/controls.py",
+            "sha": "e765278df5ac09c3f790d3b30f84fa0b9a974761",
+            "sha256": "e1ed14bf27746e3ab5e156a21b24e34559b589b158c74ed7252b35806573804a",
+            "bytes": 3531
+          },
+          {
+            "path": "research/tissue/experiment.py",
+            "sha": "dadcf3f8ac139b1a5df922c1d37ae4f495690bfb",
+            "sha256": "14fbe520e037e784473ed698c5f4ce3cef3d86945590fe165b066d83b3d843c2",
+            "bytes": 10012
+          },
+          {
+            "path": "research/tissue/fem.py",
+            "sha": "8c5c904739f4e05ba0fd6edfcfd5d6df37cc319e",
+            "sha256": "91f9a2c40de997dbe55c8ee9dd415e1f9b8e6b3ebd5aae1c3aa492b7c1c70e6d",
+            "bytes": 9766
+          },
+          {
+            "path": "research/tissue/figure.py",
+            "sha": "5ba96524aec80cbede8ae758a12448db7d1c9040",
+            "sha256": "9929e475745caa94c212adba420ffdd97f5555a1c091926b743d2319bbc1ec82",
+            "bytes": 3525
+          },
+          {
+            "path": "research/tissue/impact.py",
+            "sha": "08b634823f7bac517d239deb7acc8f0a025e2c9d",
+            "sha256": "04c077f1ac55aa12e01d3fbbb1ced730302752d52b0c5caee072e37c61a68111",
+            "bytes": 1995
+          },
+          {
+            "path": "research/tissue/neural.py",
+            "sha": "60d06ccf06295f7e274cc43cccebdf08ef418d0e",
+            "sha256": "bfdff2e6b501373bdcfb444afcbb866a8fc93cf9aa5612ce7c0438b584c37115",
+            "bytes": 6152
+          },
+          {
+            "path": "research/tissue/requirements.txt",
+            "sha": "471f776f67541bcaadd042782a1c0a438d0009f3",
+            "sha256": "815360a00e0e1d7a128cade3de11b66d3fe997cbd6e2c69f8081eb9bc8b88197",
+            "bytes": 46
+          },
+          {
+            "path": "research/tissue/results/arm.json",
+            "sha": "b72042a7dd140fc3382cf88f0fe61d3e1dbe3bed",
+            "sha256": "798d8fc25905bdb0ebe9587e8e978f39f8131301a4eed4aecf6fe0d13f9088ca",
+            "bytes": 10382
+          },
+          {
+            "path": "research/tissue/results/benchmark.json",
+            "sha": "8878c117deffd720249d3487bdf4c495438a53d3",
+            "sha256": "d6bab9aea5e720619478c333eb3865c81123054c1a1ddde2913229649a4c3445",
+            "bytes": 1589
+          },
+          {
+            "path": "research/tissue/results/controls.json",
+            "sha": "0e4ab9a4498b08450359ee240f289172c31866d6",
+            "sha256": "b2ee60331c96431d7757047b3118444ddcff3706e08e1cc9dd667dead9a3a97e",
+            "bytes": 1880
+          },
+          {
+            "path": "research/tissue/results/cpu.json",
+            "sha": "1cd28a7571ed70ce2f4888220f8245c7bf481759",
+            "sha256": "b24f5a73b386c8fb89ca4387bf961a10e144fe9e18485798f54186360d60719a",
+            "bytes": 2339
+          },
+          {
+            "path": "research/tissue/results/impact.json",
+            "sha": "bf057edf064dfd5ff33a6510120fb5d36360812f",
+            "sha256": "27da7a1b60019e263b711b658e2639d7c4bf587ac664e2391535f52a9e7bb322",
+            "bytes": 3512
+          },
+          {
+            "path": "research/tissue/results/neural.json",
+            "sha": "7afdffcb1c76166d26d4fc299a0860ebdf2c61a0",
+            "sha256": "6d4b400f806cc6914c6447bac2344702a9aeefc1311ad13ae10fd8caf83505d8",
+            "bytes": 1885
+          },
+          {
+            "path": "research/tissue/results/physics.json",
+            "sha": "803150c2d1e666e3aad05ae6f667196cfa1506ff",
+            "sha256": "45e578ac4617dbfec7130af5b0d514892aad5179a51edfb6b2b52a494d2a0b24",
+            "bytes": 21971
+          },
+          {
+            "path": "research/tissue/results/press.png",
+            "sha": "7182b263c6ab41e21b7ed2493a276481963f462e",
+            "sha256": "2efad1c8a77ff783bfed11ff2c7dbf95622f85c8632aad08f72945a3a8240cb6",
+            "bytes": 163508
+          },
+          {
+            "path": "research/tissue/run.sh",
+            "sha": "1ab83ddc03a53698a13f8bf7caf554393a45ab4b",
+            "sha256": "bbecdf173ad4eb7e8aa3ad2bc89ce8a78f0033170d5e61c6371a7ff4ab30d778",
+            "bytes": 455
+          },
+          {
+            "path": "research/tissue/verify.py",
+            "sha": "8b4d3c3ac02b4484e283a9ea339eac8fd2efbde8",
+            "sha256": "f1f2c7f715415e5f2982a6e22d1d17ef307e4e989abf449509a4eda985053f10",
+            "bytes": 1272
+          }
+        ]
+      }
     }
   ],
   "recovery_checkpoint": {

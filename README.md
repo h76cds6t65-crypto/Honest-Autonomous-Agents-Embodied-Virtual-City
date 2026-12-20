@@ -1,5 +1,7 @@
 # 自成之境 · Honest Autonomous Agents & Embodied Virtual City
 
+[三維軟組織壓放實驗](research/tissue/README.md) · [TITS 來源核對](research/tissue/SOURCES.md) · [月光書房 294 筆量測彙整](validation/20261220-sleeve.json)
+
 **接續工程**　先讀 [START_HERE.md](START_HERE.md) → [LATEST.json](LATEST.json) → [WORK_IN_PROGRESS.md](WORK_IN_PROGRESS.md)。[重建歷史版本](RECOVERY_GUIDE.md) · [工程狀態](PROJECT_STATUS.md) · [備份核對](BACKUP_MANIFEST.json) · [保留的失敗](KNOWN_ISSUES.md)
 
 自主數位居民與具身世界研究計畫。星庭的四位居民各有身分、私有記憶、可選的身體形態與拒絕權。研究從一間能追溯碰撞與受力的模擬房間開始，逐步連到身體、感官與自主生活。工程指標只用於驗收。
