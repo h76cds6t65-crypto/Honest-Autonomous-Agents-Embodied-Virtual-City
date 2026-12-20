@@ -1,0 +1,188 @@
+{
+  "as_of": "2026-12-20",
+  "identifier": "LicenseRef-MITNC-1.0",
+  "upstream": "https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE",
+  "upstream_sha256": "2090f6c6012b88de074e5c60de0a0fcd54bccae4b6250be747ebe0e90c9dfb71",
+  "applied_sha256": "59d48c69865cc78093b8a45a655f65eef2ddf95d123e003dd6e0b68deed7df76",
+  "copyright_only": true,
+  "baseline": "c7463fb6b8f73465606f1e8425fddd007813fc73",
+  "blobs": 1161,
+  "text_sources_checked": 270,
+  "checked_extensions": [
+    ".c",
+    ".cpp",
+    ".md",
+    ".py",
+    ".sh",
+    ".txt"
+  ],
+  "classification": "source-available",
+  "scope": "Published original portions within the grantor’s authority only. Component notices and prior rights survive.",
+  "limitations": "Pre-migration main tree. Text and source notice screening plus inventory by path. No blanket ownership finding or embedded binary clearance.",
+  "groups": [
+    {
+      "prefix": "assets/q-dragon/v48/",
+      "blobs": 16,
+      "metadata_counts": {
+        ".md": 1,
+        ".blend": 1,
+        ".png": 14
+      },
+      "policy": "COMPONENT_REVIEW"
+    },
+    {
+      "prefix": "assets/q-dragon/v49/",
+      "blobs": 592,
+      "metadata_counts": {
+        ".png": 13,
+        ".csv": 2,
+        ".zip": 1,
+        ".pdf": 5,
+        ".md": 18,
+        ".blend": 231,
+        ".py": 79,
+        ".json": 238,
+        ".txt": 2,
+        ".c": 1,
+        ".npz": 1,
+        ".mp4": 1
+      },
+      "policy": "COMPONENT_REVIEW"
+    },
+    {
+      "prefix": "assets/m-dragon/v13/",
+      "blobs": 156,
+      "metadata_counts": {
+        ".md": 3,
+        ".blend": 115,
+        ".txt": 1,
+        ".json": 19,
+        ".c": 1,
+        ".py": 9,
+        ".sh": 1,
+        ".png": 6,
+        ".pdf": 1
+      },
+      "policy": "COMPONENT_REVIEW"
+    },
+    {
+      "prefix": "assets/m-dragon/v14/",
+      "blobs": 251,
+      "metadata_counts": {
+        ".md": 5,
+        ".blend": 123,
+        ".txt": 1,
+        ".py": 53,
+        ".json": 36,
+        ".csv": 5,
+        ".png": 14,
+        ".c": 2,
+        ".cpp": 1,
+        ".pdf": 11
+      },
+      "policy": "COMPONENT_REVIEW"
+    },
+    {
+      "prefix": "assets/m-dragon/reviews/",
+      "blobs": 70,
+      "metadata_counts": {
+        ".md": 5,
+        ".png": 10,
+        ".pdf": 1,
+        ".csv": 3,
+        ".json": 24,
+        ".py": 24,
+        ".c": 1,
+        ".cpp": 1,
+        ".sh": 1
+      },
+      "policy": "COMPONENT_REVIEW"
+    },
+    {
+      "prefix": "assets/README.md",
+      "blobs": 1,
+      "metadata_counts": {
+        ".md": 1
+      },
+      "policy": "COMPONENT_REVIEW"
+    },
+    {
+      "prefix": "docs/",
+      "blobs": 20,
+      "metadata_counts": {
+        ".md": 19,
+        ".svg": 1
+      },
+      "policy": "ELIGIBLE_ORIGINAL_PORTIONS_ONLY"
+    },
+    {
+      "prefix": "tools/",
+      "blobs": 4,
+      "metadata_counts": {
+        ".py": 4
+      },
+      "policy": "ELIGIBLE_ORIGINAL_PORTIONS_ONLY"
+    },
+    {
+      "prefix": "validation/",
+      "blobs": 14,
+      "metadata_counts": {
+        ".txt": 3,
+        ".json": 10,
+        ".sha256": 1
+      },
+      "policy": "ELIGIBLE_ORIGINAL_PORTIONS_ONLY"
+    },
+    {
+      "prefix": "manifests/",
+      "blobs": 1,
+      "metadata_counts": {
+        ".json": 1
+      },
+      "policy": "ELIGIBLE_ORIGINAL_PORTIONS_ONLY"
+    },
+    {
+      "prefix": "(root)",
+      "blobs": 36,
+      "metadata_counts": {
+        ".md": 33,
+        ".json": 3
+      },
+      "policy": "ELIGIBLE_ORIGINAL_PORTIONS_ONLY"
+    }
+  ],
+  "third_party": [
+    {
+      "source": "Voogie",
+      "terms": "CC-BY-4.0 per acquisition record",
+      "scope": "adapted head only",
+      "notice": "assets/q-dragon/v48/ATTRIBUTION.md"
+    },
+    {
+      "source": "HuBMAP HRA, Kristen Browne and Heidi Schlehlein",
+      "terms": "CC-BY-4.0 per version notices",
+      "scope": "seven source organs",
+      "notice": "assets/q-dragon/v49/organs/v01/ATTRIBUTION.md"
+    },
+    {
+      "source": "BodyParts3D, The Database Center for Life Science",
+      "terms": "CC BY 4.0 website and historical CC BY-SA 2.1 Japan header",
+      "scope": "LICENSE_PENDING for version conflict",
+      "notice": "assets/m-dragon/v14/credits/ATTRIBUTION.md"
+    },
+    {
+      "source": "Other models, skin layers, textures, motion, weights, training and research materials",
+      "terms": "original terms or LICENSE_PENDING",
+      "scope": "No grant inferred",
+      "notice": "LICENSE_REGISTRY.md"
+    }
+  ],
+  "separately_managed": [
+    "names and likeness",
+    "persona and character designs",
+    "private memory",
+    "personal and sensitive data",
+    "third-party models and weights",
+    "unknown provenance"
+  ]
+}

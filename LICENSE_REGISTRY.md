@@ -1,6 +1,6 @@
 # 來源、署名與權利
 
-沿用 [README 的公開範圍](README.md) 和 [v2.09 公開說明](docs/v2.09/PUBLICATION_SCOPE.md)。專案無統一開源授權。本表索引儲存庫原有的來源記錄，未逐件重新取得上游許可。私人保全、工程使用與公開散布分別追蹤。
+沿用 [README 的公開範圍](README.md) 和 [v2.09 公開說明](docs/v2.09/PUBLICATION_SCOPE.md)。自 2026-12-20 起，有權授權的公開原創部分採 [MITNC-1.0](LICENSE)。請依[權利範圍](RIGHTS.md)與[機讀清冊](rights/inventory.json)核對。本表索引儲存庫原有的來源記錄，未逐件重新取得上游許可。私人保全、工程使用與公開散布分別追蹤。
 
 | 素材或程式 | 來源、版本與修改記錄 | 處理 |
 | --- | --- | --- |
@@ -12,3 +12,15 @@
 | 程式、套件與測試資料 | 原始碼依各來源聲明。歷史離線套件含第三方相依檔及其授權。 | 依原包保存，未重新發行套件。測試前檢查來源與環境。 |
 
 新素材須記錄作者、原頁、取得版本與日期、修改內容、授權文本或存檔位置、署名方式、是否允許散布及來源指紋。未確認項目不進公開提交。
+
+## 分開管理的項目
+
+| 項目 | 來源及依據 | 發布界線 |
+| --- | --- | --- |
+| Q v49 更新與淚腺資料 | [v04 來源與改作](assets/q-dragon/v49/organs/v04/Sources.md)、[v05 分層](assets/q-dragon/v49/organs/v05/README.md)、[v06 內皮](assets/q-dragon/v49/organs/v06/README.md) | 沿用物件級條款。保留醫學教材引用與修改紀錄。 |
+| M v13、v14、A04、骨架、材質、動作與衍生渲染 | [M v14 來源及變更](assets/m-dragon/v14/credits/ATTRIBUTION.md)、[A04](assets/m-dragon/v14/a04/README.md) | 混合來源。既有檔案及模型下載分支原樣保留。逐元件核准後才可另行打包。 |
+| 角色姓名、形象、人格設定、記憶、日記和私人原始紀錄 | 由持有人各自管理。公開設計規格與實際私人狀態分離。 | 不納入程式授權。不得從公開研究推定身分、商標、肖像或私人資料使用權。 |
+| 第三方研究、資料集、預訓練權重與展示 | 各自的來源、版本及條款。尚未取得再利用依據者為 LICENSE_PENDING。 | 引用或連結不代表可以重發內容、訓練資料或模型。禁止擅自變更第三方條款。 |
+| 自行生成的基準與輸出 | 檢查輸入、生成器、依賴和個資後辨明可分離的原創部分。 | 由授權涵蓋作品衍生的基準、資料與權重須保留第 2 節的下游限制。 |
+
+Retain upstream attribution, modification history and license links. The [scope](RIGHTS.md#english) excludes external components, private records and character rights. Preserve the [original Voogie attribution](assets/q-dragon/v48/ATTRIBUTION.md), [HRA credits](assets/q-dragon/v49/organs/v01/ATTRIBUTION.md) and BodyParts3D notices. The two recorded BodyParts3D terms require version-specific review before redistribution.

@@ -6,6 +6,8 @@
 
 [M 型工作接續與驗證進度](RESUME.md) · [English overview](README_EN.md) · [現行公開狀態](CURRENT_STATUS.md) · [代號表](GLOSSARY.md)
 
+[MITNC-1.0 原創部分](LICENSE) · [權利與例外](RIGHTS.md)
+
 ## 研究與角色模型
 
 | 想看什麼 | 從這裡開始 |
@@ -37,8 +39,8 @@
 
 ## 公開範圍與授權
 
-GitHub 公開庫可依平台條款在 GitHub 內瀏覽與 fork。超出該條款範圍的開源再利用、修改或散布，需有相應授權或其他合法依據。本庫目前沒有統一開源授權。第三方素材及衍生物分別核對權利。
+[MIT + NO CLAUDE License（MITNC-1.0）](LICENSE) 適用於發起者有權授權的已發布原創部分。自訂 SPDX 識別碼為 `LicenseRef-MITNC-1.0`。本授權允許符合條件的使用者修改、再散布及商用，並設有第 2 節的排除及下游義務，屬原始碼可取得授權。
 
-[GitHub 授權說明](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository) · [GitHub 服務條款 D.5](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users) · [公開範圍](docs/v2.09/PUBLICATION_SCOPE.md)
+第三方作品、人物設定、私人資料、外部權重與來源未明的素材，均不在此項授權範圍內。既有合法授權保留。再散布前請核對[適用範圍](RIGHTS.md)、[第三方署名與清冊](LICENSE_REGISTRY.md)及[公開與隱私界線](docs/v2.09/PUBLICATION_SCOPE.md)。
 
-GitHub's terms allow viewing and forking public repositories through the service. Reuse beyond those terms requires an applicable license or another legal basis. Asset rights are tracked separately.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) applies to published original contributions the project originator is authorized to license. Custom SPDX identifier `LicenseRef-MITNC-1.0`. This source-available license permits commercial use, modification and redistribution subject to notice, flow-down and the exclusions in Section 2. See [scope and exclusions](RIGHTS.md#english) and [attributions](LICENSE_REGISTRY.md).

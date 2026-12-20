@@ -1,5 +1,9 @@
 # 自成之境 · Honest Autonomous Agents & Embodied Virtual City
 
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) applies to published original contributions the project originator is authorized to license. Custom SPDX identifier `LicenseRef-MITNC-1.0`. This source-available license permits commercial use, modification and redistribution subject to notice, flow-down and the exclusions in Section 2.
+
+Third-party materials, resident identities and settings, personal records, external weights and unresolved assets are excluded. Existing grants remain in place. Check [scope](RIGHTS.md#english) and [attributions](LICENSE_REGISTRY.md) before sharing.
+
 Autonomous residents in the city of 星庭 have individual identities, private memories, selectable bodies and the right to refuse. The research starts in one simulated room with traceable collision events, then connects physical changes to the body and perception.
 
 [繁體中文首頁](README.md) · [Current public status](CURRENT_STATUS.md) · [Glossary](GLOSSARY.md)
@@ -91,7 +95,7 @@ The older formal R-01–R-149 text survives through cross-references and histori
 - The 68 v1.85 DPB and system test proposals are **NOT_RUN**. No verified multi-system, 24-DPB, physiology-like, conscious experience or magical-world simulator has been released.
 - Ordinary physics, fictional energy rules and physiological analogues have distinct validity and evidence domains; fantasy magic is not a scientifically observed real-world energy source.
 - Resident privacy, authorized external actions, lawful erasure, source provenance, world fact and subjective memories must not be confused. A shared computing platform does not justify merging private journals.
-- Licensing remains undecided; publicly visible files are not an unrestricted copyright or commercial-use grant.
+- See [current licensing scope](RIGHTS.md#english). Earlier release statements describe their publication dates.
 
 ## Historical English translations: direct links
 

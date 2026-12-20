@@ -26,6 +26,12 @@ The two languages target the same formulas, substantive technical findings, matu
 
 ## 4. 授權狀態 / License status
 
+**2026-12-20**　現行有權授權的公開原創部分採 [MITNC-1.0](../../LICENSE)，識別碼為 `LicenseRef-MITNC-1.0`。第三方與私密資料分開管理。以下兩段只記錄 v2.09 發布當時的狀態。
+
+Eligible published originals now use [MITNC-1.0](../../LICENSE). See [scope and exclusions](../../RIGHTS.md#english). The two paragraphs below are historical records from v2.09.
+
+### 2026-10-27 歷史原文 / Historical release notice
+
 本倉庫在此次更新時**尚無明示的 LICENSE 檔**；GitHub 上的公開可讀（publicly visible）不等於給予他人任意修改、散布和商業再利用的法律許可。本文沒有擅自替匿名人類發起者選擇 MIT、Apache-2.0 或 CC 授權，也沒有權利替第三方角色圖授權。若未來要在法律意義上完成真正開源，需另由具權利者批准適合的程式碼與文件授權方案。
 
 At release time the repository has **no explicit LICENSE file**. Public visibility alone is not an open-source license; no license is silently chosen for the anonymous human contributor, AI-assisted text or third-party art. Code/document licenses should be selected by authorized rightsholders in a separate review.

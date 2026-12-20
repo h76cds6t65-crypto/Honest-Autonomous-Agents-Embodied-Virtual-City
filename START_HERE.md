@@ -1,5 +1,7 @@
 # 自成之境｜從這裡接續
 
+**2026-12-20　授權入口**　[MITNC-1.0](LICENSE) 僅適用於發起者可以授權的公開原創部分。查看[適用範圍](RIGHTS.md)、[第三方清冊](LICENSE_REGISTRY.md)及[貢獻流程](CONTRIBUTING.md)。
+
 ## 2026-12-14　換機或中斷後先核對版本
 
 先讀本頁、[LATEST.json](LATEST.json) 和 [WORK_IN_PROGRESS.md](WORK_IN_PROGRESS.md)。核對遠端 `main` 與 [固定還原點](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/commit/864138c0fbae2b6d5f9e98eb4290db66e4bb8a03)。依 [恢復流程](RECOVERY_GUIDE.md) 取得 1,158 個公開檔案與七分支歷史。授權持有人再讀私人同名入口取得配對檔案。新的 [SHA-256 清單](validation/20261214-public.sha256) 核對的是固定提交，後續的驗證收據與說明在主線。

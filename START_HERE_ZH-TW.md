@@ -339,6 +339,6 @@
 
 [48 項逐模組反例驗收](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/blob/6a916957edb1ae83185a4c5db3bf1a76e1dfb67b/v1.85_ZH-TW.md?plain=1#L354)及[20 項系統閉環驗收](https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/blob/6a916957edb1ae83185a4c5db3bf1a76e1dfb67b/v1.85_ZH-TW.md?plain=1#L409)均為 **NOT_RUN**。其他版本另有紙面測試候選，亦非執行成果。對外發表時請區分模型可計算、對現實量測吻合、以及意識等無法直接由代理數值證明的主張。
 
-此倉庫是**公開審查稿**，保留累積版本的技術／歷史規格，但不包含私人原始母版、日記、身分、憑證或未授權素材。中文檔為累積文本，英文檔為跨版本詳細技術改寫和逐項對照，**不是每段逐字相同的法律認證譯本**。文字公開不等於權利人已授權無條件商用。
+此倉庫是**公開審查稿**，保留累積版本的技術／歷史規格，但不包含私人原始母版、日記、身分、憑證或未授權素材。中文檔為累積文本，英文檔為跨版本詳細技術改寫和逐項對照，**不是每段逐字相同的法律認證譯本**。現行原創部分採 [MITNC-1.0](LICENSE)，請核對[適用範圍與例外](RIGHTS.md)。
 
 可在 [GitHub Issues](../../issues) 指出具體編號、來源及反例；所有建議需要驗證，不因 GPT 撰寫就自動視為真實或已獲人類核准。
