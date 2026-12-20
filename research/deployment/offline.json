@@ -1,0 +1,12 @@
+{
+  "copy_restored": true,
+  "corruption_rejected": true,
+  "ipv4": 17,
+  "ipv6": 2,
+  "live_changes": false,
+  "live_refresh": "NOT_RUN",
+  "original_passed": true,
+  "production_rollback": "NOT_RUN",
+  "snapshot": "2026-12-20T12:01:20Z",
+  "unique_asns": 5
+}

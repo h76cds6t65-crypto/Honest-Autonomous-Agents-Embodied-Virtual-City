@@ -1,0 +1,344 @@
+{
+  "liner": {
+    "comparison": {
+      "15360": {
+        "improved_impulse": 5,
+        "pointwise_monotone": true
+      },
+      "7680": {
+        "improved_impulse": 5,
+        "pointwise_monotone": true
+      }
+    },
+    "local_Hz": 7680,
+    "onset_s": 0.14283369646039473,
+    "rows": [
+      {
+        "Hz": 120,
+        "refined": {
+          "15360": {
+            "max_bin_impulse_error_Ns": 0.0007487500291350802,
+            "max_cumulative_error_Ns": 0.0016916685196902163,
+            "max_point_error_N": 0.007701512345865136,
+            "solves": 246
+          },
+          "7680": {
+            "max_bin_impulse_error_Ns": 0.0007429429303813254,
+            "max_cumulative_error_Ns": 0.0016689292707078834,
+            "max_point_error_N": 0.0076577088379179425,
+            "solves": 246
+          }
+        },
+        "uniform": {
+          "15360": {
+            "max_bin_impulse_error_Ns": 0.0007488617869143428,
+            "max_cumulative_error_Ns": 0.0028743004762674046,
+            "max_point_error_N": 0.007684671704253576,
+            "solves": 120
+          },
+          "7680": {
+            "max_bin_impulse_error_Ns": 0.000743054688160588,
+            "max_cumulative_error_Ns": 0.0028517085573664088,
+            "max_point_error_N": 0.007640868196306383,
+            "solves": 120
+          }
+        }
+      },
+      {
+        "Hz": 240,
+        "refined": {
+          "15360": {
+            "max_bin_impulse_error_Ns": 0.00036941816604184536,
+            "max_cumulative_error_Ns": 0.000878153465483234,
+            "max_point_error_N": 0.005632350768951855,
+            "solves": 364
+          },
+          "7680": {
+            "max_bin_impulse_error_Ns": 0.0003636110672880905,
+            "max_cumulative_error_Ns": 0.0008552240771417304,
+            "max_point_error_N": 0.005477168119600528,
+            "solves": 364
+          }
+        },
+        "uniform": {
+          "15360": {
+            "max_bin_impulse_error_Ns": 0.0003844331997644372,
+            "max_cumulative_error_Ns": 0.0014509328198408704,
+            "max_point_error_N": 0.029542936106385274,
+            "solves": 240
+          },
+          "7680": {
+            "max_bin_impulse_error_Ns": 0.00037663197774580196,
+            "max_cumulative_error_Ns": 0.0014280034314993668,
+            "max_point_error_N": 0.02872132371112749,
+            "solves": 240
+          }
+        }
+      },
+      {
+        "Hz": 480,
+        "refined": {
+          "15360": {
+            "max_bin_impulse_error_Ns": 0.0001815552040991489,
+            "max_cumulative_error_Ns": 0.00044320255699759916,
+            "max_point_error_N": 0.003601890453286627,
+            "solves": 600
+          },
+          "7680": {
+            "max_bin_impulse_error_Ns": 0.00017574810534539429,
+            "max_cumulative_error_Ns": 0.00042033199320234526,
+            "max_point_error_N": 0.0034343585263346688,
+            "solves": 600
+          }
+        },
+        "uniform": {
+          "15360": {
+            "max_bin_impulse_error_Ns": 0.00020370304915362297,
+            "max_cumulative_error_Ns": 0.0007078896858918346,
+            "max_point_error_N": 0.017086132895422323,
+            "solves": 480
+          },
+          "7680": {
+            "max_bin_impulse_error_Ns": 0.00019590182713498735,
+            "max_cumulative_error_Ns": 0.0006849602975503296,
+            "max_point_error_N": 0.01626452050016454,
+            "solves": 480
+          }
+        }
+      },
+      {
+        "Hz": 960,
+        "refined": {
+          "15360": {
+            "max_bin_impulse_error_Ns": 8.782565753689515e-05,
+            "max_cumulative_error_Ns": 0.00022063097057007096,
+            "max_point_error_N": 0.0023314961957688896,
+            "solves": 1072
+          },
+          "7680": {
+            "max_bin_impulse_error_Ns": 8.201855878314046e-05,
+            "max_cumulative_error_Ns": 0.00019771880240681254,
+            "max_point_error_N": 0.0020263497924506435,
+            "solves": 1072
+          }
+        },
+        "uniform": {
+          "15360": {
+            "max_bin_impulse_error_Ns": 0.00010560672433939806,
+            "max_cumulative_error_Ns": 0.0003435751983081153,
+            "max_point_error_N": 0.011371499937827018,
+            "solves": 960
+          },
+          "7680": {
+            "max_bin_impulse_error_Ns": 9.780550232076264e-05,
+            "max_cumulative_error_Ns": 0.0003206630301448569,
+            "max_point_error_N": 0.010204128824480074,
+            "solves": 960
+          }
+        }
+      },
+      {
+        "Hz": 1920,
+        "refined": {
+          "15360": {
+            "max_bin_impulse_error_Ns": 4.0896582238235546e-05,
+            "max_cumulative_error_Ns": 0.00010798826360478269,
+            "max_point_error_N": 0.0014877646969949643,
+            "solves": 2016
+          },
+          "7680": {
+            "max_bin_impulse_error_Ns": 3.508948348448081e-05,
+            "max_cumulative_error_Ns": 8.507830578102187e-05,
+            "max_point_error_N": 0.0009684696636496071,
+            "solves": 2016
+          }
+        },
+        "uniform": {
+          "15360": {
+            "max_bin_impulse_error_Ns": 5.181251919187845e-05,
+            "max_cumulative_error_Ns": 0.00016034445333752627,
+            "max_point_error_N": 0.006674266171226906,
+            "solves": 1920
+          },
+          "7680": {
+            "max_bin_impulse_error_Ns": 4.401129717324304e-05,
+            "max_cumulative_error_Ns": 0.00013742007689211845,
+            "max_point_error_N": 0.0055068950578799625,
+            "solves": 1920
+          }
+        }
+      }
+    ]
+  },
+  "plate": {
+    "comparison": {
+      "15360": {
+        "improved_impulse": 5,
+        "pointwise_monotone": false
+      },
+      "7680": {
+        "improved_impulse": 5,
+        "pointwise_monotone": true
+      }
+    },
+    "local_Hz": 7680,
+    "onset_s": 0.14283369646039473,
+    "rows": [
+      {
+        "Hz": 120,
+        "refined": {
+          "15360": {
+            "max_bin_impulse_error_Ns": 0.0012145484163506516,
+            "max_cumulative_error_Ns": 0.0026570329626671536,
+            "max_point_error_N": 0.016427989350058736,
+            "solves": 246
+          },
+          "7680": {
+            "max_bin_impulse_error_Ns": 0.001205106263404934,
+            "max_cumulative_error_Ns": 0.002620985727104733,
+            "max_point_error_N": 0.01639718147361302,
+            "solves": 246
+          }
+        },
+        "uniform": {
+          "15360": {
+            "max_bin_impulse_error_Ns": 0.0012146713393699127,
+            "max_cumulative_error_Ns": 0.004569645285592123,
+            "max_point_error_N": 0.01640730641626953,
+            "solves": 120
+          },
+          "7680": {
+            "max_bin_impulse_error_Ns": 0.001205229186424195,
+            "max_cumulative_error_Ns": 0.0045335980500297015,
+            "max_point_error_N": 0.016376498539823814,
+            "solves": 120
+          }
+        }
+      },
+      {
+        "Hz": 240,
+        "refined": {
+          "15360": {
+            "max_bin_impulse_error_Ns": 0.0005987719155817716,
+            "max_cumulative_error_Ns": 0.0013803210063191521,
+            "max_point_error_N": 0.01324367810964,
+            "solves": 364
+          },
+          "7680": {
+            "max_bin_impulse_error_Ns": 0.000589329762636054,
+            "max_cumulative_error_Ns": 0.0013440522720392241,
+            "max_point_error_N": 0.0131774802310477,
+            "solves": 364
+          }
+        },
+        "uniform": {
+          "15360": {
+            "max_bin_impulse_error_Ns": 0.0005988258223047806,
+            "max_cumulative_error_Ns": 0.002294412320063895,
+            "max_point_error_N": 0.028359121283012323,
+            "solves": 240
+          },
+          "7680": {
+            "max_bin_impulse_error_Ns": 0.0005893836693590629,
+            "max_cumulative_error_Ns": 0.002258143585783967,
+            "max_point_error_N": 0.028339493051094178,
+            "solves": 240
+          }
+        }
+      },
+      {
+        "Hz": 480,
+        "refined": {
+          "15360": {
+            "max_bin_impulse_error_Ns": 0.00029313758237901693,
+            "max_cumulative_error_Ns": 0.000697020586955874,
+            "max_point_error_N": 0.199918672743785,
+            "solves": 600
+          },
+          "7680": {
+            "max_bin_impulse_error_Ns": 0.0002836954294332995,
+            "max_cumulative_error_Ns": 0.0006607518526759456,
+            "max_point_error_N": 0.011057832038157356,
+            "solves": 600
+          }
+        },
+        "uniform": {
+          "15360": {
+            "max_bin_impulse_error_Ns": 0.000293161928074149,
+            "max_cumulative_error_Ns": 0.0011208880950943603,
+            "max_point_error_N": 0.19837797688966013,
+            "solves": 480
+          },
+          "7680": {
+            "max_bin_impulse_error_Ns": 0.0002837197751284316,
+            "max_cumulative_error_Ns": 0.001084619360814432,
+            "max_point_error_N": 0.3982966496332367,
+            "solves": 480
+          }
+        }
+      },
+      {
+        "Hz": 960,
+        "refined": {
+          "15360": {
+            "max_bin_impulse_error_Ns": 0.0001414811799169719,
+            "max_cumulative_error_Ns": 0.00034707562812599834,
+            "max_point_error_N": 0.1999186727437815,
+            "solves": 1072
+          },
+          "7680": {
+            "max_bin_impulse_error_Ns": 0.0001320390269712545,
+            "max_cumulative_error_Ns": 0.0003108068938460699,
+            "max_point_error_N": 0.008335602898941863,
+            "solves": 1072
+          }
+        },
+        "uniform": {
+          "15360": {
+            "max_bin_impulse_error_Ns": 0.00014149238619909455,
+            "max_cumulative_error_Ns": 0.0005440567540586246,
+            "max_point_error_N": 0.1470732966160434,
+            "solves": 960
+          },
+          "7680": {
+            "max_bin_impulse_error_Ns": 0.00013205023325337716,
+            "max_cumulative_error_Ns": 0.0005077824248683833,
+            "max_point_error_N": 0.34699196935961996,
+            "solves": 960
+          }
+        }
+      },
+      {
+        "Hz": 1920,
+        "refined": {
+          "15360": {
+            "max_bin_impulse_error_Ns": 6.59579913441117e-05,
+            "max_cumulative_error_Ns": 0.0001700011317808873,
+            "max_point_error_N": 0.19991867274379033,
+            "solves": 2016
+          },
+          "7680": {
+            "max_bin_impulse_error_Ns": 5.651583839839427e-05,
+            "max_cumulative_error_Ns": 0.00013373239750095838,
+            "max_point_error_N": 0.006218426136176625,
+            "solves": 2016
+          }
+        },
+        "uniform": {
+          "15360": {
+            "max_bin_impulse_error_Ns": 6.59627841202283e-05,
+            "max_cumulative_error_Ns": 0.00025384867150737947,
+            "max_point_error_N": 0.26983570470991775,
+            "solves": 1920
+          },
+          "7680": {
+            "max_bin_impulse_error_Ns": 5.6520631174510865e-05,
+            "max_cumulative_error_Ns": 0.00021757195577908623,
+            "max_point_error_N": 0.2218299190621047,
+            "solves": 1920
+          }
+        }
+      }
+    ]
+  }
+}

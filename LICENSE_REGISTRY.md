@@ -24,3 +24,9 @@
 | 自行生成的基準與輸出 | 檢查輸入、生成器、依賴和個資後辨明可分離的原創部分。 | 由授權涵蓋作品衍生的基準、資料與權重須保留第 2 節的下游限制。 |
 
 Retain upstream attribution, modification history and license links. The [scope](RIGHTS.md#english) excludes external components, private records and character rights. Preserve the [original Voogie attribution](assets/q-dragon/v48/ATTRIBUTION.md), [HRA credits](assets/q-dragon/v49/organs/v01/ATTRIBUTION.md) and BodyParts3D notices. The two recorded BodyParts3D terms require version-specific review before redistribution.
+
+## 2026-12-21　外部技術評估
+
+- [Humanoit](https://github.com/azakhary/humanoit/tree/b995bd48d308169952dcdb6736ffc3e80d6711f3) © 2026 Avetis Zakharyan and Humanoit contributors。原創程式與文件按 [MIT 條款](https://github.com/azakhary/humanoit/blob/b995bd48d308169952dcdb6736ffc3e80d6711f3/LICENSE)保留原署名。除上游明列三張圖外，模型、素材及資料另查 [LICENSES.md](https://github.com/azakhary/humanoit/blob/b995bd48d308169952dcdb6736ffc3e80d6711f3/LICENSES.md)。私有輸入、Epic 模型與外部套件均未隨附。
+- Three.js 0.181.2、three-mesh-bvh 與 esbuild 由上游鎖檔在本機載入，保留各包的授權與署名。Blender 5.2.3 LTS、Playwright 與 Chromium 僅供本機驗證。未發布這些工具、第三方原始碼或組合包。公開的測試程式自行撰寫，試件為合成幾何。
+- [Robotic](https://github.com/LEXUGE/robotic/tree/de5a80dbbee068fcfc524dd39e0ab44c615cfe44) 的程式與資料均未再發布。明示授權待查，LICENSE_PENDING，未列為部署依賴。各資料源保留原條件。

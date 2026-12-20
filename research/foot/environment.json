@@ -1,0 +1,94 @@
+{
+  "source": "azakhary/humanoit",
+  "commit": "b995bd48d308169952dcdb6736ffc3e80d6711f3",
+  "checked_blobs": 2369,
+  "lock_sha256": "fafd5c31eb722f45b5df1259cbef17b518eb7d7cc98fee7dbbba3b5ce20b0ba2",
+  "node": "24.24.0",
+  "build": "PASS_WITH_SCOPE (warnings about import attributes and large chunks)",
+  "native": "BLOCKED: missing prepared private preview",
+  "test_files": [
+    "tests/extremities/toe-contact.test.mjs",
+    "tests/extremities/foot-shape.test.mjs",
+    "tests/extremities/foot-rig.test.mjs",
+    "tests/extremities/foot-fields.test.mjs",
+    "tests/extremities/foot-contours.test.mjs",
+    "tests/extremities/hand-detail.test.mjs",
+    "tests/extremities/hand-presets.test.mjs",
+    "tests/extremities/tip-contact.test.mjs",
+    "tests/clothing/cloth-sheet.test.mjs",
+    "tests/clothing/textile.test.mjs",
+    "tests/clothing/pattern.test.mjs",
+    "tests/clothing/contact.test.mjs",
+    "tests/clothing/export.test.mjs",
+    "tests/clothing/pattern-tacks.test.mjs",
+    "tests/posing/ik.test.mjs",
+    "tests/posing/inspect-contact.test.mjs",
+    "tests/hair-studio/cut-brush.test.mjs",
+    "tests/hair-studio/strand-detail.test.mjs",
+    "tests/body/engine.test.mjs"
+  ],
+  "tap": {
+    "passed": 74,
+    "failed_files": [
+      "tests/body/engine.test.mjs",
+      "tests/clothing/contact.test.mjs",
+      "tests/clothing/export.test.mjs",
+      "tests/clothing/pattern-tacks.test.mjs",
+      "tests/clothing/pattern.test.mjs",
+      "tests/extremities/foot-rig.test.mjs",
+      "tests/extremities/hand-presets.test.mjs",
+      "tests/posing/ik.test.mjs"
+    ],
+    "failure": "ENOENT",
+    "total": 82
+  },
+  "samples": [
+    {
+      "cost": {
+        "browser": "158.0.8127.0",
+        "http": 200,
+        "max_child_RSS_KiB_linux": 186904,
+        "missing": [
+          "character/local/manifest.json",
+          "character/manifest.json"
+        ],
+        "title": "Humanoit Editor",
+        "trial_ms": 1555.2610359999903
+      },
+      "blender-cost": {
+        "glb_ms": 195.11555100007172,
+        "obj_ms": 6.274886000028346,
+        "process_peak_RSS_KiB_linux": 313704,
+        "version": "5.2.3 LTS"
+      },
+      "sole-cost": {
+        "process_peak_RSS_KiB_linux": 21596,
+        "study_ms": 28.406348999965303
+      }
+    },
+    {
+      "cost": {
+        "browser": "158.0.8127.0",
+        "http": 200,
+        "max_child_RSS_KiB_linux": 186008,
+        "missing": [
+          "character/local/manifest.json",
+          "character/manifest.json"
+        ],
+        "title": "Humanoit Editor",
+        "trial_ms": 1372.79673799992
+      },
+      "blender-cost": {
+        "glb_ms": 61.849694999978055,
+        "obj_ms": 9.443287999943095,
+        "process_peak_RSS_KiB_linux": 303360,
+        "version": "5.2.3 LTS"
+      },
+      "sole-cost": {
+        "process_peak_RSS_KiB_linux": 21612,
+        "study_ms": 27.956750999919677
+      }
+    }
+  ],
+  "timing": "Two single-host runs under concurrent work. Browser includes serialization. Peak RSS is per process or child maximum, not total. No GPU benchmark."
+}

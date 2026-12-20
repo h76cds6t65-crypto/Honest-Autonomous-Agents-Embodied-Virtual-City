@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-21",
+  "evidence": "VERIFIED_OFFLINE",
+  "scene": "M14 v0.6 isolated right arm experiment",
+  "baseline_rows": 294,
+  "new_baseline_rows": 0,
+  "historical_unresolved_pairs": 46,
+  "runtime": "Blender 5.2.3 LTS e13b728c6880 Linux x86_64",
+  "controls": 944,
+  "applied_to_original": false,
+  "five_metrics_147_frames": {
+    "labels": [
+      "against_body",
+      "self",
+      "mutual"
+    ],
+    "before": [
+      8193,
+      16670,
+      466
+    ],
+    "after": [
+      0,
+      2058,
+      0
+    ]
+  },
+  "eight_garment_subset": {
+    "frames": [
+      125,
+      109,
+      90,
+      124,
+      126,
+      123,
+      127,
+      122,
+      128,
+      121,
+      129,
+      107,
+      108,
+      130,
+      131,
+      140,
+      144,
+      146,
+      150,
+      160,
+      163,
+      167,
+      169
+    ],
+    "remaining": 124,
+    "total": {
+      "original": {
+        "body": 6383,
+        "self": 396438,
+        "between": 121769
+      },
+      "binding_only": {
+        "body": 100,
+        "self": 340147,
+        "between": 111929
+      },
+      "candidate": {
+        "body": 100,
+        "self": 340428,
+        "between": 110698
+      }
+    },
+    "screened_ok": 20,
+    "regressions": {
+      "90": [
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          71,
+          84
+        ]
+      ],
+      "131": [
+        [
+          "self",
+          "Sleeve_Puff.R",
+          9596,
+          9599
+        ]
+      ],
+      "160": [
+        [
+          "self",
+          "Sleeve_Puff.R",
+          10974,
+          10976
+        ]
+      ]
+    },
+    "peak_skin_difference_mm": 116.06036679423649,
+    "shape_flags": [
+      107,
+      108,
+      109
+    ]
+  },
+  "reopen": {
+    "matches": 1012,
+    "differences_from_saved": [
+      [
+        127,
+        "Sleeve_Bishop.R",
+        "unmatched"
+      ],
+      [
+        128,
+        "Sleeve_Puff.R",
+        "unmatched"
+      ],
+      [
+        146,
+        "Sleeve_Puff.R",
+        "matches old reopen"
+      ],
+      [
+        163,
+        "Sleeve_Puff.R",
+        "unmatched"
+      ]
+    ]
+  },
+  "thread_comparison": {
+    "threads": [
+      1,
+      4
+    ],
+    "frames": [
+      127,
+      128,
+      163,
+      146,
+      125,
+      109,
+      160,
+      90,
+      131
+    ],
+    "exact_raw": 76,
+    "exact_relabelled": 5,
+    "differences": [
+      {
+        "frame": 127,
+        "mesh": "Sleeve_Bishop.R",
+        "kind": "vertex_map",
+        "relabelled": 888
+      },
+      {
+        "frame": 128,
+        "mesh": "Sleeve_Puff.R",
+        "kind": "index_faces_permuted",
+        "relabelled": 0
+      },
+      {
+        "frame": 163,
+        "mesh": "Sleeve_Puff.R",
+        "kind": "index_faces_permuted",
+        "relabelled": 0
+      },
+      {
+        "frame": 146,
+        "mesh": "Sleeve_Puff.R",
+        "kind": "index_faces_permuted",
+        "relabelled": 0
+      },
+      {
+        "frame": 160,
+        "mesh": "Sleeve_Puff.R",
+        "kind": "vertex_map",
+        "relabelled": 20
+      }
+    ],
+    "matched_counts": 396,
+    "controls": "coincident points, vertex relabelling, face winding, multiplicity, one-ULP coordinate perturbation"
+  },
+  "full_garment_acceptance": "FAIL",
+  "continuous_collision": "NOT_RUN"
+}
