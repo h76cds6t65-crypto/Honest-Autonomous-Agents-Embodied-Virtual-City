@@ -1,0 +1,1272 @@
+{
+  "date": "2026-12-22",
+  "runtime": "Blender 5.2.3 LTS e13b728c6880 · Linux x86_64 · offline · autoexec disabled",
+  "source": "M14 v0.6. Separate isolated R05 and post-evaluation candidates. No dynamic replacement.",
+  "evidence": "VERIFIED_OFFLINE",
+  "acceptance": "FAIL",
+  "promotion": false,
+  "phase": 1,
+  "baseline": {
+    "initial": 147,
+    "reopen": 147,
+    "matching_pairs": 6468,
+    "raw_mesh_diff": 98,
+    "raw_diff_frames": 68,
+    "active": {
+      "body": 89,
+      "self": 147,
+      "between": 147
+    },
+    "oriented_equivalent_archived": 52,
+    "unresolved_legacy_pairs": 46,
+    "unresolved_legacy_frames": 43
+  },
+  "coverage": {
+    "previous": [
+      90,
+      107,
+      108,
+      109,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      140,
+      144,
+      146,
+      150,
+      160,
+      163,
+      167,
+      169
+    ],
+    "added": [
+      85,
+      86,
+      87,
+      88,
+      89,
+      91,
+      92,
+      93,
+      94,
+      95,
+      132,
+      159,
+      161
+    ],
+    "all_44": 36,
+    "remaining": 111,
+    "rechecked_old": [
+      90,
+      107,
+      108,
+      109,
+      125,
+      130,
+      131,
+      160
+    ],
+    "initial_pairs_added": 0,
+    "scope": "additional R05 frames each covered by two fresh reopens, no new unsaved pre-save captures"
+  },
+  "r05_reopen": {
+    "frames": [
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      132,
+      159,
+      161
+    ],
+    "raw_equal": 123,
+    "mapped": [
+      {
+        "frame": 90,
+        "name": "Sleeve_Puff.R",
+        "mapping_sha256": "180942131c9938cc2c52d597a2007017fc9950cc96c04bd19079ef28248b2cbc",
+        "vertices": 36039,
+        "triangles": 71312,
+        "changed_vertex_indices": 0
+      },
+      {
+        "frame": 132,
+        "name": "Sleeve_Bishop.R",
+        "mapping_sha256": "b9abeef554714d2de62917c104f75a5313133ae10d7f8504d26128b8d18a76af",
+        "vertices": 52430,
+        "triangles": 104185,
+        "changed_vertex_indices": 306
+      },
+      {
+        "frame": 159,
+        "name": "Sleeve_Puff.R",
+        "mapping_sha256": "03277643cd4f78a76b868d134752d0318690a98e0ada7cc130ad416c26577e8a",
+        "vertices": 35683,
+        "triangles": 70617,
+        "changed_vertex_indices": 0
+      }
+    ],
+    "unresolved": [],
+    "counts": 616
+  },
+  "ablation_reopen": {
+    "frames": [
+      90,
+      131,
+      160
+    ],
+    "raw_equal": 26,
+    "mapped": [
+      {
+        "frame": 90,
+        "name": "Sleeve_Puff.R",
+        "mapping_sha256": "180942131c9938cc2c52d597a2007017fc9950cc96c04bd19079ef28248b2cbc",
+        "vertices": 36039,
+        "triangles": 71312,
+        "changed_vertex_indices": 0
+      }
+    ],
+    "unresolved": [],
+    "counts": 132
+  },
+  "ablation": [
+    {
+      "frame": 88,
+      "changes_against_R05": [
+        [
+          "between",
+          "Sleeve_Bishop.R / Sleeve_Puff.R",
+          182,
+          302
+        ],
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          83,
+          82
+        ],
+        [
+          "self",
+          "Sleeve_Puff.R",
+          12614,
+          12648
+        ]
+      ]
+    },
+    {
+      "frame": 89,
+      "changes_against_R05": [
+        [
+          "between",
+          "Sleeve_Bishop.R / Sleeve_Puff.R",
+          182,
+          293
+        ],
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          82,
+          80
+        ],
+        [
+          "self",
+          "Sleeve_Puff.R",
+          12253,
+          12283
+        ]
+      ]
+    },
+    {
+      "frame": 90,
+      "changes_against_R05": [
+        [
+          "between",
+          "Sleeve_Bishop.R / Sleeve_Puff.R",
+          182,
+          329
+        ],
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          84,
+          71
+        ],
+        [
+          "self",
+          "Sleeve_Puff.R",
+          12658,
+          12721
+        ]
+      ]
+    },
+    {
+      "frame": 91,
+      "changes_against_R05": [
+        [
+          "between",
+          "Sleeve_Bishop.R / Sleeve_Puff.R",
+          182,
+          333
+        ],
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          84,
+          71
+        ],
+        [
+          "self",
+          "Sleeve_Puff.R",
+          12771,
+          12845
+        ]
+      ]
+    },
+    {
+      "frame": 92,
+      "changes_against_R05": [
+        [
+          "between",
+          "Sleeve_Bishop.R / Sleeve_Puff.R",
+          182,
+          309
+        ],
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          84,
+          77
+        ],
+        [
+          "self",
+          "Sleeve_Puff.R",
+          13019,
+          13101
+        ]
+      ]
+    },
+    {
+      "frame": 107,
+      "changes_against_R05": [
+        [
+          "between",
+          "Sleeve_Bishop.R / Sleeve_Puff.R",
+          182,
+          258
+        ],
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          67,
+          150
+        ]
+      ]
+    },
+    {
+      "frame": 108,
+      "changes_against_R05": [
+        [
+          "between",
+          "Sleeve_Bishop.R / Sleeve_Puff.R",
+          182,
+          240
+        ],
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          67,
+          178
+        ]
+      ]
+    },
+    {
+      "frame": 109,
+      "changes_against_R05": [
+        [
+          "between",
+          "Sleeve_Bishop.R / Sleeve_Puff.R",
+          182,
+          258
+        ],
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          67,
+          179
+        ]
+      ]
+    },
+    {
+      "frame": 125,
+      "changes_against_R05": [
+        [
+          "between",
+          "Sleeve_Bishop.R / Sleeve_Puff.R",
+          184,
+          275
+        ],
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          67,
+          161
+        ],
+        [
+          "body",
+          "Sleeve_Puff.R",
+          0,
+          31
+        ],
+        [
+          "self",
+          "Sleeve_Puff.R",
+          7728,
+          8152
+        ]
+      ]
+    },
+    {
+      "frame": 130,
+      "changes_against_R05": [
+        [
+          "between",
+          "Sleeve_Band.R / Sleeve_Puff.R",
+          117,
+          118
+        ],
+        [
+          "between",
+          "Sleeve_Bishop.R / Sleeve_Puff.R",
+          184,
+          349
+        ],
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          67,
+          183
+        ],
+        [
+          "self",
+          "Sleeve_Puff.R",
+          9653,
+          9662
+        ]
+      ]
+    },
+    {
+      "frame": 131,
+      "changes_against_R05": [
+        [
+          "between",
+          "Sleeve_Bishop.R / Sleeve_Puff.R",
+          184,
+          325
+        ],
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          67,
+          183
+        ]
+      ]
+    },
+    {
+      "frame": 132,
+      "changes_against_R05": [
+        [
+          "between",
+          "Sleeve_Bishop.R / Sleeve_Puff.R",
+          184,
+          325
+        ],
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          67,
+          183
+        ]
+      ]
+    },
+    {
+      "frame": 159,
+      "changes_against_R05": [
+        [
+          "between",
+          "Sleeve_Bishop.R / Sleeve_Puff.R",
+          184,
+          329
+        ],
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          67,
+          138
+        ]
+      ]
+    },
+    {
+      "frame": 160,
+      "changes_against_R05": [
+        [
+          "between",
+          "Sleeve_Bishop.R / Sleeve_Puff.R",
+          184,
+          384
+        ],
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          67,
+          127
+        ]
+      ]
+    },
+    {
+      "frame": 161,
+      "changes_against_R05": [
+        [
+          "between",
+          "Sleeve_Bishop.R / Sleeve_Puff.R",
+          184,
+          348
+        ],
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          67,
+          148
+        ]
+      ]
+    }
+  ],
+  "r05": [
+    {
+      "frame": 85,
+      "body": 0,
+      "worse": [
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          85,
+          91
+        ]
+      ]
+    },
+    {
+      "frame": 86,
+      "body": 0,
+      "worse": [
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          82,
+          88
+        ]
+      ]
+    },
+    {
+      "frame": 87,
+      "body": 0,
+      "worse": [
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          82,
+          84
+        ]
+      ]
+    },
+    {
+      "frame": 88,
+      "body": 94,
+      "worse": [
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          82,
+          83
+        ]
+      ]
+    },
+    {
+      "frame": 89,
+      "body": 0,
+      "worse": [
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          75,
+          82
+        ]
+      ]
+    },
+    {
+      "frame": 90,
+      "body": 100,
+      "worse": [
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          71,
+          84
+        ]
+      ]
+    },
+    {
+      "frame": 91,
+      "body": 6,
+      "worse": [
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          71,
+          84
+        ]
+      ]
+    },
+    {
+      "frame": 92,
+      "body": 6,
+      "worse": [
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          71,
+          84
+        ]
+      ]
+    },
+    {
+      "frame": 93,
+      "body": 6,
+      "worse": [
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          71,
+          84
+        ]
+      ]
+    },
+    {
+      "frame": 94,
+      "body": 6,
+      "worse": [
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          71,
+          84
+        ]
+      ]
+    },
+    {
+      "frame": 95,
+      "body": 6,
+      "worse": [
+        [
+          "between",
+          "Sleeve_Bows.R / Sleeve_Puff.R",
+          71,
+          84
+        ]
+      ]
+    },
+    {
+      "frame": 107,
+      "body": 0,
+      "worse": []
+    },
+    {
+      "frame": 108,
+      "body": 0,
+      "worse": []
+    },
+    {
+      "frame": 109,
+      "body": 0,
+      "worse": []
+    },
+    {
+      "frame": 125,
+      "body": 0,
+      "worse": []
+    },
+    {
+      "frame": 130,
+      "body": 0,
+      "worse": []
+    },
+    {
+      "frame": 131,
+      "body": 0,
+      "worse": [
+        [
+          "self",
+          "Sleeve_Puff.R",
+          9596,
+          9599
+        ]
+      ]
+    },
+    {
+      "frame": 132,
+      "body": 0,
+      "worse": [
+        [
+          "self",
+          "Sleeve_Puff.R",
+          9596,
+          9599
+        ]
+      ]
+    },
+    {
+      "frame": 159,
+      "body": 0,
+      "worse": []
+    },
+    {
+      "frame": 160,
+      "body": 0,
+      "worse": [
+        [
+          "self",
+          "Sleeve_Puff.R",
+          10974,
+          10976
+        ]
+      ]
+    },
+    {
+      "frame": 161,
+      "body": 0,
+      "worse": []
+    }
+  ],
+  "window": [
+    {
+      "frame": 85,
+      "clip": "finger",
+      "body": [
+        0,
+        0,
+        0
+      ],
+      "bow": [
+        85,
+        91,
+        67
+      ],
+      "added": 24,
+      "removed": 48,
+      "self": 11062,
+      "max_edge_mm": 0.16622699393012896,
+      "area_change": 0.05266666055910534,
+      "degenerate": 0,
+      "max_shift_mm": 0.5000861949839378,
+      "unresolved_0_1": 0,
+      "unchanged_self_pairs": true,
+      "extra_other_interactions": 0
+    },
+    {
+      "frame": 86,
+      "clip": "finger",
+      "body": [
+        0,
+        0,
+        0
+      ],
+      "bow": [
+        82,
+        88,
+        67
+      ],
+      "added": 24,
+      "removed": 45,
+      "self": 12028,
+      "max_edge_mm": 0.1982832638286764,
+      "area_change": 0.08508073419005578,
+      "degenerate": 0,
+      "max_shift_mm": 0.5000861949839378,
+      "unresolved_0_1": 0,
+      "unchanged_self_pairs": true,
+      "extra_other_interactions": 0
+    },
+    {
+      "frame": 87,
+      "clip": "finger",
+      "body": [
+        0,
+        0,
+        0
+      ],
+      "bow": [
+        82,
+        84,
+        67
+      ],
+      "added": 23,
+      "removed": 40,
+      "self": 12289,
+      "max_edge_mm": 0.19482838028993862,
+      "area_change": 0.0935399515807174,
+      "degenerate": 6,
+      "max_shift_mm": 0.5000861949839378,
+      "unresolved_0_1": 0,
+      "unchanged_self_pairs": true,
+      "extra_other_interactions": 0
+    },
+    {
+      "frame": 88,
+      "clip": "finger",
+      "body": [
+        94,
+        94,
+        0
+      ],
+      "bow": [
+        82,
+        83,
+        64
+      ],
+      "added": 28,
+      "removed": 47,
+      "self": 12614,
+      "max_edge_mm": 0.4764786053051834,
+      "area_change": 0.1485629097507969,
+      "degenerate": 2,
+      "max_shift_mm": 2.9999460986936555,
+      "unresolved_0_1": 0,
+      "unchanged_self_pairs": true,
+      "extra_other_interactions": 0
+    },
+    {
+      "frame": 89,
+      "clip": "finger",
+      "body": [
+        0,
+        0,
+        0
+      ],
+      "bow": [
+        75,
+        82,
+        64
+      ],
+      "added": 28,
+      "removed": 46,
+      "self": 12253,
+      "max_edge_mm": 0.4862075050062441,
+      "area_change": 0.14228713495647413,
+      "degenerate": 0,
+      "max_shift_mm": 2.499921352736981,
+      "unresolved_0_1": 0,
+      "unchanged_self_pairs": true,
+      "extra_other_interactions": 0
+    },
+    {
+      "frame": 90,
+      "clip": "finger",
+      "body": [
+        100,
+        100,
+        0
+      ],
+      "bow": [
+        71,
+        84,
+        64
+      ],
+      "added": 28,
+      "removed": 48,
+      "self": 12658,
+      "max_edge_mm": 0.48770744805253735,
+      "area_change": 0.14996849910142315,
+      "degenerate": 4,
+      "max_shift_mm": 3.000129397465283,
+      "unresolved_0_1": 0,
+      "unchanged_self_pairs": true,
+      "extra_other_interactions": 0
+    },
+    {
+      "frame": 91,
+      "clip": "finger",
+      "body": [
+        6,
+        6,
+        0
+      ],
+      "bow": [
+        71,
+        84,
+        64
+      ],
+      "added": 28,
+      "removed": 48,
+      "self": 12771,
+      "max_edge_mm": 0.4230882922896476,
+      "area_change": 0.1433153922195591,
+      "degenerate": 0,
+      "max_shift_mm": 2.000018144654407,
+      "unresolved_0_1": 0,
+      "unchanged_self_pairs": true,
+      "extra_other_interactions": 0
+    },
+    {
+      "frame": 92,
+      "clip": "finger",
+      "body": [
+        6,
+        6,
+        0
+      ],
+      "bow": [
+        71,
+        84,
+        64
+      ],
+      "added": 28,
+      "removed": 48,
+      "self": 13019,
+      "max_edge_mm": 0.4231735824279537,
+      "area_change": 0.1351046039525368,
+      "degenerate": 0,
+      "max_shift_mm": 2.000018144654407,
+      "unresolved_0_1": 0,
+      "unchanged_self_pairs": true,
+      "extra_other_interactions": 0
+    },
+    {
+      "frame": 93,
+      "clip": "finger",
+      "body": [
+        6,
+        6,
+        0
+      ],
+      "bow": [
+        71,
+        84,
+        64
+      ],
+      "added": 28,
+      "removed": 48,
+      "self": 13019,
+      "max_edge_mm": 0.4231735824279537,
+      "area_change": 0.1351046039525368,
+      "degenerate": 0,
+      "max_shift_mm": 2.000018144654407,
+      "unresolved_0_1": 0,
+      "unchanged_self_pairs": true,
+      "extra_other_interactions": 0
+    },
+    {
+      "frame": 94,
+      "clip": "finger",
+      "body": [
+        6,
+        6,
+        0
+      ],
+      "bow": [
+        71,
+        84,
+        64
+      ],
+      "added": 28,
+      "removed": 48,
+      "self": 13019,
+      "max_edge_mm": 0.4231735824279537,
+      "area_change": 0.1351046039525368,
+      "degenerate": 0,
+      "max_shift_mm": 2.000018144654407,
+      "unresolved_0_1": 0,
+      "unchanged_self_pairs": true,
+      "extra_other_interactions": 0
+    },
+    {
+      "frame": 95,
+      "clip": "finger",
+      "body": [
+        6,
+        6,
+        0
+      ],
+      "bow": [
+        71,
+        84,
+        64
+      ],
+      "added": 28,
+      "removed": 48,
+      "self": 13019,
+      "max_edge_mm": 0.4231735824279537,
+      "area_change": 0.1351046039525368,
+      "degenerate": 0,
+      "max_shift_mm": 2.000018144654407,
+      "unresolved_0_1": 0,
+      "unchanged_self_pairs": true,
+      "extra_other_interactions": 0
+    }
+  ],
+  "frill": [
+    {
+      "frame": 107,
+      "pre_quad_ratio": 1.0347774547241009,
+      "violations": 18,
+      "tested": 175,
+      "pool": 136,
+      "selected_delta": [
+        [
+          "between",
+          "Sleeve_Bishop.R / Sleeve_PuffFrill.R",
+          168,
+          159
+        ]
+      ],
+      "pair_changes": {
+        "Sleeve_Bishop.R": [
+          25,
+          34
+        ]
+      },
+      "remaining_violations": 0,
+      "count_filter": true,
+      "pair_filter": false
+    },
+    {
+      "frame": 108,
+      "pre_quad_ratio": 1.1083461719643437,
+      "violations": 29,
+      "tested": 175,
+      "pool": 80,
+      "selected_delta": [
+        [
+          "between",
+          "Sleeve_Bishop.R / Sleeve_PuffFrill.R",
+          183,
+          160
+        ]
+      ],
+      "pair_changes": {
+        "Sleeve_Bishop.R": [
+          56,
+          79
+        ],
+        "Sleeve_Bows.R": [
+          15,
+          15
+        ]
+      },
+      "remaining_violations": 0,
+      "count_filter": true,
+      "pair_filter": false
+    },
+    {
+      "frame": 109,
+      "pre_quad_ratio": 1.1637074157372924,
+      "violations": 38,
+      "tested": 175,
+      "pool": 60,
+      "selected_delta": [
+        [
+          "between",
+          "Sleeve_Bishop.R / Sleeve_PuffFrill.R",
+          200,
+          197
+        ]
+      ],
+      "pair_changes": {
+        "Sleeve_Bishop.R": [
+          72,
+          75
+        ],
+        "Sleeve_Bows.R": [
+          12,
+          12
+        ]
+      },
+      "remaining_violations": 0,
+      "count_filter": true,
+      "pair_filter": false
+    }
+  ],
+  "motion": [
+    {
+      "max_mm": 0.17096258028352623,
+      "mutual": 29915,
+      "over_1mm": 0,
+      "rms_mm": 0.0034654795380196094,
+      "start": 85
+    },
+    {
+      "max_mm": 0.21680037354794993,
+      "mutual": 31924,
+      "over_1mm": 0,
+      "rms_mm": 0.0033516719246183013,
+      "start": 86
+    },
+    {
+      "max_mm": 2.9999460986936555,
+      "mutual": 32998,
+      "over_1mm": 3630,
+      "rms_mm": 0.7807382787321328,
+      "start": 87
+    },
+    {
+      "max_mm": 1.2829282916920024,
+      "mutual": 33648,
+      "over_1mm": 8,
+      "rms_mm": 0.19454506387400256,
+      "start": 88
+    },
+    {
+      "max_mm": 1.6850360214420366,
+      "mutual": 34167,
+      "over_1mm": 180,
+      "rms_mm": 0.2135463996911381,
+      "start": 89
+    },
+    {
+      "max_mm": 2.6888061348916663,
+      "mutual": 34753,
+      "over_1mm": 1864,
+      "rms_mm": 0.37195305920694,
+      "start": 90
+    },
+    {
+      "max_mm": 0.18301075979475123,
+      "mutual": 35464,
+      "over_1mm": 0,
+      "rms_mm": 0.01182588896970655,
+      "start": 91
+    },
+    {
+      "max_mm": 0.0,
+      "mutual": 36048,
+      "over_1mm": 0,
+      "rms_mm": 0.0,
+      "start": 92
+    },
+    {
+      "max_mm": 0.0,
+      "mutual": 36048,
+      "over_1mm": 0,
+      "rms_mm": 0.0,
+      "start": 93
+    },
+    {
+      "max_mm": 0.0,
+      "mutual": 36048,
+      "over_1mm": 0,
+      "rms_mm": 0.0,
+      "start": 94
+    }
+  ],
+  "support": {
+    "rejected_mm": 3.0,
+    "changed": [
+      [
+        "between",
+        "Sleeve_Bishop.R / Sleeve_Puff.R",
+        182,
+        225
+      ]
+    ],
+    "selected_mm": 2.5,
+    "before": [
+      {
+        "active": 7867,
+        "max_mm": 2.9999460986936555,
+        "over_1mm": 3692,
+        "p95_all_mm": 2.354753296701858,
+        "pairs": 33648,
+        "rms_all_mm": 0.7772286497490969,
+        "start": 88
+      },
+      {
+        "active": 9171,
+        "max_mm": 3.000129397465283,
+        "over_1mm": 3554,
+        "p95_all_mm": 2.2723372965413287,
+        "pairs": 34167,
+        "rms_all_mm": 0.7702383621744869,
+        "start": 89
+      }
+    ],
+    "after": [
+      {
+        "active": 7867,
+        "max_mm": 1.2829282916920024,
+        "over_1mm": 8,
+        "p95_all_mm": 0.5201946659574528,
+        "pairs": 33648,
+        "rms_all_mm": 0.19449385092660293,
+        "start": 88
+      },
+      {
+        "active": 9180,
+        "max_mm": 1.6850360214420366,
+        "over_1mm": 180,
+        "p95_all_mm": 0.47594207826534074,
+        "pairs": 34167,
+        "rms_all_mm": 0.21351037467162662,
+        "start": 89
+      }
+    ]
+  },
+  "static_sample": {
+    "frame": 90,
+    "scenes": 2,
+    "mesh_instances_checked": 18,
+    "clipped_body_triangles": 2475,
+    "rendered_per_scene": 3
+  },
+  "ramp": {
+    "adopted": false,
+    "after": [
+      {
+        "max_mm": 0.9999179418957295,
+        "mutual": 29915,
+        "over_1mm": 0,
+        "rms_mm": 0.263269711558921,
+        "start": 85
+      },
+      {
+        "max_mm": 1.0059181614825286,
+        "mutual": 31924,
+        "over_1mm": 348,
+        "rms_mm": 0.2580517642403085,
+        "start": 86
+      },
+      {
+        "max_mm": 2.572119191102135,
+        "mutual": 32998,
+        "over_1mm": 446,
+        "rms_mm": 0.3027919542262377,
+        "start": 87
+      }
+    ],
+    "before": [
+      {
+        "max_mm": 0.17096258028352623,
+        "mutual": 29915,
+        "over_1mm": 0,
+        "rms_mm": 0.0034654795380196094,
+        "start": 85
+      },
+      {
+        "max_mm": 0.21680037354794993,
+        "mutual": 31924,
+        "over_1mm": 0,
+        "rms_mm": 0.0033516719246183013,
+        "start": 86
+      },
+      {
+        "max_mm": 2.9999460986936555,
+        "mutual": 32998,
+        "over_1mm": 3630,
+        "rms_mm": 0.7807382787321328,
+        "start": 87
+      }
+    ],
+    "paired_pass": true,
+    "trials": [
+      {
+        "frame": 86,
+        "fresh": {
+          "local_pass": true,
+          "same_44": true,
+          "same_face_sets": true,
+          "shape": {
+            "degenerate_after": 0,
+            "degenerate_before": 0,
+            "max_area_relative": 0.1387768652808195,
+            "max_edge_change_mm": 0.2106871556078714,
+            "max_edge_relative": 0.04840815255063222,
+            "max_shift_mm": 0.9999179418957295,
+            "moved": 6257,
+            "reversed": 0,
+            "violating_faces": 0
+          },
+          "unresolved": 0
+        },
+        "local_pass": true,
+        "max_nearest_seed_mm": 1.5548388511689377,
+        "passes": 5,
+        "same_44": true,
+        "same_face_sets": true,
+        "seeds": 6,
+        "shape": {
+          "degenerate_after": 0,
+          "degenerate_before": 0,
+          "max_area_relative": 0.1387768652808195,
+          "max_edge_change_mm": 0.2106871556078714,
+          "max_edge_relative": 0.04840815255063222,
+          "max_shift_mm": 0.9999179418957295,
+          "moved": 6257,
+          "reversed": 0,
+          "violating_faces": 0
+        },
+        "target_mm": 1,
+        "unresolved": 0
+      },
+      {
+        "frame": 87,
+        "fresh": {
+          "local_pass": true,
+          "same_44": true,
+          "same_face_sets": true,
+          "shape": {
+            "degenerate_after": 6,
+            "degenerate_before": 6,
+            "max_area_relative": 0.1250311374088614,
+            "max_edge_change_mm": 0.4143015695768464,
+            "max_edge_relative": 0.0530849649284266,
+            "max_shift_mm": 2.0000281631909966,
+            "moved": 6272,
+            "reversed": 0,
+            "violating_faces": 0
+          },
+          "unresolved": 0
+        },
+        "local_pass": true,
+        "max_nearest_seed_mm": 0.5551006424498656,
+        "passes": 5,
+        "same_44": true,
+        "same_face_sets": true,
+        "seeds": 7,
+        "shape": {
+          "degenerate_after": 6,
+          "degenerate_before": 6,
+          "max_area_relative": 0.1250311374088614,
+          "max_edge_change_mm": 0.4143015695768464,
+          "max_edge_relative": 0.0530849649284266,
+          "max_shift_mm": 2.0000281631909966,
+          "moved": 6272,
+          "reversed": 0,
+          "violating_faces": 0
+        },
+        "target_mm": 2,
+        "unresolved": 0
+      }
+    ]
+  }
+}
