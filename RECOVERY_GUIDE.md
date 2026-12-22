@@ -1,5 +1,14 @@
 # 在沒有前一段聊天的情況下恢復
 
+## 2026-12-22　M14 藝術分支 R01b
+
+[本輪入口](art/m14-r01/README.md) · [量測紀錄](art/m14-r01/stage.json) · 證據提交 `05c83e6d30c28b26a9ea47768c75c83cfa464e2e`。
+
+執行 python3 -B tools/check_license.py 和 python3 -B art/m14-r01/verify_report.py。復現棚拍及候選重開另依目錄內的 README，公開摘要不含角色原檔。
+
+本節僅適用於 art/m14-moonlight-r01。下方保留原主線交接、授權、未解事項及其他研究，原 v14、A04、P-02、書房 v0.6 與 v0.7 未核實狀態均不變。
+
+
 ## 2026-12-21　增量還原
 
 從 main 取得提交 `e9b637a436651f46467b42c339a96f27a87e47e7`，依 [BACKUP_MANIFEST.json](BACKUP_MANIFEST.json) 核對 21 個變動檔案，再執行 python3 -B tools/check_license.py。保留既有依賴和上游版本，選新目錄按各試驗說明重跑。逐位元比對不含耗時和 RSS。接觸測試使用下載分支原有檢查器。原場景及完整實驗封存另受原權利限制。

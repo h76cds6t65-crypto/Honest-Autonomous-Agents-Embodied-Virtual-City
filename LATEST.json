@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "timezone": "Asia/Taipei",
-  "branch": "main",
+  "branch": "art/m14-moonlight-r01",
   "read_first": [
     "START_HERE.md",
     "LATEST.json",
@@ -18,7 +18,7 @@
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "先在隔離副本排查第 90 格蝴蝶結對泡袖、131 和 160 格泡袖自交，對照 107～109 格荷葉邊形變與肩部體積。控制退步後補足其餘 124 格八件全項與重開。足部接著測後足、前足鉸接和足趾對足弓的影響，軟組織續查初觸反力。",
+  "next": "藝術先按眼瞼內外圈、睫毛根部、角膜與淚阜分區修正。同步保留月光書房 v0.6，先處理右袖 90、131、160 與 107–109 格，再補其餘 124 格。足部與軟組織沿用主線佇列。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -243,5 +243,22 @@
     },
     "cleanup_this_round": 0,
     "next": "先在隔離副本排查第 90 格蝴蝶結對泡袖、131 和 160 格泡袖自交，對照 107～109 格荷葉邊形變與肩部體積。控制退步後補足其餘 124 格八件全項與重開。足部接著測後足、前足鉸接和足趾對足弓的影響，軟組織續查初觸反力。"
+  },
+  "art_branch": {
+    "as_of": "2026-12-22",
+    "branch": "art/m14-moonlight-r01",
+    "source_main": "cebb412652623c21243ee49bbabe27765a2e9472",
+    "evidence_commit": "05c83e6d30c28b26a9ea47768c75c83cfa464e2e",
+    "read": "art/m14-r01/README.md",
+    "scope": "R01 and R01b studio only",
+    "public_checks": "05c83e6d30c28b26a9ea47768c75c83cfa464e2e",
+    "restore": "RESTORE_VERIFIED",
+    "art_acceptance": "NOT_APPROVED",
+    "physics_replaced": false,
+    "project_complete": false,
+    "r01_sha256": "cdd75776badf7548bd38731f790aa11f7b20a0a0664cf908c39c8195dea773de",
+    "r01b_sha256": "eb32b0e095181cc782f9b78572927d2b68c133855f4ef45d80bedce8fb83f890",
+    "report": "art/m14-r01/stage.json",
+    "next": "藝術先按眼瞼內外圈、睫毛根部、角膜與淚阜分區修正。同步保留月光書房 v0.6，先處理右袖 90、131、160 與 107–109 格，再補其餘 124 格。足部與軟組織沿用主線佇列。"
   }
 }
