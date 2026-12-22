@@ -128,7 +128,28 @@
         "flipped_when_counts_ok": []
       }
     ],
-    "accepted": 0
+    "accepted": 0,
+    "archived_max_ratio_definition": "R05 local Body edge length relative to its neutral pose. Separate from frill quad lengths.",
+    "historical_scope": "R01b sample. See main for subsequent sleeve work.",
+    "frill_vs_pre": [
+      {
+        "frame": 107,
+        "quad_side_max_ratio": 1.0347774547241009,
+        "tri_violations": 18
+      },
+      {
+        "frame": 108,
+        "quad_side_max_ratio": 1.1083461719643437,
+        "tri_violations": 29
+      },
+      {
+        "frame": 109,
+        "quad_side_max_ratio": 1.1637074157372924,
+        "tri_violations": 38
+      }
+    ]
   },
-  "scope": "Rest cage and pose samples only. No master edits, clearance or solver claims. Subject assets managed separately."
+  "scope": "Rest cage and pose samples only. No master edits, clearance or solver claims. Subject assets managed separately.",
+  "R01c": "125037ebbb8bb2dfd2c1294f1a69fb779b5f21e51e7ef25cecbd6e1e37eacd19",
+  "R01c_scope": "eyelash rotation test only, A timeline. Not accepted."
 }

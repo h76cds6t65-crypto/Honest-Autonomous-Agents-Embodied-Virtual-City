@@ -25,5 +25,15 @@ def verify():
  assert sum(len(t['flipped_when_counts_ok']) for t in q['sleeve']['trials'])==8
  assert not q['approved'] and not q['physics_replaced']
  assert q['take']['frames']==132 and q['take']['fps']==24
+ b=json.loads((here/'blink.json').read_text())
+ assert b['R01c']==q['R01c'] and b['R01b']==q['R01b'] and not b['approval']
+ r=b['active']
+ assert len(r)==len(set(v[0] for v in r))==19 and all(0<v[0]<=132 and v[1]>0 and v[2]>v[3] and v[8]==0 for v in r)
+ assert sum(v[5]>v[4] for v in r)==15 and sum(v[7]>v[6] for v in r)==6
+ assert [v[2:8]for v in r if v[0]==16]==[[3687,1042,889,216,75,0]]
+ fr=q['sleeve']['frill_vs_pre']
+ assert [row['tri_violations'] for row in fr]==[18,29,38]
+ assert [round(row['quad_side_max_ratio'],3) for row in fr]==[1.035,1.108,1.164]
+ print('PASS | R01c blink regressions, skin/frill separation')
  print('PASS | receipts, protected region, crossing identities, blink sweep, sleeve and take counts')
 if __name__=='__main__':verify()
