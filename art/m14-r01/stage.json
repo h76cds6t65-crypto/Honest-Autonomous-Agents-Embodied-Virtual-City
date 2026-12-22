@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-22",
+  "base_main": "cebb412652623c21243ee49bbabe27765a2e9472",
+  "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
+  "source_sha256": "67340acfa45f3867dbf92ce2deb6d0fc47b844ceb29b0450cdd49901531d1c37",
+  "source_checks": 250,
+  "a04_checkpoint_tests": 12,
+  "approved": false,
+  "physics_replaced": false,
+  "R01": "cdd75776badf7548bd38731f790aa11f7b20a0a0664cf908c39c8195dea773de",
+  "R01b": "eb32b0e095181cc782f9b78572927d2b68c133855f4ef45d80bedce8fb83f890",
+  "receipt_sha256": "b55aa0ebb897e37a1b9021377c922c4f1f5777964186687d3ffb3e2abf723d15",
+  "take": {
+    "blender": "5.2.3 LTS",
+    "sha256": "eb32b0e095181cc782f9b78572927d2b68c133855f4ef45d80bedce8fb83f890",
+    "libraries": 0,
+    "image_files_unpacked": [],
+    "action": "M14 | Silent study",
+    "fps": 24,
+    "frames": 132,
+    "pose_samples": {
+      "16": "Blink",
+      "26": "Thought",
+      "47": "Inquire",
+      "62": "Surprise",
+      "88": "Smile",
+      "91": "Speech",
+      "132": "Rest",
+      "1": "Rest"
+    },
+    "key_count": 55,
+    "range_check": "all 132 frames, 10 curves, neutral endpoints"
+  },
+  "sleeve": {
+    "new_coverage": 0,
+    "unique_coverage": 23,
+    "remaining": 124,
+    "unresolved_historical": 46,
+    "rows": [
+      {
+        "frame": 90,
+        "count_matches": 44,
+        "against_body": 100,
+        "regression": [
+          [
+            "between",
+            "Sleeve_Bows.R / Sleeve_Puff.R",
+            71,
+            84
+          ]
+        ],
+        "archived_max_ratio": 2.568860563036267
+      },
+      {
+        "frame": 131,
+        "count_matches": 44,
+        "against_body": 0,
+        "regression": [
+          [
+            "self",
+            "Sleeve_Puff.R",
+            9596,
+            9599
+          ]
+        ],
+        "archived_max_ratio": 1.2351346063434137
+      },
+      {
+        "frame": 160,
+        "count_matches": 44,
+        "against_body": 0,
+        "regression": [
+          [
+            "self",
+            "Sleeve_Puff.R",
+            10974,
+            10976
+          ]
+        ],
+        "archived_max_ratio": 1.1131293878609776
+      },
+      {
+        "frame": 107,
+        "count_matches": 44,
+        "against_body": 0,
+        "regression": [],
+        "archived_max_ratio": 2.7849110622933484
+      },
+      {
+        "frame": 108,
+        "count_matches": 44,
+        "against_body": 0,
+        "regression": [],
+        "archived_max_ratio": 2.8015840533746132
+      },
+      {
+        "frame": 109,
+        "count_matches": 44,
+        "against_body": 0,
+        "regression": [],
+        "archived_max_ratio": 2.8076802345629073
+      }
+    ],
+    "trials": [
+      {
+        "frame": 131,
+        "tests": 12,
+        "flipped_when_counts_ok": [
+          411,
+          611,
+          960,
+          494,
+          753
+        ]
+      },
+      {
+        "frame": 160,
+        "tests": 12,
+        "flipped_when_counts_ok": [
+          599,
+          964,
+          764
+        ]
+      },
+      {
+        "frame": 90,
+        "tests": 24,
+        "flipped_when_counts_ok": []
+      }
+    ],
+    "accepted": 0
+  },
+  "scope": "Rest cage and pose samples only. No master edits, clearance or solver claims. Subject assets managed separately."
+}

@@ -1,0 +1,335 @@
+{
+  "blender": "5.2.3 LTS",
+  "mesh_objects": 82,
+  "sha256": "cdd75776badf7548bd38731f790aa11f7b20a0a0664cf908c39c8195dea773de",
+  "basis_local_sha256": "a8bb1f22bc684fd8d07c0f5d158f129ae452181b14332466b203c62795b5386e",
+  "body_control_vertices": 68500,
+  "basis_crown_to_sole_m": 1.801489233970642,
+  "threshold_m": 1.589,
+  "protected_vertices": 53529,
+  "bones": 30,
+  "libraries": 0,
+  "images_external": [],
+  "properties": {
+    "Look": {
+      "Body/B | Lyra": 1.0,
+      "Caruncle.L/B | Lyra": 1.0,
+      "Caruncle.R/B | Lyra": 1.0,
+      "Eyebrows/B | Brow line": 1.0,
+      "Eyelashes/B | Lyra": 1.0
+    },
+    "Blink": {
+      "Body/Blink | study": 1.0,
+      "Eyelashes/Blink | study": 1.0
+    },
+    "Smile": {
+      "Body/Smile | cheeks and corners": 1.0
+    },
+    "Speech": {
+      "Body/Speech | part lips": 1.0
+    },
+    "Inquire": {
+      "Eyebrows/Inquire": 1.0
+    },
+    "Thought": {
+      "Eyebrows/Thought": 1.0
+    },
+    "Surprise": {
+      "Eyebrows/Surprise": 1.0
+    },
+    "Up": {
+      "Eye.L/Gaze Up": 1.0,
+      "Eye.R/Gaze Up": 1.0,
+      "Eye_Highlight.L/Gaze Up": 1.0,
+      "Eye_Highlight.R/Gaze Up": 1.0
+    },
+    "Down": {
+      "Eye.L/Gaze Down": 1.0,
+      "Eye.R/Gaze Down": 1.0,
+      "Eye_Highlight.L/Gaze Down": 1.0,
+      "Eye_Highlight.R/Gaze Down": 1.0
+    },
+    "Left": {
+      "Eye.L/Gaze Left": 1.0,
+      "Eye.R/Gaze Left": 1.0,
+      "Eye_Highlight.L/Gaze Left": 1.0,
+      "Eye_Highlight.R/Gaze Left": 1.0
+    },
+    "Right": {
+      "Eye.L/Gaze Right": 1.0,
+      "Eye.R/Gaze Right": 1.0,
+      "Eye_Highlight.L/Gaze Right": 1.0,
+      "Eye_Highlight.R/Gaze Right": 1.0
+    }
+  },
+  "cage": {
+    "A": {
+      "max_mm": 3.1579158306121826,
+      "protected_max_mm": 0.0,
+      "moved_over_0_01_mm": 10547,
+      "head_self": 1338,
+      "added": 25,
+      "removed": 21,
+      "eye_contacts": {
+        "Cornea.L": 106,
+        "Cornea.R": 112,
+        "Eye.L": 540,
+        "Eye.R": 520,
+        "Eyelashes": 1241
+      }
+    },
+    "B": {
+      "max_mm": 3.961333990097046,
+      "protected_max_mm": 0.0,
+      "moved_over_0_01_mm": 10500,
+      "head_self": 1331,
+      "added": 17,
+      "removed": 20,
+      "eye_contacts": {
+        "Cornea.L": 92,
+        "Cornea.R": 98,
+        "Eye.L": 475,
+        "Eye.R": 483,
+        "Eyelashes": 1240
+      }
+    },
+    "Blink": {
+      "max_mm": 12.185586929321289,
+      "protected_max_mm": 0.0,
+      "moved_over_0_01_mm": 10549,
+      "head_self": 1468,
+      "added": 178,
+      "removed": 44,
+      "eye_contacts": {
+        "Cornea.L": 192,
+        "Cornea.R": 200,
+        "Eye.L": 581,
+        "Eye.R": 589,
+        "Eyelashes": 1319
+      }
+    },
+    "Smile": {
+      "max_mm": 7.372505187988281,
+      "protected_max_mm": 0.0,
+      "moved_over_0_01_mm": 10547,
+      "head_self": 1338,
+      "added": 46,
+      "removed": 42,
+      "eye_contacts": {
+        "Cornea.L": 106,
+        "Cornea.R": 112,
+        "Eye.L": 532,
+        "Eye.R": 520,
+        "Eyelashes": 1356
+      }
+    },
+    "Speech": {
+      "max_mm": 3.1579158306121826,
+      "protected_max_mm": 0.0,
+      "moved_over_0_01_mm": 10547,
+      "head_self": 1338,
+      "added": 46,
+      "removed": 42,
+      "eye_contacts": {
+        "Cornea.L": 106,
+        "Cornea.R": 112,
+        "Eye.L": 540,
+        "Eye.R": 520,
+        "Eyelashes": 1241
+      }
+    }
+  },
+  "coordinate_bounds_m": {
+    "Body": [
+      [
+        -0.46713775396347046,
+        -0.1974545270204544,
+        0.009854359552264214
+      ],
+      [
+        0.46713775396347046,
+        0.17838692665100098,
+        1.8113435506820679
+      ]
+    ],
+    "Tail": [
+      [
+        -0.49162986874580383,
+        0.02377706579864025,
+        0.004715911578387022
+      ],
+      [
+        0.06338103115558624,
+        0.5851060152053833,
+        1.1822333335876465
+      ]
+    ],
+    "Horn.L": [
+      [
+        0.044933464378118515,
+        0.011237254366278648,
+        1.752357840538025
+      ],
+      [
+        0.10586138814687729,
+        0.06694719940423965,
+        1.9172146320343018
+      ]
+    ],
+    "Shoe.L": [
+      [
+        0.016185162588953972,
+        -0.06838267296552658,
+        0.0
+      ],
+      [
+        0.13704749941825867,
+        0.139810711145401,
+        0.15376535058021545
+      ]
+    ],
+    "Sleeve_Cuff.L": [
+      [
+        0.3173924684524536,
+        -0.07328898459672928,
+        1.0525710582733154
+      ],
+      [
+        0.39605796337127686,
+        0.009996611624956131,
+        1.112989068031311
+      ]
+    ],
+    "Gem": [
+      [
+        -0.005621252581477165,
+        -0.05409959331154823,
+        1.5190685987472534
+      ],
+      [
+        0.012696652673184872,
+        -0.04548973590135574,
+        1.5409846305847168
+      ]
+    ],
+    "Wing_Bones.L": [
+      [
+        0.021737944334745407,
+        0.11687973141670227,
+        1.1879974603652954
+      ],
+      [
+        0.4689050614833832,
+        0.3032279908657074,
+        1.5818487405776978
+      ]
+    ],
+    "Earrings": [
+      [
+        -0.07195321470499039,
+        0.0459645614027977,
+        1.6257518529891968
+      ],
+      [
+        0.07204984873533249,
+        0.05062685161828995,
+        1.6624360084533691
+      ]
+    ],
+    "Hair_Bangs": [
+      [
+        -0.07920604199171066,
+        -0.07048904150724411,
+        1.6638537645339966
+      ],
+      [
+        0.07959192246198654,
+        0.004183481447398663,
+        1.7993627786636353
+      ]
+    ]
+  },
+  "checks": "Fixed Basis triangles on the neutral control cage. Strict crossings only. Counts are not collision certification. Not the evaluated full assembly.",
+  "basis_head_crossings": 1334,
+  "max_AB_mm": 3.8773982524871826,
+  "blink_sweep_A": [
+    {
+      "value": 0,
+      "head_self": 1338,
+      "added": 25,
+      "removed": 21
+    },
+    {
+      "value": 0.25,
+      "head_self": 1334,
+      "added": 31,
+      "removed": 31
+    },
+    {
+      "value": 0.5,
+      "head_self": 1332,
+      "added": 33,
+      "removed": 35
+    },
+    {
+      "value": 0.65,
+      "head_self": 1332,
+      "added": 36,
+      "removed": 38
+    },
+    {
+      "value": 0.75,
+      "head_self": 1332,
+      "added": 38,
+      "removed": 40
+    },
+    {
+      "value": 0.8,
+      "head_self": 1333,
+      "added": 40,
+      "removed": 41
+    },
+    {
+      "value": 0.85,
+      "head_self": 1334,
+      "added": 42,
+      "removed": 42
+    },
+    {
+      "value": 0.875,
+      "head_self": 1334,
+      "added": 42,
+      "removed": 42
+    },
+    {
+      "value": 0.9,
+      "head_self": 1334,
+      "added": 42,
+      "removed": 42
+    },
+    {
+      "value": 0.925,
+      "head_self": 1334,
+      "added": 42,
+      "removed": 42
+    },
+    {
+      "value": 0.95,
+      "head_self": 1390,
+      "added": 98,
+      "removed": 42
+    },
+    {
+      "value": 0.975,
+      "head_self": 1408,
+      "added": 118,
+      "removed": 44
+    },
+    {
+      "value": 1.0,
+      "head_self": 1468,
+      "added": 178,
+      "removed": 44
+    }
+  ]
+}
