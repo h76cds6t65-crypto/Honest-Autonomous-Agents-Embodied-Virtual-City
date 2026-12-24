@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-24",
   "timezone": "Asia/Taipei",
   "branch": "main",
   "read_first": [
@@ -11,14 +11,14 @@
   "verified_public_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "M14 original 294 unchanged. Isolated right sleeve 23 frames plus 9 alternate-thread repeats. Synthetic foot and FEM only. See current for open failures.",
+  "last_verified_scope": "Original v0.6 294 captures. Isolated R05 36/147 full checks. 11 post-evaluation corrections. Garment FAIL. See validation/20261222-arm.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "先在隔離副本排查第 90 格蝴蝶結對泡袖、131 和 160 格泡袖自交，對照 107～109 格荷葉邊形變與肩部體積。控制退步後補足其餘 124 格八件全項與重開。足部接著測後足、前足鉸接和足趾對足弓的影響，軟組織續查初觸反力。",
+  "next": "一期先解第 90→91 格的跨格材料點對應與連續碰撞。保留 85～95 格退步、107～109 格荷葉邊、131、132、160 格自交，檢查肩部體積後再補 111 格全項。足部與軟組織維持既有檢驗。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -115,7 +115,7 @@
     "baseline_restore": "RESTORE_VERIFIED",
     "baseline_scope": "2026-12-13 inventoried originals only. Both repositories required."
   },
-  "latest_verified_evidence_commit": "e9b637a436651f46467b42c339a96f27a87e47e7",
+  "latest_verified_evidence_commit": "29239eda365dee2fc4ec693a2e09632683c4e4b7",
   "restart_test": {
     "engineering": "VERIFIED_OFFLINE",
     "scope": "Synthetic JavaScript records. All 295 cut positions, one omission and one count change at each of 294 slots. No new Blender samples.",
@@ -152,7 +152,7 @@
     "commit": "c7463fb6b8f73465606f1e8425fddd007813fc73"
   },
   "current": {
-    "date": "2026-12-21",
+    "date": "2026-12-24",
     "license_identifier": "LicenseRef-MITNC-1.0",
     "license_scope": "Eligible published original portions only. No change to third-party or private rights.",
     "license_commit": "ffb8cb440c0dbd26087489801fbbae678f316970",
@@ -190,16 +190,17 @@
     "sleeve_candidate": {
       "applied": false,
       "partial_5_metrics_frames": 147,
-      "all_44_frames": 23,
-      "remaining_all_44": 124,
-      "matched_counts": 1012,
-      "additional_repeats": 9,
-      "additional_counts": 396,
-      "thread_raw_equal": 76,
-      "thread_relabelled": 5,
+      "all_44_frames": 36,
+      "remaining_all_44": 111,
+      "new_frames_two_reopens": 13,
+      "repeat_frames": 14,
+      "repeat_matching_counts": 616,
+      "repeat_identical_meshes": 123,
+      "repeat_equivalent_after_relabel": 3,
       "regression_frames": [
         90,
         131,
+        132,
         160
       ],
       "shape_warning": [
@@ -207,7 +208,26 @@
         108,
         109
       ],
-      "acceptance": "FAIL"
+      "acceptance": "FAIL",
+      "offline_window": {
+        "first": 85,
+        "last": 95,
+        "body_puff": [
+          224,
+          0
+        ],
+        "bow_puff": [
+          932,
+          713
+        ],
+        "self_puff": [
+          137751,
+          137751
+        ],
+        "added_bow_pairs": 295,
+        "jumps_90_91_over_1mm": 1864,
+        "continuous": "NOT_RUN"
+      }
     },
     "synthetic_foot": {
       "status": "PASS_WITH_SCOPE",
@@ -242,6 +262,30 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "先在隔離副本排查第 90 格蝴蝶結對泡袖、131 和 160 格泡袖自交，對照 107～109 格荷葉邊形變與肩部體積。控制退步後補足其餘 124 格八件全項與重開。足部接著測後足、前足鉸接和足趾對足弓的影響，軟組織續查初觸反力。"
+    "next": "一期先解第 90→91 格的跨格材料點對應與連續碰撞。保留 85～95 格退步、107～109 格荷葉邊、131、132、160 格自交，檢查肩部體積後再補 111 格全項。足部與軟組織維持既有檢驗。",
+    "arm_evidence": "validation/20261222-arm/README.md",
+    "arm_commit": "29239eda365dee2fc4ec693a2e09632683c4e4b7"
+  },
+  "previous_20261221_sleeve": {
+    "applied": false,
+    "partial_5_metrics_frames": 147,
+    "all_44_frames": 23,
+    "remaining_all_44": 124,
+    "matched_counts": 1012,
+    "additional_repeats": 9,
+    "additional_counts": 396,
+    "thread_raw_equal": 76,
+    "thread_relabelled": 5,
+    "regression_frames": [
+      90,
+      131,
+      160
+    ],
+    "shape_warning": [
+      107,
+      108,
+      109
+    ],
+    "acceptance": "FAIL"
   }
 }
