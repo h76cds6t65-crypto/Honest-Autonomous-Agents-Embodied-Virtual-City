@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-24",
   "timezone": "Asia/Taipei",
   "branch": "art/m14-moonlight-r01",
   "read_first": [
@@ -18,7 +18,7 @@
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "藝術先按眼瞼內外圈、睫毛根部、角膜與淚阜分區修正。同步保留月光書房 v0.6，先處理右袖 90、131、160 與 107–109 格，再補其餘 124 格。足部與軟組織沿用主線佇列。",
+  "next": "A 臉型先修第 14、15、19 格半閉眼的瞼緣、睫毛根部與末端，維持同鏡頭、全段量測，不替換正式角色。主線接觸實驗優先。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -245,6 +245,29 @@
     "next": "先在隔離副本排查第 90 格蝴蝶結對泡袖、131 和 160 格泡袖自交，對照 107～109 格荷葉邊形變與肩部體積。控制退步後補足其餘 124 格八件全項與重開。足部接著測後足、前足鉸接和足趾對足弓的影響，軟組織續查初觸反力。"
   },
   "art_branch": {
+    "as_of": "2026-12-24",
+    "branch": "art/m14-moonlight-r01",
+    "source_main": "cebb412652623c21243ee49bbabe27765a2e9472",
+    "evidence_commit": "0b4cb906b054b8f2b5415c41663fcaad3a2c9ab8",
+    "read": "art/m14-r01/blink.json",
+    "scope": "R01c, A only, fixed control triangles. Original preview remains R01b.",
+    "public_checks": "0b4cb906b054b8f2b5415c41663fcaad3a2c9ab8",
+    "restore": "RESTORE_VERIFIED",
+    "art_acceptance": "NOT_APPROVED",
+    "physics_replaced": false,
+    "project_complete": false,
+    "r01_sha256": "cdd75776badf7548bd38731f790aa11f7b20a0a0664cf908c39c8195dea773de",
+    "r01b_sha256": "eb32b0e095181cc782f9b78572927d2b68c133855f4ef45d80bedce8fb83f890",
+    "report": "art/m14-r01/blink.json",
+    "next": "A 臉型先修第 14、15、19 格半閉眼的瞼緣、睫毛根部與末端，維持同鏡頭、全段量測，不替換正式角色。主線接觸實驗優先。",
+    "r01c_sha256": "125037ebbb8bb2dfd2c1294f1a69fb779b5f21e51e7ef25cecbd6e1e37eacd19",
+    "frames": 132,
+    "blink_frames": 19,
+    "self_reduced": 19,
+    "skin_worse": 15,
+    "acceptance": "FAIL"
+  },
+  "previous_art_r01b": {
     "as_of": "2026-12-22",
     "branch": "art/m14-moonlight-r01",
     "source_main": "cebb412652623c21243ee49bbabe27765a2e9472",
@@ -260,5 +283,12 @@
     "r01b_sha256": "eb32b0e095181cc782f9b78572927d2b68c133855f4ef45d80bedce8fb83f890",
     "report": "art/m14-r01/stage.json",
     "next": "藝術先按眼瞼內外圈、睫毛根部、角膜與淚阜分區修正。同步保留月光書房 v0.6，先處理右袖 90、131、160 與 107–109 格，再補其餘 124 格。足部與軟組織沿用主線佇列。"
+  },
+  "main_progress_pointer": {
+    "branch": "main",
+    "verified": "29239eda365dee2fc4ec693a2e09632683c4e4b7",
+    "see": "validation/20261222-arm",
+    "coverage": 36,
+    "unmeasured": 111
   }
 }
