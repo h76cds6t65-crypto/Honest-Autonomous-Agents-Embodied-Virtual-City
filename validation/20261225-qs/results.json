@@ -1,0 +1,596 @@
+{
+  "date": "2026-12-25",
+  "measured": "2026-12-24",
+  "evidence": "VERIFIED_OFFLINE",
+  "backup": "RESTORE_VERIFIED",
+  "privately_preserved": {
+    "archives": 5,
+    "members": 343,
+    "volumes": 128,
+    "principal_projects": 5,
+    "intermediate_projects": 2,
+    "paired_opens": 14,
+    "loads": 28,
+    "engines": [
+      "5.2.3",
+      "5.3.1"
+    ]
+  },
+  "same_host": true,
+  "model_approval": false,
+  "garment": "FAIL",
+  "agent_activation": false,
+  "active_baseline": "M14 v0.6",
+  "Q": {
+    "claude-q-v53": {
+      "height_cm": 89.9938,
+      "bones": 61,
+      "blender": "5.2.3 LTS",
+      "affected": 8,
+      "standing_points": 1757,
+      "pose_new_points_and_max_mm": {
+        "arms_half": [
+          1,
+          1.0
+        ],
+        "arms_up": [
+          0,
+          0
+        ],
+        "knee_105": [
+          0,
+          0
+        ],
+        "knee_bend_120": [
+          752,
+          4.1
+        ],
+        "knee_bend_90": [
+          0,
+          0
+        ],
+        "leg_forward_45": [
+          0,
+          0
+        ],
+        "one_leg_45": [
+          0,
+          0
+        ],
+        "one_leg_70": [
+          0,
+          0
+        ],
+        "sit": [
+          0,
+          0
+        ],
+        "sit_100": [
+          966,
+          4.0
+        ],
+        "sit_30": [
+          0,
+          0
+        ],
+        "sit_57": [
+          0,
+          0
+        ],
+        "sit_70": [
+          0,
+          0
+        ],
+        "sit_80": [
+          1,
+          1.0
+        ],
+        "sit_90_legs_out": [
+          12,
+          1.8
+        ],
+        "sit_95": [
+          448,
+          2.0
+        ],
+        "sit_half": [
+          0,
+          0
+        ],
+        "sit_one_leg": [
+          69,
+          1.3
+        ],
+        "sit_one_leg_R": [
+          68,
+          1.3
+        ]
+      }
+    },
+    "deepseek-q-v52": {
+      "height_cm": 89.9938,
+      "bones": 72,
+      "blender": "5.2.3 LTS",
+      "affected": 9,
+      "standing_points": 1613,
+      "pose_new_points_and_max_mm": {
+        "arms_half": [
+          1,
+          1.0
+        ],
+        "arms_up": [
+          0,
+          0
+        ],
+        "knee_105": [
+          113,
+          2.6
+        ],
+        "knee_bend_120": [
+          738,
+          3.1
+        ],
+        "knee_bend_90": [
+          0,
+          0
+        ],
+        "leg_forward_45": [
+          0,
+          0
+        ],
+        "one_leg_45": [
+          0,
+          0
+        ],
+        "one_leg_70": [
+          0,
+          0
+        ],
+        "sit": [
+          0,
+          0
+        ],
+        "sit_100": [
+          1138,
+          5.5
+        ],
+        "sit_30": [
+          0,
+          0
+        ],
+        "sit_57": [
+          0,
+          0
+        ],
+        "sit_70": [
+          0,
+          0
+        ],
+        "sit_80": [
+          1,
+          1.0
+        ],
+        "sit_90_legs_out": [
+          12,
+          1.8
+        ],
+        "sit_95": [
+          442,
+          1.3
+        ],
+        "sit_half": [
+          0,
+          0
+        ],
+        "sit_one_leg": [
+          69,
+          1.3
+        ],
+        "sit_one_leg_R": [
+          68,
+          1.3
+        ]
+      }
+    }
+  },
+  "S": {
+    "claude-s-v1": {
+      "height_cm": 164.9277,
+      "bones": 153,
+      "blender": "5.3.1",
+      "sliders": 20,
+      "reset_error_mm": 0.0,
+      "frames": 48,
+      "mask": true,
+      "on_samples": {
+        "hair x body": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hair x skirts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "overskirt x panels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "overskirt x petticoat": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          209,
+          219,
+          359
+        ],
+        "panels x frills": [
+          0,
+          0,
+          10,
+          40,
+          40,
+          40,
+          40,
+          40
+        ],
+        "skirts x body": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "off48": {
+        "hair x body": 1127,
+        "hair x skirts": 242,
+        "overskirt x panels": 6,
+        "overskirt x petticoat": 0,
+        "panels x frills": 0,
+        "skirts x body": 0
+      },
+      "reported_on48": {
+        "hair x body": 0,
+        "hair x skirts": 0,
+        "overskirt x panels": 0,
+        "overskirt x petticoat": 0,
+        "panels x frills": 40,
+        "skirts x body": 0
+      },
+      "reported_off48": {
+        "hair x body": 1125,
+        "hair x skirts": 242,
+        "overskirt x panels": 6,
+        "overskirt x petticoat": 0,
+        "panels x frills": 0,
+        "skirts x body": 0
+      }
+    },
+    "deepseek-s-v1": {
+      "height_cm": 164.9277,
+      "bones": 164,
+      "blender": "5.3.1",
+      "sliders": 20,
+      "reset_error_mm": 0.0,
+      "frames": 48,
+      "mask": true,
+      "on_samples": {
+        "hair x body": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hair x skirts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "navy skirt x petticoat": [
+          0,
+          0,
+          0,
+          0,
+          54,
+          70,
+          79,
+          119
+        ],
+        "ribbon x small bows": [
+          0,
+          42,
+          104,
+          120,
+          140,
+          164,
+          162,
+          196
+        ],
+        "ribbon x tail": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "skirts x body": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "skirts x tail": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "off48": {
+        "hair x body": 0,
+        "hair x skirts": 0,
+        "navy skirt x petticoat": 0,
+        "ribbon x small bows": 38,
+        "ribbon x tail": 0,
+        "skirts x body": 0,
+        "skirts x tail": 0
+      },
+      "reported_on48": {
+        "hair x body": 0,
+        "hair x skirts": 0,
+        "navy skirt x petticoat": 0,
+        "ribbon x small bows": 151,
+        "ribbon x tail": 0,
+        "skirts x body": 0,
+        "skirts x tail": 0
+      },
+      "reported_off48": {
+        "hair x body": 0,
+        "hair x skirts": 0,
+        "navy skirt x petticoat": 0,
+        "ribbon x small bows": 38,
+        "ribbon x tail": 0,
+        "skirts x body": 0,
+        "skirts x tail": 0
+      },
+      "repeat_on_samples": {
+        "hair x body": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hair x skirts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "navy skirt x petticoat": [
+          0,
+          0,
+          0,
+          0,
+          54,
+          70,
+          79,
+          119
+        ],
+        "ribbon x small bows": [
+          0,
+          42,
+          104,
+          120,
+          140,
+          164,
+          162,
+          196
+        ],
+        "ribbon x tail": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "skirts x body": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "skirts x tail": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "gpt-s-v6": {
+      "height_cm": 164.9354,
+      "bones": 191,
+      "blender": "5.3.1",
+      "sliders": 20,
+      "reset_error_mm": 0.0,
+      "frames": 48,
+      "mask": false,
+      "on_samples": {
+        "hair x body": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hair x skirts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          30,
+          0,
+          0
+        ],
+        "skirts x body": [
+          0,
+          0,
+          19,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "skirts x suit": [
+          0,
+          0,
+          22,
+          24,
+          24,
+          24,
+          24,
+          24
+        ],
+        "skirts x tail": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "tail frill x tail": [
+          0,
+          0,
+          201,
+          424,
+          424,
+          424,
+          424,
+          424
+        ]
+      },
+      "off48": {
+        "hair x body": 4349,
+        "hair x skirts": 339,
+        "skirts x body": 82,
+        "skirts x suit": 30,
+        "skirts x tail": 0,
+        "tail frill x tail": 424
+      },
+      "reported_on48": {
+        "hair x body": 0,
+        "hair x skirts": 0,
+        "skirts x body": 30,
+        "skirts x suit": 24,
+        "skirts x tail": 0,
+        "tail frill x tail": null
+      },
+      "reported_off48": {
+        "hair x body": 4349,
+        "hair x skirts": 339,
+        "skirts x body": 82,
+        "skirts x suit": 30,
+        "skirts x tail": 0,
+        "tail frill x tail": null
+      }
+    }
+  },
+  "sample_frames": [
+    1,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    48
+  ],
+  "method_control_20261225": {
+    "object": {
+      "hair x body": 1127,
+      "hair x skirts": 242,
+      "overskirt x panels": 6,
+      "overskirt x petticoat": 0,
+      "panels x frills": 0,
+      "skirts x body": 0
+    },
+    "polygon": {
+      "hair x body": 1125,
+      "hair x skirts": 242,
+      "overskirt x panels": 6,
+      "overskirt x petticoat": 0,
+      "panels x frills": 0,
+      "skirts x body": 0
+    }
+  }
+}
