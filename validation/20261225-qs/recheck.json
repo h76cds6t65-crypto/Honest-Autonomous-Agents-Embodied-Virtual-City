@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-26",
+  "basis": "ace17d34c1eaadd77f8fafa1e637da4ea5bbc280",
+  "evidence": "VERIFIED_OFFLINE",
+  "scope": "Archived report comparison only. No new simulation. Counts refer to point-pose observations or face pairs, never pressure.",
+  "results_sha256": "302a8b55e3d05d32844e2253f894ebd772cdde2d5de094ba5a76f37971aca869",
+  "Q": {
+    "claude-q-v53": {
+      "matching_poses": 19,
+      "bloomers_points_and_max_mm": {
+        "knee_bend_120": [
+          682,
+          1.3
+        ],
+        "sit_100": [
+          950,
+          1.3
+        ],
+        "sit_95": [
+          440,
+          1.3
+        ],
+        "sit_one_leg": [
+          69,
+          1.3
+        ],
+        "sit_one_leg_R": [
+          68,
+          1.3
+        ]
+      },
+      "total_point_poses": 2317
+    },
+    "deepseek-q-v52": {
+      "matching_poses": 19,
+      "bloomers_points_and_max_mm": {
+        "knee_bend_120": [
+          682,
+          1.3
+        ],
+        "sit_100": [
+          950,
+          1.3
+        ],
+        "sit_95": [
+          440,
+          1.3
+        ],
+        "sit_one_leg": [
+          69,
+          1.3
+        ],
+        "sit_one_leg_R": [
+          68,
+          1.3
+        ]
+      },
+      "total_point_poses": 2582
+    }
+  },
+  "S": {
+    "claude-s-v1": {
+      "reported_pairs": 13,
+      "overlap": 6,
+      "only_delivery": 7,
+      "only_probe": 0,
+      "different_on": {
+        "overskirt x petticoat": [
+          0,
+          359
+        ]
+      },
+      "different_off": {
+        "hair x body": [
+          1125,
+          1127
+        ]
+      }
+    },
+    "deepseek-s-v1": {
+      "reported_pairs": 23,
+      "overlap": 7,
+      "only_delivery": 16,
+      "only_probe": 0,
+      "different_on": {
+        "navy skirt x petticoat": [
+          0,
+          119
+        ],
+        "ribbon x small bows": [
+          151,
+          196
+        ]
+      },
+      "different_off": {}
+    },
+    "gpt-s-v6": {
+      "reported_pairs": 10,
+      "overlap": 5,
+      "only_delivery": 5,
+      "only_probe": 1,
+      "different_on": {},
+      "different_off": {}
+    }
+  }
+}
