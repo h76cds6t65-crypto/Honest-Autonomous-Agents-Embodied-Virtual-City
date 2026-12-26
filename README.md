@@ -1,5 +1,9 @@
 # 自成之境 · Honest Autonomous Agents & Embodied Virtual City
 
+**2026-12-26**　[五份 Q、S 型模型檢查](validation/20261225-qs/README.md) · [交付與實測對照](validation/20261225-qs/recheck.json) · [M 型右袖進度](validation/20261222-arm/README.md)
+
+五份候選都能還原。Q 型的新增穿入點次多集中在燈籠褲，兩份 S 型在跨步停留期間出現裙層交叉。服裝驗收仍未通過。模型原件保留在私人備份。
+
 **2026-12-21**　[右臂重播](validation/20261221-arm.md) · [足部與 Humanoit](research/foot/README.md) · [軟組織](research/tissue/README.md) · [可選網路防護](research/deployment/README.md)
 
 本輪僅驗證隔離候選與合成試件，原居民未更換。

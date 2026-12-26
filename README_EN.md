@@ -1,5 +1,9 @@
 # 自成之境 · Honest Autonomous Agents & Embodied Virtual City
 
+**2026-12-26**　[Five Q and S model checks](validation/20261225-qs/README.md) · [Delivery comparison](validation/20261225-qs/recheck.json) · [M sleeve tests](validation/20261222-arm/README.md)
+
+Five candidate packages passed the private archive restore check. The two Q models share a clothing issue in seated poses. Two S models developed skirt intersections during the pose hold. Garment acceptance remains open. The models are private and the active baseline is unchanged.
+
 **2026-12-21**　[Sleeve replay](validation/20261221-arm.md) · [Synthetic foot and Humanoit evaluation](research/foot/README.md) · [Optional deployment review](research/deployment/README.md)
 
 The synthetic GLB retains seven bones in Blender. Loading a full character requires additional assets. The original scene remains unchanged and clothing acceptance is still open.

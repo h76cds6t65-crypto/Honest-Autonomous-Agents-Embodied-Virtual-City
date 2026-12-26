@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-26",
   "timezone": "Asia/Taipei",
   "branch": "main",
   "read_first": [
@@ -115,7 +115,7 @@
     "baseline_restore": "RESTORE_VERIFIED",
     "baseline_scope": "2026-12-13 inventoried originals only. Both repositories required."
   },
-  "latest_verified_evidence_commit": "29239eda365dee2fc4ec693a2e09632683c4e4b7",
+  "latest_verified_evidence_commit": "78817c5d6371ddad950574d5169c746a92de3bb7",
   "restart_test": {
     "engineering": "VERIFIED_OFFLINE",
     "scope": "Synthetic JavaScript records. All 295 cut positions, one omission and one count change at each of 294 slots. No new Blender samples.",
@@ -152,7 +152,7 @@
     "commit": "c7463fb6b8f73465606f1e8425fddd007813fc73"
   },
   "current": {
-    "date": "2026-12-24",
+    "date": "2026-12-26",
     "license_identifier": "LicenseRef-MITNC-1.0",
     "license_scope": "Eligible published original portions only. No change to third-party or private rights.",
     "license_commit": "ffb8cb440c0dbd26087489801fbbae678f316970",
@@ -264,7 +264,8 @@
     "cleanup_this_round": 0,
     "next": "一期先解第 90→91 格的跨格材料點對應與連續碰撞。保留 85～95 格退步、107～109 格荷葉邊、131、132、160 格自交，檢查肩部體積後再補 111 格全項。足部與軟組織維持既有檢驗。",
     "arm_evidence": "validation/20261222-arm/README.md",
-    "arm_commit": "29239eda365dee2fc4ec693a2e09632683c4e4b7"
+    "arm_commit": "29239eda365dee2fc4ec693a2e09632683c4e4b7",
+    "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7"
   },
   "previous_20261221_sleeve": {
     "applied": false,
@@ -287,5 +288,33 @@
       109
     ],
     "acceptance": "FAIL"
+  },
+  "qs_intake": {
+    "received": "2026-12-24",
+    "reviewed": "2026-12-26",
+    "path": "validation/20261225-qs",
+    "source_commit": "ace17d34c1eaadd77f8fafa1e637da4ea5bbc280",
+    "recheck_commit": "78817c5d6371ddad950574d5169c746a92de3bb7",
+    "Q": 2,
+    "S": 3,
+    "new_M": 0,
+    "approval": false,
+    "private_archives": "RESTORE_VERIFIED",
+    "public_model_rights": "LICENSE_PENDING",
+    "model_open": "PASS_WITH_SCOPE",
+    "comparison": "VERIFIED_OFFLINE",
+    "garment": "FAIL",
+    "simulation_rerun_20261226": "NOT_RUN",
+    "q_pose_records": 38,
+    "s_reports": 46,
+    "s_common_pairs": 18,
+    "s_only_delivery": 28,
+    "s_only_probe": 1,
+    "s_different_on": 3,
+    "s_different_off": 1,
+    "next": [
+      "Q shared bloomers and peak depth on specific trims",
+      "S sample every frame 25-30 on whale and 31-36 on Claude, cover 28 remaining pairs"
+    ]
   }
 }
