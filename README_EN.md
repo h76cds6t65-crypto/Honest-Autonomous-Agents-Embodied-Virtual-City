@@ -1,5 +1,9 @@
 # 自成之境 · Honest Autonomous Agents & Embodied Virtual City
 
+**2026-12-27**　[Moonlit study · right sleeve continuity](validation/20261227-arm/README.md) · [Measurements and limits](validation/20261227-arm/results.json)
+
+The offline correction reduced jumps on tracked points across frames 89–95. Four contact-region vertices still lack correspondence at frame 90. Garment acceptance remains open.
+
 **2026-12-26**　[Five Q and S model checks](validation/20261225-qs/README.md) · [Delivery comparison](validation/20261225-qs/recheck.json) · [M sleeve tests](validation/20261222-arm/README.md)
 
 Five candidate packages passed the private archive restore check. The two Q models share a clothing issue in seated poses. Two S models developed skirt intersections during the pose hold. Garment acceptance remains open. The models are private and the active baseline is unchanged.

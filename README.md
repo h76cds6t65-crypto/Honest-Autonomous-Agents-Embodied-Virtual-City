@@ -1,5 +1,9 @@
 # 自成之境 · Honest Autonomous Agents & Embodied Virtual City
 
+**2026-12-27**　[月光書房右袖的跨格修正](validation/20261227-arm/README.md) · [量測與限制](validation/20261227-arm/results.json)
+
+第 89～95 格可追蹤區域的修正跳動已減少。第 90 格仍有四個接觸區頂點缺少對應，服裝尚未通過驗收。
+
 **2026-12-26**　[五份 Q、S 型模型檢查](validation/20261225-qs/README.md) · [交付與實測對照](validation/20261225-qs/recheck.json) · [M 型右袖進度](validation/20261222-arm/README.md)
 
 五份候選都能還原。Q 型的新增穿入點次多集中在燈籠褲，兩份 S 型在跨步停留期間出現裙層交叉。服裝驗收仍未通過。模型原件保留在私人備份。

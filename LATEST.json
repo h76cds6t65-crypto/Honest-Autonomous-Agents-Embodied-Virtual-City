@@ -1,24 +1,26 @@
 {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "timezone": "Asia/Taipei",
   "branch": "main",
   "read_first": [
+    "AGENTS.md",
     "START_HERE.md",
     "LATEST.json",
     "WORK_IN_PROGRESS.md",
-    "RECOVERY_GUIDE.md"
+    "RECOVERY_GUIDE.md",
+    "RESUME.md"
   ],
   "verified_public_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "Original v0.6 294 captures. Isolated R05 36/147 full checks. 11 post-evaluation corrections. Garment FAIL. See validation/20261222-arm.",
+  "last_verified_scope": "v0.6 paired counts 6468/6468. R05 all 44 metrics at 36/147 frames. Separate 13-sample window and 12 limited linear sweeps. Garment FAIL. See validation/20261227-arm.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "一期先解第 90→91 格的跨格材料點對應與連續碰撞。保留 85～95 格退步、107～109 格荷葉邊、131、132、160 格自交，檢查肩部體積後再補 111 格全項。足部與軟組織維持既有檢驗。",
+  "next": "一期先補第 89→90 格的 89.25、89.5、89.75 求值，固定原始、重開和無標記對照。追查第 90、90.25 格三個交線點和一個只鄰接袖布的無標記點，確認換面時的對應及間距。保留 85～95、107～109、125、131、132、160 格反例，核對肩部體積後續補 111 格全項。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -76,12 +78,16 @@
     "sha256": "a6f7a3c77483419944d56bbbcbb80cd8b415a9145b8f6135d8f47f545dd57b58"
   },
   "next_frames": [
+    89,
     90,
-    131,
-    160,
+    91,
     107,
     108,
-    109
+    109,
+    125,
+    131,
+    132,
+    160
   ],
   "real_blender_frames_this_batch": 23,
   "recovery_checkpoint": {
@@ -115,7 +121,7 @@
     "baseline_restore": "RESTORE_VERIFIED",
     "baseline_scope": "2026-12-13 inventoried originals only. Both repositories required."
   },
-  "latest_verified_evidence_commit": "78817c5d6371ddad950574d5169c746a92de3bb7",
+  "latest_verified_evidence_commit": "e3bce035b038d3b1a94f1e5025579c2521fe7bfe",
   "restart_test": {
     "engineering": "VERIFIED_OFFLINE",
     "scope": "Synthetic JavaScript records. All 295 cut positions, one omission and one count change at each of 294 slots. No new Blender samples.",
@@ -152,7 +158,7 @@
     "commit": "c7463fb6b8f73465606f1e8425fddd007813fc73"
   },
   "current": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "license_identifier": "LicenseRef-MITNC-1.0",
     "license_scope": "Eligible published original portions only. No change to third-party or private rights.",
     "license_commit": "ffb8cb440c0dbd26087489801fbbae678f316970",
@@ -262,10 +268,96 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "一期先解第 90→91 格的跨格材料點對應與連續碰撞。保留 85～95 格退步、107～109 格荷葉邊、131、132、160 格自交，檢查肩部體積後再補 111 格全項。足部與軟組織維持既有檢驗。",
-    "arm_evidence": "validation/20261222-arm/README.md",
-    "arm_commit": "29239eda365dee2fc4ec693a2e09632683c4e4b7",
-    "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7"
+    "next": "一期先補第 89→90 格的 89.25、89.5、89.75 求值，固定原始、重開和無標記對照。追查第 90、90.25 格三個交線點和一個只鄰接袖布的無標記點，確認換面時的對應及間距。保留 85～95、107～109、125、131、132、160 格反例，核對肩部體積後續補 111 格全項。",
+    "arm_evidence": "validation/20261227-arm/README.md",
+    "arm_commit": "e3bce035b038d3b1a94f1e5025579c2521fe7bfe",
+    "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
+    "temporal_01": {
+      "phase": 1,
+      "scope": "isolated R05, post-evaluation correction only",
+      "evidence": "VERIFIED_OFFLINE",
+      "local": "PASS_WITH_SCOPE",
+      "garment": "FAIL",
+      "promotion": false,
+      "samples": [
+        89,
+        90,
+        90.25,
+        90.5,
+        90.75,
+        91,
+        91.25,
+        91.5,
+        91.75,
+        92,
+        93,
+        94,
+        95
+      ],
+      "evaluations_per_sample": 3,
+      "original_v06_records_added": 0,
+      "all_44_r05": 36,
+      "remaining_all_44": 111,
+      "tracked_89_90": {
+        "pairs": 31597,
+        "over_1mm": [
+          93,
+          0
+        ],
+        "max_mm": [
+          1.551118404,
+          0.982156214
+        ]
+      },
+      "tracked_90_91": {
+        "pairs": 31577,
+        "over_1mm": [
+          1047,
+          0
+        ],
+        "max_mm": [
+          2.431364685,
+          0.954812979
+        ]
+      },
+      "mutual_nearest_90_91": {
+        "pairs": 34753,
+        "over_1mm": [
+          1864,
+          0
+        ]
+      },
+      "unconfirmed_fractional_nearest_over_1mm": 75,
+      "first_sampled_gap": "89 to 90, no intermediate observations",
+      "quarter_steps_next": [
+        89.25,
+        89.5,
+        89.75
+      ],
+      "contact_region_90": {
+        "vertices": 8,
+        "tracked": 4,
+        "untracked_mixed": 3,
+        "untracked_sleeve_only": 1
+      },
+      "applied_to_scene": false,
+      "stable_faces_linear_sweep": {
+        "segments": 12,
+        "clearance_mm": 0.1,
+        "unresolved_after": 0
+      },
+      "full_cloth_sweep": "NOT_RUN",
+      "forces": "NOT_RUN",
+      "frame90": {
+        "self_pairs": 12658,
+        "bow_pairs": 64,
+        "degenerate": 4,
+        "final_edit_vertices": 255
+      },
+      "previous_window_note": "sleeve_candidate.offline_window describes the 2026-12-22 comparison. See temporal_01 and bridge for new measurements.",
+      "restore": "RESTORE_VERIFIED",
+      "independent_host": false
+    }
   },
   "previous_20261221_sleeve": {
     "applied": false,
@@ -316,5 +408,31 @@
       "Q shared bloomers and peak depth on specific trims",
       "S sample every frame 25-30 on whale and 31-36 on Claude, cover 28 remaining pairs"
     ]
+  },
+  "previous_20261226_handoff": {
+    "as_of": "2026-12-26",
+    "next": "一期先解第 90→91 格的跨格材料點對應與連續碰撞。保留 85～95 格退步、107～109 格荷葉邊、131、132、160 格自交，檢查肩部體積後再補 111 格全項。足部與軟組織維持既有檢驗。",
+    "next_frames": [
+      90,
+      131,
+      160,
+      107,
+      108,
+      109
+    ],
+    "latest_verified_evidence_commit": "78817c5d6371ddad950574d5169c746a92de3bb7",
+    "last_verified_scope": "Original v0.6 294 captures. Isolated R05 36/147 full checks. 11 post-evaluation corrections. Garment FAIL. See validation/20261222-arm.",
+    "read_first": [
+      "START_HERE.md",
+      "LATEST.json",
+      "WORK_IN_PROGRESS.md",
+      "RECOVERY_GUIDE.md"
+    ],
+    "current": {
+      "arm_commit": "29239eda365dee2fc4ec693a2e09632683c4e4b7",
+      "arm_evidence": "validation/20261222-arm/README.md",
+      "date": "2026-12-26",
+      "next": "一期先解第 90→91 格的跨格材料點對應與連續碰撞。保留 85～95 格退步、107～109 格荷葉邊、131、132、160 格自交，檢查肩部體積後再補 111 格全項。足部與軟組織維持既有檢驗。"
+    }
   }
 }
