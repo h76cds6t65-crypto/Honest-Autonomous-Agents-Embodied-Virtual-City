@@ -1,5 +1,9 @@
 # 自成之境 · Honest Autonomous Agents & Embodied Virtual City
 
+**2026-12-27 · Third study**　[Right sleeve study](validation/20261227-sleeve-coverage/README.md) · [147-frame comparison](validation/20261227-sleeve-coverage/results.json)
+
+The isolated candidate reduces the number of frames with body–sleeve intersections from 89 to 22. A separate local adjustment clears the offset test at five sampled times. Garment intersections and upper-arm deformation remain unresolved.
+
 **2026-12-27 · Second study**　[Right sleeve topology changes](validation/20261227-subframes/README.md) · [16 sampled times](validation/20261227-subframes/results.json)
 
 At frame 90, four previously unlabelled points can now be located by geometry. Material identity is unconfirmed. Garment self-intersections remain unresolved.

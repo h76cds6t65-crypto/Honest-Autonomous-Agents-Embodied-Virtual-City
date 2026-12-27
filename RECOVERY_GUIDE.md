@@ -1,5 +1,28 @@
 # 在沒有前一段聊天的情況下恢復
 
+## 2026-12-27　第一期 · 右袖全格驗證 · 第三批
+
+[方法與限制](validation/20261227-sleeve-coverage/README.md) · [逐格合計](validation/20261227-sleeve-coverage/results.json) · [公開驗證](validation/20261227-sleeve-coverage/verify.py)
+
+公開證據 `17c29b8fd7be381ab808f1aa262a60f652284f8d`。
+
+從倉庫根目錄重算彙總。完整網格另經私人增量還原。公開命令不需要私人資料。
+
+```bash
+python3 -B validation/20261227-sleeve-coverage/verify.py
+python3 -B validation/20261227-subframes/verify.py
+python3 -B validation/20261227-arm/verify.py
+python3 -B tools/check_license.py
+```
+
+隔離 R05 已有 147／147 整格的 44 項量測。延用 36 格，另補 111 格各兩遍。七次分段開啟，反序第 41 格為中斷後另開補齊。4,884 項計數及 888 項間距結果相符。新增 999 對網格有 965 對簽章相同，34 對通過座標與有向面雙射。未驗證整段不間斷播放。
+
+原版 v0.6 初開、重開各 147 筆，6,468 項計數一致。43 格的 46 對原版網格仍未解。v0.7 未恢復。Q、S 型五份候選、M 型藝術分支、原始場景與授權不變。P-02 維持。
+
+第一期先查第 90、125 格上臂權重造成的輪廓與有向體積差。以原版及未套補丁的 R05 作對照，先做小範圍權重候選。回歸 107～109 格皮膚自交、22 格身體交叉、27 與 46 格間距，以及蝴蝶結、袖層與自交退步。核對全格、擴大鄰域的連續碰撞與手指桌牆接觸。
+
+以下保留歷史記錄。請以上方第三批為接續位置。
+
 ## 2026-12-27　第一期 · 右袖換面驗證 · 第二批
 
 [試驗與限制](validation/20261227-subframes/README.md) · [彙總](validation/20261227-subframes/results.json) · [驗證](validation/20261227-subframes/verify.py)

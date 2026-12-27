@@ -1,5 +1,9 @@
 # 自成之境 · Honest Autonomous Agents & Embodied Virtual City
 
+**2026-12-27 · 第三批**　[右袖全格比較與局部修正](validation/20261227-sleeve-coverage/README.md) · [147 格合計](validation/20261227-sleeve-coverage/results.json)
+
+身體與右袖有交叉的影格從 89 格降至 22 格。第 91～92 格的離線修正解決了局部跳動，衣物交叉與肩臂外形仍未通過。
+
 **2026-12-27 · 第二批**　[右泡袖換面時漏掉的交叉](validation/20261227-subframes/README.md) · [16 時點數據](validation/20261227-subframes/results.json)
 
 第 90 格缺標記的四點已能按幾何位置追蹤，材料點身分仍未確認。局部修正通過限定檢查，服裝自交仍未解。
