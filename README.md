@@ -1,5 +1,9 @@
 # 自成之境 · Honest Autonomous Agents & Embodied Virtual City
 
+**2026-12-27 · 第二批**　[右泡袖換面時漏掉的交叉](validation/20261227-subframes/README.md) · [16 時點數據](validation/20261227-subframes/results.json)
+
+第 90 格缺標記的四點已能按幾何位置追蹤，材料點身分仍未確認。局部修正通過限定檢查，服裝自交仍未解。
+
 **2026-12-27**　[月光書房右袖的跨格修正](validation/20261227-arm/README.md) · [量測與限制](validation/20261227-arm/results.json)
 
 第 89～95 格可追蹤區域的修正跳動已減少。第 90 格仍有四個接觸區頂點缺少對應，服裝尚未通過驗收。

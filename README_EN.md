@@ -1,5 +1,9 @@
 # 自成之境 · Honest Autonomous Agents & Embodied Virtual City
 
+**2026-12-27 · Second study**　[Right sleeve topology changes](validation/20261227-subframes/README.md) · [16 sampled times](validation/20261227-subframes/results.json)
+
+At frame 90, four previously unlabelled points can now be located by geometry. Material identity is unconfirmed. Garment self-intersections remain unresolved.
+
 **2026-12-27**　[Moonlit study · right sleeve continuity](validation/20261227-arm/README.md) · [Measurements and limits](validation/20261227-arm/results.json)
 
 The offline correction reduced jumps on tracked points across frames 89–95. Four contact-region vertices still lack correspondence at frame 90. Garment acceptance remains open.
