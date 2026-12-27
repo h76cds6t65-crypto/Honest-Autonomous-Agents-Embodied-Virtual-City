@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "timezone": "Asia/Taipei",
   "branch": "main",
   "read_first": [
@@ -8,19 +8,20 @@
     "LATEST.json",
     "WORK_IN_PROGRESS.md",
     "RECOVERY_GUIDE.md",
-    "RESUME.md"
+    "RESUME.md",
+    "docs/RESEARCH_GUIDE.md"
   ],
   "verified_public_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "v0.6 294/294 prior. R05 147/147 all 44. 111 new pairs, 5 additional skin comparisons, retained fractional snapshots. Two offline adjustments. Garment FAIL.",
+  "last_verified_scope": "Palm 01. Verified incremental restore on same host, 49 paired samples of four meshes, five free-cuff controls, two full scene checks at frame 25 only. Geometry PASS_WITH_SCOPE. Clothing FAIL. Previous dated fields preserved.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "第一期先查第 90、125 格上臂權重造成的輪廓與有向體積差。以原版及未套補丁的 R05 作對照，先做小範圍權重候選。回歸 107～109 格皮膚自交、22 格身體交叉、27 與 46 格間距，以及蝴蝶結、袖層與自交退步。核對全格、擴大鄰域的連續碰撞與手指桌牆接觸。",
+  "next": "先在獨立副本做右手食指屈伸、接觸與復位。以已存的 49 格為對照，量其餘四指、掌面位置及手指關節範圍。衣物線保留第 25 格失敗對照，釐清主袖自交增加 927 對的成因，評估局部拓撲或接縫約束。不要以相同方法微調泡袖。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -136,7 +137,7 @@
     "baseline_restore": "RESTORE_VERIFIED",
     "baseline_scope": "2026-12-13 inventoried originals only. Both repositories required."
   },
-  "latest_verified_evidence_commit": "17c29b8fd7be381ab808f1aa262a60f652284f8d",
+  "latest_verified_evidence_commit": "62b7cd307b87b829cb7788718f5f08505d5d3e18",
   "restart_test": {
     "engineering": "VERIFIED_OFFLINE",
     "scope": "Synthetic JavaScript records. All 295 cut positions, one omission and one count change at each of 294 slots. No new Blender samples.",
@@ -173,7 +174,7 @@
     "commit": "c7463fb6b8f73465606f1e8425fddd007813fc73"
   },
   "current": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "license_identifier": "LicenseRef-MITNC-1.0",
     "license_scope": "Eligible published original portions only. No change to third-party or private rights.",
     "license_commit": "ffb8cb440c0dbd26087489801fbbae678f316970",
@@ -285,9 +286,9 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "第一期先查第 90、125 格上臂權重造成的輪廓與有向體積差。以原版及未套補丁的 R05 作對照，先做小範圍權重候選。回歸 107～109 格皮膚自交、22 格身體交叉、27 與 46 格間距，以及蝴蝶結、袖層與自交退步。核對全格、擴大鄰域的連續碰撞與手指桌牆接觸。",
-    "arm_evidence": "validation/20261227-sleeve-coverage/README.md",
-    "arm_commit": "17c29b8fd7be381ab808f1aa262a60f652284f8d",
+    "next": "先在獨立副本做右手食指屈伸、接觸與復位。以已存的 49 格為對照，量其餘四指、掌面位置及手指關節範圍。衣物線保留第 25 格失敗對照，釐清主袖自交增加 927 對的成因，評估局部拓撲或接縫約束。不要以相同方法微調泡袖。",
+    "arm_evidence": "validation/20261228-palm/README.md",
+    "arm_commit": "62b7cd307b87b829cb7788718f5f08505d5d3e18",
     "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
     "temporal_01": {
       "phase": 1,
@@ -386,7 +387,7 @@
       "restore": "RESTORE_VERIFIED",
       "independent_host": false,
       "samples": [
-        89.0,
+        89,
         89.125,
         89.25,
         89.28125,
@@ -397,11 +398,11 @@
         89.625,
         89.75,
         89.875,
-        90.0,
+        90,
         90.25,
         90.5,
         90.75,
-        91.0
+        91
       ],
       "new_fractional": [
         89.125,
@@ -474,7 +475,7 @@
       "forces": "NOT_RUN",
       "aggregate_sha256": "fc521d416a16fa314adb0bcf6390a302e570eb4d3f59a037392d9c20688a0e12"
     },
-    "active_arm_test": "temporal_03",
+    "active_arm_test": "palm_01",
     "temporal_03": {
       "phase": 1,
       "scope": "R05 isolated integer coverage and skin geometry. Separate 91 to 92 offline correction, no adoption.",
@@ -576,11 +577,11 @@
       ],
       "bow_puff_increase_frames": 73,
       "window_frames": [
-        91.0,
+        91,
         91.25,
         91.5,
         91.75,
-        92.0
+        92
       ],
       "changed_vertices": [
         0,
@@ -615,8 +616,8 @@
         0.1,
         0.25,
         0.5,
-        1.0,
-        2.0
+        1,
+        2
       ],
       "conditional_disk_only": true,
       "wide_hull_unresolved": [
@@ -640,6 +641,65 @@
       ],
       "aggregate_sha256": "42b77aa1be41a605174abc5f99e360a5cb204f22df72bf6430f5e72d0d18dd01",
       "physics": "NOT_RUN"
+    },
+    "palm_01": {
+      "guide": "docs/RESEARCH_GUIDE.md",
+      "chapters": [
+        3,
+        4,
+        7
+      ],
+      "target_percent": {
+        "hand": 40,
+        "clothing": 25,
+        "anatomy": 15,
+        "art": 15,
+        "verification_backup": 5
+      },
+      "measured_effort": null,
+      "phase": 1,
+      "phase_complete": false,
+      "blender": "5.2.3 LTS",
+      "baseline": "v0.6",
+      "evidence": "validation/20261228-palm/README.md",
+      "reopened_frames": 49,
+      "contact_span": [
+        11,
+        39
+      ],
+      "slide_mm": 40,
+      "criterion_mm": 0.01,
+      "whole_palm_triangle_projected_mm2_approx": 2.51,
+      "scope": "PASS_WITH_SCOPE",
+      "clothing": "FAIL",
+      "adopted": false,
+      "frame25": {
+        "whole_scene_avatar_meshes_against_table_slab": 82,
+        "frill_triangles_in_slab": [
+          1229,
+          0
+        ],
+        "skin_sleeve_pairs": [
+          212,
+          212
+        ],
+        "self_pairs": [
+          47188,
+          47670
+        ],
+        "between_pairs": [
+          5942,
+          5968
+        ]
+      },
+      "full_palm_load": "NOT_RUN",
+      "five_digit_control": "NOT_RUN",
+      "new_organ_fit": "NOT_RUN",
+      "new_art": "NOT_RUN",
+      "cup": "NOT_RUN",
+      "continuous_full_scene": "NOT_RUN",
+      "agent_started": false,
+      "cleanup": false
     }
   },
   "previous_20261221_sleeve": {
@@ -808,5 +868,27 @@
         "continuous": "NOT_RUN"
       }
     }
+  },
+  "previous_temporal_03": {
+    "next": "第一期先查第 90、125 格上臂權重造成的輪廓與有向體積差。以原版及未套補丁的 R05 作對照，先做小範圍權重候選。回歸 107～109 格皮膚自交、22 格身體交叉、27 與 46 格間距，以及蝴蝶結、袖層與自交退步。核對全格、擴大鄰域的連續碰撞與手指桌牆接觸。",
+    "last_verified_scope": "v0.6 294/294 prior. R05 147/147 all 44. 111 new pairs, 5 additional skin comparisons, retained fractional snapshots. Two offline adjustments. Garment FAIL.",
+    "latest_verified_evidence_commit": "17c29b8fd7be381ab808f1aa262a60f652284f8d",
+    "read_first": [
+      "AGENTS.md",
+      "START_HERE.md",
+      "LATEST.json",
+      "WORK_IN_PROGRESS.md",
+      "RECOVERY_GUIDE.md",
+      "RESUME.md"
+    ],
+    "as_of": "2026-12-27",
+    "current": {
+      "date": "2026-12-27",
+      "next": "第一期先查第 90、125 格上臂權重造成的輪廓與有向體積差。以原版及未套補丁的 R05 作對照，先做小範圍權重候選。回歸 107～109 格皮膚自交、22 格身體交叉、27 與 46 格間距，以及蝴蝶結、袖層與自交退步。核對全格、擴大鄰域的連續碰撞與手指桌牆接觸。",
+      "arm_evidence": "validation/20261227-sleeve-coverage/README.md",
+      "arm_commit": "17c29b8fd7be381ab808f1aa262a60f652284f8d",
+      "active_arm_test": "temporal_03"
+    },
+    "handoff": "fec0827aba36e00abe51ffe7ba6e362fa8de5fd9"
   }
 }
