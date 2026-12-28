@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-28",
+  "evidence": "VERIFIED_OFFLINE",
+  "geometry": "PASS_WITH_SCOPE",
+  "adopted": false,
+  "phase_one_complete": false,
+  "blender": "5.2.3 LTS",
+  "fps": 30,
+  "tolerance_mm": 0.01,
+  "model": "fixed cup, prescribed motion",
+  "socket": {
+    "boundary_loops_edges": [
+      10,
+      10
+    ],
+    "min_cover_mm": 0.5867078443017419,
+    "outer_margin_mm": 2.580189563607057,
+    "join_pairs": [
+      26,
+      24
+    ],
+    "welded": false
+  },
+  "motion": {
+    "integer_frames": 77,
+    "fractional_samples": 126,
+    "two_sided": 137,
+    "hold": [
+      30,
+      36
+    ],
+    "slide": [
+      36,
+      42
+    ],
+    "second_hold": [
+      42,
+      46
+    ],
+    "retracted": true,
+    "start_and_end_mm": [
+      60.106743864256295,
+      10.470892836243367
+    ],
+    "index_mm": [
+      0.004114202359454455,
+      0.004966898507917076
+    ],
+    "thumb_mm": [
+      0.002825138761936948,
+      0.004936143183228735
+    ],
+    "radial_deg": [
+      175.10754314195069,
+      177.09008982675599
+    ],
+    "gap_direction_deg": [
+      157.8170263507595,
+      159.5523521438741
+    ],
+    "span_mm": [
+      10.818814483990801,
+      10.981323573547197
+    ],
+    "cup_witness_displacement_mm": [
+      2.455585231058984,
+      3.0930708167009016
+    ],
+    "min_hand_wall_mm": 1.9815668978836907,
+    "min_other_hand_handle_mm": 28.965779505768765,
+    "body_cup_pairs": 0,
+    "body_slab_triangles": 0,
+    "inter_distal": 0,
+    "local_self_range": [
+      1761,
+      1770
+    ],
+    "replay_meshes": 462,
+    "additional_slide_quarters": 18
+  },
+  "correction": {
+    "extra_keys": 42,
+    "paired_quarters": 54,
+    "slide_quarters": 18,
+    "misses_before": 18,
+    "misses_after": 0,
+    "crossing_pair_sum_before": 118,
+    "crossing_pair_sum_after": 0,
+    "excessive_close_pairs": 80,
+    "under_close_gaps_mm": [
+      0.28636682773192645,
+      0.42429890921196206
+    ]
+  },
+  "frame33": {
+    "avatar_meshes": 82,
+    "slab_triangles": 0,
+    "sleeve_tests": 44,
+    "sleeve_pairs": {
+      "body": 195,
+      "self": 48284,
+      "between": 6034
+    },
+    "clothing": "FAIL",
+    "hand_nail_skin_pairs": 1768,
+    "hand_same_component": 0,
+    "main_sleeve_multi_face_edges": 38,
+    "main_sleeve_self": 9040,
+    "frill_between_components": 1215,
+    "frill_total": 1221
+  },
+  "static_screen": {
+    "condition": "point forces only, gravity on vessel axis, no table support",
+    "moment_per_weight_mm": [
+      36.26609383498697,
+      36.933136363188645
+    ],
+    "min_horizontal_shift_mm": 36.74768621638534,
+    "preload_only_peak_ratio": [
+      0.167533808697454,
+      0.3159516098052436
+    ],
+    "equilibrium": "FAIL"
+  },
+  "dynamics": "NOT_RUN",
+  "continuous_collision": "NOT_RUN",
+  "force_feedback": "NOT_RUN",
+  "lift": "NOT_RUN"
+}
