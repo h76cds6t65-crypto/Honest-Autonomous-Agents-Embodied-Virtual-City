@@ -14,14 +14,14 @@
   "verified_public_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "Pinch 01b. Same host, 2 scene increments + matching v0.6 package. 77 integer frames, 126 fractional samples, 137 two-sided contacts, 462 mesh matches. A frame 33 only for whole scene and clothing. Geometry PASS_WITH_SCOPE. Ideal two-point gravity equilibrium FAIL. Clothing FAIL. No lift. Prior dated fields retained.",
+  "last_verified_scope": "Tripod 01b. Two SHA-verified same-host restores from original v0.6 and incremental A then B. Each has 261 time samples and 1827 reverse mesh checks. B 139 three-point samples. A frame 51 full avatar. Vertical-only 12 mm ideal lift PASS_WITH_SCOPE. Clothing FAIL. Free rotation and slip NOT_RUN. Dated catalogs remain historical.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "在獨立副本讓中指托住杯把下緣，檢查三點接觸是否能提供反向力矩，再測力與滑移。保留原雙指路徑、格間穿入、過度和不足閉合對照。衣物線先檢查主袖多面共邊及荷葉邊分層約束。",
+  "next": "先在同一杯把與三指姿勢上加入可形變的指腹接觸面，讓杯子能自由偏轉和滑落，重跑 180、181、182 克及低摩擦對照。衣物線保留固定縫口，先建立兩層裁片的對應與靜止邊長，再測層間碰撞。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -137,7 +137,7 @@
     "baseline_restore": "RESTORE_VERIFIED",
     "baseline_scope": "2026-12-13 inventoried originals only. Both repositories required."
   },
-  "latest_verified_evidence_commit": "3eeab71e112741e2059729ddf8a9aa7c17b9d86e",
+  "latest_verified_evidence_commit": "9035491e00b21604898f965913bcc7735fcad316",
   "restart_test": {
     "engineering": "VERIFIED_OFFLINE",
     "scope": "Synthetic JavaScript records. All 295 cut positions, one omission and one count change at each of 294 slots. No new Blender samples.",
@@ -286,9 +286,9 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "在獨立副本讓中指托住杯把下緣，檢查三點接觸是否能提供反向力矩，再測力與滑移。保留原雙指路徑、格間穿入、過度和不足閉合對照。衣物線先檢查主袖多面共邊及荷葉邊分層約束。",
-    "arm_evidence": "validation/20261228-pinch/README.md",
-    "arm_commit": "3eeab71e112741e2059729ddf8a9aa7c17b9d86e",
+    "next": "先在同一杯把與三指姿勢上加入可形變的指腹接觸面，讓杯子能自由偏轉和滑落，重跑 180、181、182 克及低摩擦對照。衣物線保留固定縫口，先建立兩層裁片的對應與靜止邊長，再測層間碰撞。",
+    "arm_evidence": "validation/20261228-tripod/README.md",
+    "arm_commit": "9035491e00b21604898f965913bcc7735fcad316",
     "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
     "temporal_01": {
       "phase": 1,
@@ -475,7 +475,7 @@
       "forces": "NOT_RUN",
       "aggregate_sha256": "fc521d416a16fa314adb0bcf6390a302e570eb4d3f59a037392d9c20688a0e12"
     },
-    "active_arm_test": "pinch_01",
+    "active_arm_test": "tripod_01",
     "temporal_03": {
       "phase": 1,
       "scope": "R05 isolated integer coverage and skin geometry. Separate 91 to 92 offline correction, no adoption.",
@@ -825,6 +825,56 @@
       "new_organ_fit": "NOT_RUN",
       "new_art": "NOT_RUN",
       "cleanup": false
+    },
+    "tripod_01": {
+      "date": "2026-12-28",
+      "guide": "docs/RESEARCH_GUIDE.md",
+      "phase": 1,
+      "phase_complete": false,
+      "adopted": false,
+      "evidence": "validation/20261228-tripod/README.md",
+      "evidence_status": "VERIFIED_OFFLINE",
+      "geometry": "PASS_WITH_SCOPE",
+      "vertical": "PASS_WITH_SCOPE",
+      "clothing": "FAIL",
+      "baseline": "v0.6",
+      "parent": "pinch_01",
+      "blender": "5.2.3 LTS",
+      "fps": 30,
+      "tolerance_mm": 0.01,
+      "tracking_mm": 0.004,
+      "assumed_grams": 180,
+      "mu": 0.6,
+      "peak_mm": 12.000024795532227,
+      "animation": "offline baked vertical trajectory",
+      "replayed_each": [
+        "A",
+        "B"
+      ],
+      "matched_samples_each": 261,
+      "matched_meshes_each": 1827,
+      "three_point_samples_B": 139,
+      "lift": [
+        25,
+        49
+      ],
+      "hold": [
+        49,
+        54
+      ],
+      "lower": [
+        54,
+        78
+      ],
+      "release_end": 131,
+      "feedback_181g": "PASS_WITH_SCOPE",
+      "feedback_182g": "FAIL",
+      "free_rotation": "NOT_RUN",
+      "pressure": "NOT_RUN",
+      "continuous_collision": "NOT_RUN",
+      "whole_scene_frame_A": 51,
+      "restored": "RESTORE_VERIFIED",
+      "cross_host": false
     }
   },
   "previous_20261221_sleeve": {
@@ -1034,6 +1084,20 @@
     "next": "先核對杯把兩端 20 條開放邊與杯身的連接，再在獨立副本旋腕並調整拇指對掌、食指屈曲，測試相對兩側同時接觸、維持和退回。保留 15 mm 過衝反例，檢查拇指根部標記與手自交。服裝沿用第 25 格三組對照，評估局部拓撲和接縫約束。",
     "last_verified_scope": "Digit 01. Same host, preserved v0.6 source plus two remote increments, paired skin over 141 desk frames, five objects over 29 stationary cup frames, 82 avatar meshes and 44 sleeve counts at desk frame 25 only. Geometry PASS_WITH_SCOPE. Clothing FAIL. No grasp or lift. Prior dated evidence retained.",
     "latest_verified_evidence_commit": "71797b87043066822d5a1ce13448e20a72ef1dbb",
+    "read_first": [
+      "AGENTS.md",
+      "START_HERE.md",
+      "LATEST.json",
+      "WORK_IN_PROGRESS.md",
+      "RECOVERY_GUIDE.md",
+      "RESUME.md",
+      "docs/RESEARCH_GUIDE.md"
+    ]
+  },
+  "previous_pinch_01": {
+    "next": "在獨立副本讓中指托住杯把下緣，檢查三點接觸是否能提供反向力矩，再測力與滑移。保留原雙指路徑、格間穿入、過度和不足閉合對照。衣物線先檢查主袖多面共邊及荷葉邊分層約束。",
+    "last_verified_scope": "Pinch 01b. Same host, 2 scene increments + matching v0.6 package. 77 integer frames, 126 fractional samples, 137 two-sided contacts, 462 mesh matches. A frame 33 only for whole scene and clothing. Geometry PASS_WITH_SCOPE. Ideal two-point gravity equilibrium FAIL. Clothing FAIL. No lift. Prior dated fields retained.",
+    "latest_verified_evidence_commit": "3eeab71e112741e2059729ddf8a9aa7c17b9d86e",
     "read_first": [
       "AGENTS.md",
       "START_HERE.md",
