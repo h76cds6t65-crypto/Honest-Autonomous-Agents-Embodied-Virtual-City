@@ -14,14 +14,14 @@
   "verified_public_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "Touch 02. Bench shear response and feedback PASS_WITH_SCOPE. Same-host replay. Sensor-quality guard replayed only. No paired inner pad, physiology, resident, or free cup claim. Clothing FAIL. Historical receipts preserved.",
+  "last_verified_scope": "Touch 03. Two archived M skin generator patches on tripod B and bench braking PASS_WITH_SCOPE. Incomplete projection, missed slide windows, garment FAIL. Same host. No full-body, physiology, autonomous or free-cup claim.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "把資料品質檢查接進滑帶控制，在尚未觸發減速時切斷訊號，驗證失效、重新取得持壓基準及恢復。接著改變法向行程，測試接觸減弱會不會被誤認為滑動。先沿用同一塊食指，暫不加杯重。另查獨立 M 型內皮封存對右手的實際覆蓋與座標。",
+  "next": "先接續中指極輕壓滑動 middle_drag_trace。保留 5 個明確滑動時窗全漏判的原始結果。從局部應變分布建立接觸斑觀察，將短暫離開後再碰上與持續鬆手分開評分。以力學輸出獨立判分，禁止直接提供接觸旗標給判讀器。保留斷訊煞車與變壓對照。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -137,7 +137,7 @@
     "baseline_restore": "RESTORE_VERIFIED",
     "baseline_scope": "2026-12-13 inventoried originals only. Both repositories required."
   },
-  "latest_verified_evidence_commit": "007e92bb191f1b05b834a2b669c0a87ee232c2fa",
+  "latest_verified_evidence_commit": "2d74d6be2f7705c53fe855642413575cae4923fc",
   "restart_test": {
     "engineering": "VERIFIED_OFFLINE",
     "scope": "Synthetic JavaScript records. All 295 cut positions, one omission and one count change at each of 294 slots. No new Blender samples.",
@@ -286,9 +286,9 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "把資料品質檢查接進滑帶控制，在尚未觸發減速時切斷訊號，驗證失效、重新取得持壓基準及恢復。接著改變法向行程，測試接觸減弱會不會被誤認為滑動。先沿用同一塊食指，暫不加杯重。另查獨立 M 型內皮封存對右手的實際覆蓋與座標。",
-    "arm_evidence": "validation/20261228-shear/README.md",
-    "arm_commit": "007e92bb191f1b05b834a2b669c0a87ee232c2fa",
+    "next": "先接續中指極輕壓滑動 middle_drag_trace。保留 5 個明確滑動時窗全漏判的原始結果。從局部應變分布建立接觸斑觀察，將短暫離開後再碰上與持續鬆手分開評分。以力學輸出獨立判分，禁止直接提供接觸旗標給判讀器。保留斷訊煞車與變壓對照。",
+    "arm_evidence": "validation/20261228-inner/README.md",
+    "arm_commit": "2d74d6be2f7705c53fe855642413575cae4923fc",
     "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
     "temporal_01": {
       "phase": 1,
@@ -475,7 +475,7 @@
       "forces": "NOT_RUN",
       "aggregate_sha256": "fc521d416a16fa314adb0bcf6390a302e570eb4d3f59a037392d9c20688a0e12"
     },
-    "active_arm_test": "touch_02",
+    "active_arm_test": "touch_03",
     "temporal_03": {
       "phase": 1,
       "scope": "R05 isolated integer coverage and skin geometry. Separate 91 to 92 offline correction, no adoption.",
@@ -949,6 +949,41 @@
       "cross_host": false,
       "restored": "RESTORE_VERIFIED",
       "worktime_split": null
+    },
+    "touch_03": {
+      "date": "2026-12-28",
+      "guide": "docs/RESEARCH_GUIDE.md",
+      "phase": 1,
+      "phase_complete": false,
+      "adopted": false,
+      "evidence": "validation/20261228-inner/README.md",
+      "evidence_status": "VERIFIED_OFFLINE",
+      "bench_feedback": "PASS_WITH_SCOPE",
+      "clothing": "FAIL",
+      "baseline": "v0.6",
+      "parent": "touch_02",
+      "frame": 51,
+      "hz": 480,
+      "sites": [
+        "right_index",
+        "right_middle"
+      ],
+      "legacy_code": 1008,
+      "geometry": "archived M SDF on tripod B, two local domains only",
+      "material": "hypothetical",
+      "replays": 71,
+      "steps": 53880,
+      "guard_pairs": 8,
+      "release_challenges": 12,
+      "window_challenge": {
+        "slide": 51,
+        "primary": 10,
+        "advisory": 29
+      },
+      "next_counterexample": "middle_drag_trace",
+      "all_pressure_slip": "FAIL",
+      "code": "6e6525f221cb76c43b35fa53c8e264b62bf2c7e9",
+      "resident": "NOT_RUN"
     }
   },
   "previous_20261221_sleeve": {
@@ -1200,6 +1235,20 @@
     "next": "固定同一塊食指外表面，加入可控的切向位移與摩擦。以相同法向刺激比較靜壓、開始滑動及停止，檢查未受刺激的指位，切斷感測回饋做對照。先核實內皮在右手的覆蓋、方向與對應，不將假設內層寫回母模。",
     "last_verified_scope": "Touch 01. Same-host replay from tripod B frame 51 and the verified v0.6 channel map. Two local pads with assumed depth. Signal-only bench withdrawal PASS_WITH_SCOPE. No archived inner skin attachment, calibration, whole-body control, full cup, physiology or resident claim. Clothing FAIL. Prior catalogs are historical.",
     "latest_verified_evidence_commit": "3669ff6040ca5082e24f218e2f8087ec0ec6e015",
+    "read_first": [
+      "AGENTS.md",
+      "START_HERE.md",
+      "LATEST.json",
+      "WORK_IN_PROGRESS.md",
+      "RECOVERY_GUIDE.md",
+      "RESUME.md",
+      "docs/RESEARCH_GUIDE.md"
+    ]
+  },
+  "previous_touch_02": {
+    "next": "把資料品質檢查接進滑帶控制，在尚未觸發減速時切斷訊號，驗證失效、重新取得持壓基準及恢復。接著改變法向行程，測試接觸減弱會不會被誤認為滑動。先沿用同一塊食指，暫不加杯重。另查獨立 M 型內皮封存對右手的實際覆蓋與座標。",
+    "last_verified_scope": "Touch 02. Bench shear response and feedback PASS_WITH_SCOPE. Same-host replay. Sensor-quality guard replayed only. No paired inner pad, physiology, resident, or free cup claim. Clothing FAIL. Historical receipts preserved.",
+    "latest_verified_evidence_commit": "007e92bb191f1b05b834a2b669c0a87ee232c2fa",
     "read_first": [
       "AGENTS.md",
       "START_HERE.md",
