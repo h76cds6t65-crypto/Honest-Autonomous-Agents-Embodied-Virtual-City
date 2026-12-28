@@ -14,14 +14,14 @@
   "verified_public_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "Touch 04. Local field and area PASS_WITH_SCOPE, intact dropout regression. Frictionless and garments FAIL. New detector read-only. Same host.",
+  "last_verified_scope": "Touch 05. Local transfer and guided response PASS_WITH_SCOPE. Frictionless and garments FAIL. No free cup. Same host.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "保留 index_new_firm_pad 的 189 個持壓判輕觸取樣。優先用獨立按壓校準材料響應，先固定判法再測未見硬度。維持 10 µN 分級及原滑動判分標準，回歸中指暫離、低摩擦、空載與雜訊。對訊號不可區分的零摩擦情況保留未知，另評估相對運動線索，禁止直接輸入力學答案。",
+  "next": "先重現低摩擦與退讓後位移增加的兩組反例。沿用相同外力、試件與故障時序，另加獨立相對位移觀測，對照只有應變、加入第二訊號、第二訊號中斷或衝突。禁止把模擬器滑移真值直接交給控制器。一起判讀滑移、超壓和故障後受力。零摩擦保持未決。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -137,7 +137,7 @@
     "baseline_restore": "RESTORE_VERIFIED",
     "baseline_scope": "2026-12-13 inventoried originals only. Both repositories required."
   },
-  "latest_verified_evidence_commit": "1c75c35ab7a89603487ac20883478fae66ee8e4b",
+  "latest_verified_evidence_commit": "01d062d359b134ac554890af31aa1a934197fac9",
   "restart_test": {
     "engineering": "VERIFIED_OFFLINE",
     "scope": "Synthetic JavaScript records. All 295 cut positions, one omission and one count change at each of 294 slots. No new Blender samples.",
@@ -286,9 +286,9 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "保留 index_new_firm_pad 的 189 個持壓判輕觸取樣。優先用獨立按壓校準材料響應，先固定判法再測未見硬度。維持 10 µN 分級及原滑動判分標準，回歸中指暫離、低摩擦、空載與雜訊。對訊號不可區分的零摩擦情況保留未知，另評估相對運動線索，禁止直接輸入力學答案。",
-    "arm_evidence": "validation/20261229-field/README.md",
-    "arm_commit": "1c75c35ab7a89603487ac20883478fae66ee8e4b",
+    "next": "先重現低摩擦與退讓後位移增加的兩組反例。沿用相同外力、試件與故障時序，另加獨立相對位移觀測，對照只有應變、加入第二訊號、第二訊號中斷或衝突。禁止把模擬器滑移真值直接交給控制器。一起判讀滑移、超壓和故障後受力。零摩擦保持未決。",
+    "arm_evidence": "validation/20261229-material/README.md",
+    "arm_commit": "01d062d359b134ac554890af31aa1a934197fac9",
     "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
     "temporal_01": {
       "phase": 1,
@@ -475,7 +475,7 @@
       "forces": "NOT_RUN",
       "aggregate_sha256": "fc521d416a16fa314adb0bcf6390a302e570eb4d3f59a037392d9c20688a0e12"
     },
-    "active_arm_test": "touch_04",
+    "active_arm_test": "touch_05",
     "temporal_03": {
       "phase": 1,
       "scope": "R05 isolated integer coverage and skin geometry. Separate 91 to 92 offline correction, no adoption.",
@@ -1012,6 +1012,40 @@
       "resident": "NOT_RUN",
       "active_control": "NOT_RUN",
       "next_counterexample": "index_new_firm_pad"
+    },
+    "touch_05": {
+      "date": "2026-12-29",
+      "guide": "docs/RESEARCH_GUIDE.md",
+      "phase": 1,
+      "phase_complete": false,
+      "adopted": false,
+      "evidence": "validation/20261229-material/README.md",
+      "parent": "touch_04",
+      "evidence_status": "VERIFIED_OFFLINE",
+      "local": "PASS_WITH_SCOPE",
+      "baseline": "v0.6",
+      "frame": 51,
+      "hz": 480,
+      "sites": [
+        "right_index",
+        "right_middle"
+      ],
+      "frozen": "4f2799275a33fc02ca1372f37a3060b609bac55a",
+      "held": 72,
+      "wrong": [
+        1474,
+        28
+      ],
+      "guided": 25,
+      "frictionless": "FAIL",
+      "clothing": "FAIL",
+      "resident": "NOT_RUN",
+      "active_control": "offline guided fixture only",
+      "free_cup": "NOT_RUN",
+      "next_counterexample": [
+        "low",
+        "drop"
+      ]
     }
   },
   "previous_20261221_sleeve": {
@@ -1291,6 +1325,20 @@
     "next": "先接續中指極輕壓滑動 middle_drag_trace。保留 5 個明確滑動時窗全漏判的原始結果。從局部應變分布建立接觸斑觀察，將短暫離開後再碰上與持續鬆手分開評分。以力學輸出獨立判分，禁止直接提供接觸旗標給判讀器。保留斷訊煞車與變壓對照。",
     "last_verified_scope": "Touch 03. Two archived M skin generator patches on tripod B and bench braking PASS_WITH_SCOPE. Incomplete projection, missed slide windows, garment FAIL. Same host. No full-body, physiology, autonomous or free-cup claim.",
     "latest_verified_evidence_commit": "2d74d6be2f7705c53fe855642413575cae4923fc",
+    "read_first": [
+      "AGENTS.md",
+      "START_HERE.md",
+      "LATEST.json",
+      "WORK_IN_PROGRESS.md",
+      "RECOVERY_GUIDE.md",
+      "RESUME.md",
+      "docs/RESEARCH_GUIDE.md"
+    ]
+  },
+  "previous_touch_04": {
+    "next": "保留 index_new_firm_pad 的 189 個持壓判輕觸取樣。優先用獨立按壓校準材料響應，先固定判法再測未見硬度。維持 10 µN 分級及原滑動判分標準，回歸中指暫離、低摩擦、空載與雜訊。對訊號不可區分的零摩擦情況保留未知，另評估相對運動線索，禁止直接輸入力學答案。",
+    "last_verified_scope": "Touch 04. Local field and area PASS_WITH_SCOPE, intact dropout regression. Frictionless and garments FAIL. New detector read-only. Same host.",
+    "latest_verified_evidence_commit": "1c75c35ab7a89603487ac20883478fae66ee8e4b",
     "read_first": [
       "AGENTS.md",
       "START_HERE.md",
