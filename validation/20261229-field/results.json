@@ -1,0 +1,1186 @@
+{
+ "active_control": "NOT_RUN",
+ "bench_max": {
+  "max_cone_error_N": 4.235164736271502e-22,
+  "max_energy_excess_J": 0.0,
+  "max_error_m": 9.999714205006887e-15
+ },
+ "blank_noise": {
+  "1e-06": {
+   "active": 3601,
+   "coupled": [
+    129,
+    0,
+    0
+   ],
+   "false": [
+    1701,
+    0
+   ],
+   "missed": [
+    8,
+    241
+   ],
+   "mixed": [
+    38,
+    1,
+    1
+   ],
+   "runs": 10,
+   "slide": [
+    33,
+    17,
+    17
+   ]
+  },
+  "1e-07": {
+   "active": 3601,
+   "coupled": [
+    129,
+    0,
+    0
+   ],
+   "false": [
+    1234,
+    0
+   ],
+   "missed": [
+    1,
+    8
+   ],
+   "mixed": [
+    38,
+    1,
+    1
+   ],
+   "runs": 10,
+   "slide": [
+    33,
+    19,
+    19
+   ]
+  },
+  "1e-08": {
+   "active": 3601,
+   "coupled": [
+    129,
+    0,
+    0
+   ],
+   "false": [
+    0,
+    0
+   ],
+   "missed": [
+    0,
+    1
+   ],
+   "mixed": [
+    38,
+    1,
+    1
+   ],
+   "runs": 10,
+   "slide": [
+    33,
+    30,
+    30
+   ]
+  }
+ },
+ "clothing": "FAIL",
+ "date": "2026-12-29",
+ "events": {
+  "index_new_long_gap": {
+   "events": [
+    [
+     51,
+     "ONSET"
+    ],
+    [
+     308,
+     "RELEASE"
+    ],
+    [
+     347,
+     "ONSET"
+    ],
+    [
+     569,
+     "RELEASE"
+    ]
+   ],
+   "reference": [
+    [
+     1,
+     "AIR"
+    ],
+    [
+     51,
+     "LIGHT"
+    ],
+    [
+     99,
+     "PRESS"
+    ],
+    [
+     122,
+     "HOLD"
+    ],
+    [
+     253,
+     "LIGHT"
+    ],
+    [
+     261,
+     "GAP"
+    ],
+    [
+     308,
+     "RELEASED"
+    ],
+    [
+     347,
+     "LIGHT"
+    ],
+    [
+     358,
+     "PRESS"
+    ],
+    [
+     381,
+     "HOLD"
+    ],
+    [
+     497,
+     "LIGHT"
+    ],
+    [
+     522,
+     "GAP"
+    ],
+    [
+     569,
+     "RELEASED"
+    ]
+   ],
+   "slide": {
+    "count": 0,
+    "hits": 0,
+    "prev": null,
+    "watch": null
+   },
+   "wrong_load": 0
+  },
+  "index_new_short_gap": {
+   "events": [
+    [
+     51,
+     "ONSET"
+    ],
+    [
+     292,
+     "RECONTACT"
+    ],
+    [
+     569,
+     "RELEASE"
+    ]
+   ],
+   "reference": [
+    [
+     1,
+     "AIR"
+    ],
+    [
+     51,
+     "LIGHT"
+    ],
+    [
+     99,
+     "PRESS"
+    ],
+    [
+     122,
+     "HOLD"
+    ],
+    [
+     253,
+     "LIGHT"
+    ],
+    [
+     261,
+     "GAP"
+    ],
+    [
+     292,
+     "LIGHT"
+    ],
+    [
+     303,
+     "PRESS"
+    ],
+    [
+     326,
+     "HOLD"
+    ],
+    [
+     497,
+     "LIGHT"
+    ],
+    [
+     522,
+     "GAP"
+    ],
+    [
+     569,
+     "RELEASED"
+    ]
+   ],
+   "slide": {
+    "count": 0,
+    "hits": 0,
+    "prev": null,
+    "watch": null
+   },
+   "wrong_load": 0
+  },
+  "middle_drag_trace": {
+   "events": [
+    [
+     67,
+     "ONSET"
+    ],
+    [
+     336,
+     "RECONTACT"
+    ],
+    [
+     541,
+     "RELEASE"
+    ]
+   ],
+   "reference": [
+    [
+     1,
+     "AIR"
+    ],
+    [
+     67,
+     "LIGHT"
+    ],
+    [
+     92,
+     "PRESS"
+    ],
+    [
+     115,
+     "HOLD"
+    ],
+    [
+     280,
+     "LIGHT"
+    ],
+    [
+     307,
+     "GAP"
+    ],
+    [
+     336,
+     "LIGHT"
+    ],
+    [
+     494,
+     "GAP"
+    ],
+    [
+     541,
+     "RELEASED"
+    ]
+   ],
+   "slide": {
+    "count": 5,
+    "hits": 5,
+    "prev": 0,
+    "watch": 0
+   },
+   "wrong_load": 0
+  },
+  "middle_new_long_gap": {
+   "events": [
+    [
+     52,
+     "ONSET"
+    ],
+    [
+     307,
+     "RELEASE"
+    ],
+    [
+     348,
+     "ONSET"
+    ],
+    [
+     567,
+     "RELEASE"
+    ]
+   ],
+   "reference": [
+    [
+     1,
+     "AIR"
+    ],
+    [
+     52,
+     "LIGHT"
+    ],
+    [
+     80,
+     "PRESS"
+    ],
+    [
+     103,
+     "HOLD"
+    ],
+    [
+     255,
+     "LIGHT"
+    ],
+    [
+     260,
+     "GAP"
+    ],
+    [
+     307,
+     "RELEASED"
+    ],
+    [
+     348,
+     "LIGHT"
+    ],
+    [
+     354,
+     "PRESS"
+    ],
+    [
+     377,
+     "HOLD"
+    ],
+    [
+     505,
+     "LIGHT"
+    ],
+    [
+     520,
+     "GAP"
+    ],
+    [
+     567,
+     "RELEASED"
+    ]
+   ],
+   "slide": {
+    "count": 0,
+    "hits": 0,
+    "prev": null,
+    "watch": null
+   },
+   "wrong_load": 0
+  },
+  "middle_new_short_gap": {
+   "events": [
+    [
+     52,
+     "ONSET"
+    ],
+    [
+     293,
+     "RECONTACT"
+    ],
+    [
+     567,
+     "RELEASE"
+    ]
+   ],
+   "reference": [
+    [
+     1,
+     "AIR"
+    ],
+    [
+     52,
+     "LIGHT"
+    ],
+    [
+     80,
+     "PRESS"
+    ],
+    [
+     103,
+     "HOLD"
+    ],
+    [
+     255,
+     "LIGHT"
+    ],
+    [
+     260,
+     "GAP"
+    ],
+    [
+     293,
+     "LIGHT"
+    ],
+    [
+     299,
+     "PRESS"
+    ],
+    [
+     322,
+     "HOLD"
+    ],
+    [
+     505,
+     "LIGHT"
+    ],
+    [
+     520,
+     "GAP"
+    ],
+    [
+     567,
+     "RELEASED"
+    ]
+   ],
+   "slide": {
+    "count": 0,
+    "hits": 0,
+    "prev": null,
+    "watch": null
+   },
+   "wrong_load": 0
+  }
+ },
+ "firm_index": {
+  "AIR/AIR": 50,
+  "GAP/GAP": 47,
+  "HOLD/HOLD": 173,
+  "HOLD/LIGHT": 189,
+  "HOLD/PRESS": 3,
+  "LIGHT/LIGHT": 82,
+  "PRESS/LIGHT": 3,
+  "PRESS/PRESS": 20,
+  "RELEASED/RELEASED": 153
+ },
+ "frictionless": "FAIL",
+ "history": {
+  "active": 17918,
+  "area_mae_mm2": 0.0011314753706608708,
+  "coupled": {
+   "count": 652,
+   "hits": 0,
+   "prev": 0,
+   "watch": 0
+  },
+  "false_release": 0,
+  "index": {
+   "active": 9018,
+   "area_mae_mm2": 0.0003319064288773825,
+   "coupled": {
+    "count": 327,
+    "hits": 0,
+    "prev": 0,
+    "watch": 0
+   },
+   "false_release": 0,
+   "loaded_quiet": {
+    "count": 248,
+    "hits": 0,
+    "prev": 0,
+    "watch": 0
+   },
+   "matches_by_state": {
+    "AIR": [
+     1495,
+     1495
+    ],
+    "GAP": [
+     1081,
+     1081
+    ],
+    "HOLD": [
+     5290,
+     5290
+    ],
+    "LIGHT": [
+     3199,
+     3199
+    ],
+    "PRESS": [
+     529,
+     529
+    ],
+    "RELEASED": [
+     4966,
+     4966
+    ]
+   },
+   "mixed": {
+    "count": 61,
+    "hits": 0,
+    "prev": 1,
+    "watch": 2
+   },
+   "overlap": 9018,
+   "positive": 9018,
+   "scalar_mae_mm2": 0.0002548529086363298,
+   "slide": {
+    "count": 72,
+    "hits": 70,
+    "prev": 23,
+    "watch": 46
+   },
+   "ticks": 16560,
+   "trials": 23,
+   "wrong_load": 0
+  },
+  "loaded_quiet": {
+   "count": 495,
+   "hits": 0,
+   "prev": 0,
+   "watch": 0
+  },
+  "matches_by_state": {
+   "AIR": [
+    3013,
+    3013
+   ],
+   "GAP": [
+    2218,
+    2217
+   ],
+   "HOLD": [
+    11519,
+    11519
+   ],
+   "LIGHT": [
+    5341,
+    5340
+   ],
+   "PRESS": [
+    1058,
+    1058
+   ],
+   "RELEASED": [
+    9971,
+    9971
+   ]
+  },
+  "middle": {
+   "active": 8900,
+   "area_mae_mm2": 0.0019416453388635107,
+   "coupled": {
+    "count": 325,
+    "hits": 0,
+    "prev": 0,
+    "watch": 0
+   },
+   "false_release": 0,
+   "loaded_quiet": {
+    "count": 247,
+    "hits": 0,
+    "prev": 0,
+    "watch": 0
+   },
+   "matches_by_state": {
+    "AIR": [
+     1518,
+     1518
+    ],
+    "GAP": [
+     1137,
+     1136
+    ],
+    "HOLD": [
+     6229,
+     6229
+    ],
+    "LIGHT": [
+     2142,
+     2141
+    ],
+    "PRESS": [
+     529,
+     529
+    ],
+    "RELEASED": [
+     5005,
+     5005
+    ]
+   },
+   "mixed": {
+    "count": 66,
+    "hits": 0,
+    "prev": 2,
+    "watch": 1
+   },
+   "overlap": 8899,
+   "positive": 8899,
+   "scalar_mae_mm2": 0.0028766091308081083,
+   "slide": {
+    "count": 69,
+    "hits": 67,
+    "prev": 24,
+    "watch": 39
+   },
+   "ticks": 16560,
+   "trials": 23,
+   "wrong_load": 2
+  },
+  "mixed": {
+   "count": 127,
+   "hits": 0,
+   "prev": 3,
+   "watch": 3
+  },
+  "overlap": 17917,
+  "positive": 17917,
+  "scalar_mae_mm2": 0.0015570981579570591,
+  "slide": {
+   "count": 141,
+   "hits": 137,
+   "prev": 47,
+   "watch": 85
+  },
+  "ticks": 33120,
+  "trials": 46,
+  "wrong_load": 2
+ },
+ "local": "PASS_WITH_SCOPE",
+ "new30": {
+  "active": 12312,
+  "area_mae_mm2": 0.003273609843220594,
+  "coupled": {
+   "count": 310,
+   "hits": 0
+  },
+  "false_release": 0,
+  "index": {
+   "active": 6176,
+   "area_mae_mm2": 0.0007591764087578148,
+   "coupled": {
+    "count": 161,
+    "hits": 0
+   },
+   "false_release": 0,
+   "loaded_quiet": {
+    "count": 117,
+    "hits": 0
+   },
+   "matches_by_state": {
+    "AIR": [
+     1439,
+     1439
+    ],
+    "GAP": [
+     736,
+     736
+    ],
+    "HOLD": [
+     3138,
+     2946
+    ],
+    "LIGHT": [
+     2679,
+     2672
+    ],
+    "PRESS": [
+     359,
+     354
+    ],
+    "RELEASED": [
+     2449,
+     2449
+    ]
+   },
+   "mixed": {
+    "count": 51,
+    "hits": 1
+   },
+   "overlap": 6176,
+   "positive": 6176,
+   "scalar_mae_mm2": 0.0008335767592877125,
+   "slide": {
+    "count": 88,
+    "hits": 57
+   },
+   "ticks": 10800,
+   "trials": 15,
+   "wrong_load": 204
+  },
+  "loaded_quiet": {
+   "count": 221,
+   "hits": 0
+  },
+  "matches_by_state": {
+   "AIR": [
+    2893,
+    2893
+   ],
+   "GAP": [
+    1474,
+    1474
+   ],
+   "HOLD": [
+    7472,
+    7278
+   ],
+   "LIGHT": [
+    4136,
+    4126
+   ],
+   "PRESS": [
+    704,
+    697
+   ],
+   "RELEASED": [
+    4921,
+    4921
+   ]
+  },
+  "middle": {
+   "active": 6136,
+   "area_mae_mm2": 0.005804434629928894,
+   "coupled": {
+    "count": 149,
+    "hits": 0
+   },
+   "false_release": 0,
+   "loaded_quiet": {
+    "count": 104,
+    "hits": 0
+   },
+   "matches_by_state": {
+    "AIR": [
+     1454,
+     1454
+    ],
+    "GAP": [
+     738,
+     738
+    ],
+    "HOLD": [
+     4334,
+     4332
+    ],
+    "LIGHT": [
+     1457,
+     1454
+    ],
+    "PRESS": [
+     345,
+     343
+    ],
+    "RELEASED": [
+     2472,
+     2472
+    ]
+   },
+   "mixed": {
+    "count": 64,
+    "hits": 2
+   },
+   "overlap": 6136,
+   "positive": 6136,
+   "scalar_mae_mm2": 0.007054868961345928,
+   "slide": {
+    "count": 87,
+    "hits": 55
+   },
+   "ticks": 10800,
+   "trials": 15,
+   "wrong_load": 7
+  },
+  "mixed": {
+   "count": 115,
+   "hits": 3
+  },
+  "overlap": 12312,
+  "positive": 12312,
+  "scalar_mae_mm2": 0.003934116797610423,
+  "slide": {
+   "count": 175,
+   "hits": 112
+  },
+  "ticks": 21600,
+  "trials": 30,
+  "wrong_load": 211
+ },
+ "phase_complete": false,
+ "physiology": "NOT_RUN",
+ "prior16": {
+  "active": 6343,
+  "area_mae_mm2": 0.0012394440321619215,
+  "coupled": {
+   "count": 215,
+   "hits": 0,
+   "prev": 0,
+   "watch": 0
+  },
+  "false_release": 0,
+  "index": {
+   "active": 3181,
+   "area_mae_mm2": 0.0003183448784801425,
+   "coupled": {
+    "count": 103,
+    "hits": 0,
+    "prev": 0,
+    "watch": 0
+   },
+   "false_release": 0,
+   "loaded_quiet": {
+    "count": 78,
+    "hits": 0,
+    "prev": 0,
+    "watch": 0
+   },
+   "matches_by_state": {
+    "AIR": [
+     520,
+     520
+    ],
+    "GAP": [
+     376,
+     376
+    ],
+    "HOLD": [
+     1634,
+     1634
+    ],
+    "LIGHT": [
+     1363,
+     1363
+    ],
+    "PRESS": [
+     184,
+     184
+    ],
+    "RELEASED": [
+     1683,
+     1683
+    ]
+   },
+   "mixed": {
+    "count": 32,
+    "hits": 0,
+    "prev": 0,
+    "watch": 0
+   },
+   "overlap": 3181,
+   "positive": 3181,
+   "scalar_mae_mm2": 0.00024994009534521613,
+   "slide": {
+    "count": 25,
+    "hits": 24,
+    "prev": 3,
+    "watch": 15
+   },
+   "ticks": 5760,
+   "trials": 8,
+   "wrong_load": 0
+  },
+  "loaded_quiet": {
+   "count": 166,
+   "hits": 0,
+   "prev": 0,
+   "watch": 0
+  },
+  "matches_by_state": {
+   "AIR": [
+    1048,
+    1048
+   ],
+   "GAP": [
+    752,
+    752
+   ],
+   "HOLD": [
+    3829,
+    3829
+   ],
+   "LIGHT": [
+    2146,
+    2146
+   ],
+   "PRESS": [
+    368,
+    368
+   ],
+   "RELEASED": [
+    3377,
+    3377
+   ]
+  },
+  "middle": {
+   "active": 3162,
+   "area_mae_mm2": 0.002166077937241535,
+   "coupled": {
+    "count": 112,
+    "hits": 0,
+    "prev": 0,
+    "watch": 0
+   },
+   "false_release": 0,
+   "loaded_quiet": {
+    "count": 88,
+    "hits": 0,
+    "prev": 0,
+    "watch": 0
+   },
+   "matches_by_state": {
+    "AIR": [
+     528,
+     528
+    ],
+    "GAP": [
+     376,
+     376
+    ],
+    "HOLD": [
+     2195,
+     2195
+    ],
+    "LIGHT": [
+     783,
+     783
+    ],
+    "PRESS": [
+     184,
+     184
+    ],
+    "RELEASED": [
+     1694,
+     1694
+    ]
+   },
+   "mixed": {
+    "count": 22,
+    "hits": 0,
+    "prev": 0,
+    "watch": 0
+   },
+   "overlap": 3162,
+   "positive": 3162,
+   "scalar_mae_mm2": 0.0025252602817737654,
+   "slide": {
+    "count": 26,
+    "hits": 25,
+    "prev": 7,
+    "watch": 14
+   },
+   "ticks": 5760,
+   "trials": 8,
+   "wrong_load": 0
+  },
+  "mixed": {
+   "count": 54,
+   "hits": 0,
+   "prev": 0,
+   "watch": 0
+  },
+  "overlap": 6343,
+  "positive": 6343,
+  "scalar_mae_mm2": 0.0013841924096266401,
+  "slide": {
+   "count": 51,
+   "hits": 49,
+   "prev": 10,
+   "watch": 29
+  },
+  "ticks": 11520,
+  "trials": 16,
+  "wrong_load": 0
+ },
+ "quality": {
+  "blind12": {
+   "active": 5605,
+   "coupled": [
+    95,
+    0,
+    0
+   ],
+   "false": [
+    0,
+    0
+   ],
+   "missed": [
+    0,
+    0
+   ],
+   "mixed": [
+    97,
+    2,
+    2
+   ],
+   "runs": 12,
+   "slide": [
+    48,
+    12,
+    45
+   ]
+  },
+  "frictionless": {
+   "active": 936,
+   "coupled": [
+    0,
+    0,
+    0
+   ],
+   "false": [
+    0,
+    0
+   ],
+   "missed": [
+    0,
+    0
+   ],
+   "mixed": [
+    0,
+    0,
+    0
+   ],
+   "runs": 2,
+   "slide": [
+    40,
+    0,
+    0
+   ]
+  },
+  "low": {
+   "active": 936,
+   "coupled": [
+    1,
+    0,
+    0
+   ],
+   "false": [
+    0,
+    0
+   ],
+   "missed": [
+    0,
+    0
+   ],
+   "mixed": [
+    18,
+    0,
+    0
+   ],
+   "runs": 2,
+   "slide": [
+    21,
+    0,
+    19
+   ]
+  },
+  "new30": {
+   "active": 12312,
+   "coupled": [
+    310,
+    0,
+    0
+   ],
+   "false": [
+    0,
+    0
+   ],
+   "missed": [
+    0,
+    0
+   ],
+   "mixed": [
+    115,
+    3,
+    3
+   ],
+   "runs": 30,
+   "slide": [
+    175,
+    112,
+    131
+   ]
+  },
+  "old": {
+   "active": 17918,
+   "coupled": [
+    652,
+    0,
+    0
+   ],
+   "false": [
+    0,
+    0
+   ],
+   "missed": [
+    1,
+    1
+   ],
+   "mixed": [
+    127,
+    0,
+    0
+   ],
+   "runs": 46,
+   "slide": [
+    141,
+    137,
+    137
+   ]
+  },
+  "weak4": {
+   "active": 1877,
+   "coupled": [
+    12,
+    0,
+    0
+   ],
+   "false": [
+    0,
+    0
+   ],
+   "missed": [
+    0,
+    0
+   ],
+   "mixed": [
+    32,
+    0,
+    0
+   ],
+   "runs": 4,
+   "slide": [
+    36,
+    0,
+    33
+   ]
+  }
+ },
+ "resident": "NOT_RUN",
+ "status": "VERIFIED_OFFLINE",
+ "zero": {
+  "index": {
+   "identical": true,
+   "slip_mm": [
+    0.005121068867625882,
+    0.13397438320353508
+   ]
+  },
+  "middle": {
+   "identical": true,
+   "slip_mm": [
+    0.00703340276727968,
+    0.13896615318971525
+   ]
+  }
+ }
+}
