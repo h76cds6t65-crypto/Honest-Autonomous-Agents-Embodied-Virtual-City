@@ -58,7 +58,8 @@ class Strip(AreaPad):
         p,f=self.p,self.f
         # Backward Euler, simultaneous normal/shear iteration with cross compliance.
         # Store traction (equivalently spring extension), not the absolute belt coordinate.
-        for it in range(100):
+        relax=getattr(self,"relaxation",1.)
+        for it in range(100 if relax==1. else 250):
             u=free-self.response@(H.T@p)+self.R@(H.T@f)
             overlap=H@u[self.q]-self.local_gap+d
             pn=np.maximum(0.,overlap/self.soft)
@@ -67,7 +68,8 @@ class Strip(AreaPad):
             fn=np.clip(trial/self.shear_soft,-self.mu*pn,self.mu*pn)
             err=float(max(np.max(abs(pn-p)*self.soft),np.max(abs(fn-f)*self.shear_soft)))
             if err<=1.e-14:break
-            p,f=pn,fn
+            if relax==1.:p,f=pn,fn
+            else:p,f=p+relax*(pn-p),f+relax*(fn-f)
         else:raise RuntimeError('coupled contact did not converge')
         if not np.isfinite(u).all():raise RuntimeError('nonfinite displacement')
         nodes,w,g=self.rest
