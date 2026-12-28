@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-28",
+  "evidence": "VERIFIED_OFFLINE",
+  "geometry": "PASS_WITH_SCOPE",
+  "phase_one_complete": false,
+  "adopted": false,
+  "physical_grasp": "NOT_RUN",
+  "continuous_collision": "NOT_RUN",
+  "blender": "5.2.3 LTS",
+  "fps": 30,
+  "contact_tolerance_mm": 0.01,
+  "added_deform_bones": 14,
+  "desk": {
+    "matched_frames": 141,
+    "arm_control_frames": 49,
+    "index_min_mm_at_11_25_39": [
+      22.642552852630615,
+      0.00286102294921875,
+      22.642135620117188
+    ],
+    "control_index_min_mm_at_25": 22.642076015472412,
+    "wide_others_max_mm_first49": [
+      0.0010460572704544212,
+      0.0010115243642614567,
+      0.0010115243642614567,
+      0.0010115243642614567
+    ],
+    "index_slide_mm": 39.999961853027344,
+    "index_slide_triangle_mm2": [
+      0.5063022285867191,
+      0.5066885364612972
+    ],
+    "index_slide_vertex_mm": [
+      0.00286102294921875,
+      0.0034570693969726562
+    ],
+    "tip_spans": [
+      [
+        [
+          18,
+          32
+        ],
+        [
+          64,
+          67
+        ],
+        [
+          124,
+          127
+        ]
+      ],
+      [
+        [
+          76,
+          79
+        ],
+        [
+          124,
+          127
+        ]
+      ],
+      [
+        [
+          88,
+          91
+        ],
+        [
+          124,
+          127
+        ]
+      ],
+      [
+        [
+          100,
+          103
+        ],
+        [
+          124,
+          127
+        ]
+      ],
+      [
+        [
+          112,
+          115
+        ],
+        [
+          124,
+          127
+        ]
+      ]
+    ],
+    "palm_spans": [
+      [
+        11,
+        39
+      ],
+      [
+        59,
+        131
+      ]
+    ],
+    "distal_min_contact_triangle_mm2": [
+      0.5063022285867191,
+      0.3634553991105349,
+      0.5467906021294766,
+      0.41207658796338364,
+      1.0302438795406488
+    ],
+    "inactive_distal_max_mm": 0.0010460572704544212,
+    "four_other_max_mm_first49": 0.0010460572704544212,
+    "index_return_error_f39_mm": 0.0009702933189928356,
+    "wrist_head_max_mm": 0.0,
+    "palm_patch_max_mm": 0.0,
+    "palm_label_max_mm_first49": 0.0009848303581391756,
+    "palm_label_max_mm": 2.660605801448145,
+    "palm_label_count": 3678,
+    "max_above_tolerance_in_thumb_zone": 501,
+    "palm_excluding_thumb_max_mm": 0.00048054800917497574,
+    "body_slab_triangles": 0,
+    "inter_distal_pairs": 0,
+    "hand_cup_pairs": 0,
+    "hand_local_self_pairs": [
+      1760,
+      1770
+    ],
+    "baseline_local_self_pairs": [
+      1762,
+      1768
+    ],
+    "surface_labels": [
+      8,
+      8,
+      8,
+      10,
+      10
+    ]
+  },
+  "frame25": {
+    "avatar_meshes": 82,
+    "slab_triangles": 0,
+    "clothing": "FAIL",
+    "matched_sleeve_counts": 44,
+    "counts": {
+      "body": 212,
+      "self": 47670,
+      "between": 5968
+    }
+  },
+  "cup": {
+    "frames": 29,
+    "matched_mesh_samples": 145,
+    "travel_mm": 10.937808752059937,
+    "thumb_near": [
+      [
+        11,
+        19
+      ]
+    ],
+    "thumb_gap_mm_at_1_15_29": [
+      10.470892836243367,
+      0.004183922686880421,
+      10.470892836243367
+    ],
+    "other_fingers_min_mm": [
+      49.37654317684636,
+      72.49866429487861,
+      93.42225508771892,
+      111.79898958110343
+    ],
+    "body_slab_triangles": 0,
+    "hand_cup_pairs": 0,
+    "handle_boundary_edges": 20,
+    "excess_travel_mm": 15.0,
+    "excess_crossings": 162
+  }
+}
