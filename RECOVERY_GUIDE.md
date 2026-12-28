@@ -1,5 +1,19 @@
 # 在沒有前一段聊天的情況下恢復
 
+## 2026-12-29　第一階段 · 指腹局部應變、接觸面積與短暫離開
+
+[觸覺驗收](validation/20261229-field/README.md) · [程式](research/touch/field_watch.py) · [結果](validation/20261229-field/results.json) · [調度指引](docs/RESEARCH_GUIDE.md)
+
+觸覺 04 將食指與中指各分成兩層 8 × 8 區域，從壓縮與剪切應變估算接觸面積。中指極輕壓時短暫離開 60.4 ms 後重新接觸，原先漏掉的 5 個滑動時窗均辨識。歷史追加組從 10 / 51 提高至 49 / 51。另測 30 條新條件，主判讀 112 / 175，加入品質提示 131 / 175。再留 12 條新條件，主判讀 12 / 48，加入提示 45 / 48。
+
+局部離線試件 VERIFIED_OFFLINE，判讀 PASS_WITH_SCOPE。零摩擦 40 個滑動時窗全漏，兩指靜止與移動的無微動對照應變分別完全相同。強雜訊下減少懸空誤報會增加漏觸。新判讀未接管控制，原斷訊煞車保持。沒有驗證人體感覺或自主抓杯。衣物 FAIL，第一階段仍未完成，保留 P-02。
+
+**下一步**　保留 index_new_firm_pad 的 189 個持壓判輕觸取樣。優先用獨立按壓校準材料響應，先固定判法再測未見硬度。維持 10 µN 分級及原滑動判分標準，回歸中指暫離、低摩擦、空載與雜訊。對訊號不可區分的零摩擦情況保留未知，另評估相對運動線索，禁止直接輸入力學答案。
+
+公開驗收提交 `1c75c35ab7a89603487ac20883478fae66ee8e4b`。從倉庫根目錄執行 `python3 -B research/touch/check_field.py`、`python3 -B research/touch/check_quality.py` 和 `python3 -B validation/20261229-field/verify.py`。模型與時序保持私人，已同機還原，未跨主機驗證。
+
+以下保留前一批的狀態及待辦。
+
 ## 2026-12-28　第一階段 · 內外皮接合、斷訊與變壓辨識
 
 [觸覺試驗](validation/20261228-inner/README.md) · [程式](research/touch/drive.py) · [結果](validation/20261228-inner/results.json) · [調度指引](docs/RESEARCH_GUIDE.md)
