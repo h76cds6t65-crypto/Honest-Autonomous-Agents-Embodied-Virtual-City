@@ -14,14 +14,14 @@
   "verified_public_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "Touch 01. Same-host replay from tripod B frame 51 and the verified v0.6 channel map. Two local pads with assumed depth. Signal-only bench withdrawal PASS_WITH_SCOPE. No archived inner skin attachment, calibration, whole-body control, full cup, physiology or resident claim. Clothing FAIL. Prior catalogs are historical.",
+  "last_verified_scope": "Touch 02. Bench shear response and feedback PASS_WITH_SCOPE. Same-host replay. Sensor-quality guard replayed only. No paired inner pad, physiology, resident, or free cup claim. Clothing FAIL. Historical receipts preserved.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "固定同一塊食指外表面，加入可控的切向位移與摩擦。以相同法向刺激比較靜壓、開始滑動及停止，檢查未受刺激的指位，切斷感測回饋做對照。先核實內皮在右手的覆蓋、方向與對應，不將假設內層寫回母模。",
+  "next": "把資料品質檢查接進滑帶控制，在尚未觸發減速時切斷訊號，驗證失效、重新取得持壓基準及恢復。接著改變法向行程，測試接觸減弱會不會被誤認為滑動。先沿用同一塊食指，暫不加杯重。另查獨立 M 型內皮封存對右手的實際覆蓋與座標。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -137,7 +137,7 @@
     "baseline_restore": "RESTORE_VERIFIED",
     "baseline_scope": "2026-12-13 inventoried originals only. Both repositories required."
   },
-  "latest_verified_evidence_commit": "3669ff6040ca5082e24f218e2f8087ec0ec6e015",
+  "latest_verified_evidence_commit": "007e92bb191f1b05b834a2b669c0a87ee232c2fa",
   "restart_test": {
     "engineering": "VERIFIED_OFFLINE",
     "scope": "Synthetic JavaScript records. All 295 cut positions, one omission and one count change at each of 294 slots. No new Blender samples.",
@@ -286,9 +286,9 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "固定同一塊食指外表面，加入可控的切向位移與摩擦。以相同法向刺激比較靜壓、開始滑動及停止，檢查未受刺激的指位，切斷感測回饋做對照。先核實內皮在右手的覆蓋、方向與對應，不將假設內層寫回母模。",
-    "arm_evidence": "validation/20261228-touch/README.md",
-    "arm_commit": "3669ff6040ca5082e24f218e2f8087ec0ec6e015",
+    "next": "把資料品質檢查接進滑帶控制，在尚未觸發減速時切斷訊號，驗證失效、重新取得持壓基準及恢復。接著改變法向行程，測試接觸減弱會不會被誤認為滑動。先沿用同一塊食指，暫不加杯重。另查獨立 M 型內皮封存對右手的實際覆蓋與座標。",
+    "arm_evidence": "validation/20261228-shear/README.md",
+    "arm_commit": "007e92bb191f1b05b834a2b669c0a87ee232c2fa",
     "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
     "temporal_01": {
       "phase": 1,
@@ -475,7 +475,7 @@
       "forces": "NOT_RUN",
       "aggregate_sha256": "fc521d416a16fa314adb0bcf6390a302e570eb4d3f59a037392d9c20688a0e12"
     },
-    "active_arm_test": "touch_01",
+    "active_arm_test": "touch_02",
     "temporal_03": {
       "phase": 1,
       "scope": "R05 isolated integer coverage and skin geometry. Separate 91 to 92 offline correction, no adoption.",
@@ -908,6 +908,47 @@
       "restored": "RESTORE_VERIFIED",
       "worktime_split": null,
       "review": "four milestones, all hand led, trial proposal within 40 pct"
+    },
+    "touch_02": {
+      "date": "2026-12-28",
+      "guide": "docs/RESEARCH_GUIDE.md",
+      "phase": 1,
+      "phase_complete": false,
+      "adopted": false,
+      "evidence": "validation/20261228-shear/README.md",
+      "evidence_status": "VERIFIED_OFFLINE",
+      "bench_feedback": "PASS_WITH_SCOPE",
+      "clothing": "FAIL",
+      "baseline": "v0.6",
+      "parent": "touch_01",
+      "frame": 51,
+      "hz": 480,
+      "sites": [
+        "right_index",
+        "right_middle"
+      ],
+      "legacy_code": 1008,
+      "proxy_layers_mm": [
+        1,
+        1
+      ],
+      "stimulus": "fixed relief plus compliant single-axis friction strip",
+      "actual_inner_pad": "BLOCKED",
+      "user_sensation": "NOT_RUN",
+      "free_cup": "NOT_RUN",
+      "feedback_cut_mm": 0.12270250318974393,
+      "feedback_on_mm": 0.04225832534490578,
+      "samples": 17640,
+      "conditions": 24,
+      "noise_replays": 2000,
+      "guard_closed_loop": "NOT_RUN",
+      "sensor_loss_false_alarms": [
+        5,
+        0
+      ],
+      "cross_host": false,
+      "restored": "RESTORE_VERIFIED",
+      "worktime_split": null
     }
   },
   "previous_20261221_sleeve": {
@@ -1145,6 +1186,20 @@
     "next": "先在同一杯把與三指姿勢上加入可形變的指腹接觸面，讓杯子能自由偏轉和滑落，重跑 180、181、182 克及低摩擦對照。衣物線保留固定縫口，先建立兩層裁片的對應與靜止邊長，再測層間碰撞。",
     "last_verified_scope": "Tripod 01b. Two SHA-verified same-host restores from original v0.6 and incremental A then B. Each has 261 time samples and 1827 reverse mesh checks. B 139 three-point samples. A frame 51 full avatar. Vertical-only 12 mm ideal lift PASS_WITH_SCOPE. Clothing FAIL. Free rotation and slip NOT_RUN. Dated catalogs remain historical.",
     "latest_verified_evidence_commit": "9035491e00b21604898f965913bcc7735fcad316",
+    "read_first": [
+      "AGENTS.md",
+      "START_HERE.md",
+      "LATEST.json",
+      "WORK_IN_PROGRESS.md",
+      "RECOVERY_GUIDE.md",
+      "RESUME.md",
+      "docs/RESEARCH_GUIDE.md"
+    ]
+  },
+  "previous_touch_01": {
+    "next": "固定同一塊食指外表面，加入可控的切向位移與摩擦。以相同法向刺激比較靜壓、開始滑動及停止，檢查未受刺激的指位，切斷感測回饋做對照。先核實內皮在右手的覆蓋、方向與對應，不將假設內層寫回母模。",
+    "last_verified_scope": "Touch 01. Same-host replay from tripod B frame 51 and the verified v0.6 channel map. Two local pads with assumed depth. Signal-only bench withdrawal PASS_WITH_SCOPE. No archived inner skin attachment, calibration, whole-body control, full cup, physiology or resident claim. Clothing FAIL. Prior catalogs are historical.",
+    "latest_verified_evidence_commit": "3669ff6040ca5082e24f218e2f8087ec0ec6e015",
     "read_first": [
       "AGENTS.md",
       "START_HERE.md",
