@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-28",
+  "phase": 1,
+  "phase_complete": false,
+  "evidence": "VERIFIED_OFFLINE",
+  "local_transfer": "PASS_WITH_SCOPE",
+  "actuator": "PASS_WITH_SCOPE",
+  "clothing": "FAIL",
+  "calibrated": false,
+  "original_inner_mesh": "NOT_RUN",
+  "resident": "NOT_RUN",
+  "biological_sensation": "NOT_RUN",
+  "full_cup": "NOT_RUN",
+  "shear": "NOT_RUN",
+  "hz": 480,
+  "span_mm": 4,
+  "depth_mm": [
+    1,
+    1
+  ],
+  "normal_stroke_mm": [
+    0,
+    0.025,
+    0.05
+  ],
+  "signal_threshold": 3e-05,
+  "source_frame": 51,
+  "receptor": 1008,
+  "isolation": {
+    "shared_code": true,
+    "site_count": 2,
+    "a_only": 145,
+    "b_only": 142,
+    "both": 116,
+    "quiet": 317,
+    "cross_talk": 0,
+    "mismatches": 0,
+    "guarded": 4
+  },
+  "index": {
+    "mesh": {
+      "rigid_nodes": {
+        "ratio": 5.623486297962704,
+        "supports": [
+          1,
+          1,
+          1
+        ]
+      },
+      "compliant_nodes": {
+        "ratio": 11.060105479761525,
+        "supports": [
+          1,
+          1,
+          1
+        ]
+      },
+      "compliant_area": {
+        "ratio": 1.1042945762703609,
+        "supports": [
+          19,
+          18,
+          17
+        ]
+      }
+    },
+    "open_peak_N": 3.364046023126179e-05,
+    "closed_peak_N": 2.7059992832057174e-05,
+    "open_impulse_Ns": 1.2877422259346428e-05,
+    "closed_impulse_Ns": 1.8432256658046402e-06,
+    "trip_s": [
+      0.26666666666666666,
+      0.26666666666666666,
+      0.2677083333333333
+    ],
+    "last_contact_s": [
+      0.6791666666666667,
+      0.3458333333333333
+    ],
+    "sustained": [
+      0.0,
+      1.0887709036662697e-05,
+      0.0001091584425660171
+    ],
+    "rising": [
+      0.0017568355045878958,
+      0.004858057037988586
+    ],
+    "falling": -0.0029404892136967583,
+    "peak_strains": [
+      0.00019278238926520895,
+      0.00011080861107446932
+    ],
+    "rest_mm": 1.8106187589058303e-05,
+    "min_volume_ratio": 0.9974195406079162,
+    "max_gradient": 0.00821308319644402,
+    "max_stroke_mm": [
+      0.05,
+      0.04629629629629631
+    ],
+    "resume": 414,
+    "rejected": 8
+  },
+  "middle": {
+    "mesh": {
+      "rigid_nodes": {
+        "ratio": 3.5298346770456446,
+        "supports": [
+          1,
+          2,
+          4
+        ]
+      },
+      "compliant_nodes": {
+        "ratio": 5.1405097507653865,
+        "supports": [
+          1,
+          2,
+          5
+        ]
+      },
+      "compliant_area": {
+        "ratio": 1.2411331090492694,
+        "supports": [
+          85,
+          80,
+          82
+        ]
+      }
+    },
+    "open_peak_N": 0.00012775994996422222,
+    "closed_peak_N": 4.3994690240147807e-05,
+    "open_impulse_Ns": 4.8044257861888495e-05,
+    "closed_impulse_Ns": 2.253168648376683e-06,
+    "trip_s": [
+      0.22083333333333333,
+      0.22291666666666668,
+      0.22291666666666668
+    ],
+    "last_contact_s": [
+      0.675,
+      0.29791666666666666
+    ],
+    "sustained": [
+      0.0,
+      5.726790600228364e-05,
+      0.00039729033794503384
+    ],
+    "rising": [
+      0.006483152444012115,
+      0.018358889826096472
+    ],
+    "falling": -0.01010526646607995,
+    "peak_strains": [
+      0.0006962895505791195,
+      0.0004018991305413727
+    ],
+    "rest_mm": 4.2779917991525614e-05,
+    "min_volume_ratio": 0.9941034738547933,
+    "max_gradient": 0.019367450780961637,
+    "max_stroke_mm": [
+      0.05,
+      0.03344330964265047
+    ],
+    "resume": 414,
+    "rejected": 8
+  }
+}
