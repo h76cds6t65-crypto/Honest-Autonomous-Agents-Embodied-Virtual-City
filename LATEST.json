@@ -14,14 +14,14 @@
   "verified_public_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "Senses 01 PASS_WITH_SCOPE. Touch 07 recognition FAIL. Offline pads only. S archive is read-only. No free cup or resident activation.",
+  "last_verified_scope": "Experience 01 PASS_WITH_SCOPE. Synthetic observation gating, delayed S heat readout, new guided M press trials, prompt suppression. Touch 07 and garment contacts still FAIL. Offline only.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "下一輪建議先驗證同一刺激對兩個合成觀察者的不同可見範圍。以 W34 無見證收據、感覺 01 及舊示範做正反對照。未取得外部線索時，由它造成的觀測寫入、回想候選、意圖喚起與命令都須為零。可見對照保留原候選。交換權限、全部不可見、重送及中斷重開後檢查個人紀錄不串接，世界提交仍只一次。只用離線試件。 觸覺 07 保持 FAIL，保留第 311、419 步。分開驗證共用標記時效與每指剪切回復，未過原判準不得進入新控制。其餘研究線、原驗收及 P-02 界線不變。",
+  "next": "感覺與經驗 02 先鎖定未用過的材料切換、無切換及感測異常對照，測試時隱藏材料標記。只用當下可得讀值和事前預測落差來停用舊分配建議。比較練習後固定 60.9% 與按行程重算，逐次記錄超標、錯停、漏停、復原時間與正功。拒絕時不得自動加力。 保留觸覺 07 的第 311、419 步及衣物碰撞 FAIL。不得更換正式控制、降低門檻或宣告第一階段通過。自由杯、跨主機、全身與真實生理驗收未完成。P-02 界線不變。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -137,7 +137,7 @@
     "baseline_restore": "RESTORE_VERIFIED",
     "baseline_scope": "2026-12-13 inventoried originals only. Both repositories required."
   },
-  "latest_verified_evidence_commit": "b80e848a107b976035fbbf07f7c04ef18315693a",
+  "latest_verified_evidence_commit": "f658f21f5539c3ea1806177cb3804b5da8c8a004",
   "restart_test": {
     "engineering": "VERIFIED_OFFLINE",
     "scope": "Synthetic JavaScript records. All 295 cut positions, one omission and one count change at each of 294 slots. No new Blender samples.",
@@ -286,9 +286,9 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "下一輪建議先驗證同一刺激對兩個合成觀察者的不同可見範圍。以 W34 無見證收據、感覺 01 及舊示範做正反對照。未取得外部線索時，由它造成的觀測寫入、回想候選、意圖喚起與命令都須為零。可見對照保留原候選。交換權限、全部不可見、重送及中斷重開後檢查個人紀錄不串接，世界提交仍只一次。只用離線試件。 觸覺 07 保持 FAIL，保留第 311、419 步。分開驗證共用標記時效與每指剪切回復，未過原判準不得進入新控制。其餘研究線、原驗收及 P-02 界線不變。",
-    "arm_evidence": "validation/20261229-slip/README.md",
-    "arm_commit": "b80e848a107b976035fbbf07f7c04ef18315693a",
+    "next": "感覺與經驗 02 先鎖定未用過的材料切換、無切換及感測異常對照，測試時隱藏材料標記。只用當下可得讀值和事前預測落差來停用舊分配建議。比較練習後固定 60.9% 與按行程重算，逐次記錄超標、錯停、漏停、復原時間與正功。拒絕時不得自動加力。 保留觸覺 07 的第 311、419 步及衣物碰撞 FAIL。不得更換正式控制、降低門檻或宣告第一階段通過。自由杯、跨主機、全身與真實生理驗收未完成。P-02 界線不變。",
+    "arm_evidence": "validation/20261229-experience/README.md",
+    "arm_commit": "f658f21f5539c3ea1806177cb3804b5da8c8a004",
     "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
     "temporal_01": {
       "phase": 1,
@@ -475,7 +475,7 @@
       "forces": "NOT_RUN",
       "aggregate_sha256": "fc521d416a16fa314adb0bcf6390a302e570eb4d3f59a037392d9c20688a0e12"
     },
-    "active_arm_test": "touch_07",
+    "active_arm_test": "experience_01",
     "temporal_03": {
       "phase": 1,
       "scope": "R05 isolated integer coverage and skin geometry. Separate 91 to 92 offline correction, no adoption.",
@@ -1168,6 +1168,66 @@
       ],
       "equal_cost_intervention": "NOT_RUN",
       "retained_as_regression": true
+    },
+    "experience_01": {
+      "date": "2026-12-29",
+      "public_commit": "f658f21f5539c3ea1806177cb3804b5da8c8a004",
+      "public_report": "validation/20261229-experience/README.md",
+      "protocol_commit": "821e10b9028e49757a9467c8d3610caee916e8c9",
+      "link_protocol_commit": "16e0aacb6cc18ce97e246fb6969c7e51bb084fdf",
+      "evidence": "VERIFIED_OFFLINE",
+      "result": "PASS_WITH_SCOPE",
+      "world_cases": 8,
+      "forced_interrupts": 3,
+      "original_v222_visibility": "FAIL",
+      "gated_projection": "PASS_WITH_SCOPE",
+      "attentional_focus": "provided_fixture",
+      "hand_commands_replayed": 4320,
+      "hand_mechanics_rerun": false,
+      "S_source": "C32-04 skin_heat_J",
+      "S_lag_ticks_120Hz": 3,
+      "S_DPB_shared_rows": 722,
+      "S_full_return": false,
+      "M_local_strain_lag_steps_480Hz": 4,
+      "M_65D": "UNCONNECTED",
+      "M_24_DPB": "UNCONNECTED",
+      "practice_records": 5,
+      "link_depth_um": [
+        58,
+        69
+      ],
+      "link_imbalance_uN": {
+        "equal": [
+          17.442635375434428,
+          26.319977414786344
+        ],
+        "learned": [
+          0.14301062905033035,
+          0.0024316238498123255
+        ]
+      },
+      "known_material_tag": true,
+      "transfer_streak": [
+        1,
+        2,
+        0
+      ],
+      "transfer_last_sensed_gap_uN": 1.554819359193928,
+      "frozen_post_hoc_per_mille": 609,
+      "held_out_same_five_mean_gap_uN": {
+        "frozen": 0.23536669509800207,
+        "depth_fit": 0.1406989257278294
+      },
+      "release_original_nonzero_tail": 5,
+      "solves_replayed": 46,
+      "other_host": "NOT_RUN",
+      "controller_changed": false,
+      "baseline_replaced": false,
+      "free_cup": "NOT_RUN",
+      "resident_started": false,
+      "phase_complete": false,
+      "slide07": "FAIL",
+      "next": "感覺與經驗 02 先鎖定未用過的材料切換、無切換及感測異常對照，測試時隱藏材料標記。只用當下可得讀值和事前預測落差來停用舊分配建議。比較練習後固定 60.9% 與按行程重算，逐次記錄超標、錯停、漏停、復原時間與正功。拒絕時不得自動加力。"
     }
   },
   "previous_20261221_sleeve": {
@@ -1532,5 +1592,16 @@
     "prior_next": "先區分共用物件運動和每指局部滑移。以晚起反向短拉 311 步食指及持拉 419 步雙指為回歸，核對標記年齡 7 步與局部剪切回復。分開測試新鮮度及分指判讀，另行固定未見運動與噪聲。這 13 組不再作盲測。禁止用事後真值下指令。命中提升且低滑移誤報不增加後，才進入原等成本控制對照。",
     "prior_current_next": "先區分共用物件運動和每指局部滑移。以晚起反向短拉 311 步食指及持拉 419 步雙指為回歸，核對標記年齡 7 步與局部剪切回復。分開測試新鮮度及分指判讀，另行固定未見運動與噪聲。這 13 組不再作盲測。禁止用事後真值下指令。命中提升且低滑移誤報不增加後，才進入原等成本控制對照。",
     "next": "下一輪建議先驗證同一刺激對兩個合成觀察者的不同可見範圍。以 W34 無見證收據、感覺 01 及舊示範做正反對照。未取得外部線索時，由它造成的觀測寫入、回想候選、意圖喚起與命令都須為零。可見對照保留原候選。交換權限、全部不可見、重送及中斷重開後檢查個人紀錄不串接，世界提交仍只一次。只用離線試件。"
+  },
+  "previous_framework_review_07": {
+    "next": "下一輪建議先驗證同一刺激對兩個合成觀察者的不同可見範圍。以 W34 無見證收據、感覺 01 及舊示範做正反對照。未取得外部線索時，由它造成的觀測寫入、回想候選、意圖喚起與命令都須為零。可見對照保留原候選。交換權限、全部不可見、重送及中斷重開後檢查個人紀錄不串接，世界提交仍只一次。只用離線試件。 觸覺 07 保持 FAIL，保留第 311、419 步。分開驗證共用標記時效與每指剪切回復，未過原判準不得進入新控制。其餘研究線、原驗收及 P-02 界線不變。",
+    "last_verified_scope": "Senses 01 PASS_WITH_SCOPE. Touch 07 recognition FAIL. Offline pads only. S archive is read-only. No free cup or resident activation.",
+    "latest_verified_evidence_commit": "b80e848a107b976035fbbf07f7c04ef18315693a",
+    "current": {
+      "next": "下一輪建議先驗證同一刺激對兩個合成觀察者的不同可見範圍。以 W34 無見證收據、感覺 01 及舊示範做正反對照。未取得外部線索時，由它造成的觀測寫入、回想候選、意圖喚起與命令都須為零。可見對照保留原候選。交換權限、全部不可見、重送及中斷重開後檢查個人紀錄不串接，世界提交仍只一次。只用離線試件。 觸覺 07 保持 FAIL，保留第 311、419 步。分開驗證共用標記時效與每指剪切回復，未過原判準不得進入新控制。其餘研究線、原驗收及 P-02 界線不變。",
+      "arm_evidence": "validation/20261229-slip/README.md",
+      "arm_commit": "b80e848a107b976035fbbf07f7c04ef18315693a",
+      "active_arm_test": "touch_07"
+    }
   }
 }
