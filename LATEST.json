@@ -14,14 +14,14 @@
   "verified_public_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "Touch 06. Offline timed intervention PASS_WITH_SCOPE. Recognition FAIL. Garment, clearance, eyelash regression FAIL. Same host restore. No free cup.",
+  "last_verified_scope": "Senses 01 PASS_WITH_SCOPE. Touch 07 recognition FAIL. Offline pads only. S archive is read-only. No free cup or resident activation.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "共用感覺框架 01 優先。先以同一介面接觸覺 06 正拉第 264 步及 03 中指短暫離開、240／960 Hz 食指舊件。區分採樣、到達、判斷與生效時間，先驗來源及有效性再更新狀態。對照正常加力、未來資料和同來源衝突遭拒、過期張力不污染歷史。再測加力中途斷訊與中斷重播。觸覺 07 盲測保留在框架驗收之後。",
+  "next": "先區分共用物件運動和每指局部滑移。以晚起反向短拉 311 步食指及持拉 419 步雙指為回歸，核對標記年齡 7 步與局部剪切回復。分開測試新鮮度及分指判讀，另行固定未見運動與噪聲。這 13 組不再作盲測。禁止用事後真值下指令。命中提升且低滑移誤報不增加後，才進入原等成本控制對照。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -137,7 +137,7 @@
     "baseline_restore": "RESTORE_VERIFIED",
     "baseline_scope": "2026-12-13 inventoried originals only. Both repositories required."
   },
-  "latest_verified_evidence_commit": "ffbf0179f43f3de90c347a2cd3ed6a80ed286926",
+  "latest_verified_evidence_commit": "b80e848a107b976035fbbf07f7c04ef18315693a",
   "restart_test": {
     "engineering": "VERIFIED_OFFLINE",
     "scope": "Synthetic JavaScript records. All 295 cut positions, one omission and one count change at each of 294 slots. No new Blender samples.",
@@ -286,9 +286,9 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "共用感覺框架 01 優先。先以同一介面接觸覺 06 正拉第 264 步及 03 中指短暫離開、240／960 Hz 食指舊件。區分採樣、到達、判斷與生效時間，先驗來源及有效性再更新狀態。對照正常加力、未來資料和同來源衝突遭拒、過期張力不污染歷史。再測加力中途斷訊與中斷重播。觸覺 07 盲測保留在框架驗收之後。",
-    "arm_evidence": "validation/20261229-fusion/README.md",
-    "arm_commit": "ffbf0179f43f3de90c347a2cd3ed6a80ed286926",
+    "next": "先區分共用物件運動和每指局部滑移。以晚起反向短拉 311 步食指及持拉 419 步雙指為回歸，核對標記年齡 7 步與局部剪切回復。分開測試新鮮度及分指判讀，另行固定未見運動與噪聲。這 13 組不再作盲測。禁止用事後真值下指令。命中提升且低滑移誤報不增加後，才進入原等成本控制對照。",
+    "arm_evidence": "validation/20261229-slip/README.md",
+    "arm_commit": "b80e848a107b976035fbbf07f7c04ef18315693a",
     "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
     "temporal_01": {
       "phase": 1,
@@ -475,7 +475,7 @@
       "forces": "NOT_RUN",
       "aggregate_sha256": "fc521d416a16fa314adb0bcf6390a302e570eb4d3f59a037392d9c20688a0e12"
     },
-    "active_arm_test": "touch_06",
+    "active_arm_test": "touch_07",
     "temporal_03": {
       "phase": 1,
       "scope": "R05 isolated integer coverage and skin geometry. Separate 91 to 92 offline correction, no adoption.",
@@ -1093,6 +1093,81 @@
         "low",
         "mid_pulse_loss"
       ]
+    },
+    "senses_01": {
+      "date": "2026-12-29",
+      "evidence": "VERIFIED_OFFLINE",
+      "phase_complete": false,
+      "adopted": false,
+      "physical_cup": "NOT_RUN",
+      "other_host": "NOT_RUN",
+      "result": "PASS_WITH_SCOPE",
+      "protocol": "60cf6f393555826b6303beeda05e7542235cd088",
+      "public_commit": "4a841a4946e18af89251f9751026010fab890976",
+      "parent": "touch_06",
+      "live": 5,
+      "steps_per_run": 864,
+      "existing_steps": 29376,
+      "other_source_steps": 4440,
+      "physiology": "S archive only, 722 rows, M unconnected",
+      "identity_time_provenance": true,
+      "forced_exit_prefix": [
+        300,
+        301,
+        864
+      ],
+      "normal_trigger": 264,
+      "conflict_stop": 264,
+      "loss_stop": 300,
+      "lock_ceiling": "PASS_WITH_SCOPE",
+      "strict_monotonic_force": false
+    },
+    "touch_07": {
+      "date": "2026-12-29",
+      "evidence": "VERIFIED_OFFLINE",
+      "phase_complete": false,
+      "adopted": false,
+      "physical_cup": "NOT_RUN",
+      "other_host": "NOT_RUN",
+      "result": "FAIL",
+      "protocol": "dead57da9e7eb4d35efaba01e87d406eaf1bdbd9",
+      "public_commit": "b80e848a107b976035fbbf07f7c04ef18315693a",
+      "parent": "senses_01",
+      "trials": 13,
+      "coverage": "PASS_WITH_SCOPE",
+      "seeds": [
+        4319,
+        8693
+      ],
+      "per_seed_ordinary_and_still": {
+        "slide": [
+          66,
+          63,
+          66
+        ],
+        "coupled": [
+          239,
+          0,
+          3
+        ],
+        "mixed": [
+          55,
+          2,
+          17
+        ]
+      },
+      "counts_order": [
+        "windows",
+        "skin_calls",
+        "position_calls"
+      ],
+      "false_calls": [
+        "late_neg_brief/index/311",
+        "late_neg_held/index/419",
+        "late_neg_held/middle/419"
+      ],
+      "equal_cost_intervention": "NOT_RUN",
+      "retained_as_regression": true
     }
   },
   "previous_20261221_sleeve": {
@@ -1423,5 +1498,16 @@
     "next": "共用感覺框架 01 優先。先以同一介面接觸覺 06 正拉第 264 步及 03 中指短暫離開、240／960 Hz 食指舊件。區分採樣、到達、判斷與生效時間，先驗來源及有效性再更新狀態。對照正常加力、未來資料和同來源衝突遭拒、過期張力不污染歷史。再測加力中途斷訊與中斷重播。觸覺 07 盲測保留在框架驗收之後。",
     "prior_next": "先凍結新的盲測工況，將短暫彈性位移後復位與持續滑動配對，納入未使用的正反向負荷、雜訊種子及低摩擦。沿原力學標準逐窗比較皮膚、位置、兩者合用和加上本體保護。分列不確定時窗，確認誤報與延遲後，才評估採用。另在脈衝中途注入斷訊。",
     "prior_current_next": "先凍結新的盲測工況，將短暫彈性位移後復位與持續滑動配對，納入未使用的正反向負荷、雜訊種子及低摩擦。沿原力學標準逐窗比較皮膚、位置、兩者合用和加上本體保護。分列不確定時窗，確認誤報與延遲後，才評估採用。另在脈衝中途注入斷訊。"
+  },
+  "previous_review_06": {
+    "next": "共用感覺框架 01 優先。先以同一介面接觸覺 06 正拉第 264 步及 03 中指短暫離開、240／960 Hz 食指舊件。區分採樣、到達、判斷與生效時間，先驗來源及有效性再更新狀態。對照正常加力、未來資料和同來源衝突遭拒、過期張力不污染歷史。再測加力中途斷訊與中斷重播。觸覺 07 盲測保留在框架驗收之後。",
+    "latest_verified_evidence_commit": "ffbf0179f43f3de90c347a2cd3ed6a80ed286926",
+    "last_verified_scope": "Touch 06. Offline timed intervention PASS_WITH_SCOPE. Recognition FAIL. Garment, clearance, eyelash regression FAIL. Same host restore. No free cup.",
+    "current": {
+      "next": "共用感覺框架 01 優先。先以同一介面接觸覺 06 正拉第 264 步及 03 中指短暫離開、240／960 Hz 食指舊件。區分採樣、到達、判斷與生效時間，先驗來源及有效性再更新狀態。對照正常加力、未來資料和同來源衝突遭拒、過期張力不污染歷史。再測加力中途斷訊與中斷重播。觸覺 07 盲測保留在框架驗收之後。",
+      "active_arm_test": "touch_06",
+      "arm_evidence": "validation/20261229-fusion/README.md",
+      "arm_commit": "ffbf0179f43f3de90c347a2cd3ed6a80ed286926"
+    }
   }
 }
