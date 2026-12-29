@@ -1,0 +1,204 @@
+{
+  "autonomy": "NOT_RUN",
+  "branch_results": {
+    "abandon": [
+      "abandoned",
+      "NO_ACTION"
+    ],
+    "delay": [
+      "deferred",
+      "NO_ACTION"
+    ],
+    "missed": [
+      "unnoticed",
+      "NO_ACTION"
+    ],
+    "no_budget": [
+      "budget_exhausted",
+      "NO_ACTION"
+    ],
+    "no_task": [
+      "no_task",
+      "NO_ACTION"
+    ],
+    "observe": [
+      "still_stale",
+      "NO_ACTION"
+    ],
+    "revoked": [
+      "forbidden",
+      "NO_ACTION"
+    ]
+  },
+  "checks": "VERIFIED_OFFLINE",
+  "difference": [
+    "B",
+    "E",
+    "F",
+    "I",
+    "M",
+    "N",
+    "P",
+    "Q"
+  ],
+  "goals": {
+    "first_goal": "awakened",
+    "full_competition": "NOT_RUN",
+    "memory_hits": 1,
+    "replay": "duplicate",
+    "second_in_same_trace": "transition",
+    "second_in_separate_trace": "created"
+  },
+  "kind": "review_only",
+  "live_dispatch": "NOT_RUN",
+  "physical_trials": 0,
+  "summary_inputs": [
+    "self"
+  ],
+  "synthetic_series": {
+    "0": {
+      "commands": 0,
+      "explicit_veto": "inhibited",
+      "margin": "within",
+      "prior_model_block": false,
+      "standalone_prompt": "suggest_reuse",
+      "streak": 3
+    },
+    "A": {
+      "commands": 0,
+      "explicit_veto": "inhibited",
+      "margin": "over",
+      "prior_model_block": true,
+      "standalone_prompt": "unformed",
+      "streak": 0
+    },
+    "B": {
+      "commands": 0,
+      "explicit_veto": "inhibited",
+      "margin": "within",
+      "prior_model_block": true,
+      "standalone_prompt": "suggest_reuse",
+      "streak": 3
+    },
+    "C": {
+      "commands": 0,
+      "explicit_veto": "inhibited",
+      "margin": "within",
+      "prior_model_block": false,
+      "standalone_prompt": "suggest_reuse",
+      "streak": 3
+    },
+    "D": {
+      "commands": 0,
+      "explicit_veto": "inhibited",
+      "margin": "over",
+      "prior_model_block": true,
+      "standalone_prompt": "unformed",
+      "streak": 0
+    },
+    "E": {
+      "commands": 0,
+      "explicit_veto": "inhibited",
+      "margin": "within",
+      "prior_model_block": true,
+      "standalone_prompt": "suggest_reuse",
+      "streak": 3
+    },
+    "F": {
+      "commands": 0,
+      "explicit_veto": "inhibited",
+      "margin": "within",
+      "prior_model_block": true,
+      "standalone_prompt": "suggest_reuse",
+      "streak": 3
+    },
+    "G": {
+      "commands": 0,
+      "explicit_veto": "inhibited",
+      "margin": "within",
+      "prior_model_block": false,
+      "standalone_prompt": "suggest_reuse",
+      "streak": 3
+    },
+    "H": {
+      "commands": 0,
+      "explicit_veto": "inhibited",
+      "margin": "over",
+      "prior_model_block": true,
+      "standalone_prompt": "unformed",
+      "streak": 0
+    },
+    "I": {
+      "commands": 0,
+      "explicit_veto": "inhibited",
+      "margin": "uncertain",
+      "prior_model_block": true,
+      "standalone_prompt": "suggest_reuse",
+      "streak": 3
+    },
+    "J": {
+      "commands": 0,
+      "explicit_veto": "inhibited",
+      "margin": "within",
+      "prior_model_block": false,
+      "standalone_prompt": "suggest_reuse",
+      "streak": 3
+    },
+    "K": {
+      "commands": 0,
+      "explicit_veto": "inhibited",
+      "margin": "over",
+      "prior_model_block": true,
+      "standalone_prompt": "unformed",
+      "streak": 0
+    },
+    "L": {
+      "commands": 0,
+      "explicit_veto": "inhibited",
+      "margin": "over",
+      "prior_model_block": true,
+      "standalone_prompt": "unformed",
+      "streak": 0
+    },
+    "M": {
+      "commands": 0,
+      "explicit_veto": "inhibited",
+      "margin": "within",
+      "prior_model_block": true,
+      "standalone_prompt": "suggest_reuse",
+      "streak": 3
+    },
+    "N": {
+      "commands": 0,
+      "explicit_veto": "inhibited",
+      "margin": "within",
+      "prior_model_block": true,
+      "standalone_prompt": "suggest_reuse",
+      "streak": 3
+    },
+    "O": {
+      "commands": 0,
+      "explicit_veto": "inhibited",
+      "margin": "over",
+      "prior_model_block": true,
+      "standalone_prompt": "unformed",
+      "streak": 0
+    },
+    "P": {
+      "commands": 0,
+      "explicit_veto": "inhibited",
+      "margin": "uncertain",
+      "prior_model_block": true,
+      "standalone_prompt": "suggest_reuse",
+      "streak": 3
+    },
+    "Q": {
+      "commands": 0,
+      "explicit_veto": "inhibited",
+      "margin": "within",
+      "prior_model_block": true,
+      "standalone_prompt": "suggest_reuse",
+      "streak": 3
+    }
+  }
+}
