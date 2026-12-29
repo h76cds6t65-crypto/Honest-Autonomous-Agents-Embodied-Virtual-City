@@ -14,14 +14,14 @@
   "verified_public_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "Experience 03 offline PASS_WITH_SCOPE for short transfer prediction, re-observation and three guided corrections. Force protection FAIL for I and extra margin FAIL for P. Touch 07 and garment contacts still FAIL.",
+  "last_verified_scope": "Daily 01 offline PASS_WITH_SCOPE. Six bounded contracts and group contrasts. No runtime, full acceptance or new physical solve. Force and garment failures retained.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "保留框架缺口清單。依使用者要求，在必要框架與連接齊備前，暫不開發多感官交叉判斷，也不選定下一輪目標。下方歷史提案僅供追溯。 經驗 03 仍為現有試驗基線。合成對照 18 組中有 8 組提示與失準判斷分歧，未發出動作。I 漏報、P 誤攔、觸覺 07 第 311、419 步、衣物、手部及半閉眼問題都保留。P-02 限離線。",
+  "next": "接續一日生活框架。首個未驗項為多件物品、多個邀請並存時的權限與版本隔離，變動成本下的公平性也待驗。依原始條件逐項檢查。不另選展示目標，暫不啟動多感官交叉判斷。 使用合成環境、等成本四席、睡眠標記、來源通道及一本書的離散回執。未匯入世界引擎資料、重算身體或啟動居民。P-02 及權利範圍不變。經驗 03 仍為手部基線，I、P、觸覺 07、衣物、手部餘裕和半閉眼問題均保留。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -137,7 +137,7 @@
     "baseline_restore": "RESTORE_VERIFIED",
     "baseline_scope": "2026-12-13 inventoried originals only. Both repositories required."
   },
-  "latest_verified_evidence_commit": "0f455d984a021633a2c14886871664e32970bdce",
+  "latest_verified_evidence_commit": "fd9728157ac2b93b59d9a8e9bcd1b7513342df96",
   "restart_test": {
     "engineering": "VERIFIED_OFFLINE",
     "scope": "Synthetic JavaScript records. All 295 cut positions, one omission and one count change at each of 294 slots. No new Blender samples.",
@@ -286,7 +286,7 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "保留框架缺口清單。依使用者要求，在必要框架與連接齊備前，暫不開發多感官交叉判斷，也不選定下一輪目標。下方歷史提案僅供追溯。 經驗 03 仍為現有試驗基線。合成對照 18 組中有 8 組提示與失準判斷分歧，未發出動作。I 漏報、P 誤攔、觸覺 07 第 311、419 步、衣物、手部及半閉眼問題都保留。P-02 限離線。",
+    "next": "接續一日生活框架。首個未驗項為多件物品、多個邀請並存時的權限與版本隔離，變動成本下的公平性也待驗。依原始條件逐項檢查。不另選展示目標，暫不啟動多感官交叉判斷。 使用合成環境、等成本四席、睡眠標記、來源通道及一本書的離散回執。未匯入世界引擎資料、重算身體或啟動居民。P-02 及權利範圍不變。經驗 03 仍為手部基線，I、P、觸覺 07、衣物、手部餘裕和半閉眼問題均保留。",
     "arm_evidence": "validation/20261230-recheck/README.md",
     "arm_commit": "0f455d984a021633a2c14886871664e32970bdce",
     "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
@@ -1336,7 +1336,38 @@
       "slide07": "FAIL",
       "garment": "FAIL",
       "next": "先追查兩指分開的應變、接觸面積及位置訊號是否共用校準誤差。保留 I、P 和偏移反例，以獨立對照驗證第二來源能否減少誤攔而不增加漏判。不得將求解真值交給判斷器，不反覆調整同一個差值門檻。沒有可靠資訊時維持保護並記錄不確定。"
-    }
+    },
+    "daily_01": {
+      "date": "2026-12-30",
+      "public_commit": "fd9728157ac2b93b59d9a8e9bcd1b7513342df96",
+      "public_report": "https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/blob/fd9728157ac2b93b59d9a8e9bcd1b7513342df96/validation/20261230-daily/README.md",
+      "evidence": "VERIFIED_OFFLINE",
+      "result": "PASS_WITH_SCOPE",
+      "scope": "anonymous offline scenario",
+      "windows": 96,
+      "dt_s": 900,
+      "contracts": [
+        "DAY75-02",
+        "DAY75-04",
+        "DAY75-13",
+        "DAY75-15",
+        "DAY75-16",
+        "DAY75-20"
+      ],
+      "original_contract_subchecks": 18,
+      "cross_subchecks": 6,
+      "universal_acceptance": "NOT_RUN",
+      "environment": "synthetic",
+      "equal_slot_trials": 15625,
+      "registered_residents": false,
+      "other_host": "NOT_RUN",
+      "withdrawal_regression": "PASS_WITH_SCOPE",
+      "no_actuation": true,
+      "real_physics": "NOT_RUN",
+      "force_protection": "FAIL",
+      "next": "接續一日生活框架。首個未驗項為多件物品、多個邀請並存時的權限與版本隔離，變動成本下的公平性也待驗。依原始條件逐項檢查。不另選展示目標，暫不啟動多感官交叉判斷。"
+    },
+    "active_daily_test": "daily_01"
   },
   "previous_20261221_sleeve": {
     "applied": false,
