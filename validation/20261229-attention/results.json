@@ -1,0 +1,1974 @@
+{
+  "focus": {
+    "miss_retry": "duplicate",
+    "reads": [
+      "e",
+      "b",
+      "c",
+      "u"
+    ],
+    "recall_is_sample": false,
+    "remaining": 2,
+    "states": [
+      "missed",
+      "noticed",
+      "uncertain",
+      "predicted",
+      "forbidden",
+      "abandoned"
+    ]
+  },
+  "mixed": {
+    "missing_refused": 31,
+    "plan": {
+      "forecast_uN": [
+        10.875,
+        10.875000000000004
+      ],
+      "mode": "history",
+      "per_mille": 625,
+      "total_mm": 0.058
+    },
+    "records": 7,
+    "typed_view_matches": true
+  },
+  "ordered": {
+    "early_prompts": 0,
+    "ending_cue_diffs": [
+      36,
+      0
+    ],
+    "ending_streak_diffs": [
+      72,
+      0
+    ],
+    "positive": 24,
+    "runs": [
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "receipt": "108fa02fbfc59646aea0bf5e1c78b39d9a4ca55fb14c568bab44d8589f630af8",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "receipt": "986c99ac06ae29f48b3f30bfe7d28a2bac3e9412b24f02867783f1fba6ce362d",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "receipt": "f6883cbf3e3cc9aac7fdb5f51b9d5e6dd5e514770cc6dea043a58e70acc629b3",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "receipt": "28c2ea6ce8fac894470a59acad1585acf815a2132fc343baa3acd5ee9b841d24",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "receipt": "33c820341b94ab08570ea39c74c7b28b10cc50020fa3b661f489a5e71373b14d",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "receipt": "a3801e4b04f818019ce9d69ee307edd6b2ac5fea9e4451675e6e836287a573a3",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "receipt": "e780999432c25e45e78c76a0b4af379a0cc9199c235901952dc6ed657c2395dd",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "receipt": "501b57232ee467028385371bd8ddeaf5bda5a135c392ee681f044feff1253713",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "receipt": "b57611c184355f088e237cebd9024a7f6ade514290e9b5a5c5c5a90cacf3554b",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "receipt": "17d6484f3f457f4cc2362daa1c4701f5c860e6e4ae23a56145a766c31a6ffea4",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "receipt": "da2f35a2dcf4e2a46a1fcd0eaf83770f381cfc03b8aec42f70c3162e78872746",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "receipt": "a940de480f48a9eee1b73eee3e72be1f0a1d1b524ed4d2dd61232f30860e94a3",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "receipt": "76ae6108755baa7571e0b6259e4e3af2b5df6ab51761cdb1f1ebd8bdfd65587c",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "receipt": "2d78eb1aa81882ee1fb7713f5d83a8b0e3f1360c63dc56f3da3f25a6711bf79c",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          2,
+          1,
+          0,
+          3
+        ],
+        "receipt": "5e2e0b4c9da7658f0f02377234eec46cedc98b914121623785228f252d9975d5",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "receipt": "4d1c86e539ffdc652583f1161da08653d685f89881ae31e89f9c14e5d0b15793",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "receipt": "98e3e316f9923e494b2ad971c6058ce16b7b8a8fca3603e2ec7029e9b122d521",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          2,
+          3,
+          1,
+          0
+        ],
+        "receipt": "729fa1d482dd0845d5655bbe1e73201c8d9eeb975cceb6ea66a561e206eb67b9",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          3,
+          0,
+          1,
+          2
+        ],
+        "receipt": "885f40e003a860532cc020528ed6c9dbbf04b36345db5bebd21306a47d2d9f6e",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "receipt": "0d6fb6d1d1f11c03b556accb2babaddb6c047648b42517a2a20b2a2ea320ebf8",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "receipt": "6dd7f794438d5686bc4b83d7b25a54006a15745d7b9d58a1170121c828333e99",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "receipt": "097571600719fbb1f57f790b1d9ba3d7a8cf5e60d7ac1fe9f3d2dce8a8ab64cd",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "receipt": "eb8f116ec36bde3c8277518d162730be6a7a9b4cb5fa2bc98668966e5c1d60f6",
+        "slot": 0
+      },
+      {
+        "after": [
+          3,
+          "suggest_reuse"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "receipt": "ca364550679fd42311127c881651f52812db589a5b51bc4ac8c619359a564e37",
+        "slot": 0
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "receipt": "fcf82f80294d1534a82f4b677c719ad68f7a63d326b6e4d780227b369bb84d4a",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "receipt": "e7cdcda64d8ba90a8886fc7fe5a560a06defc84947b9b0bfaec490123b6319b9",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "receipt": "70f985702283b81273aa283867ff09dc98cff9dcd2d33fe0341c4ad628466b22",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "receipt": "d37bc2f069510a775f4977d71ce5e43ceeedb54ee453fbc83ecd876051c7d654",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "receipt": "d8ef33ca5276c84f92b8537e611fee3cbb6bab1a17a98c15a2e29f16b7a62c57",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "receipt": "d9e4aff11e6cc03b11a3970c6d7e57bf28868260ad6b7f18336815e29c5f15d0",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "receipt": "f09913f9a8c6b066c15eadeec2fd857124f8f5cd60bdc6f271263a5d6ab50018",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "receipt": "2e6a2f7d5735d4f5bd2397091771211df144cffbbec77a0108b887d89defa39b",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "receipt": "9f30db9513c2835318720d5200df40a5ff957c32977bf0dc2021865b6bd515c0",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "receipt": "4b0a569e29bd8a344bb6e65301d2ca4dfa0b65a66e72543aee6376f19dcfd2c7",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "receipt": "d6b15beba0ac777a1e827c6ad9af433dad4cd96015a3e8a08ceff5bee605b1e8",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "receipt": "2151bcd02de4f9387c16fb750e17130853e257b39b82a6219da1f1aa98a08c1a",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "receipt": "ba98a901cb4d89d1afd3d8c2979146faa4931a5936c1fa35e2a0c3fb06b3aa88",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "receipt": "980a8fdbf5cf90fc4a163e15794ed62f527296622f9ac1f01b19041214e343ac",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          2,
+          1,
+          0,
+          3
+        ],
+        "receipt": "a5ab17319f1b0fdf156e9933082c1d0a972156401a4f975cc407d28c6ce48d69",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "receipt": "c020e89b49350960f265bac561585c5f29cc939bafce21389158bc4a6055c90e",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "receipt": "0d345953191c7a20e79cfd549b0ff7300ed7de63c0b09ea5bc556e8da6c5e882",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          2,
+          3,
+          1,
+          0
+        ],
+        "receipt": "2c9c008fd72e258f65b31006ee44a2fea2071e98e207166510426c5f6dbc32e3",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          3,
+          0,
+          1,
+          2
+        ],
+        "receipt": "aa4790498a0019e02cdb162c9473dffe646a2bfe8775dea503a819df140c6cf7",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "receipt": "a28ee82512d321dcc5b70f01896dc045fe4cd6132fb0904643a831b303868007",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "receipt": "c7a8e12bad3bea8e8624c8a59d4bbbc63189e3ee4430c46ace1a31770ddc2e50",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "receipt": "2fdbcae7dbc94b5a5a1e4997a243e5ee03af1ffb6b7eb28c2070110d43d049ff",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "receipt": "ddce06e1132c91631e91d44a5e940f874fa558d9dd13087df2d329ed3f888275",
+        "slot": 1
+      },
+      {
+        "after": [
+          2,
+          "unformed"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "receipt": "a44ebd6564db0ad6a448a52022ab58ffabe7f2e8d3640ef8e460c98e2b634f2a",
+        "slot": 1
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "receipt": "9709fd304be8e099956bd66a5ec1ac84808f021be62096d392f09dd0829c2daf",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "receipt": "196f10a53b3e749a1bcd53b1f791e89652d5961c80879a9f30a5a2530d16578a",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "receipt": "9e6f10cf1186e0535246f12f9e315fa31d3ada41678eaa75611c3254d504347b",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "receipt": "8778db8e100d58aaf55075d4f55d89a040eeb324ee7567321cff6dafa73003c0",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "receipt": "6bfd6047d1adc8115e2b87ad8e0732cbeaa6d2171c9130e5f73a801b6edf914a",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "receipt": "abb59d5488e70cb4933ff1bc47f2798ae1cefac443b0fa14ec04f350434dd1a9",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "receipt": "633a7fa3b50d474b673fa449d71668403d251c51e4f76db11385818866b1a667",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "receipt": "79206bdb03bf71a030ecca5dd1558a0a5f5001eb3feff6ce1b37f13ef305021a",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "receipt": "2dc7446f1faa673cf67acd271a1e38801f4dad8937c8b857d327ac4722ce5538",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "receipt": "1dd4c7e785550a54f52ab6bc2c75fcc5f4f226e3bc614103ba1677cd15ef266a",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "receipt": "e27bf0642a6547bd563d98ae4a84b280605be23cc7a5f3cfc8954cacd6317228",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "receipt": "4cf61c67407ea9cd68ff17d76c7aa2ce9a9a9c49f516ab1816848681ab79a5ac",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "receipt": "358893c3e68d3c94d6d3aaf9d4852a3a69bca205889fe722a9bcc7749e4a976b",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "receipt": "d52909ea450e2741f3ca5dec12c667f81b7d0ae66c6961e887b29f3647973f32",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          2,
+          1,
+          0,
+          3
+        ],
+        "receipt": "4f7dcc58983d720c1336006f1b094d74a7db916fd01b455796ca1a0aebf425a8",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "receipt": "57513bc6e206ffe7f3f0bd9e24eadf23656361a142fb5b2922f43427f8cea252",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "receipt": "8c01f1fd3e424e82ab3b287f9c9c8b5156100a73f334803d7117f65d18d32a40",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          2,
+          3,
+          1,
+          0
+        ],
+        "receipt": "9604251f30239d03ec97c27f21b43eb6518b2832866414fba6d490cb90a39e3a",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          3,
+          0,
+          1,
+          2
+        ],
+        "receipt": "91104e18195a1ac9e52c2264fb64bf00bcdf295ae9702eb95871a6b0b12300bc",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "receipt": "dd43fdbfeebbf51f0677e6d0c5b1a4b590a58b4563bc4966d5b6f868426ffbbb",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "receipt": "35bdb2899eee6dc69fd14f3a093e74bc1ff34960b1664cca7ee2930dc8072c1e",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "receipt": "e514197b92d900b2970a14d116150cb7bd6565c2f065a403590cfb6fb686ca7d",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "receipt": "a0cb538e83277df2e17dc0447353b164543e75a3451a8499afd59399882fa4b6",
+        "slot": 2
+      },
+      {
+        "after": [
+          1,
+          "unformed"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "receipt": "964682f00598f960aa0dee648da23e183e864b638b1c9284f9de8d4aa1039951",
+        "slot": 2
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "receipt": "274721297cf810579967ced030cab0dc34682c171707d21695fa99acc991d799",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "receipt": "b6362f1263ffb208a6057c99506e468c286b44c10b299d1a7aea1a83a48ec378",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "receipt": "b47c1e59fde727971c00674e78dba6d665b5f26863f239339b05fc41f01d3e70",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "receipt": "f9931ab5f761e41c513184598b0045a8e77c10f96c30b5d132fd71c6fef1996d",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "receipt": "f63523e3e9bb2f4f97385c8123ff0a5f2fe310e77732ddb1fd972179db42e942",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "receipt": "48ea49ec2a33883ee3a58db399877301b04b897129029a2584778658528c6cc0",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "receipt": "e6c9ee25a63084bbed2a2c7b92bea824af7e089585e22ba0c4cd672b09de2a47",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "receipt": "6217c26650f25d3246ba20bb756f58bb73003199791d1d5f998363c8c677f3a4",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "receipt": "b30f0ae17b82b39eff6fdd644d64e786efb22a206f22810a95bfd43f4af07aa8",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "receipt": "b1ff4a782cf578b2f9eafbe339cb85a684d09d690b581b1c7e4a5063249e425c",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "receipt": "e4ac727340e6148d47509e50b4c8a7511a4f83d909a8f3b2e2da53334aaa0054",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "receipt": "945a2aeb423ace57ab039e651f616b4ba736be4da384fc2194e22ad78a52c307",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "receipt": "418ad9f3100c18fc4ff199a93c3f6a5c0813fe1288686a4c437ce70cf0bc1d9b",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "receipt": "0bdbf3c0fffa2cf3f06061b7f5406dfc4ecd6fb7a1f9714737801847d35547c4",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          0,
+          "unformed"
+        ],
+        "order": [
+          2,
+          1,
+          0,
+          3
+        ],
+        "receipt": "ddd7e60ba105a1cf54c4f13cb59d88dc78b9f40f3a431f0155165da1ed426bd1",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          1,
+          "unformed"
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "receipt": "63cffaeafdd3132206a4787c7775041c7f93f23d75c64e426b17a6192aee93d5",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "receipt": "4f42254fcc7e2a97ff490aa07819f58e961685f2c4d51af82c3a64ceb98beb2f",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          2,
+          "unformed"
+        ],
+        "order": [
+          2,
+          3,
+          1,
+          0
+        ],
+        "receipt": "321b13e27fbfe431b0b0d54699e19278575a227f424555fd0c9748c28a3df483",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          3,
+          0,
+          1,
+          2
+        ],
+        "receipt": "325d179d424281393e4ce38bd6dc335e459c4453ef8e0113eb3a5679b4f1da0d",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "receipt": "bc53d2a029ef0a8838372330aa5d8a4ce87a678e567055bf7149a19df3681853",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "receipt": "79ff35d893093dd9aab9b2fbc1e960c4efa2296eca99f1d1e9f73b90bdcec042",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "receipt": "115b05841cea11268d565f8629a89295262e5170a6e20bb79ee9b4123093f54f",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "receipt": "47c4559b8302e16f566e1c7431c5bd787813e0ca9a4c69c91b9ea132db2d245d",
+        "slot": 3
+      },
+      {
+        "after": [
+          0,
+          "unformed"
+        ],
+        "before": [
+          3,
+          "suggest_reuse"
+        ],
+        "order": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "receipt": "2b8e83bb0c79c16381841b83ad2b9ff0ee39a993e7ac2b96acaa873a82bf1c10",
+        "slot": 3
+      }
+    ]
+  },
+  "restart": {
+    "after": [
+      3,
+      "56387177ab69e178a99593be4eb3f0f11d8e3ae163fd7dfdb03c00172d92938d"
+    ],
+    "before": [
+      3,
+      "56387177ab69e178a99593be4eb3f0f11d8e3ae163fd7dfdb03c00172d92938d"
+    ],
+    "queued": [
+      3,
+      "56387177ab69e178a99593be4eb3f0f11d8e3ae163fd7dfdb03c00172d92938d"
+    ]
+  },
+  "result": "PASS_WITH_SCOPE",
+  "timeline": [
+    {
+      "after": null,
+      "before": null,
+      "fragment": "paper",
+      "id": "0",
+      "kind": "remember",
+      "ref": "start",
+      "tick": 0,
+      "token": "b5282a5d4ab9c59e8fcddddaff71fbf00fd9c08e7038455ef39c77f50a660d41"
+    },
+    {
+      "after": "created",
+      "before": null,
+      "goal": "paper",
+      "id": "1",
+      "kind": "new",
+      "ref": "start",
+      "tick": 1,
+      "token": "18aac870f579a1a5dc26e91a6d16c5d952da331b57330b938722784be1515431"
+    },
+    {
+      "after": "active",
+      "before": "created",
+      "id": "2",
+      "kind": "activate",
+      "ref": null,
+      "tick": 2,
+      "token": "da7d9a0ec8be0edb33041d750aca30b6fe4b60643525cc4fb2ad3a4231b80075"
+    },
+    {
+      "after": "shelved",
+      "before": "active",
+      "id": "3",
+      "kind": "shelve",
+      "ref": null,
+      "tick": 3,
+      "token": "a361814307bc515d44e56f4bb12281d6c3159088619b02d9254e0ed44071257b"
+    },
+    {
+      "after": "dormant",
+      "before": "shelved",
+      "id": "4",
+      "kind": "sleep",
+      "ref": null,
+      "tick": 4,
+      "token": "f4e807b90dfc17b38fc73010ad466fdc27d707945e37618030c12687ceb17819"
+    },
+    {
+      "after": "dormant",
+      "before": "dormant",
+      "hits": [
+        "0"
+      ],
+      "id": "5",
+      "kind": "search",
+      "ref": null,
+      "tick": 5,
+      "token": "b8531a57b594d26c9b08acac3557097e56a4ee78ee8652431a3ac5797e203aac"
+    },
+    {
+      "after": "dormant",
+      "before": "dormant",
+      "hits": [],
+      "id": "7",
+      "kind": "cue",
+      "ref": "other",
+      "tick": 7,
+      "token": "4952daec16d721076e165bfc553205c723a089f093989232f46282f5ec1f3afd"
+    },
+    {
+      "after": "awakened",
+      "before": "dormant",
+      "hits": [
+        "0"
+      ],
+      "id": "9",
+      "kind": "cue",
+      "ref": "new",
+      "tick": 9,
+      "token": "baec5e0002e5e1c3f1fdcbbc07a77b215dc2a7b438d13bb1ba6141793d9b4585"
+    },
+    {
+      "after": "reconsidered",
+      "before": "awakened",
+      "id": "11",
+      "kind": "consider",
+      "ref": null,
+      "tick": 11,
+      "token": "be6d91f58f8301e89b35a10e86724592956a4dcce334b81679819d28f8543640"
+    },
+    {
+      "after": "shelved",
+      "before": "reconsidered",
+      "id": "12",
+      "kind": "decline",
+      "ref": null,
+      "tick": 12,
+      "token": "cbb355f9e39cefa7eefa4f60d2d567fd909b7ffa166de507a588add432c5ff7b"
+    },
+    {
+      "after": "awakened",
+      "before": "shelved",
+      "hits": [
+        "0"
+      ],
+      "id": "13",
+      "kind": "cue",
+      "ref": "again",
+      "tick": 13,
+      "token": "b6539aa5d6cd7a63b269713afa3613f622aec4ba38e929ccb935a6b6cac79466"
+    },
+    {
+      "after": "reconsidered",
+      "before": "awakened",
+      "id": "14",
+      "kind": "consider",
+      "ref": null,
+      "tick": 14,
+      "token": "0510d4e3e89654bf14891a3b52bbed5f525beff8aa00df7744527676106df316"
+    },
+    {
+      "after": "active",
+      "before": "reconsidered",
+      "goal": "margin",
+      "id": "15",
+      "kind": "revise",
+      "ref": null,
+      "tick": 15,
+      "token": "314ef1581a1fb95daeb1b52740781170767eada0e09920cdd305b129c42edbe1"
+    },
+    {
+      "after": "shelved",
+      "before": "active",
+      "id": "16",
+      "kind": "shelve",
+      "ref": null,
+      "tick": 16,
+      "token": "3eb48d98d6225e11a833b9019b9f2a87e5a1e51ef478bf5041078980248a5696"
+    },
+    {
+      "after": "shelved",
+      "before": "shelved",
+      "hits": [
+        "0"
+      ],
+      "id": "17",
+      "kind": "cue",
+      "ref": "old",
+      "tick": 17,
+      "token": "25e6c10775154172ed3d22c8d8a8e086b1162b396c8fe32cc3f3aee54638d386"
+    },
+    {
+      "after": "awakened",
+      "before": "shelved",
+      "hits": [],
+      "id": "18",
+      "kind": "cue",
+      "ref": "newer",
+      "tick": 18,
+      "token": "da9421153016f526d1514d8d61b545617d3b4ebccfcd2274eb5dabd61c0bfe43"
+    },
+    {
+      "after": "abandoned",
+      "before": "awakened",
+      "id": "19",
+      "kind": "abandon",
+      "ref": null,
+      "tick": 19,
+      "token": "004526484d3426648c79e471bbd48a9600cae57f59d87c1e641c32fb48ed7afa"
+    },
+    {
+      "after": "abandoned",
+      "before": "abandoned",
+      "hits": [],
+      "id": "20",
+      "kind": "cue",
+      "ref": "late",
+      "tick": 20,
+      "token": "c9126dd69204549ea080db46b771fd9cbb4ae966eb74da115714f44af23c8444"
+    }
+  ]
+}
