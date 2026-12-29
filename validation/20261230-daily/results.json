@@ -1,0 +1,163 @@
+{
+  "biological_calibration": "NOT_RUN",
+  "contrast": {
+    "decline_preserved": true,
+    "denied_without_attention": true,
+    "queued_reply_withdrawn": true,
+    "same_20mm": [
+      "SELF",
+      "REFLEX",
+      "EXTERNAL",
+      "OWNER_TAKEOVER"
+    ],
+    "simultaneous_exit": "exit_preserved_transfer_denied"
+  },
+  "controls": {
+    "gap": {
+      "epoch": 1,
+      "from_s": 1800,
+      "reason": "OFFLINE_GAP",
+      "sim_time_s": 1800,
+      "to_s": 30600
+    },
+    "identical_room_windows": 96,
+    "idle_seconds": 86400,
+    "simulated_during_gap_s": 0,
+    "zero_slots_seconds": 86400
+  },
+  "day": {
+    "book": [
+      {
+        "geometry_version": 1,
+        "holder": "B",
+        "object_id": "book-01",
+        "origin": "SELF",
+        "owner": "A",
+        "position_mm": 120,
+        "revision": 1,
+        "updated": 36,
+        "wear": 1
+      },
+      {
+        "geometry_version": 1,
+        "holder": "B",
+        "object_id": "book-01",
+        "origin": "OWNER_TAKEOVER",
+        "owner": "A",
+        "position_mm": 140,
+        "revision": 2,
+        "updated": 37,
+        "wear": 2
+      },
+      {
+        "geometry_version": 1,
+        "holder": "B",
+        "object_id": "book-01",
+        "origin": "EXTERNAL",
+        "owner": "A",
+        "position_mm": 130,
+        "revision": 3,
+        "updated": 38,
+        "wear": 3
+      },
+      {
+        "geometry_version": 1,
+        "holder": "A",
+        "object_id": "book-01",
+        "origin": "SELF",
+        "owner": "A",
+        "position_mm": 100,
+        "revision": 4,
+        "updated": 40,
+        "wear": 4
+      },
+      {
+        "geometry_version": 2,
+        "holder": "A",
+        "object_id": "book-01",
+        "origin": "SELF",
+        "owner": "A",
+        "position_mm": 100,
+        "revision": 5,
+        "updated": 42,
+        "wear": 5
+      }
+    ],
+    "heat_residual_mJ": 0,
+    "lamp_J": 216000,
+    "loan": {
+      "attention": 33,
+      "book": "book-01",
+      "consent": "exit",
+      "decision": 41,
+      "delivery": 21,
+      "invitation": "loan",
+      "pending": null,
+      "reply": {
+        "at": 42,
+        "value": "exit"
+      },
+      "revision": 0,
+      "revoked": null,
+      "sender": "A",
+      "sent": 20,
+      "target": "B",
+      "used": 36
+    },
+    "motion_commands": 0,
+    "no_slot_windows": [
+      21,
+      31
+    ],
+    "rooms_mC": [
+      17618,
+      23245
+    ],
+    "same_input_retries": 192,
+    "sampled_dream_is_world_fact": false,
+    "seconds": 86400,
+    "slots": {
+      "A": 55,
+      "B": 55,
+      "C": 55,
+      "D": 55
+    },
+    "tail": "c22dc5d7d3075dc161821ade38203ee7df8ed0c0a5283bccb40996434c72c01a",
+    "water_mg": {
+      "soil_mg": 68768,
+      "vapour_mg": 11232
+    },
+    "windows": 96
+  },
+  "engine_input": "NOT_RUN",
+  "evidence": "VERIFIED_OFFLINE",
+  "fairness": {
+    "bound_grants": 4,
+    "budget_sequences": 15625,
+    "max_service_difference": 1,
+    "wall_bound_s": null,
+    "windows_per_sequence": 6
+  },
+  "integration": "scripted synthetic windows",
+  "overnight": {
+    "borrowed_at": 95,
+    "gap_s": 28800,
+    "returned_at": 96,
+    "stale_loan_blocked": true
+  },
+  "physics": "NOT_RUN",
+  "recovery": {
+    "after": {
+      "committed_before_retry": 37,
+      "matched": true
+    },
+    "before": {
+      "committed_before_retry": 36,
+      "matched": true
+    },
+    "branch_rejected": true,
+    "modified_receipt_rejected": true
+  },
+  "resident_started": false,
+  "scope": "PASS_WITH_SCOPE"
+}
