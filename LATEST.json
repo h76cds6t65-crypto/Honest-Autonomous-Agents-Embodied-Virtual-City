@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "timezone": "Asia/Taipei",
   "branch": "main",
   "read_first": [
@@ -14,14 +14,14 @@
   "verified_public_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "Experience 02 offline PASS_WITH_SCOPE. Six focus states, 96 event schedules, synthetic intent and one above-limit correction. Material stop classification FAIL. Touch 07 and garment contacts still FAIL.",
+  "last_verified_scope": "Experience 03 offline PASS_WITH_SCOPE for short transfer prediction, re-observation and three guided corrections. Force protection FAIL for I and extra margin FAIL for P. Touch 07 and garment contacts still FAIL.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "先把「預測失準，需要新觀測」和「當下受力超標，需要退讓」分開驗證。保留 A、B、C 與未切換對照，事前鎖定新材料、感測故障及無任務條件。另計試按成本，禁止自行加力。觀察意圖被喚起時能否選擇再看、延後或放棄。 P-02 限離線。沒有更換控制器、降低門檻或啟動居民。觸覺 07 第 311、419 步及衣物碰撞仍為 FAIL。手部餘裕、半閉眼、M 型 65 維與 24-DPB 接線、自由杯及第一階段均未結案。",
+  "next": "先追查兩指分開的應變、接觸面積及位置訊號是否共用校準誤差。保留 I、P 和偏移反例，以獨立對照驗證第二來源能否減少誤攔而不增加漏判。不得將求解真值交給判斷器，不反覆調整同一個差值門檻。沒有可靠資訊時維持保護並記錄不確定。 P-02 限離線。沒有更換控制器、降低門檻或啟動居民。觸覺 07 第 311、419 步及衣物碰撞仍為 FAIL。手部餘裕、半閉眼、M 型 65 維與 24-DPB 接線、自由杯及第一階段均未結案。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -137,7 +137,7 @@
     "baseline_restore": "RESTORE_VERIFIED",
     "baseline_scope": "2026-12-13 inventoried originals only. Both repositories required."
   },
-  "latest_verified_evidence_commit": "ea2e6524afe8cbea0249c5b57ba6b02f8968ded3",
+  "latest_verified_evidence_commit": "0f455d984a021633a2c14886871664e32970bdce",
   "restart_test": {
     "engineering": "VERIFIED_OFFLINE",
     "scope": "Synthetic JavaScript records. All 295 cut positions, one omission and one count change at each of 294 slots. No new Blender samples.",
@@ -286,9 +286,9 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "先把「預測失準，需要新觀測」和「當下受力超標，需要退讓」分開驗證。保留 A、B、C 與未切換對照，事前鎖定新材料、感測故障及無任務條件。另計試按成本，禁止自行加力。觀察意圖被喚起時能否選擇再看、延後或放棄。 P-02 限離線。沒有更換控制器、降低門檻或啟動居民。觸覺 07 第 311、419 步及衣物碰撞仍為 FAIL。手部餘裕、半閉眼、M 型 65 維與 24-DPB 接線、自由杯及第一階段均未結案。",
-    "arm_evidence": "validation/20261229-attention/README.md",
-    "arm_commit": "ea2e6524afe8cbea0249c5b57ba6b02f8968ded3",
+    "next": "先追查兩指分開的應變、接觸面積及位置訊號是否共用校準誤差。保留 I、P 和偏移反例，以獨立對照驗證第二來源能否減少誤攔而不增加漏判。不得將求解真值交給判斷器，不反覆調整同一個差值門檻。沒有可靠資訊時維持保護並記錄不確定。 P-02 限離線。沒有更換控制器、降低門檻或啟動居民。觸覺 07 第 311、419 步及衣物碰撞仍為 FAIL。手部餘裕、半閉眼、M 型 65 維與 24-DPB 接線、自由杯及第一階段均未結案。",
+    "arm_evidence": "validation/20261230-recheck/README.md",
+    "arm_commit": "0f455d984a021633a2c14886871664e32970bdce",
     "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
     "temporal_01": {
       "phase": 1,
@@ -475,7 +475,7 @@
       "forces": "NOT_RUN",
       "aggregate_sha256": "fc521d416a16fa314adb0bcf6390a302e570eb4d3f59a037392d9c20688a0e12"
     },
-    "active_arm_test": "experience_02",
+    "active_arm_test": "experience_03",
     "temporal_03": {
       "phase": 1,
       "scope": "R05 isolated integer coverage and skin geometry. Separate 91 to 92 offline correction, no adoption.",
@@ -1285,6 +1285,57 @@
       "slide07": "FAIL",
       "garment": "FAIL",
       "next": "先把「預測失準，需要新觀測」和「當下受力超標，需要退讓」分開驗證。保留 A、B、C 與未切換對照，事前鎖定新材料、感測故障及無任務條件。另計試按成本，禁止自行加力。觀察意圖被喚起時能否選擇再看、延後或放棄。"
+    },
+    "experience_03": {
+      "date": "2026-12-30",
+      "public_commit": "0f455d984a021633a2c14886871664e32970bdce",
+      "public_report": "validation/20261230-recheck/README.md",
+      "protocol_commit": "c39b63b726cc53fe19455572e63547c43c130b22",
+      "additional_protocol_commit": "2073ab89a176f6d1b18b863292f23df77dab9649",
+      "evidence": "VERIFIED_OFFLINE",
+      "result": "PASS_WITH_SCOPE",
+      "offline": true,
+      "old_schedules": 96,
+      "solves_replayed": 25,
+      "steps_per_solve": 864,
+      "primary_pairs": 8,
+      "additional_pairs": 6,
+      "controller_received_material_label": false,
+      "forecast": "PASS_WITH_SCOPE",
+      "mae_uN": {
+        "baseline": 0.8834644559370906,
+        "updated": 0.13734572118156696,
+        "wrong": 1.140868201165519
+      },
+      "classification": "FAIL",
+      "missed": [
+        "I"
+      ],
+      "guard": "FAIL",
+      "overprotected": [
+        "P"
+      ],
+      "bias": "FAIL",
+      "correction": "PASS_WITH_SCOPE",
+      "corrected": [
+        "D",
+        "H",
+        "K"
+      ],
+      "reobserved_cases": 8,
+      "independent_evidence": "NOT_RUN",
+      "automatic_actions": 0,
+      "M_65D": "UNCONNECTED",
+      "M_24_DPB": "UNCONNECTED",
+      "other_host": "NOT_RUN",
+      "controller_changed": false,
+      "baseline_replaced": false,
+      "free_cup": "NOT_RUN",
+      "resident_started": false,
+      "phase_complete": false,
+      "slide07": "FAIL",
+      "garment": "FAIL",
+      "next": "先追查兩指分開的應變、接觸面積及位置訊號是否共用校準誤差。保留 I、P 和偏移反例，以獨立對照驗證第二來源能否減少誤攔而不增加漏判。不得將求解真值交給判斷器，不反覆調整同一個差值門檻。沒有可靠資訊時維持保護並記錄不確定。"
     }
   },
   "previous_20261221_sleeve": {
@@ -1696,6 +1747,18 @@
       "arm_evidence": "validation/20261229-experience/README.md",
       "arm_commit": "f658f21f5539c3ea1806177cb3804b5da8c8a004",
       "active_arm_test": "experience_01"
+    }
+  },
+  "previous_experience_02": {
+    "next": "先把「預測失準，需要新觀測」和「當下受力超標，需要退讓」分開驗證。保留 A、B、C 與未切換對照，事前鎖定新材料、感測故障及無任務條件。另計試按成本，禁止自行加力。觀察意圖被喚起時能否選擇再看、延後或放棄。 P-02 限離線。沒有更換控制器、降低門檻或啟動居民。觸覺 07 第 311、419 步及衣物碰撞仍為 FAIL。手部餘裕、半閉眼、M 型 65 維與 24-DPB 接線、自由杯及第一階段均未結案。",
+    "last_verified_scope": "Experience 02 offline PASS_WITH_SCOPE. Six focus states, 96 event schedules, synthetic intent and one above-limit correction. Material stop classification FAIL. Touch 07 and garment contacts still FAIL.",
+    "latest_verified_evidence_commit": "ea2e6524afe8cbea0249c5b57ba6b02f8968ded3",
+    "as_of": "2026-12-29",
+    "current": {
+      "next": "先把「預測失準，需要新觀測」和「當下受力超標，需要退讓」分開驗證。保留 A、B、C 與未切換對照，事前鎖定新材料、感測故障及無任務條件。另計試按成本，禁止自行加力。觀察意圖被喚起時能否選擇再看、延後或放棄。 P-02 限離線。沒有更換控制器、降低門檻或啟動居民。觸覺 07 第 311、419 步及衣物碰撞仍為 FAIL。手部餘裕、半閉眼、M 型 65 維與 24-DPB 接線、自由杯及第一階段均未結案。",
+      "arm_evidence": "validation/20261229-attention/README.md",
+      "arm_commit": "ea2e6524afe8cbea0249c5b57ba6b02f8968ded3",
+      "active_arm_test": "experience_02"
     }
   }
 }
