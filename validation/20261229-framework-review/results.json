@@ -1,0 +1,1457 @@
+{
+  "archive": {
+    "mixed": "Conflict/invalid source",
+    "retry_changed_attention": [
+      "ignored",
+      "recorded",
+      "duplicate"
+    ],
+    "rows_after": 7,
+    "single": "history",
+    "subsets": [
+      "none",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "incomplete history",
+      "history"
+    ],
+    "without_task": null
+  },
+  "fixed_post_hoc_uN": {
+    "additional_two": {
+      "fitted": 0.07272112645007134,
+      "frozen": 0.25352342063435707
+    },
+    "all_five": {
+      "fitted": 0.1406989257278294,
+      "frozen": 0.23536669509800207
+    },
+    "original_three": {
+      "fitted": 0.18601745857966812,
+      "frozen": 0.2232622114070987
+    },
+    "transfer_three": {
+      "fitted": 0.9030342905995431,
+      "frozen": 1.1284358881779735
+    }
+  },
+  "kind": "offline_diagnostic",
+  "not_a_frequency_estimate": true,
+  "order": [
+    {
+      "cases": [
+        {
+          "arrival": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "cue_diff": false,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 4
+        },
+        {
+          "arrival": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "cue_diff": false,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 2
+        },
+        {
+          "arrival": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "cue_diff": false,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 1
+        },
+        {
+          "arrival": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "cue_diff": false,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 1
+        },
+        {
+          "arrival": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "cue_diff": false,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 1
+        },
+        {
+          "arrival": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "cue_diff": false,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 1
+        },
+        {
+          "arrival": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "cue_diff": true,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "cue_diff": true,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "cue_diff": true,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "cue_diff": true,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "cue_diff": true,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "cue_diff": true,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "cue_diff": true,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "cue_diff": true,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "cue_diff": true,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "cue_diff": true,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "cue_diff": true,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "cue_diff": true,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "cue_diff": true,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "cue_diff": true,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "cue_diff": true,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "cue_diff": true,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            2,
+            0,
+            1
+          ],
+          "cue_diff": true,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "cue_diff": true,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        }
+      ],
+      "cue_changes": 18,
+      "invalid_slot": 0,
+      "ordered_end": [
+        3,
+        "suggest_reuse"
+      ],
+      "streak_changes": 18
+    },
+    {
+      "cases": [
+        {
+          "arrival": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "cue_diff": false,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 4
+        },
+        {
+          "arrival": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "cue_diff": false,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 2
+        },
+        {
+          "arrival": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "cue_diff": false,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 1
+        },
+        {
+          "arrival": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "cue_diff": false,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 1
+        },
+        {
+          "arrival": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "cue_diff": false,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 1
+        },
+        {
+          "arrival": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "cue_diff": false,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 1
+        },
+        {
+          "arrival": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "cue_diff": true,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "cue_diff": true,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "cue_diff": true,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "cue_diff": true,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "cue_diff": true,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "cue_diff": true,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "cue_diff": false,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "cue_diff": false,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "cue_diff": false,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "cue_diff": false,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "cue_diff": false,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "cue_diff": false,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "cue_diff": false,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "cue_diff": false,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "cue_diff": false,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "cue_diff": false,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            2,
+            0,
+            1
+          ],
+          "cue_diff": false,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "cue_diff": false,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        }
+      ],
+      "cue_changes": 6,
+      "invalid_slot": 1,
+      "ordered_end": [
+        2,
+        "unformed"
+      ],
+      "streak_changes": 18
+    },
+    {
+      "cases": [
+        {
+          "arrival": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "cue_diff": false,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 4
+        },
+        {
+          "arrival": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "cue_diff": false,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 2
+        },
+        {
+          "arrival": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "cue_diff": false,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 1
+        },
+        {
+          "arrival": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "cue_diff": false,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 1
+        },
+        {
+          "arrival": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "cue_diff": false,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 1
+        },
+        {
+          "arrival": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "cue_diff": false,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 1
+        },
+        {
+          "arrival": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "cue_diff": false,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "cue_diff": false,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "cue_diff": false,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "cue_diff": false,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "cue_diff": false,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "cue_diff": false,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "cue_diff": true,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "cue_diff": true,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "cue_diff": true,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "cue_diff": true,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "cue_diff": true,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "cue_diff": true,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "cue_diff": false,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "cue_diff": false,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "cue_diff": false,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "cue_diff": false,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            2,
+            0,
+            1
+          ],
+          "cue_diff": false,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "cue_diff": false,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        }
+      ],
+      "cue_changes": 6,
+      "invalid_slot": 2,
+      "ordered_end": [
+        1,
+        "unformed"
+      ],
+      "streak_changes": 18
+    },
+    {
+      "cases": [
+        {
+          "arrival": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "cue_diff": false,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 4
+        },
+        {
+          "arrival": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "cue_diff": false,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 2
+        },
+        {
+          "arrival": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "cue_diff": false,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 1
+        },
+        {
+          "arrival": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "cue_diff": false,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 1
+        },
+        {
+          "arrival": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "cue_diff": false,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 1
+        },
+        {
+          "arrival": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "cue_diff": false,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 1
+        },
+        {
+          "arrival": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "cue_diff": false,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "cue_diff": false,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "cue_diff": false,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "cue_diff": false,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "cue_diff": false,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "cue_diff": false,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "cue_diff": false,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "cue_diff": false,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "cue_diff": false,
+          "end": [
+            0,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "cue_diff": false,
+          "end": [
+            1,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "cue_diff": false,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "cue_diff": false,
+          "end": [
+            2,
+            "unformed"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "cue_diff": true,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "cue_diff": true,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "cue_diff": true,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "cue_diff": true,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            2,
+            0,
+            1
+          ],
+          "cue_diff": true,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 0
+        },
+        {
+          "arrival": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "cue_diff": true,
+          "end": [
+            3,
+            "suggest_reuse"
+          ],
+          "journal_prefix": 0
+        }
+      ],
+      "cue_changes": 6,
+      "invalid_slot": 3,
+      "ordered_end": [
+        0,
+        "unformed"
+      ],
+      "streak_changes": 18
+    }
+  ]
+}
