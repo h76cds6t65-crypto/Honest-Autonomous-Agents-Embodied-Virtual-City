@@ -21,7 +21,7 @@
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "感覺與經驗 02 先鎖定未用過的材料切換、無切換及感測異常對照，測試時隱藏材料標記。只用當下可得讀值和事前預測落差來停用舊分配建議。比較練習後固定 60.9% 與按行程重算，逐次記錄超標、錯停、漏停、復原時間與正功。拒絕時不得自動加力。 保留觸覺 07 的第 311、419 步及衣物碰撞 FAIL。不得更換正式控制、降低門檻或宣告第一階段通過。自由杯、跨主機、全身與真實生理驗收未完成。P-02 界線不變。",
+  "next": "建議下一輪先驗漏看、被打斷、主動重看或放棄。以現有日誌核對事件發生與送達順序，缺口未補時不得因此提示重用舊分配或自動加力。區分原包重送、依權限回查及新的觀測。用相同 96 組測重開後的提示一致性，保留合格正例、原斷訊退讓與無任務保護。無關來源不可污染或阻斷合格練習。 原定未知材料及固定 60.9% 對照保留。觸覺 07 第 311、419 步、衣物、手部餘裕及半閉眼退步均未結案。P-02、並行比例、停滯計數與驗收門檻不變。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -286,7 +286,7 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "感覺與經驗 02 先鎖定未用過的材料切換、無切換及感測異常對照，測試時隱藏材料標記。只用當下可得讀值和事前預測落差來停用舊分配建議。比較練習後固定 60.9% 與按行程重算，逐次記錄超標、錯停、漏停、復原時間與正功。拒絕時不得自動加力。 保留觸覺 07 的第 311、419 步及衣物碰撞 FAIL。不得更換正式控制、降低門檻或宣告第一階段通過。自由杯、跨主機、全身與真實生理驗收未完成。P-02 界線不變。",
+    "next": "建議下一輪先驗漏看、被打斷、主動重看或放棄。以現有日誌核對事件發生與送達順序，缺口未補時不得因此提示重用舊分配或自動加力。區分原包重送、依權限回查及新的觀測。用相同 96 組測重開後的提示一致性，保留合格正例、原斷訊退讓與無任務保護。無關來源不可污染或阻斷合格練習。 原定未知材料及固定 60.9% 對照保留。觸覺 07 第 311、419 步、衣物、手部餘裕及半閉眼退步均未結案。P-02、並行比例、停滯計數與驗收門檻不變。",
     "arm_evidence": "validation/20261229-experience/README.md",
     "arm_commit": "f658f21f5539c3ea1806177cb3804b5da8c8a004",
     "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
@@ -1603,5 +1603,31 @@
       "arm_commit": "b80e848a107b976035fbbf07f7c04ef18315693a",
       "active_arm_test": "touch_07"
     }
+  },
+  "framework_review_08": {
+    "date": "2026-12-29",
+    "kind": "review_only",
+    "review": "VERIFIED_OFFLINE",
+    "coverage": "PASS_WITH_SCOPE",
+    "public_commit": "4123ab806fe6c4c954dcc3aa6c53c873a6805c5a",
+    "review_doc": "https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/blob/4123ab806fe6c4c954dcc3aa6c53c873a6805c5a/docs/FRAMEWORK_REVIEW_08.md",
+    "requirements_compared": 170,
+    "additional_design_sources": 9,
+    "historical_scenarios": 32,
+    "historical_gates": 20,
+    "full_acceptance": "NOT_RUN",
+    "chronology_without_order_guard": "FAIL",
+    "stress_cases": 96,
+    "missed_suggestions": 18,
+    "extra_suggestions": 18,
+    "frequency_estimate": false,
+    "ordered_journal_checked_separately": true,
+    "mixed_read": "REJECTED",
+    "controller_changed": false,
+    "new_capability": false,
+    "reset_stagnation_count": false,
+    "prior_next": "感覺與經驗 02 先鎖定未用過的材料切換、無切換及感測異常對照，測試時隱藏材料標記。只用當下可得讀值和事前預測落差來停用舊分配建議。比較練習後固定 60.9% 與按行程重算，逐次記錄超標、錯停、漏停、復原時間與正功。拒絕時不得自動加力。 保留觸覺 07 的第 311、419 步及衣物碰撞 FAIL。不得更換正式控制、降低門檻或宣告第一階段通過。自由杯、跨主機、全身與真實生理驗收未完成。P-02 界線不變。",
+    "prior_current_next": "感覺與經驗 02 先鎖定未用過的材料切換、無切換及感測異常對照，測試時隱藏材料標記。只用當下可得讀值和事前預測落差來停用舊分配建議。比較練習後固定 60.9% 與按行程重算，逐次記錄超標、錯停、漏停、復原時間與正功。拒絕時不得自動加力。 保留觸覺 07 的第 311、419 步及衣物碰撞 FAIL。不得更換正式控制、降低門檻或宣告第一階段通過。自由杯、跨主機、全身與真實生理驗收未完成。P-02 界線不變。",
+    "recommended": "建議下一輪先驗漏看、被打斷、主動重看或放棄。以現有日誌核對事件發生與送達順序，缺口未補時不得因此提示重用舊分配或自動加力。區分原包重送、依權限回查及新的觀測。用相同 96 組測重開後的提示一致性，保留合格正例、原斷訊退讓與無任務保護。無關來源不可污染或阻斷合格練習。"
   }
 }
