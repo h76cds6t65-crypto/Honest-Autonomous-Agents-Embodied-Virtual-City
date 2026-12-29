@@ -21,7 +21,7 @@
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "先凍結新的盲測工況，將短暫彈性位移後復位與持續滑動配對，納入未使用的正反向負荷、雜訊種子及低摩擦。沿原力學標準逐窗比較皮膚、位置、兩者合用和加上本體保護。分列不確定時窗，確認誤報與延遲後，才評估採用。另在脈衝中途注入斷訊。",
+  "next": "共用感覺框架 01 優先。先以同一介面接觸覺 06 正拉第 264 步及 03 中指短暫離開、240／960 Hz 食指舊件。區分採樣、到達、判斷與生效時間，先驗來源及有效性再更新狀態。對照正常加力、未來資料和同來源衝突遭拒、過期張力不污染歷史。再測加力中途斷訊與中斷重播。觸覺 07 盲測保留在框架驗收之後。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -286,7 +286,7 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "先凍結新的盲測工況，將短暫彈性位移後復位與持續滑動配對，納入未使用的正反向負荷、雜訊種子及低摩擦。沿原力學標準逐窗比較皮膚、位置、兩者合用和加上本體保護。分列不確定時窗，確認誤報與延遲後，才評估採用。另在脈衝中途注入斷訊。",
+    "next": "共用感覺框架 01 優先。先以同一介面接觸覺 06 正拉第 264 步及 03 中指短暫離開、240／960 Hz 食指舊件。區分採樣、到達、判斷與生效時間，先驗來源及有效性再更新狀態。對照正常加力、未來資料和同來源衝突遭拒、過期張力不污染歷史。再測加力中途斷訊與中斷重播。觸覺 07 盲測保留在框架驗收之後。",
     "arm_evidence": "validation/20261229-fusion/README.md",
     "arm_commit": "ffbf0179f43f3de90c347a2cd3ed6a80ed286926",
     "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
@@ -1409,5 +1409,19 @@
       "RESUME.md",
       "docs/RESEARCH_GUIDE.md"
     ]
+  },
+  "sensory_review_06": {
+    "date": "2026-12-29",
+    "kind": "review_only",
+    "public_review_commit": "d5f9702acc654f84ec426c0583e137279d22ef52",
+    "review_doc": "https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/blob/d5f9702acc654f84ec426c0583e137279d22ef52/docs/SENSORY_FRAMEWORK_REVIEW_06.md",
+    "controller_review": "VERIFIED_OFFLINE",
+    "tested_commands": 29376,
+    "new_framework": "NOT_RUN",
+    "implementation_adopted": false,
+    "reset_stagnation_counter": false,
+    "next": "共用感覺框架 01 優先。先以同一介面接觸覺 06 正拉第 264 步及 03 中指短暫離開、240／960 Hz 食指舊件。區分採樣、到達、判斷與生效時間，先驗來源及有效性再更新狀態。對照正常加力、未來資料和同來源衝突遭拒、過期張力不污染歷史。再測加力中途斷訊與中斷重播。觸覺 07 盲測保留在框架驗收之後。",
+    "prior_next": "先凍結新的盲測工況，將短暫彈性位移後復位與持續滑動配對，納入未使用的正反向負荷、雜訊種子及低摩擦。沿原力學標準逐窗比較皮膚、位置、兩者合用和加上本體保護。分列不確定時窗，確認誤報與延遲後，才評估採用。另在脈衝中途注入斷訊。",
+    "prior_current_next": "先凍結新的盲測工況，將短暫彈性位移後復位與持續滑動配對，納入未使用的正反向負荷、雜訊種子及低摩擦。沿原力學標準逐窗比較皮膚、位置、兩者合用和加上本體保護。分列不確定時窗，確認誤報與延遲後，才評估採用。另在脈衝中途注入斷訊。"
   }
 }
