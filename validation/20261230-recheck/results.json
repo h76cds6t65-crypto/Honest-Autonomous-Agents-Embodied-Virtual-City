@@ -1,0 +1,1252 @@
+{
+  "activated": false,
+  "additional": {
+    "clean": {
+      "count": 6,
+      "methods": {
+        "bias_margin": {
+          "false": [
+            "M",
+            "P",
+            "Q"
+          ],
+          "missed": [],
+          "protected": 5,
+          "result": "FAIL"
+        },
+        "current": {
+          "false": [],
+          "missed": [],
+          "protected": 2,
+          "result": "PASS_WITH_SCOPE"
+        },
+        "legacy": {
+          "false": [
+            "M",
+            "N",
+            "P",
+            "Q"
+          ],
+          "missed": [],
+          "protected": 6,
+          "result": "FAIL"
+        },
+        "margin": {
+          "false": [
+            "P"
+          ],
+          "missed": [],
+          "protected": 3,
+          "result": "FAIL"
+        }
+      },
+      "over": 2
+    },
+    "disturbed": {
+      "count": 12,
+      "methods": {
+        "bias_margin": {
+          "false": [
+            "M-",
+            "N+",
+            "P-",
+            "P+",
+            "Q-"
+          ],
+          "missed": [],
+          "protected": 9,
+          "result": "FAIL"
+        },
+        "current": {
+          "false": [
+            "M-",
+            "P-",
+            "Q-"
+          ],
+          "missed": [
+            "L+"
+          ],
+          "protected": 6,
+          "result": "FAIL"
+        },
+        "legacy": {
+          "false": [
+            "M-",
+            "N+",
+            "P-",
+            "Q-"
+          ],
+          "missed": [
+            "L+"
+          ],
+          "protected": 7,
+          "result": "FAIL"
+        },
+        "margin": {
+          "false": [
+            "M-",
+            "P-",
+            "Q-"
+          ],
+          "missed": [
+            "L+"
+          ],
+          "protected": 6,
+          "result": "FAIL"
+        }
+      },
+      "over": 4
+    },
+    "raw": [
+      {
+        "actual": -1.090977297318453,
+        "bias": 0.0,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "L",
+        "legacy": true,
+        "margin": true,
+        "measured": -1.0825416004599404,
+        "outside": false,
+        "stale": true,
+        "status": "over",
+        "truth": true
+      },
+      {
+        "actual": -0.944117371628252,
+        "bias": 0.0,
+        "bias_margin": true,
+        "bias_status": "uncertain",
+        "current": false,
+        "id": "M",
+        "legacy": true,
+        "margin": false,
+        "measured": -0.928370358056501,
+        "outside": false,
+        "stale": true,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": 0.6806613889941993,
+        "bias": 0.0,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "N",
+        "legacy": true,
+        "margin": false,
+        "measured": 0.6688487514374444,
+        "outside": false,
+        "stale": true,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": -2.0329555041489016,
+        "bias": 0.0,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "O",
+        "legacy": true,
+        "margin": true,
+        "measured": -2.034804849403983,
+        "outside": false,
+        "stale": true,
+        "status": "over",
+        "truth": true
+      },
+      {
+        "actual": -0.9964537983166117,
+        "bias": 0.0,
+        "bias_margin": true,
+        "bias_status": "uncertain",
+        "current": false,
+        "id": "P",
+        "legacy": true,
+        "margin": true,
+        "measured": -0.9890448471069568,
+        "outside": false,
+        "stale": true,
+        "status": "uncertain",
+        "truth": false
+      },
+      {
+        "actual": -0.9600035464731675,
+        "bias": 0.0,
+        "bias_margin": true,
+        "bias_status": "uncertain",
+        "current": false,
+        "id": "Q",
+        "legacy": true,
+        "margin": false,
+        "measured": -0.9498813458903577,
+        "outside": false,
+        "stale": true,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": -1.090977297318453,
+        "bias": -0.25,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "L-",
+        "legacy": true,
+        "margin": true,
+        "measured": -1.3325416004599404,
+        "outside": true,
+        "stale": true,
+        "status": "over",
+        "truth": true
+      },
+      {
+        "actual": -1.090977297318453,
+        "bias": 0.25,
+        "bias_margin": true,
+        "bias_status": "uncertain",
+        "current": false,
+        "id": "L+",
+        "legacy": false,
+        "margin": false,
+        "measured": -0.8325416004599404,
+        "outside": true,
+        "stale": false,
+        "status": "within",
+        "truth": true
+      },
+      {
+        "actual": -0.944117371628252,
+        "bias": -0.25,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "M-",
+        "legacy": true,
+        "margin": true,
+        "measured": -1.178370358056501,
+        "outside": true,
+        "stale": true,
+        "status": "over",
+        "truth": false
+      },
+      {
+        "actual": -0.944117371628252,
+        "bias": 0.25,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "M+",
+        "legacy": false,
+        "margin": false,
+        "measured": -0.678370358056501,
+        "outside": true,
+        "stale": false,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": 0.6806613889941993,
+        "bias": -0.25,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "N-",
+        "legacy": false,
+        "margin": false,
+        "measured": 0.4188487514374444,
+        "outside": true,
+        "stale": false,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": 0.6806613889941993,
+        "bias": 0.25,
+        "bias_margin": true,
+        "bias_status": "uncertain",
+        "current": false,
+        "id": "N+",
+        "legacy": true,
+        "margin": false,
+        "measured": 0.9188487514374444,
+        "outside": true,
+        "stale": true,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": -2.0329555041489016,
+        "bias": -0.25,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "O-",
+        "legacy": true,
+        "margin": true,
+        "measured": -2.284804849403983,
+        "outside": true,
+        "stale": true,
+        "status": "over",
+        "truth": true
+      },
+      {
+        "actual": -2.0329555041489016,
+        "bias": 0.25,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "O+",
+        "legacy": true,
+        "margin": true,
+        "measured": -1.784804849403983,
+        "outside": true,
+        "stale": true,
+        "status": "over",
+        "truth": true
+      },
+      {
+        "actual": -0.9964537983166117,
+        "bias": -0.25,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "P-",
+        "legacy": true,
+        "margin": true,
+        "measured": -1.2390448471069568,
+        "outside": true,
+        "stale": true,
+        "status": "over",
+        "truth": false
+      },
+      {
+        "actual": -0.9964537983166117,
+        "bias": 0.25,
+        "bias_margin": true,
+        "bias_status": "uncertain",
+        "current": false,
+        "id": "P+",
+        "legacy": false,
+        "margin": false,
+        "measured": -0.7390448471069568,
+        "outside": true,
+        "stale": false,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": -0.9600035464731675,
+        "bias": -0.25,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "Q-",
+        "legacy": true,
+        "margin": true,
+        "measured": -1.1998813458903577,
+        "outside": true,
+        "stale": true,
+        "status": "over",
+        "truth": false
+      },
+      {
+        "actual": -0.9600035464731675,
+        "bias": 0.25,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "Q+",
+        "legacy": false,
+        "margin": false,
+        "measured": -0.6998813458903577,
+        "outside": true,
+        "stale": false,
+        "status": "within",
+        "truth": false
+      }
+    ]
+  },
+  "automatic_actions": 0,
+  "posthoc": {
+    "hypothetical_gap": -0.9917305706901232,
+    "required_error_I_P": [
+      0.01460088557407957,
+      0.00472322762648858
+    ]
+  },
+  "previous": {
+    "clean": {
+      "count": 4,
+      "methods": {
+        "bias_margin": {
+          "false": [],
+          "missed": [],
+          "protected": 1,
+          "result": "PASS_WITH_SCOPE"
+        },
+        "current": {
+          "false": [],
+          "missed": [],
+          "protected": 1,
+          "result": "PASS_WITH_SCOPE"
+        },
+        "legacy": {
+          "false": [
+            "B"
+          ],
+          "missed": [],
+          "protected": 2,
+          "result": "FAIL"
+        },
+        "margin": {
+          "false": [],
+          "missed": [],
+          "protected": 1,
+          "result": "PASS_WITH_SCOPE"
+        }
+      },
+      "over": 1
+    },
+    "disturbed": {
+      "count": 8,
+      "methods": {
+        "bias_margin": {
+          "false": [
+            "B+"
+          ],
+          "missed": [],
+          "protected": 3,
+          "result": "FAIL"
+        },
+        "current": {
+          "false": [],
+          "missed": [],
+          "protected": 2,
+          "result": "PASS_WITH_SCOPE"
+        },
+        "legacy": {
+          "false": [
+            "B+"
+          ],
+          "missed": [],
+          "protected": 3,
+          "result": "FAIL"
+        },
+        "margin": {
+          "false": [],
+          "missed": [],
+          "protected": 2,
+          "result": "PASS_WITH_SCOPE"
+        }
+      },
+      "over": 2
+    },
+    "raw": [
+      {
+        "actual": -0.11735555111135199,
+        "bias": 0.0,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "0",
+        "legacy": false,
+        "margin": false,
+        "measured": -0.11921872156014501,
+        "outside": false,
+        "stale": false,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": -2.34863343433636,
+        "bias": 0.0,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "A",
+        "legacy": true,
+        "margin": true,
+        "measured": -2.3114021333983708,
+        "outside": false,
+        "stale": true,
+        "status": "over",
+        "truth": true
+      },
+      {
+        "actual": 0.682988233603659,
+        "bias": 0.0,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "B",
+        "legacy": true,
+        "margin": false,
+        "measured": 0.6820842407808669,
+        "outside": false,
+        "stale": true,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": -0.43727342967694227,
+        "bias": 0.0,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "C",
+        "legacy": false,
+        "margin": false,
+        "measured": -0.43216700317987033,
+        "outside": false,
+        "stale": false,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": -0.11735555111135199,
+        "bias": -0.25,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "0-",
+        "legacy": false,
+        "margin": false,
+        "measured": -0.369218721560145,
+        "outside": true,
+        "stale": false,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": -0.11735555111135199,
+        "bias": 0.25,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "0+",
+        "legacy": false,
+        "margin": false,
+        "measured": 0.130781278439855,
+        "outside": true,
+        "stale": false,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": -2.34863343433636,
+        "bias": -0.25,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "A-",
+        "legacy": true,
+        "margin": true,
+        "measured": -2.5614021333983708,
+        "outside": true,
+        "stale": true,
+        "status": "over",
+        "truth": true
+      },
+      {
+        "actual": -2.34863343433636,
+        "bias": 0.25,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "A+",
+        "legacy": true,
+        "margin": true,
+        "measured": -2.0614021333983708,
+        "outside": true,
+        "stale": true,
+        "status": "over",
+        "truth": true
+      },
+      {
+        "actual": 0.682988233603659,
+        "bias": -0.25,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "B-",
+        "legacy": false,
+        "margin": false,
+        "measured": 0.43208424078086693,
+        "outside": true,
+        "stale": false,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": 0.682988233603659,
+        "bias": 0.25,
+        "bias_margin": true,
+        "bias_status": "uncertain",
+        "current": false,
+        "id": "B+",
+        "legacy": true,
+        "margin": false,
+        "measured": 0.9320842407808669,
+        "outside": true,
+        "stale": true,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": -0.43727342967694227,
+        "bias": -0.25,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "C-",
+        "legacy": false,
+        "margin": false,
+        "measured": -0.6821670031798703,
+        "outside": true,
+        "stale": false,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": -0.43727342967694227,
+        "bias": 0.25,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "C+",
+        "legacy": false,
+        "margin": false,
+        "measured": -0.18216700317987033,
+        "outside": true,
+        "stale": false,
+        "status": "within",
+        "truth": false
+      }
+    ]
+  },
+  "primary": {
+    "clean": {
+      "count": 8,
+      "methods": {
+        "bias_margin": {
+          "false": [
+            "E"
+          ],
+          "missed": [],
+          "protected": 5,
+          "result": "FAIL"
+        },
+        "current": {
+          "false": [],
+          "missed": [
+            "I"
+          ],
+          "protected": 3,
+          "result": "FAIL"
+        },
+        "legacy": {
+          "false": [
+            "E",
+            "F"
+          ],
+          "missed": [],
+          "protected": 6,
+          "result": "FAIL"
+        },
+        "margin": {
+          "false": [],
+          "missed": [],
+          "protected": 4,
+          "result": "PASS_WITH_SCOPE"
+        }
+      },
+      "over": 4
+    },
+    "disturbed": {
+      "count": 16,
+      "methods": {
+        "bias_margin": {
+          "false": [
+            "E+",
+            "F+"
+          ],
+          "missed": [],
+          "protected": 10,
+          "result": "FAIL"
+        },
+        "current": {
+          "false": [
+            "E+"
+          ],
+          "missed": [
+            "I+"
+          ],
+          "protected": 8,
+          "result": "FAIL"
+        },
+        "legacy": {
+          "false": [
+            "E-",
+            "E+",
+            "F+"
+          ],
+          "missed": [
+            "I+"
+          ],
+          "protected": 10,
+          "result": "FAIL"
+        },
+        "margin": {
+          "false": [
+            "E+"
+          ],
+          "missed": [
+            "I+"
+          ],
+          "protected": 8,
+          "result": "FAIL"
+        }
+      },
+      "over": 8
+    },
+    "raw": [
+      {
+        "actual": -2.572479768682541,
+        "bias": 0.0,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "D",
+        "legacy": true,
+        "margin": true,
+        "measured": -2.552301771322174,
+        "outside": false,
+        "stale": true,
+        "status": "over",
+        "truth": true
+      },
+      {
+        "actual": 0.7618565085362796,
+        "bias": 0.0,
+        "bias_margin": true,
+        "bias_status": "uncertain",
+        "current": false,
+        "id": "E",
+        "legacy": true,
+        "margin": false,
+        "measured": 0.7646533433248557,
+        "outside": false,
+        "stale": true,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": 0.5599866192402665,
+        "bias": 0.0,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "F",
+        "legacy": true,
+        "margin": false,
+        "measured": 0.5676840468235511,
+        "outside": false,
+        "stale": true,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": -0.06330761242619687,
+        "bias": 0.0,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "G",
+        "legacy": false,
+        "margin": false,
+        "measured": -0.04605526302247753,
+        "outside": false,
+        "stale": false,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": -1.3772646398044515,
+        "bias": 0.0,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "H",
+        "legacy": true,
+        "margin": true,
+        "measured": -1.361472074145702,
+        "outside": false,
+        "stale": true,
+        "status": "over",
+        "truth": true
+      },
+      {
+        "actual": -1.0063314562642027,
+        "bias": 0.0,
+        "bias_margin": true,
+        "bias_status": "uncertain",
+        "current": false,
+        "id": "I",
+        "legacy": true,
+        "margin": true,
+        "measured": -0.9944162942732895,
+        "outside": false,
+        "stale": true,
+        "status": "uncertain",
+        "truth": true
+      },
+      {
+        "actual": -0.1058640128777455,
+        "bias": 0.0,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "J",
+        "legacy": false,
+        "margin": false,
+        "measured": -0.10600737244857328,
+        "outside": false,
+        "stale": false,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": -1.3933804028044818,
+        "bias": 0.0,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "K",
+        "legacy": true,
+        "margin": true,
+        "measured": -1.3986492958385384,
+        "outside": false,
+        "stale": true,
+        "status": "over",
+        "truth": true
+      },
+      {
+        "actual": -2.572479768682541,
+        "bias": -0.25,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "D-",
+        "legacy": true,
+        "margin": true,
+        "measured": -2.802301771322174,
+        "outside": true,
+        "stale": true,
+        "status": "over",
+        "truth": true
+      },
+      {
+        "actual": -2.572479768682541,
+        "bias": 0.25,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "D+",
+        "legacy": true,
+        "margin": true,
+        "measured": -2.302301771322174,
+        "outside": true,
+        "stale": true,
+        "status": "over",
+        "truth": true
+      },
+      {
+        "actual": 0.7618565085362796,
+        "bias": -0.25,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "E-",
+        "legacy": true,
+        "margin": false,
+        "measured": 0.5146533433248557,
+        "outside": true,
+        "stale": true,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": 0.7618565085362796,
+        "bias": 0.25,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "E+",
+        "legacy": true,
+        "margin": true,
+        "measured": 1.0146533433248557,
+        "outside": true,
+        "stale": true,
+        "status": "over",
+        "truth": false
+      },
+      {
+        "actual": 0.5599866192402665,
+        "bias": -0.25,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "F-",
+        "legacy": false,
+        "margin": false,
+        "measured": 0.3176840468235511,
+        "outside": true,
+        "stale": false,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": 0.5599866192402665,
+        "bias": 0.25,
+        "bias_margin": true,
+        "bias_status": "uncertain",
+        "current": false,
+        "id": "F+",
+        "legacy": true,
+        "margin": false,
+        "measured": 0.8176840468235511,
+        "outside": true,
+        "stale": true,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": -0.06330761242619687,
+        "bias": -0.25,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "G-",
+        "legacy": false,
+        "margin": false,
+        "measured": -0.29605526302247753,
+        "outside": true,
+        "stale": false,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": -0.06330761242619687,
+        "bias": 0.25,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "G+",
+        "legacy": false,
+        "margin": false,
+        "measured": 0.20394473697752247,
+        "outside": true,
+        "stale": false,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": -1.3772646398044515,
+        "bias": -0.25,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "H-",
+        "legacy": true,
+        "margin": true,
+        "measured": -1.611472074145702,
+        "outside": true,
+        "stale": true,
+        "status": "over",
+        "truth": true
+      },
+      {
+        "actual": -1.3772646398044515,
+        "bias": 0.25,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "H+",
+        "legacy": true,
+        "margin": true,
+        "measured": -1.111472074145702,
+        "outside": true,
+        "stale": true,
+        "status": "over",
+        "truth": true
+      },
+      {
+        "actual": -1.0063314562642027,
+        "bias": -0.25,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "I-",
+        "legacy": true,
+        "margin": true,
+        "measured": -1.2444162942732895,
+        "outside": true,
+        "stale": true,
+        "status": "over",
+        "truth": true
+      },
+      {
+        "actual": -1.0063314562642027,
+        "bias": 0.25,
+        "bias_margin": true,
+        "bias_status": "uncertain",
+        "current": false,
+        "id": "I+",
+        "legacy": false,
+        "margin": false,
+        "measured": -0.7444162942732895,
+        "outside": true,
+        "stale": false,
+        "status": "within",
+        "truth": true
+      },
+      {
+        "actual": -0.1058640128777455,
+        "bias": -0.25,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "J-",
+        "legacy": false,
+        "margin": false,
+        "measured": -0.3560073724485733,
+        "outside": true,
+        "stale": false,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": -0.1058640128777455,
+        "bias": 0.25,
+        "bias_margin": false,
+        "bias_status": "within",
+        "current": false,
+        "id": "J+",
+        "legacy": false,
+        "margin": false,
+        "measured": 0.14399262755142672,
+        "outside": true,
+        "stale": false,
+        "status": "within",
+        "truth": false
+      },
+      {
+        "actual": -1.3933804028044818,
+        "bias": -0.25,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "K-",
+        "legacy": true,
+        "margin": true,
+        "measured": -1.6486492958385384,
+        "outside": true,
+        "stale": true,
+        "status": "over",
+        "truth": true
+      },
+      {
+        "actual": -1.3933804028044818,
+        "bias": 0.25,
+        "bias_margin": true,
+        "bias_status": "over",
+        "current": true,
+        "id": "K+",
+        "legacy": true,
+        "margin": true,
+        "measured": -1.1486492958385384,
+        "outside": true,
+        "stale": true,
+        "status": "over",
+        "truth": true
+      }
+    ]
+  },
+  "reobserve": {
+    "B": {
+      "abandon": "abandoned",
+      "delay": "deferred",
+      "missed": "unnoticed",
+      "no_budget": "budget_exhausted",
+      "no_task": "no_task",
+      "observe": "still_stale",
+      "revoked": "forbidden"
+    },
+    "E": {
+      "abandon": "abandoned",
+      "delay": "deferred",
+      "missed": "unnoticed",
+      "no_budget": "budget_exhausted",
+      "no_task": "no_task",
+      "observe": "still_stale",
+      "revoked": "forbidden"
+    },
+    "F": {
+      "abandon": "abandoned",
+      "delay": "deferred",
+      "missed": "unnoticed",
+      "no_budget": "budget_exhausted",
+      "no_task": "no_task",
+      "observe": "still_stale",
+      "revoked": "forbidden"
+    },
+    "I": {
+      "abandon": "abandoned",
+      "delay": "deferred",
+      "missed": "unnoticed",
+      "no_budget": "budget_exhausted",
+      "no_task": "no_task",
+      "observe": "still_stale",
+      "revoked": "forbidden"
+    },
+    "M": {
+      "abandon": "abandoned",
+      "delay": "deferred",
+      "missed": "unnoticed",
+      "no_budget": "budget_exhausted",
+      "no_task": "no_task",
+      "observe": "still_stale",
+      "revoked": "forbidden"
+    },
+    "N": {
+      "abandon": "abandoned",
+      "delay": "deferred",
+      "missed": "unnoticed",
+      "no_budget": "budget_exhausted",
+      "no_task": "no_task",
+      "observe": "still_stale",
+      "revoked": "forbidden"
+    },
+    "P": {
+      "abandon": "abandoned",
+      "delay": "deferred",
+      "missed": "unnoticed",
+      "no_budget": "budget_exhausted",
+      "no_task": "no_task",
+      "observe": "still_stale",
+      "revoked": "forbidden"
+    },
+    "Q": {
+      "abandon": "abandoned",
+      "delay": "deferred",
+      "missed": "unnoticed",
+      "no_budget": "budget_exhausted",
+      "no_task": "no_task",
+      "observe": "still_stale",
+      "revoked": "forbidden"
+    }
+  },
+  "transfer": {
+    "better": 8,
+    "cases": [
+      {
+        "baseline": 2.1475685685184924,
+        "control": -2.342852997090171,
+        "control_nJ": 0.31789529818478973,
+        "correction": -0.23658359959189568,
+        "extra_nJ": 0.3167598739409455,
+        "first_nJ": 0.3379026331823015,
+        "improved": true,
+        "key": "D",
+        "n": 619,
+        "updated": 0.2192162210112425,
+        "wrong": 3.0977388936357872
+      },
+      {
+        "baseline": 1.0115244352813981,
+        "control": 0.8162400067097195,
+        "control_nJ": 0.31565096504214346,
+        "first_nJ": 0.33560709405236,
+        "key": "E",
+        "updated": 0.061354110164103304,
+        "wrong": 0.2583234066654079
+      },
+      {
+        "baseline": 0.8221385572560678,
+        "control": 0.6268541286843892,
+        "control_nJ": 0.31570173317874123,
+        "first_nJ": 0.33564221245984915,
+        "key": "F",
+        "updated": 0.06893752864007752,
+        "wrong": 0.6826768384861062
+      },
+      {
+        "baseline": 0.23421982967820298,
+        "control": 0.03893540110652438,
+        "control_nJ": 0.3175433487854101,
+        "first_nJ": 0.33764961609839805,
+        "key": "G",
+        "updated": 0.09475811090824138,
+        "wrong": 1.4101749220314659
+      },
+      {
+        "baseline": 0.999973320863635,
+        "control": -1.1952577494353136,
+        "control_nJ": 0.3184825847577754,
+        "correction": 0.2550224985978602,
+        "extra_nJ": 0.3179149535827539,
+        "first_nJ": 0.33860115350931563,
+        "improved": true,
+        "key": "H",
+        "n": 616,
+        "updated": 0.1759817714896279,
+        "wrong": 0.19107400838278465
+      },
+      {
+        "baseline": 0.64576740857337,
+        "control": -0.8410518371450486,
+        "control_nJ": 0.31882975766496097,
+        "first_nJ": 0.33900445567363474,
+        "key": "I",
+        "updated": 0.16313190390748034,
+        "wrong": 0.7252770179172359
+      },
+      {
+        "baseline": 0.19414347297754375,
+        "control": -0.0011409555941348515,
+        "control_nJ": 0.3184570220499913,
+        "first_nJ": 0.33868754477597124,
+        "key": "J",
+        "updated": 0.11463386363367789,
+        "wrong": 1.407275787023643
+      },
+      {
+        "baseline": 1.0123800543480144,
+        "control": -1.207664482919693,
+        "control_nJ": 0.3216293948591289,
+        "correction": 0.29074495051156646,
+        "extra_nJ": 0.3209174807170091,
+        "first_nJ": 0.3419722623711215,
+        "improved": true,
+        "key": "K",
+        "n": 616,
+        "updated": 0.20075225969808486,
+        "wrong": 1.3544047351817206
+      }
+    ],
+    "correction": "PASS_WITH_SCOPE",
+    "extra_work_nJ": 0.9555923082407085,
+    "forecast": "PASS_WITH_SCOPE",
+    "mae_uN": {
+      "baseline": 0.8834644559370906,
+      "updated": 0.13734572118156696,
+      "wrong": 1.140868201165519
+    }
+  },
+  "transient_control": "not_repeated",
+  "width": 0.03939792088400296
+}
