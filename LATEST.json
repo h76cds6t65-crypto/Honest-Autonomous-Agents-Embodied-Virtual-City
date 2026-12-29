@@ -21,7 +21,7 @@
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "先區分共用物件運動和每指局部滑移。以晚起反向短拉 311 步食指及持拉 419 步雙指為回歸，核對標記年齡 7 步與局部剪切回復。分開測試新鮮度及分指判讀，另行固定未見運動與噪聲。這 13 組不再作盲測。禁止用事後真值下指令。命中提升且低滑移誤報不增加後，才進入原等成本控制對照。",
+  "next": "下一輪建議先驗證同一刺激對兩個合成觀察者的不同可見範圍。以 W34 無見證收據、感覺 01 及舊示範做正反對照。未取得外部線索時，由它造成的觀測寫入、回想候選、意圖喚起與命令都須為零。可見對照保留原候選。交換權限、全部不可見、重送及中斷重開後檢查個人紀錄不串接，世界提交仍只一次。只用離線試件。 觸覺 07 保持 FAIL，保留第 311、419 步。分開驗證共用標記時效與每指剪切回復，未過原判準不得進入新控制。其餘研究線、原驗收及 P-02 界線不變。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -286,7 +286,7 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "先區分共用物件運動和每指局部滑移。以晚起反向短拉 311 步食指及持拉 419 步雙指為回歸，核對標記年齡 7 步與局部剪切回復。分開測試新鮮度及分指判讀，另行固定未見運動與噪聲。這 13 組不再作盲測。禁止用事後真值下指令。命中提升且低滑移誤報不增加後，才進入原等成本控制對照。",
+    "next": "下一輪建議先驗證同一刺激對兩個合成觀察者的不同可見範圍。以 W34 無見證收據、感覺 01 及舊示範做正反對照。未取得外部線索時，由它造成的觀測寫入、回想候選、意圖喚起與命令都須為零。可見對照保留原候選。交換權限、全部不可見、重送及中斷重開後檢查個人紀錄不串接，世界提交仍只一次。只用離線試件。 觸覺 07 保持 FAIL，保留第 311、419 步。分開驗證共用標記時效與每指剪切回復，未過原判準不得進入新控制。其餘研究線、原驗收及 P-02 界線不變。",
     "arm_evidence": "validation/20261229-slip/README.md",
     "arm_commit": "b80e848a107b976035fbbf07f7c04ef18315693a",
     "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
@@ -1509,5 +1509,28 @@
       "arm_evidence": "validation/20261229-fusion/README.md",
       "arm_commit": "ffbf0179f43f3de90c347a2cd3ed6a80ed286926"
     }
+  },
+  "framework_review_07": {
+    "date": "2026-12-29",
+    "kind": "review_only",
+    "public_review_commit": "4f8b262ef80ba4a749264b114a4a7514e167a3c3",
+    "review_doc": "https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/blob/4f8b262ef80ba4a749264b114a4a7514e167a3c3/docs/FRAMEWORK_REVIEW_07.md",
+    "review": "VERIFIED_OFFLINE",
+    "coverage": "PASS_WITH_SCOPE",
+    "requirements_compared": 170,
+    "full_requirements_acceptance": "NOT_RUN",
+    "historical_gates_checked": 20,
+    "synthetic_demo_v222_visibility": "FAIL",
+    "triggered_recall_candidates": 1,
+    "awakened_intentions": 1,
+    "actions_on_two_invisible_events": 0,
+    "M_steps_both_ports_unconnected": 4320,
+    "recognition_07": "FAIL",
+    "new_connection": "NOT_RUN",
+    "implementation_adopted": false,
+    "reset_stagnation_counter": false,
+    "prior_next": "先區分共用物件運動和每指局部滑移。以晚起反向短拉 311 步食指及持拉 419 步雙指為回歸，核對標記年齡 7 步與局部剪切回復。分開測試新鮮度及分指判讀，另行固定未見運動與噪聲。這 13 組不再作盲測。禁止用事後真值下指令。命中提升且低滑移誤報不增加後，才進入原等成本控制對照。",
+    "prior_current_next": "先區分共用物件運動和每指局部滑移。以晚起反向短拉 311 步食指及持拉 419 步雙指為回歸，核對標記年齡 7 步與局部剪切回復。分開測試新鮮度及分指判讀，另行固定未見運動與噪聲。這 13 組不再作盲測。禁止用事後真值下指令。命中提升且低滑移誤報不增加後，才進入原等成本控制對照。",
+    "next": "下一輪建議先驗證同一刺激對兩個合成觀察者的不同可見範圍。以 W34 無見證收據、感覺 01 及舊示範做正反對照。未取得外部線索時，由它造成的觀測寫入、回想候選、意圖喚起與命令都須為零。可見對照保留原候選。交換權限、全部不可見、重送及中斷重開後檢查個人紀錄不串接，世界提交仍只一次。只用離線試件。"
   }
 }
