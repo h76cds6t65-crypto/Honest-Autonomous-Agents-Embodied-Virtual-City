@@ -1,0 +1,249 @@
+{
+  "body": {
+    "comparison": [
+      {
+        "explore": false,
+        "internal": "caution",
+        "observer": "uncertain",
+        "residual": 3,
+        "shown": {
+          "fast": 8,
+          "reflex": "orient"
+        }
+      },
+      {
+        "explore": true,
+        "internal": "curiosity",
+        "observer": "uncertain",
+        "residual": 4,
+        "shown": {
+          "fast": 8,
+          "reflex": "orient"
+        }
+      },
+      {
+        "explore": true,
+        "internal": "uncertain",
+        "observer": "uncertain",
+        "residual": 4,
+        "shown": {
+          "fast": 8,
+          "reflex": "orient"
+        }
+      }
+    ],
+    "context_test": {
+      "false_context_unknown": 20,
+      "false_context_wrong": 40,
+      "given_context_right": 40,
+      "given_context_unknown": 20,
+      "outward_unknown": 60
+    },
+    "emotion_recognition": "NOT_RUN",
+    "held_out": 60,
+    "synthetic_only": true
+  },
+  "book": {
+    "at_130": "3549e26bb24c2151139d624aa67478b4a494b08f097376a8029776ecd0b3a43f",
+    "calibration_controls": 4,
+    "daily03_loss": [
+      182,
+      162
+    ],
+    "daily04": {
+      "denied": [
+        [
+          "inspect",
+          202
+        ],
+        [
+          "move",
+          202
+        ],
+        [
+          "inspect",
+          202
+        ],
+        [
+          null,
+          202
+        ],
+        [
+          "move",
+          202
+        ]
+      ],
+      "loss": [
+        [
+          "inspect",
+          202
+        ],
+        [
+          "move",
+          182
+        ],
+        [
+          "defer",
+          182
+        ],
+        [
+          null,
+          182
+        ],
+        [
+          "defer",
+          182
+        ]
+      ],
+      "normal": [
+        [
+          "inspect",
+          202
+        ],
+        [
+          "move",
+          182
+        ],
+        [
+          "inspect",
+          182
+        ],
+        [
+          null,
+          182
+        ],
+        [
+          "move",
+          162
+        ]
+      ],
+      "occluded": [
+        [
+          "inspect",
+          202
+        ],
+        [
+          "inspect",
+          202
+        ],
+        [
+          "inspect",
+          202
+        ],
+        [
+          null,
+          202
+        ],
+        [
+          "inspect",
+          202
+        ]
+      ],
+      "pulse": [
+        [
+          "inspect",
+          202
+        ],
+        [
+          "idle",
+          202
+        ],
+        [
+          "idle",
+          202
+        ],
+        [
+          null,
+          202
+        ],
+        [
+          "idle",
+          202
+        ]
+      ],
+      "revoked": [
+        [
+          "inspect",
+          202
+        ],
+        [
+          "defer",
+          202
+        ],
+        [
+          "inspect",
+          202
+        ],
+        [
+          null,
+          202
+        ],
+        [
+          "defer",
+          202
+        ]
+      ],
+      "unknown": [
+        [
+          "inspect",
+          202
+        ],
+        [
+          "inspect",
+          202
+        ],
+        [
+          "inspect",
+          202
+        ],
+        [
+          null,
+          202
+        ],
+        [
+          "inspect",
+          202
+        ]
+      ]
+    },
+    "reference_windows": 2,
+    "seed_index": 6
+  },
+  "choices": {
+    "changed_choices": {
+      "confidence_effect": 55,
+      "post_reflection_effect": 52,
+      "recall_effect": 89,
+      "track_effect": 86
+    },
+    "fixed_boundaries": "PASS",
+    "no_offer_topics": 4,
+    "paired_per_mechanism": 128,
+    "stale_revision": "rejected"
+  },
+  "collaboration": {
+    "after_exit": 1,
+    "conflict_cost": 0,
+    "kept_author": "B",
+    "post_exit_write": false
+  },
+  "persistence": {
+    "conflicting_retry": "rejected",
+    "duplicate": "ignored",
+    "wrong_anchor": "rejected"
+  },
+  "replication": {
+    "distribution": {
+      "intact_moves_1": 7,
+      "intact_moves_2": 14,
+      "intact_moves_3": 11,
+      "loss_moves_1": 32
+    },
+    "seeds": 32
+  },
+  "sleep": {
+    "delayed_windows": 6,
+    "recall": 91,
+    "wake": 192
+  }
+}

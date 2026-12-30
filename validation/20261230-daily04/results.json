@@ -1,0 +1,325 @@
+{
+  "anchor": {
+    "model": "shelf/1",
+    "object_tips": {
+      "red1": "2a735e031be47c233bb1605cda83740d3106e80f287ad9f5a622bf4be69d686c",
+      "red2": "5ceaeb20d705cd7943c5a37d02d9c129cf53d143e322ff61169fd7742c2817a2"
+    },
+    "records": 8642,
+    "run": "42a6e802519822cd5bbe400ffa799db15519c00e9cbf932d479b1fc930854256",
+    "state": "badc12a6740ba9e601958e115bc209b39ac8a8ec3efe4e758d2690c83cba4200",
+    "tail": "bd8faecffd13b6b8561406625134a4c86ba8adbf50943a5d6da1260d2a5b009c"
+  },
+  "cumulative": [
+    {
+      "battery_J": 0,
+      "ink": 35,
+      "per_seat": {
+        "A": {
+          "dreams": 31,
+          "nights": 30,
+          "notes": 76,
+          "recalled": 16,
+          "self_revisions": 100,
+          "tracks": {
+            "other": "sustained",
+            "self": "sustained"
+          }
+        },
+        "B": {
+          "dreams": 35,
+          "nights": 29,
+          "notes": 16,
+          "recalled": 15,
+          "self_revisions": 15,
+          "tracks": {
+            "self": "sustained",
+            "shared": "dropped"
+          }
+        },
+        "C": {
+          "dreams": 36,
+          "nights": 30,
+          "notes": 31,
+          "recalled": 17,
+          "self_revisions": 31,
+          "tracks": {
+            "self": "sustained"
+          }
+        },
+        "D": {
+          "dreams": 31,
+          "nights": 29,
+          "notes": 19,
+          "recalled": 19,
+          "self_revisions": 18,
+          "tracks": {
+            "self": "sustained",
+            "shared": "dropped"
+          }
+        }
+      },
+      "position_mm": 304,
+      "served": {
+        "A": 2790,
+        "B": 2790,
+        "C": 2790,
+        "D": 2790
+      },
+      "slots": 11160,
+      "soil_mg": 0,
+      "strength": {
+        "dim": 1,
+        "lit": 2
+      },
+      "wear": 27,
+      "windows": 2880,
+      "work": {
+        "accepted": 41,
+        "attempts": 33,
+        "closed": 26,
+        "declined": 14,
+        "missed_deadline": 14
+      }
+    },
+    {
+      "battery_J": 0,
+      "ink": 16,
+      "per_seat": {
+        "A": {
+          "dreams": 65,
+          "nights": 60,
+          "notes": 148,
+          "recalled": 29,
+          "self_revisions": 195,
+          "tracks": {
+            "other": "sustained",
+            "self": "sustained"
+          }
+        },
+        "B": {
+          "dreams": 72,
+          "nights": 57,
+          "notes": 33,
+          "recalled": 33,
+          "self_revisions": 32,
+          "tracks": {
+            "self": "sustained",
+            "shared": "dropped"
+          }
+        },
+        "C": {
+          "dreams": 74,
+          "nights": 60,
+          "notes": 57,
+          "recalled": 31,
+          "self_revisions": 57,
+          "tracks": {
+            "self": "sustained",
+            "shared": "dropped"
+          }
+        },
+        "D": {
+          "dreams": 77,
+          "nights": 57,
+          "notes": 32,
+          "recalled": 32,
+          "self_revisions": 31,
+          "tracks": {
+            "self": "sustained",
+            "shared": "dropped"
+          }
+        }
+      },
+      "position_mm": 229,
+      "served": {
+        "A": 5580,
+        "B": 5580,
+        "C": 5580,
+        "D": 5580
+      },
+      "slots": 22320,
+      "soil_mg": 0,
+      "strength": {
+        "dim": 0,
+        "lit": 6
+      },
+      "wear": 52,
+      "windows": 5760,
+      "work": {
+        "accepted": 81,
+        "attempts": 59,
+        "closed": 42,
+        "declined": 27,
+        "missed_deadline": 29
+      }
+    },
+    {
+      "battery_J": 0,
+      "ink": 0,
+      "per_seat": {
+        "A": {
+          "dreams": 98,
+          "nights": 90,
+          "notes": 221,
+          "recalled": 44,
+          "self_revisions": 295,
+          "tracks": {
+            "other": "sustained",
+            "self": "sustained"
+          }
+        },
+        "B": {
+          "dreams": 108,
+          "nights": 86,
+          "notes": 49,
+          "recalled": 49,
+          "self_revisions": 48,
+          "tracks": {
+            "self": "sustained",
+            "shared": "dropped"
+          }
+        },
+        "C": {
+          "dreams": 111,
+          "nights": 90,
+          "notes": 89,
+          "recalled": 49,
+          "self_revisions": 89,
+          "tracks": {
+            "self": "sustained",
+            "shared": "dropped"
+          }
+        },
+        "D": {
+          "dreams": 117,
+          "nights": 86,
+          "notes": 48,
+          "recalled": 48,
+          "self_revisions": 47,
+          "tracks": {
+            "self": "sustained",
+            "shared": "dropped"
+          }
+        }
+      },
+      "position_mm": 443,
+      "served": {
+        "A": 8370,
+        "B": 8370,
+        "C": 8370,
+        "D": 8370
+      },
+      "slots": 33480,
+      "soil_mg": 0,
+      "strength": {
+        "dim": 1,
+        "lit": 4
+      },
+      "wear": 82,
+      "windows": 8640,
+      "work": {
+        "accepted": 123,
+        "attempts": 95,
+        "closed": 70,
+        "declined": 37,
+        "missed_deadline": 41
+      }
+    }
+  ],
+  "days": 90,
+  "engineering": "PASS_WITH_SCOPE",
+  "events": 8642,
+  "evidence": "VERIFIED_OFFLINE",
+  "full_requirements": "NOT_RUN",
+  "offline": true,
+  "raw_bytes": 18534730,
+  "sha256": "536a1abaea8a302791adb888842315e34e1e7c5dace826164179f5ab12759d88",
+  "summary": {
+    "authors": {
+      "B": 19,
+      "C": 24,
+      "D": 5
+    },
+    "by_track": {
+      "other/dormant": 4,
+      "other/dropped": 3,
+      "other/exploring": 8,
+      "other/question": 4,
+      "other/sustained": 111,
+      "self/dormant": 8,
+      "self/exploring": 8,
+      "self/question": 4,
+      "self/sustained": 955,
+      "shared/dormant": 6,
+      "shared/dropped": 6,
+      "shared/exploring": 10,
+      "shared/question": 6,
+      "shared/sustained": 32
+    },
+    "choices": {
+      "compose": 78,
+      "defer": 86,
+      "explore": 967,
+      "idle": 10784,
+      "inspect": 144,
+      "join": 3,
+      "move": 95,
+      "play": 1834,
+      "reflect": 283,
+      "rest": 7474
+    },
+    "dreams_per_finished_sleep": {
+      "0": 93,
+      "1": 132,
+      "2": 86,
+      "3": 32,
+      "4": 7,
+      "5": 1
+    },
+    "events": {
+      "alarm": 46,
+      "blocked_precondition": 13,
+      "calibrating": 6,
+      "conflict": 30,
+      "contribution": 48,
+      "dreams": 434,
+      "echo_recovered": 3,
+      "expired": 41,
+      "invalidated": 2,
+      "labels": 113,
+      "learned": 68,
+      "left": 1,
+      "missed_signal": 8,
+      "moves": 82,
+      "needs_recheck": 3,
+      "note_dream": 180,
+      "note_gap_in_attention": 7,
+      "note_hypothesis": 113,
+      "note_observed": 4,
+      "note_reflection": 103,
+      "occluded": 27,
+      "opt_in": 3,
+      "recalls": 190,
+      "rechecked": 8,
+      "starved": 1080,
+      "unnoticed": 1,
+      "unusable": 3,
+      "wall_gaps": 2,
+      "while_committed_defer": 86,
+      "while_committed_explore": 6,
+      "while_committed_idle": 94,
+      "while_committed_inspect": 144,
+      "while_committed_move": 95,
+      "while_committed_play": 12,
+      "while_committed_reflect": 12,
+      "while_committed_rest": 142
+    },
+    "planned_spans": [
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+}

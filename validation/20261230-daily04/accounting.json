@@ -1,0 +1,54 @@
+{
+  "attribution_tip": "7e8425d364e62a4beae3b0277edd5e1fb7205b2a6a3c2363867e44afd4ab813d",
+  "by_30_days": [
+    {
+      "inside": 26,
+      "lost": 1
+    },
+    {
+      "inside": 16,
+      "lost": 1,
+      "outside": 8
+    },
+    {
+      "inside": 28,
+      "lost": 1,
+      "outside": 1
+    }
+  ],
+  "first_depletion_zero_based_window": {
+    "battery": 93,
+    "ink": 6277,
+    "soil": 705
+  },
+  "loss_echo_sight_next_motion": [
+    [
+      626,
+      769,
+      818,
+      820
+    ],
+    [
+      3489,
+      3649,
+      3685,
+      3686
+    ],
+    [
+      6370,
+      6529,
+      6577,
+      6580
+    ]
+  ],
+  "verified_records": 8642,
+  "work": {
+    "blocked_trials": 13,
+    "confidence_return": 6,
+    "expired": 41,
+    "inside": 70,
+    "lost": 3,
+    "outside": 9,
+    "taken": 123
+  }
+}
