@@ -14,14 +14,14 @@
   "verified_public_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "Daily 03 offline PASS_WITH_SCOPE. R-136 seven simulated days, retention, voluntary markers, competing recall and correction. No runtime, full acceptance or physical solve. Prior force and garment failures retained.",
+  "last_verified_scope": "Daily 04 PASS_WITH_SCOPE. Eight synthetic offline comparisons, 90 simulated days, full decoded journal matched on the same host. No resident or actual long-term validation. Prior failures retained.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "先保留缺口盤點，不選下一輪目標。接續先讀審查 10 的八組問題、原始 12 段連接和兩個斷點。未另行決定前，保留 59 種待複查讀數，不擴張同法掃描，不啟動多感官交叉判斷或居民。下方歷史提案不自動排入下一輪。 一日生活 03 仍為試驗基線。位移回報連續缺失會拒學，重看後腳本再次採納仍能移動。重看分支把可見設為真，另有權限檢查。保留受力 I、P、觸覺 07、衣物、手部及半閉眼反例。只審查，未改控制、資產、原要求或批准界線。",
+  "next": "第一個未驗項是誤信情境後能否自行暫緩、重新觀察、修正私人解釋並改變下次選擇。04 的 60 個留出樣本在提示互換後判錯 40 個，另 20 個保留不確定。保留同一批輸入，對照正確、錯誤與缺少提示，驗證撤權後不能重看，無法確認時可以不做。 P-02 維持，未啟動居民。沒有驗收真實三個月、異機、人格本體、完整生理、城市制度或外觀決策。保留原 03 重看路徑、59 種待複查讀數、受力 I 與 P、觸覺 07、衣物、手部與半閉眼反例。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -137,7 +137,7 @@
     "baseline_restore": "RESTORE_VERIFIED",
     "baseline_scope": "2026-12-13 inventoried originals only. Both repositories required."
   },
-  "latest_verified_evidence_commit": "d7a358f16a4985c82d586d18ff3db596c3861daa",
+  "latest_verified_evidence_commit": "20dafd29fdcd989ade860a26ecaaca80078a0525",
   "restart_test": {
     "engineering": "VERIFIED_OFFLINE",
     "scope": "Synthetic JavaScript records. All 295 cut positions, one omission and one count change at each of 294 slots. No new Blender samples.",
@@ -286,7 +286,7 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "先保留缺口盤點，不選下一輪目標。接續先讀審查 10 的八組問題、原始 12 段連接和兩個斷點。未另行決定前，保留 59 種待複查讀數，不擴張同法掃描，不啟動多感官交叉判斷或居民。下方歷史提案不自動排入下一輪。 一日生活 03 仍為試驗基線。位移回報連續缺失會拒學，重看後腳本再次採納仍能移動。重看分支把可見設為真，另有權限檢查。保留受力 I、P、觸覺 07、衣物、手部及半閉眼反例。只審查，未改控制、資產、原要求或批准界線。",
+    "next": "第一個未驗項是誤信情境後能否自行暫緩、重新觀察、修正私人解釋並改變下次選擇。04 的 60 個留出樣本在提示互換後判錯 40 個，另 20 個保留不確定。保留同一批輸入，對照正確、錯誤與缺少提示，驗證撤權後不能重看，無法確認時可以不做。 P-02 維持，未啟動居民。沒有驗收真實三個月、異機、人格本體、完整生理、城市制度或外觀決策。保留原 03 重看路徑、59 種待複查讀數、受力 I 與 P、觸覺 07、衣物、手部與半閉眼反例。",
     "arm_evidence": "validation/20261230-recheck/README.md",
     "arm_commit": "0f455d984a021633a2c14886871664e32970bdce",
     "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
@@ -1367,7 +1367,7 @@
       "force_protection": "FAIL",
       "next": "接續一日生活框架。首個未驗項為多件物品、多個邀請並存時的權限與版本隔離，變動成本下的公平性也待驗。依原始條件逐項檢查。不另選展示目標，暫不啟動多感官交叉判斷。"
     },
-    "active_daily_test": "daily_03",
+    "active_daily_test": "daily_04",
     "daily_02": {
       "date": "2026-12-30",
       "public_commit": "600b9ce8cc4de96cb1ece436f8f9f7670d9d9eff",
@@ -1444,6 +1444,52 @@
       "real_physics": "NOT_RUN",
       "force_protection": "FAIL",
       "next": "延續 R-136。以未參與練習的新動作獨立複查 59 種含原條件的相容讀數，允許維持未知。再比較複查結果、主觀把握與下一次選擇，保留拒絕、延後、失敗及撤權分支。公平排程僅完成可分割成本對照，未接入。先補框架，不啟動多感官交叉判斷或居民。"
+    },
+    "daily_04": {
+      "date": "2026-12-30",
+      "public_commit": "20dafd29fdcd989ade860a26ecaaca80078a0525",
+      "public_report": "https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/blob/20dafd29fdcd989ade860a26ecaaca80078a0525/validation/20261230-daily04/README.md",
+      "evidence": "VERIFIED_OFFLINE",
+      "result": "PASS_WITH_SCOPE",
+      "scope": "eight linked offline fixtures",
+      "windows": 8640,
+      "records": 8642,
+      "gap_s": [
+        28800,
+        28800
+      ],
+      "simulated_days": 90,
+      "dt_s": 900,
+      "whole_requirements": "NOT_RUN",
+      "environment": "synthetic",
+      "volition": "bounded rule comparison",
+      "registered_residents": false,
+      "review_10": {
+        "groups": 8,
+        "requirements": 54,
+        "partial_mechanism": 44,
+        "interface_only": 10
+      },
+      "receipt_anchor_required": true,
+      "simulated_moves": 82,
+      "actuator_commands": 0,
+      "work": {
+        "accepted": 123,
+        "within_band": 70,
+        "outside_band": 9,
+        "lost_feedback": 3,
+        "expired": 41
+      },
+      "context_swapped": {
+        "wrong": 40,
+        "uncertain": 20
+      },
+      "other_host": "NOT_RUN",
+      "scheduler_changed": false,
+      "no_actuation": true,
+      "real_physics": "NOT_RUN",
+      "prior_force_protection": "FAIL",
+      "next": "第一個未驗項是誤信情境後能否自行暫緩、重新觀察、修正私人解釋並改變下次選擇。04 的 60 個留出樣本在提示互換後判錯 40 個，另 20 個保留不確定。保留同一批輸入，對照正確、錯誤與缺少提示，驗證撤權後不能重看，無法確認時可以不做。"
     }
   },
   "previous_20261221_sleeve": {
