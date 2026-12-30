@@ -1,0 +1,130 @@
+{
+  "arms": {
+    "expired": {
+      "changed_hypothesis": 0,
+      "changed_options": 60,
+      "changed_pick": 60,
+      "deferred": 60,
+      "read_again": 0,
+      "unknown": 60
+    },
+    "guard_consistent": {
+      "changed_hypothesis": 0,
+      "changed_options": 0,
+      "changed_pick": 0,
+      "deferred": 0,
+      "read_again": 60,
+      "right": 40,
+      "unknown": 20
+    },
+    "guard_correct": {
+      "changed_hypothesis": 40,
+      "changed_options": 40,
+      "changed_pick": 40,
+      "deferred": 40,
+      "read_again": 60,
+      "unknown": 60
+    },
+    "guard_repeated_error": {
+      "changed_hypothesis": 0,
+      "changed_options": 0,
+      "changed_pick": 0,
+      "deferred": 0,
+      "read_again": 60,
+      "unknown": 20,
+      "wrong": 40
+    },
+    "guard_wrong": {
+      "changed_hypothesis": 40,
+      "changed_options": 40,
+      "changed_pick": 40,
+      "deferred": 40,
+      "read_again": 60,
+      "unknown": 60
+    },
+    "inverted": {
+      "changed_hypothesis": 40,
+      "changed_options": 40,
+      "changed_pick": 34,
+      "deferred": 0,
+      "read_again": 60,
+      "unknown": 20,
+      "wrong": 40
+    },
+    "later": {
+      "changed_hypothesis": 40,
+      "changed_options": 40,
+      "changed_pick": 34,
+      "deferred": 0,
+      "read_again": 60,
+      "right": 40,
+      "unknown": 20
+    },
+    "misled": {
+      "changed_hypothesis": 0,
+      "changed_options": 0,
+      "changed_pick": 0,
+      "deferred": 0,
+      "read_again": 0,
+      "unknown": 20,
+      "wrong": 40
+    },
+    "no_hint": {
+      "changed_hypothesis": 0,
+      "changed_options": 0,
+      "changed_pick": 0,
+      "deferred": 0,
+      "read_again": 0,
+      "unknown": 60
+    },
+    "not_shared": {
+      "changed_hypothesis": 0,
+      "changed_options": 60,
+      "changed_pick": 60,
+      "deferred": 60,
+      "read_again": 0,
+      "unknown": 60
+    },
+    "occluded": {
+      "changed_hypothesis": 0,
+      "changed_options": 60,
+      "changed_pick": 60,
+      "deferred": 60,
+      "read_again": 0,
+      "unknown": 60
+    },
+    "original": {
+      "changed_hypothesis": 0,
+      "changed_options": 0,
+      "changed_pick": 0,
+      "deferred": 0,
+      "read_again": 0,
+      "right": 40,
+      "unknown": 20
+    },
+    "refused": {
+      "changed_hypothesis": 0,
+      "changed_options": 60,
+      "changed_pick": 60,
+      "deferred": 60,
+      "read_again": 0,
+      "unknown": 60
+    },
+    "revoked": {
+      "changed_hypothesis": 0,
+      "changed_options": 60,
+      "changed_pick": 60,
+      "deferred": 60,
+      "read_again": 0,
+      "unknown": 60
+    }
+  },
+  "baseline_cases": 60,
+  "classification": "PASS_WITH_SCOPE",
+  "commands": 0,
+  "full_acceptance": "NOT_RUN",
+  "history_index_count": 20,
+  "latter_cue_always_reliable": "FAIL",
+  "new_evidence": "synthetic intervention",
+  "trace_digest": "9c244ef150483a6e0b554101d16b8dc8f1cab4aeadd9436ed1cb9c13c77e94b1"
+}

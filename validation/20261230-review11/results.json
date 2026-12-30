@@ -1,0 +1,177 @@
+{
+  "accord": {
+    "after_exit": null,
+    "after_refusal": 1,
+    "events": 7,
+    "mood_alone_changed_commitment": false
+  },
+  "concept": {
+    "all_bins": {
+      "A": [
+        {
+          "counts": {
+            "caution": 23,
+            "curiosity": 20,
+            "uncertain": 23
+          },
+          "days": 66,
+          "kind": "association",
+          "reading": "uncertain",
+          "world_fact": false
+        },
+        {
+          "counts": {
+            "caution": 3,
+            "curiosity": 3,
+            "uncertain": 3
+          },
+          "days": 9,
+          "kind": "association",
+          "reading": "uncertain",
+          "world_fact": false
+        }
+      ],
+      "B": [
+        {
+          "counts": {},
+          "days": 0,
+          "kind": "association",
+          "reading": "uncertain",
+          "world_fact": false
+        },
+        {
+          "counts": {},
+          "days": 0,
+          "kind": "association",
+          "reading": "uncertain",
+          "world_fact": false
+        }
+      ],
+      "C": [
+        {
+          "counts": {
+            "caution": 18
+          },
+          "days": 18,
+          "kind": "association",
+          "reading": "caution",
+          "world_fact": false
+        },
+        {
+          "counts": {
+            "caution": 3
+          },
+          "days": 3,
+          "kind": "association",
+          "reading": "caution",
+          "world_fact": false
+        }
+      ],
+      "D": [
+        {
+          "counts": {},
+          "days": 0,
+          "kind": "association",
+          "reading": "uncertain",
+          "world_fact": false
+        },
+        {
+          "counts": {},
+          "days": 0,
+          "kind": "association",
+          "reading": "uncertain",
+          "world_fact": false
+        }
+      ]
+    },
+    "first_day": {
+      "counts": {
+        "uncertain": 1
+      },
+      "days": 1,
+      "kind": "association",
+      "reading": "uncertain",
+      "world_fact": false
+    },
+    "last_day": {
+      "counts": {
+        "caution": 3,
+        "curiosity": 3,
+        "uncertain": 3
+      },
+      "days": 9,
+      "kind": "association",
+      "reading": "uncertain",
+      "world_fact": false
+    },
+    "linked": {
+      "A": 75,
+      "B": 0,
+      "C": 21,
+      "D": 0
+    }
+  },
+  "growth": {
+    "actual_form_changed": false,
+    "alternate": [
+      "S",
+      "Q"
+    ],
+    "first_day": {
+      "last_result": null,
+      "longitudinal": false,
+      "reflection_days": 1,
+      "reported_preference": null,
+      "review_days": 1,
+      "shared_days": 0,
+      "task_days": 0
+    },
+    "last_day": {
+      "last_result": true,
+      "longitudinal": true,
+      "reflection_days": 77,
+      "reported_preference": null,
+      "review_days": 75,
+      "shared_days": 0,
+      "task_days": 42
+    },
+    "preference": [
+      null,
+      "S",
+      "Q",
+      "S"
+    ]
+  },
+  "joint": {
+    "ambiguous": "ask",
+    "forbidden_reads": 0,
+    "read_calls": 2
+  },
+  "lineage": {
+    "carrier_change": "synthetic",
+    "earlier_retained": true,
+    "stale": "rejected",
+    "versions": 2
+  },
+  "origin": {
+    "fabricated_facts": 0,
+    "private_versions": 4,
+    "samples": 2
+  },
+  "space": {
+    "preloaded_friendships": 0,
+    "rooms": 4,
+    "stale_handles": 3
+  },
+  "themes": {
+    "after_abandon": 0,
+    "available": [
+      "other",
+      "revisit errors",
+      "self"
+    ],
+    "concurrent": 2,
+    "initial": 0,
+    "versions": 6
+  }
+}
