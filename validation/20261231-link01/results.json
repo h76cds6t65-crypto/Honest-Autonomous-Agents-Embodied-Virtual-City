@@ -1,0 +1,616 @@
+{
+  "common_failure": "FAIL",
+  "contact": {
+    "conflict": {
+      "digest": "c0a195cc41cedd350668c6b774b9726e9b68ab40a6c4f22642a77c251d508603",
+      "first_stop": 264,
+      "ready": false
+    },
+    "future": {
+      "digest": "0decb898d0cb13cfa19eb965f7212b46d46d5d9c1c3bb79447ea9005a437af42",
+      "first_stop": 264,
+      "ready": false
+    },
+    "loss300": {
+      "digest": "fee34b30dd58d16b02dbef5b762c9e664fa90757047cf9c4817c7c4bd72643f3",
+      "first_stop": 300,
+      "ready": false
+    },
+    "normal": {
+      "digest": "e544bec1062741d1cd3d5da764a138d72b3f1378eb1c5b35497e75797df66d83",
+      "first_stop": null,
+      "ready": true
+    },
+    "repeat": {
+      "digest": "66f7ed8c7a9798517c33ea520a36997d42736b690e94e53ad845e5040521116d",
+      "first_stop": 264,
+      "ready": false
+    }
+  },
+  "controls_changed": false,
+  "daily": {
+    "body_decision_differences": [
+      53
+    ],
+    "cases": {
+      "connected": {
+        "accepted": 2,
+        "confirmed_last": true,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 275,
+        "motions": [
+          36,
+          103
+        ],
+        "next_offer": [
+          14
+        ],
+        "paid": 3,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 3,
+        "work_mJ": 30
+      },
+      "different_book": {
+        "accepted": 1,
+        "confirmed_last": true,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 261,
+        "motions": [
+          36
+        ],
+        "next_offer": [],
+        "paid": 1,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 1,
+        "work_mJ": 16
+      },
+      "late_withdraw": {
+        "accepted": 1,
+        "confirmed_last": true,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 261,
+        "motions": [
+          36
+        ],
+        "next_offer": [],
+        "paid": 2,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 2,
+        "work_mJ": 16
+      },
+      "new_surface": {
+        "accepted": 2,
+        "confirmed_last": true,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 274,
+        "motions": [
+          36,
+          103
+        ],
+        "next_offer": [
+          14
+        ],
+        "paid": 3,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 3,
+        "work_mJ": 29
+      },
+      "no_authority": {
+        "accepted": 2,
+        "confirmed_last": true,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 261,
+        "motions": [
+          36
+        ],
+        "next_offer": [
+          14
+        ],
+        "paid": 2,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 2,
+        "work_mJ": 16
+      },
+      "no_balance": {
+        "accepted": 1,
+        "confirmed_last": false,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 261,
+        "motions": [
+          36
+        ],
+        "next_offer": [],
+        "paid": 0,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 0,
+        "work_mJ": 16
+      },
+      "no_body_cue": {
+        "accepted": 2,
+        "confirmed_last": true,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 275,
+        "motions": [
+          36,
+          103
+        ],
+        "next_offer": [
+          14
+        ],
+        "paid": 3,
+        "pressure_holds": 0,
+        "recalled": 0,
+        "reread": 3,
+        "work_mJ": 30
+      },
+      "no_contact": {
+        "accepted": 2,
+        "confirmed_last": true,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 261,
+        "motions": [
+          36
+        ],
+        "next_offer": [
+          14
+        ],
+        "paid": 2,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 2,
+        "work_mJ": 16
+      },
+      "no_history": {
+        "accepted": 2,
+        "confirmed_last": true,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 269,
+        "motions": [
+          36,
+          103
+        ],
+        "next_offer": [
+          14
+        ],
+        "paid": 3,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 3,
+        "work_mJ": 24
+      },
+      "no_new_goal": {
+        "accepted": 1,
+        "confirmed_last": true,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 261,
+        "motions": [
+          36
+        ],
+        "next_offer": [],
+        "paid": 1,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 1,
+        "work_mJ": 16
+      },
+      "no_power": {
+        "accepted": 2,
+        "confirmed_last": true,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 261,
+        "motions": [
+          36
+        ],
+        "next_offer": [
+          14
+        ],
+        "paid": 2,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 2,
+        "work_mJ": 16
+      },
+      "no_recall": {
+        "accepted": 1,
+        "confirmed_last": true,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 261,
+        "motions": [
+          36
+        ],
+        "next_offer": [],
+        "paid": 1,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 1,
+        "work_mJ": 16
+      },
+      "no_view": {
+        "accepted": 1,
+        "confirmed_last": true,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 261,
+        "motions": [
+          36
+        ],
+        "next_offer": [],
+        "paid": 1,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 1,
+        "work_mJ": 16
+      },
+      "observer_leaves": {
+        "accepted": 1,
+        "confirmed_last": false,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 261,
+        "motions": [
+          36
+        ],
+        "next_offer": [],
+        "paid": 1,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 0,
+        "work_mJ": 16
+      },
+      "refuse": {
+        "accepted": 1,
+        "confirmed_last": true,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 261,
+        "motions": [
+          36
+        ],
+        "next_offer": [],
+        "paid": 1,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 1,
+        "work_mJ": 16
+      },
+      "revoked_epoch": {
+        "accepted": 1,
+        "confirmed_last": false,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 261,
+        "motions": [
+          36
+        ],
+        "next_offer": [],
+        "paid": 0,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 0,
+        "work_mJ": 16
+      },
+      "signal_loss": {
+        "accepted": 1,
+        "confirmed_last": false,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 261,
+        "motions": [
+          36
+        ],
+        "next_offer": [],
+        "paid": 0,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 0,
+        "work_mJ": 16
+      },
+      "touch_conflict": {
+        "accepted": 2,
+        "confirmed_last": true,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 261,
+        "motions": [
+          36
+        ],
+        "next_offer": [
+          14
+        ],
+        "paid": 2,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 2,
+        "work_mJ": 16
+      },
+      "touch_future": {
+        "accepted": 2,
+        "confirmed_last": true,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 261,
+        "motions": [
+          36
+        ],
+        "next_offer": [
+          14
+        ],
+        "paid": 2,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 2,
+        "work_mJ": 16
+      },
+      "touch_loss300": {
+        "accepted": 2,
+        "confirmed_last": true,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 261,
+        "motions": [
+          36
+        ],
+        "next_offer": [
+          14
+        ],
+        "paid": 2,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 2,
+        "work_mJ": 16
+      },
+      "touch_repeat": {
+        "accepted": 2,
+        "confirmed_last": true,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 261,
+        "motions": [
+          36
+        ],
+        "next_offer": [
+          14
+        ],
+        "paid": 2,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 2,
+        "work_mJ": 16
+      },
+      "unsafe_transfer": {
+        "accepted": 2,
+        "confirmed_last": true,
+        "dreams": 0,
+        "goal": 275,
+        "mm": 286,
+        "motions": [
+          36,
+          103
+        ],
+        "next_offer": [
+          14
+        ],
+        "paid": 3,
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 3,
+        "work_mJ": 41
+      }
+    }
+  },
+  "date": "2026-12-31",
+  "evidence": "VERIFIED_OFFLINE",
+  "fixed_schedule": {
+    "comparable": 23,
+    "dreams": 27,
+    "first_move": 19,
+    "incompatible": 1,
+    "inside": 12,
+    "moved_again": 12,
+    "proposal": 18,
+    "recalled": 7,
+    "refused_first": 4
+  },
+  "formal_residents": "NOT_RUN",
+  "forms": {
+    "M": {
+      "changing": 21,
+      "control_delta_mC": 125.9986775,
+      "control_skin_delta_J": 671.9576538391484,
+      "exchange_J": 7524539.781319525,
+      "final_mC": 18219,
+      "form": "M",
+      "intervals": 112,
+      "max_residual": {
+        "Cl_mol": 1.830358087318018e-11,
+        "K_mol": 1.5910472939140163e-10,
+        "Na_mol": 1.5688783605583012e-11,
+        "carbon_mol": 6.984919309616089e-10,
+        "energy_J": 7.62939453125e-06,
+        "oxygen_atoms_mol": 2.6193447411060333e-10,
+        "water_kg": 2.2737367544323206e-12
+      },
+      "min_film_kg": 3.457873402799116e-20,
+      "oxygen_withdrawn_mol": 15.528339190175757,
+      "short_refined_scaled": 1.58912167532834e-06,
+      "sleep": 33
+    },
+    "Q": {
+      "changing": 21,
+      "control_delta_mC": 19.3133585,
+      "control_skin_delta_J": 12.282180446251914,
+      "exchange_J": 1229444.1367591054,
+      "final_mC": 17447,
+      "form": "Q",
+      "intervals": 112,
+      "max_residual": {
+        "Cl_mol": 1.6711965145077556e-11,
+        "K_mol": 6.24140739091672e-11,
+        "Na_mol": 1.5916157281026244e-11,
+        "carbon_mol": 3.4924596548080444e-10,
+        "energy_J": 9.5367431640625e-06,
+        "oxygen_atoms_mol": 1.1641532182693481e-10,
+        "water_kg": 5.229594535194337e-12
+      },
+      "min_film_kg": 1.5714564888142207e-20,
+      "oxygen_withdrawn_mol": 2.62077823204163,
+      "short_refined_scaled": 1.9588671799942796e-05,
+      "sleep": 33
+    },
+    "S": {
+      "changing": 21,
+      "control_delta_mC": 96.8216425,
+      "control_skin_delta_J": 379.7085865378249,
+      "exchange_J": 5890297.487713965,
+      "final_mC": 18018,
+      "form": "S",
+      "intervals": 112,
+      "max_residual": {
+        "Cl_mol": 7.787548383930698e-12,
+        "K_mol": 1.5279510989785194e-10,
+        "Na_mol": 5.229594535194337e-12,
+        "carbon_mol": 8.149072527885437e-10,
+        "energy_J": 5.7220458984375e-06,
+        "oxygen_atoms_mol": 2.3283064365386963e-10,
+        "water_kg": 1.0231815394945443e-11
+      },
+      "min_film_kg": 1.7190549687372942e-20,
+      "oxygen_withdrawn_mol": 12.161548346630298,
+      "short_refined_scaled": 1.1500700905518262e-06,
+      "sleep": 33
+    }
+  },
+  "integration": "PASS_WITH_SCOPE",
+  "memory": {
+    "better": 13,
+    "confirmed_last": 13,
+    "corrected_inside": 13,
+    "dreams": 31,
+    "first_declined": 4,
+    "moved_again": 13,
+    "no_first_move": 4,
+    "proposal": 19,
+    "recalled": 7,
+    "same": 7
+  },
+  "other_host": "NOT_RUN",
+  "pairs": {
+    "admitted_if_all_wrong": 45,
+    "clean_inside": 77,
+    "clean_moves": 4,
+    "clean_status": {
+      "consistent": 45,
+      "no_authorized_check": 34,
+      "no_feedback": 3
+    },
+    "drift": {
+      "conflict": 45,
+      "no_authorized_check": 34
+    },
+    "identical_inputs": 79,
+    "no_reachable_pair": 0,
+    "slip": {
+      "consistent": 45,
+      "no_authorized_check": 34
+    },
+    "slip_followups": 25,
+    "unique_windows": 79
+  },
+  "physical_hand": "NOT_RUN",
+  "private_bytes": 2485432,
+  "private_sha256": "709352a1e5a6aea810fd4b985617f8c88f257d0e8d8f155a11e4a4500061c6f6",
+  "real_hardware": "NOT_RUN",
+  "recovery": {
+    "after": {
+      "exit": 85,
+      "match": true,
+      "paid": 3,
+      "tip": "fe011579f3905087770c99c5e9c6d101af0ee0ca921cea5e09397ab0929db1f7"
+    },
+    "before": {
+      "exit": 84,
+      "match": true,
+      "paid": 3,
+      "tip": "fe011579f3905087770c99c5e9c6d101af0ee0ca921cea5e09397ab0929db1f7"
+    },
+    "commit": {
+      "exit": 82,
+      "match": true,
+      "paid": 3,
+      "tip": "fe011579f3905087770c99c5e9c6d101af0ee0ca921cea5e09397ab0929db1f7"
+    },
+    "reserve": {
+      "exit": 81,
+      "match": true,
+      "paid": 3,
+      "tip": "fe011579f3905087770c99c5e9c6d101af0ee0ca921cea5e09397ab0929db1f7"
+    },
+    "settle": {
+      "exit": 83,
+      "match": true,
+      "paid": 3,
+      "tip": "fe011579f3905087770c99c5e9c6d101af0ee0ca921cea5e09397ab0929db1f7"
+    }
+  },
+  "reference_failures": [
+    {
+      "at_s": 1800.0,
+      "minimum_kg": -2.1760855782611146e-11,
+      "result": "FAIL",
+      "solver": "BDF",
+      "t": 1
+    },
+    {
+      "at_s": 2814.128837576899,
+      "minimum_kg": -1.301815004674031e-26,
+      "result": "FAIL",
+      "solver": "Radau",
+      "t": 3
+    }
+  ],
+  "rescheduled": [
+    {
+      "pressure_change": -0.006543564367353372,
+      "prior_wake": 98,
+      "seed": 8,
+      "summary": {
+        "accepted": 2,
+        "confirmed_last": true,
+        "dreams": 4,
+        "goal": 275,
+        "mm": 275,
+        "motions": [
+          35,
+          103
+        ],
+        "next_offer": [
+          14
+        ],
+        "pressure_holds": 34,
+        "recalled": 0,
+        "reread": 3,
+        "work_mJ": 30
+      },
+      "wake": 99
+    }
+  ],
+  "slots": 112
+}
