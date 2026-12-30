@@ -1,0 +1,165 @@
+{
+  "changed_source": false,
+  "controller_started": false,
+  "days": 7,
+  "diagnosis": {
+    "by_coupling": {
+      "1000": [
+        "invalidated",
+        34,
+        216
+      ],
+      "600": [
+        "needs_recheck",
+        20,
+        202
+      ]
+    },
+    "immediate_notebook_equal": true,
+    "world_positions_differ": true
+  },
+  "evidence": "VERIFIED_OFFLINE",
+  "feedback": {
+    "lost": [
+      {
+        "last_sample": 42,
+        "position_mm": 182,
+        "result": "unusable",
+        "valid": true
+      },
+      {
+        "last_sample": 42,
+        "position_mm": 162,
+        "result": "unusable",
+        "valid": true
+      }
+    ],
+    "lost_then_denied": [
+      {
+        "last_sample": 42,
+        "position_mm": 182,
+        "result": "unusable",
+        "valid": true
+      },
+      {
+        "last_sample": 42,
+        "position_mm": 182,
+        "result": "precondition",
+        "valid": true
+      }
+    ],
+    "lost_then_refused": [
+      {
+        "last_sample": 42,
+        "position_mm": 182,
+        "result": "unusable",
+        "valid": true
+      },
+      {
+        "last_sample": 42,
+        "position_mm": 182,
+        "result": "refused",
+        "valid": true
+      }
+    ],
+    "normal": [
+      {
+        "last_sample": 131,
+        "position_mm": 182,
+        "result": "learned",
+        "valid": true
+      },
+      {
+        "last_sample": 134,
+        "position_mm": 162,
+        "result": "learned",
+        "valid": true
+      }
+    ]
+  },
+  "full_acceptance": "NOT_RUN",
+  "offline": true,
+  "original_tip": "7da42f7e6fbbd41ca542395a7fdbb022b932b944f471707b81e5853c2784db16",
+  "rating": {
+    "0": [
+      [
+        "check",
+        "habit"
+      ],
+      -33,
+      182
+    ],
+    "100": [
+      [
+        "check",
+        "habit"
+      ],
+      -33,
+      182
+    ],
+    "absent": [
+      [
+        "check",
+        "habit"
+      ],
+      -33,
+      182
+    ]
+  },
+  "recall": {
+    "immediate_notebook_equal": true,
+    "load": 2,
+    "matched_adoption_drive_and_position_mm": [
+      [
+        -33,
+        182
+      ]
+    ],
+    "no_cue_windows": 10,
+    "options": [
+      [
+        "check",
+        "habit"
+      ]
+    ],
+    "refusal_event_distinct": true,
+    "retrieval": {
+      "hypothesis": 118,
+      "none": 48,
+      "partial": 90
+    },
+    "seeds": 256,
+    "spontaneous_proposals": 0,
+    "strength_at_window_140": 3
+  },
+  "scope": "PASS_WITH_SCOPE",
+  "scripted_scene_tasks": {
+    "dream_sample": 1,
+    "inspect": 12,
+    "settle": 1,
+    "sleep": 1,
+    "wake_rest": 1
+  },
+  "visibility": {
+    "cue_without_permission": [
+      "NO_INPUT",
+      0,
+      "blocked"
+    ],
+    "cue_without_visibility_input": [
+      "OBSERVED",
+      1,
+      "reinspect"
+    ],
+    "direct_occluded": [
+      "REJECTED",
+      0,
+      null
+    ],
+    "direct_visible": [
+      "OBSERVED",
+      1,
+      null
+    ]
+  }
+}
