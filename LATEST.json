@@ -14,14 +14,14 @@
   "verified_public_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "Daily 01 offline PASS_WITH_SCOPE. Six bounded contracts and group contrasts. No runtime, full acceptance or new physical solve. Force and garment failures retained.",
+  "last_verified_scope": "Daily 02 offline PASS_WITH_SCOPE. Three books, concurrent consent, exact anchored replay. No runtime, full acceptance or new physical solve. Force and garment failures retained.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "接續一日生活框架。首個未驗項為多件物品、多個邀請並存時的權限與版本隔離，變動成本下的公平性也待驗。依原始條件逐項檢查。不另選展示目標，暫不啟動多感官交叉判斷。 使用合成環境、等成本四席、睡眠標記、來源通道及一本書的離散回執。未匯入世界引擎資料、重算身體或啟動居民。P-02 及權利範圍不變。經驗 03 仍為手部基線，I、P、觸覺 07、衣物、手部餘裕和半閉眼問題均保留。",
+  "next": "持續完善框架。下一個待驗項為不同工作成本下的運算公平。保留等成本輪替基線，分開核算分配次數、實際服務成本與等待時間。不得把運算不足寫成居民選擇沉默。暫不啟動多感官交叉判斷或設定展示目標。 P-02 限離線。單一受信程序、匿名輸入、等成本四席。沒有啟動居民或驗收多寫入、異機、自然抓握。保留經驗 03 的 I、P，觸覺 07、衣物、手部餘裕與半閉眼反例。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -137,7 +137,7 @@
     "baseline_restore": "RESTORE_VERIFIED",
     "baseline_scope": "2026-12-13 inventoried originals only. Both repositories required."
   },
-  "latest_verified_evidence_commit": "fd9728157ac2b93b59d9a8e9bcd1b7513342df96",
+  "latest_verified_evidence_commit": "600b9ce8cc4de96cb1ece436f8f9f7670d9d9eff",
   "restart_test": {
     "engineering": "VERIFIED_OFFLINE",
     "scope": "Synthetic JavaScript records. All 295 cut positions, one omission and one count change at each of 294 slots. No new Blender samples.",
@@ -286,7 +286,7 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "接續一日生活框架。首個未驗項為多件物品、多個邀請並存時的權限與版本隔離，變動成本下的公平性也待驗。依原始條件逐項檢查。不另選展示目標，暫不啟動多感官交叉判斷。 使用合成環境、等成本四席、睡眠標記、來源通道及一本書的離散回執。未匯入世界引擎資料、重算身體或啟動居民。P-02 及權利範圍不變。經驗 03 仍為手部基線，I、P、觸覺 07、衣物、手部餘裕和半閉眼問題均保留。",
+    "next": "持續完善框架。下一個待驗項為不同工作成本下的運算公平。保留等成本輪替基線，分開核算分配次數、實際服務成本與等待時間。不得把運算不足寫成居民選擇沉默。暫不啟動多感官交叉判斷或設定展示目標。 P-02 限離線。單一受信程序、匿名輸入、等成本四席。沒有啟動居民或驗收多寫入、異機、自然抓握。保留經驗 03 的 I、P，觸覺 07、衣物、手部餘裕與半閉眼反例。",
     "arm_evidence": "validation/20261230-recheck/README.md",
     "arm_commit": "0f455d984a021633a2c14886871664e32970bdce",
     "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
@@ -1367,7 +1367,41 @@
       "force_protection": "FAIL",
       "next": "接續一日生活框架。首個未驗項為多件物品、多個邀請並存時的權限與版本隔離，變動成本下的公平性也待驗。依原始條件逐項檢查。不另選展示目標，暫不啟動多感官交叉判斷。"
     },
-    "active_daily_test": "daily_01"
+    "active_daily_test": "daily_02",
+    "daily_02": {
+      "date": "2026-12-30",
+      "public_commit": "600b9ce8cc4de96cb1ece436f8f9f7670d9d9eff",
+      "public_report": "https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/blob/600b9ce8cc4de96cb1ece436f8f9f7670d9d9eff/validation/20261230-daily02/README.md",
+      "evidence": "VERIFIED_OFFLINE",
+      "result": "PASS_WITH_SCOPE",
+      "scope": "anonymous offline multi-object scenario",
+      "windows": 103,
+      "records": 104,
+      "gap_s": 28800,
+      "dt_s": 900,
+      "contracts": [
+        "DAY75-15",
+        "DAY75-16"
+      ],
+      "original_contract_subchecks": 6,
+      "cross_subchecks": 1,
+      "universal_acceptance": "NOT_RUN",
+      "environment": "synthetic",
+      "object_revisions": {
+        "red": 5,
+        "blue": 3,
+        "gold": 2
+      },
+      "interactions": 1944,
+      "receipt_anchor_required": true,
+      "registered_residents": false,
+      "other_host": "NOT_RUN",
+      "withdrawal_regression": "PASS_WITH_SCOPE",
+      "no_actuation": true,
+      "real_physics": "NOT_RUN",
+      "force_protection": "FAIL",
+      "next": "持續完善框架。下一個待驗項為不同工作成本下的運算公平。保留等成本輪替基線，分開核算分配次數、實際服務成本與等待時間。不得把運算不足寫成居民選擇沉默。暫不啟動多感官交叉判斷或設定展示目標。"
+    }
   },
   "previous_20261221_sleeve": {
     "applied": false,
