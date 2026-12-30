@@ -1,0 +1,79 @@
+{
+  "actuation": 0,
+  "comparisons": {
+    "modes": [
+      "valid",
+      "exit",
+      "withdraw",
+      "no_route",
+      "wrong_person",
+      "wrong_id",
+      "stale",
+      "missing_contact",
+      "none"
+    ],
+    "no_update": 1536,
+    "one_update": 384,
+    "permutations": 24,
+    "two_updates": 24,
+    "windows": 1944
+  },
+  "evidence": "VERIFIED_OFFLINE",
+  "main": {
+    "gap_s": 28800,
+    "observed_revisions": [
+      0,
+      1
+    ],
+    "old_positions_mm": [
+      100,
+      120
+    ],
+    "revision_counts": {
+      "blue": 3,
+      "gold": 2,
+      "red": 5
+    },
+    "simulated_windows": 103,
+    "tip": "f97fb94df88c0ff97ef66a433e61088ab0cc0a8229e7ae8ef2e48b60fd073fac",
+    "window5": "exit honored, red unchanged, blue lent",
+    "window6": "red lent, blue moved"
+  },
+  "permissions": {
+    "bad_request_cannot_block_holder": true,
+    "private_views_separate": true,
+    "same_version_two_consents_one_handoff": true,
+    "single_withdrawal_remaining": 2,
+    "stale_reloan": false,
+    "wrong_actor_blocked": true
+  },
+  "physics": "NOT_RUN",
+  "prior": {
+    "conflicts": [
+      "contended object",
+      "contended object"
+    ],
+    "first_revision": 0,
+    "pair_wide_revocations": 2
+  },
+  "recovery": {
+    "branch_binding": true,
+    "mid_commit_prefixes": [
+      3,
+      4
+    ],
+    "recovered_receipts_equal": true,
+    "retry_windows": 104,
+    "tamper_blocked": true
+  },
+  "resident_started": false,
+  "status": "PASS_WITH_SCOPE",
+  "suffix": {
+    "checkpoint_match": true,
+    "expected_records": 104,
+    "prefix_records": 103,
+    "prefix_red_holder": "B",
+    "restored_red_holder": "A",
+    "shortened_copy_rejected": true
+  }
+}
