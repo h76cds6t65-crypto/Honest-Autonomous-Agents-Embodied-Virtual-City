@@ -21,7 +21,7 @@
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "多感官交叉判斷。用相同的可見訊號配對真實滑移和量測漂移。先找能區分兩者、可合法取得且未共用同一故障的線索。比較可重看、暫緩、無權與中斷恢復。若無法辨認就保留未知，同時檢查正常時有效修正有沒有被擋掉。 保留 04 與審查 11。三路都多報 6 mm 時仍有 79 次判錯，原情境同源錯誤仍為 40／60。私人感受不能用物件位置裁定。這是固定情境下的匿名分支，未接實體手部、外部控制或正式居民。03、受力 I／P、觸覺 07、衣物及模型的反例照舊保留，P-02 不變。",
+  "next": "先讓 A 不必依賴 B 在場，也能在有權限時取得另一種量測。以同一批 79 組配對檢查能否分辨共同漂移與真實位移，與 82 個正常案例同時計分。將觀察成本、暫緩及誤動作分列。確證失效或證據不足時保留未知。接著把按實際睡醒重算延伸到任意中斷點，並測試手部受力回傳。 強制等 B 時，正常到位由 79／82 降至 77／82。45 組可核對、34 組未知。當 B 也受同偏差影響時 45 組全誤信，仍為 FAIL。未改原控制策略。固定時間表失敗與重算後段分開保存。只驗同機復原，未驗異機、完整器官與衣物、居民生活或三形態技能遷移。保留所有原反例與 P-02。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -286,7 +286,7 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "多感官交叉判斷。用相同的可見訊號配對真實滑移和量測漂移。先找能區分兩者、可合法取得且未共用同一故障的線索。比較可重看、暫緩、無權與中斷恢復。若無法辨認就保留未知，同時檢查正常時有效修正有沒有被擋掉。 保留 04 與審查 11。三路都多報 6 mm 時仍有 79 次判錯，原情境同源錯誤仍為 40／60。私人感受不能用物件位置裁定。這是固定情境下的匿名分支，未接實體手部、外部控制或正式居民。03、受力 I／P、觸覺 07、衣物及模型的反例照舊保留，P-02 不變。",
+    "next": "先讓 A 不必依賴 B 在場，也能在有權限時取得另一種量測。以同一批 79 組配對檢查能否分辨共同漂移與真實位移，與 82 個正常案例同時計分。將觀察成本、暫緩及誤動作分列。確證失效或證據不足時保留未知。接著把按實際睡醒重算延伸到任意中斷點，並測試手部受力回傳。 強制等 B 時，正常到位由 79／82 降至 77／82。45 組可核對、34 組未知。當 B 也受同偏差影響時 45 組全誤信，仍為 FAIL。未改原控制策略。固定時間表失敗與重算後段分開保存。只驗同機復原，未驗異機、完整器官與衣物、居民生活或三形態技能遷移。保留所有原反例與 P-02。",
     "arm_evidence": "validation/20261230-recheck/README.md",
     "arm_commit": "0f455d984a021633a2c14886871664e32970bdce",
     "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
@@ -2099,5 +2099,93 @@
     "prior_current_next": "先接獨立來源。保留相同錯誤重複兩次仍判錯 40／60 的反例，用書本位移回執分開檢查消息、重新查看和世界結果的來源。撤權或無法辨識仍可保留未知，物件事實不裁定私人感受。不要擴大同一題庫或覆寫 04。 04 仍為穩定日誌，11 只運行離線替代分支。正確後續提示使 40 題修訂、34 題改選，兩提示顛倒會錯 40 題，衝突時可暫緩。完整居民、異機、24-DPB 本體及 MAG 媒介接入仍未驗。保留 03、受力 I／P、觸覺 07、衣物與模型反例，P-02 不變。",
     "findings": "保留 04 與審查 11。三路都多報 6 mm 時仍有 79 次判錯，原情境同源錯誤仍為 40／60。私人感受不能用物件位置裁定。這是固定情境下的匿名分支，未接實體手部、外部控制或正式居民。03、受力 I／P、觸覺 07、衣物及模型的反例照舊保留，P-02 不變。",
     "recommended": "多感官交叉判斷。用相同的可見訊號配對真實滑移和量測漂移。先找能區分兩者、可合法取得且未共用同一故障的線索。比較可重看、暫緩、無權與中斷恢復。若無法辨認就保留未知，同時檢查正常時有效修正有沒有被擋掉。"
+  },
+  "link_01": {
+    "date": "2026-12-31",
+    "kind": "paired_observations_body_room_memory_action_replay",
+    "evidence": "VERIFIED_OFFLINE",
+    "coverage": "PASS_WITH_SCOPE",
+    "public_commit": "c9783360fc244731148c538bc2644773c39320ca",
+    "report": "https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/blob/c9783360fc244731148c538bc2644773c39320ca/validation/20261231-link01/README.md",
+    "trace": "link_01",
+    "full_acceptance": "NOT_RUN",
+    "baseline": "source_01",
+    "prior_frames": 8642,
+    "forms": [
+      "M",
+      "Q",
+      "S"
+    ],
+    "intervals_per_form": 112,
+    "interval_s": 900,
+    "coupling": "isolated sensible heat; M only for slide bench",
+    "common_offset": "FAIL",
+    "pairs": {
+      "admitted_if_all_wrong": 45,
+      "clean_inside": 77,
+      "clean_moves": 4,
+      "clean_status": {
+        "consistent": 45,
+        "no_authorized_check": 34,
+        "no_feedback": 3
+      },
+      "drift": {
+        "conflict": 45,
+        "no_authorized_check": 34
+      },
+      "identical_inputs": 79,
+      "no_reachable_pair": 0,
+      "slip": {
+        "consistent": 45,
+        "no_authorized_check": 34
+      },
+      "slip_followups": 25,
+      "unique_windows": 79
+    },
+    "memory": {
+      "better": 13,
+      "confirmed_last": 13,
+      "corrected_inside": 13,
+      "dreams": 31,
+      "first_declined": 4,
+      "moved_again": 13,
+      "no_first_move": 4,
+      "proposal": 19,
+      "recalled": 7,
+      "same": 7
+    },
+    "mm": {
+      "connected": 275,
+      "different_book": 261,
+      "late_withdraw": 261,
+      "new_surface": 274,
+      "no_authority": 261,
+      "no_balance": 261,
+      "no_body_cue": 275,
+      "no_contact": 261,
+      "no_history": 269,
+      "no_new_goal": 261,
+      "no_power": 261,
+      "no_recall": 261,
+      "no_view": 261,
+      "observer_leaves": 261,
+      "refuse": 261,
+      "revoked_epoch": 261,
+      "signal_loss": 261,
+      "touch_conflict": 261,
+      "touch_future": 261,
+      "touch_loss300": 261,
+      "touch_repeat": 261,
+      "unsafe_transfer": 286
+    },
+    "same_host_interruptions": 5,
+    "real_hand": "NOT_RUN",
+    "other_host": "NOT_RUN",
+    "controller_changed": false,
+    "deployed": false,
+    "prior_next": "多感官交叉判斷。用相同的可見訊號配對真實滑移和量測漂移。先找能區分兩者、可合法取得且未共用同一故障的線索。比較可重看、暫緩、無權與中斷恢復。若無法辨認就保留未知，同時檢查正常時有效修正有沒有被擋掉。 保留 04 與審查 11。三路都多報 6 mm 時仍有 79 次判錯，原情境同源錯誤仍為 40／60。私人感受不能用物件位置裁定。這是固定情境下的匿名分支，未接實體手部、外部控制或正式居民。03、受力 I／P、觸覺 07、衣物及模型的反例照舊保留，P-02 不變。",
+    "prior_current_next": "多感官交叉判斷。用相同的可見訊號配對真實滑移和量測漂移。先找能區分兩者、可合法取得且未共用同一故障的線索。比較可重看、暫緩、無權與中斷恢復。若無法辨認就保留未知，同時檢查正常時有效修正有沒有被擋掉。 保留 04 與審查 11。三路都多報 6 mm 時仍有 79 次判錯，原情境同源錯誤仍為 40／60。私人感受不能用物件位置裁定。這是固定情境下的匿名分支，未接實體手部、外部控制或正式居民。03、受力 I／P、觸覺 07、衣物及模型的反例照舊保留，P-02 不變。",
+    "findings": "強制等 B 時，正常到位由 79／82 降至 77／82。45 組可核對、34 組未知。當 B 也受同偏差影響時 45 組全誤信，仍為 FAIL。未改原控制策略。固定時間表失敗與重算後段分開保存。只驗同機復原，未驗異機、完整器官與衣物、居民生活或三形態技能遷移。保留所有原反例與 P-02。",
+    "recommended": "先讓 A 不必依賴 B 在場，也能在有權限時取得另一種量測。以同一批 79 組配對檢查能否分辨共同漂移與真實位移，與 82 個正常案例同時計分。將觀察成本、暫緩及誤動作分列。確證失效或證據不足時保留未知。接著把按實際睡醒重算延伸到任意中斷點，並測試手部受力回傳。"
   }
 }
