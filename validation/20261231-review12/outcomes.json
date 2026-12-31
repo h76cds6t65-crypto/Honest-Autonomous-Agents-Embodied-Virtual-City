@@ -1,0 +1,138 @@
+{
+  "comparison": {
+    "change": [
+      {
+        "awake_at_later_slot_start": [],
+        "gated_error_mm": 9,
+        "gated_mm": 265,
+        "observer": "asleep",
+        "prior_error_mm": 0,
+        "prior_mm": 256,
+        "prior_move_slot": 9,
+        "proposed_delta_mm": -9,
+        "target_mm": 256,
+        "window": 3698
+      },
+      {
+        "awake_at_later_slot_start": [],
+        "gated_error_mm": 14,
+        "gated_mm": 263,
+        "observer": "asleep",
+        "prior_error_mm": 1,
+        "prior_mm": 250,
+        "prior_move_slot": 1,
+        "proposed_delta_mm": -14,
+        "target_mm": 249,
+        "window": 5797
+      }
+    ],
+    "events": 82,
+    "later_nine_slot_starts": {
+      "awake_at_least_once": 9,
+      "never_awake": 25
+    },
+    "link_total_error_mm": 75,
+    "link_within_4": 77,
+    "offers_by_status": {
+      "consistent": 7,
+      "no_authorized_check": 2
+    },
+    "paired_shift_mm": {
+      "-6": 48,
+      "6": 31
+    },
+    "source_total_error_mm": 53,
+    "source_within_4": 79,
+    "unavailable_at_check": {
+      "asleep": 33,
+      "drowsy": 1
+    }
+  },
+  "controller_changed": false,
+  "coverage": "PASS_WITH_SCOPE",
+  "diagnostics": {
+    "decline_99": {
+      "at_goal_unconfirmed": 0,
+      "guest_samples": 1,
+      "previously_observed_outside_goal": 1,
+      "revision_observed": 1,
+      "shared": 1,
+      "slots_paid": 2,
+      "trials": 1,
+      "within_4": 0
+    },
+    "declined": {
+      "at_goal_unconfirmed": 0,
+      "guest_samples": 19,
+      "previously_observed_outside_goal": 19,
+      "revision_observed": 19,
+      "shared": 19,
+      "slots_paid": 38,
+      "trials": 19,
+      "within_4": 0
+    },
+    "late_revoke_99": {
+      "at_goal_unconfirmed": 0,
+      "guest_samples": 2,
+      "previously_observed_outside_goal": 1,
+      "revision_observed": 1,
+      "shared": 1,
+      "slots_paid": 2,
+      "trials": 1,
+      "within_4": 0
+    },
+    "missing": {
+      "at_goal_unconfirmed": 0,
+      "guest_samples": 19,
+      "previously_observed_outside_goal": 19,
+      "revision_observed": 19,
+      "shared": 19,
+      "slots_paid": 38,
+      "trials": 19,
+      "within_4": 0
+    },
+    "no_slot_104": {
+      "at_goal_unconfirmed": 1,
+      "guest_samples": 2,
+      "previously_observed_outside_goal": 0,
+      "revision_observed": 0,
+      "shared": 2,
+      "slots_paid": 3,
+      "trials": 1,
+      "within_4": 1
+    },
+    "no_slot_37": {
+      "at_goal_unconfirmed": 0,
+      "guest_samples": 0,
+      "previously_observed_outside_goal": 0,
+      "revision_observed": 0,
+      "shared": 0,
+      "slots_paid": 1,
+      "trials": 1,
+      "within_4": 0
+    },
+    "no_slot_99": {
+      "at_goal_unconfirmed": 0,
+      "guest_samples": 1,
+      "previously_observed_outside_goal": 1,
+      "revision_observed": 1,
+      "shared": 1,
+      "slots_paid": 2,
+      "trials": 1,
+      "within_4": 0
+    },
+    "normal": {
+      "at_goal_unconfirmed": 0,
+      "guest_samples": 51,
+      "previously_observed_outside_goal": 6,
+      "revision_observed": 19,
+      "shared": 51,
+      "slots_paid": 51,
+      "trials": 19,
+      "within_4": 13
+    }
+  },
+  "evidence": "VERIFIED_OFFLINE",
+  "other_host": "NOT_RUN",
+  "retry_test": "NOT_RUN"
+}
