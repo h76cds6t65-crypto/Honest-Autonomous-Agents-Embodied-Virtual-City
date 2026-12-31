@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "timezone": "Asia/Taipei",
   "branch": "main",
   "read_first": [
@@ -21,7 +21,7 @@
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "先讓 A 不必依賴 B 在場，也能在有權限時取得另一種量測。以同一批 79 組配對檢查能否分辨共同漂移與真實位移，與 82 個正常案例同時計分。將觀察成本、暫緩及誤動作分列。確證失效或證據不足時保留未知。接著把按實際睡醒重算延伸到任意中斷點，並測試手部受力回傳。 強制等 B 時，正常到位由 79／82 降至 77／82。45 組可核對、34 組未知。當 B 也受同偏差影響時 45 組全誤信，仍為 FAIL。未改原控制策略。固定時間表失敗與重算後段分開保存。只驗同機復原，未驗異機、完整器官與衣物、居民生活或三形態技能遷移。保留所有原反例與 P-02。",
+  "next": "下一輪建議先處理觀察中斷後要怎麼做。分清這次沒排到、對方拒絕、自己放棄與證據不足。保護對方的私人原因。共用視線與權限判定。本人可在期限內用另一個獲准且故障原因不同的來源重看，也可以暫緩。拒絕或撤回後不得重問。只有在能改變決策並驗證代價的地方局部填充。 醒後 24 組中有 19 組能配對。臨時沒有觀察機會與對方拒絕，在 19 組的生活紀錄、末態與額度均無法區分，判別 FAIL。跨批核對 82 個原始起點，強制雙人確認從 79 次到位退至 77 次。第 3698 和 5797 窗的兩次退步都發生在第二人睡著時。後續九個動作時段的起點也都未見第二人清醒。保留共同偏差 45 組誤信及 34 組未知。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -286,7 +286,7 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "先讓 A 不必依賴 B 在場，也能在有權限時取得另一種量測。以同一批 79 組配對檢查能否分辨共同漂移與真實位移，與 82 個正常案例同時計分。將觀察成本、暫緩及誤動作分列。確證失效或證據不足時保留未知。接著把按實際睡醒重算延伸到任意中斷點，並測試手部受力回傳。 強制等 B 時，正常到位由 79／82 降至 77／82。45 組可核對、34 組未知。當 B 也受同偏差影響時 45 組全誤信，仍為 FAIL。未改原控制策略。固定時間表失敗與重算後段分開保存。只驗同機復原，未驗異機、完整器官與衣物、居民生活或三形態技能遷移。保留所有原反例與 P-02。",
+    "next": "下一輪建議先處理觀察中斷後要怎麼做。分清這次沒排到、對方拒絕、自己放棄與證據不足。保護對方的私人原因。共用視線與權限判定。本人可在期限內用另一個獲准且故障原因不同的來源重看，也可以暫緩。拒絕或撤回後不得重問。只有在能改變決策並驗證代價的地方局部填充。 醒後 24 組中有 19 組能配對。臨時沒有觀察機會與對方拒絕，在 19 組的生活紀錄、末態與額度均無法區分，判別 FAIL。跨批核對 82 個原始起點，強制雙人確認從 79 次到位退至 77 次。第 3698 和 5797 窗的兩次退步都發生在第二人睡著時。後續九個動作時段的起點也都未見第二人清醒。保留共同偏差 45 組誤信及 34 組未知。",
     "arm_evidence": "validation/20261230-recheck/README.md",
     "arm_commit": "0f455d984a021633a2c14886871664e32970bdce",
     "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
@@ -2187,5 +2187,117 @@
     "prior_current_next": "多感官交叉判斷。用相同的可見訊號配對真實滑移和量測漂移。先找能區分兩者、可合法取得且未共用同一故障的線索。比較可重看、暫緩、無權與中斷恢復。若無法辨認就保留未知，同時檢查正常時有效修正有沒有被擋掉。 保留 04 與審查 11。三路都多報 6 mm 時仍有 79 次判錯，原情境同源錯誤仍為 40／60。私人感受不能用物件位置裁定。這是固定情境下的匿名分支，未接實體手部、外部控制或正式居民。03、受力 I／P、觸覺 07、衣物及模型的反例照舊保留，P-02 不變。",
     "findings": "強制等 B 時，正常到位由 79／82 降至 77／82。45 組可核對、34 組未知。當 B 也受同偏差影響時 45 組全誤信，仍為 FAIL。未改原控制策略。固定時間表失敗與重算後段分開保存。只驗同機復原，未驗異機、完整器官與衣物、居民生活或三形態技能遷移。保留所有原反例與 P-02。",
     "recommended": "先讓 A 不必依賴 B 在場，也能在有權限時取得另一種量測。以同一批 79 組配對檢查能否分辨共同漂移與真實位移，與 82 個正常案例同時計分。將觀察成本、暫緩及誤動作分列。確證失效或證據不足時保留未知。接著把按實際睡醒重算延伸到任意中斷點，並測試手部受力回傳。"
+  },
+  "framework_review_12": {
+    "date": "2026-12-31",
+    "kind": "review_only",
+    "review": "VERIFIED_OFFLINE",
+    "coverage": "PASS_WITH_SCOPE",
+    "public_commit": "41cf006f89cce8a7d8d2feb0792e3db9afc39070",
+    "review_doc": "https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/blob/41cf006f89cce8a7d8d2feb0792e3db9afc39070/docs/FRAMEWORK_REVIEW_12.md",
+    "requirements_compared": 170,
+    "original_sources": 32,
+    "additional_sources": 4,
+    "full_acceptance": "NOT_RUN",
+    "open_gates": 20,
+    "active_daily_baseline": "daily_04",
+    "v184_daily": {
+      "partial": 11,
+      "not_linked": 1
+    },
+    "scope_counts": {
+      "另有基礎或相鄰試件": 86,
+      "文件或資產追溯": 5,
+      "未見指定功能的最小路徑": 1,
+      "本場景可見局部路徑": 25,
+      "歷史": 1,
+      "治理或批准邊界": 52
+    },
+    "source_limits": {
+      "歷史來源定位需補強": 36,
+      "歷史文件 MUST：需逐訊息原話再核": 21,
+      "歷史母版索引：非原聊天逐字": 113
+    },
+    "paired": {
+      "absent_offer": 0,
+      "absent_second_move": 0,
+      "after_decline": 0,
+      "declined_second_move": 0,
+      "matched": 19,
+      "no_available_wake_check": 5,
+      "normal_offer": 19,
+      "normal_second_move": 13,
+      "null_label_on_missing": 19,
+      "other_calls_after_absence": 0,
+      "regular_inspections_later": 0,
+      "same_balance": 19,
+      "same_end_state": 19,
+      "same_ledger": 19
+    },
+    "status_loss": "FAIL",
+    "minimum_path_not_found": [
+      "R-103"
+    ],
+    "matched_outcomes": {
+      "change": [
+        {
+          "awake_at_later_slot_start": [],
+          "gated_error_mm": 9,
+          "gated_mm": 265,
+          "observer": "asleep",
+          "prior_error_mm": 0,
+          "prior_mm": 256,
+          "prior_move_slot": 9,
+          "proposed_delta_mm": -9,
+          "target_mm": 256,
+          "window": 3698
+        },
+        {
+          "awake_at_later_slot_start": [],
+          "gated_error_mm": 14,
+          "gated_mm": 263,
+          "observer": "asleep",
+          "prior_error_mm": 1,
+          "prior_mm": 250,
+          "prior_move_slot": 1,
+          "proposed_delta_mm": -14,
+          "target_mm": 249,
+          "window": 5797
+        }
+      ],
+      "events": 82,
+      "later_nine_slot_starts": {
+        "awake_at_least_once": 9,
+        "never_awake": 25
+      },
+      "link_total_error_mm": 75,
+      "link_within_4": 77,
+      "offers_by_status": {
+        "consistent": 7,
+        "no_authorized_check": 2
+      },
+      "paired_shift_mm": {
+        "-6": 48,
+        "6": 31
+      },
+      "source_total_error_mm": 53,
+      "source_within_4": 79,
+      "unavailable_at_check": {
+        "asleep": 33,
+        "drowsy": 1
+      }
+    },
+    "retry_test": "NOT_RUN",
+    "controller_changed": false,
+    "deployed": false,
+    "reset_stagnation_count": false,
+    "new_capability": false,
+    "prior_next": "先讓 A 不必依賴 B 在場，也能在有權限時取得另一種量測。以同一批 79 組配對檢查能否分辨共同漂移與真實位移，與 82 個正常案例同時計分。將觀察成本、暫緩及誤動作分列。確證失效或證據不足時保留未知。接著把按實際睡醒重算延伸到任意中斷點，並測試手部受力回傳。 強制等 B 時，正常到位由 79／82 降至 77／82。45 組可核對、34 組未知。當 B 也受同偏差影響時 45 組全誤信，仍為 FAIL。未改原控制策略。固定時間表失敗與重算後段分開保存。只驗同機復原，未驗異機、完整器官與衣物、居民生活或三形態技能遷移。保留所有原反例與 P-02。",
+    "prior_current_next": "先讓 A 不必依賴 B 在場，也能在有權限時取得另一種量測。以同一批 79 組配對檢查能否分辨共同漂移與真實位移，與 82 個正常案例同時計分。將觀察成本、暫緩及誤動作分列。確證失效或證據不足時保留未知。接著把按實際睡醒重算延伸到任意中斷點，並測試手部受力回傳。 強制等 B 時，正常到位由 79／82 降至 77／82。45 組可核對、34 組未知。當 B 也受同偏差影響時 45 組全誤信，仍為 FAIL。未改原控制策略。固定時間表失敗與重算後段分開保存。只驗同機復原，未驗異機、完整器官與衣物、居民生活或三形態技能遷移。保留所有原反例與 P-02。",
+    "findings": "醒後 24 組中有 19 組能配對。臨時沒有觀察機會與對方拒絕，在 19 組的生活紀錄、末態與額度均無法區分，判別 FAIL。跨批核對 82 個原始起點，強制雙人確認從 79 次到位退至 77 次。第 3698 和 5797 窗的兩次退步都發生在第二人睡著時。後續九個動作時段的起點也都未見第二人清醒。保留共同偏差 45 組誤信及 34 組未知。",
+    "recommended": "下一輪建議先處理觀察中斷後要怎麼做。分清這次沒排到、對方拒絕、自己放棄與證據不足。保護對方的私人原因。共用視線與權限判定。本人可在期限內用另一個獲准且故障原因不同的來源重看，也可以暫緩。拒絕或撤回後不得重問。只有在能改變決策並驗證代價的地方局部填充。",
+    "goal_selected": false,
+    "other_host": "NOT_RUN",
+    "prior_handoff_date": "2026-12-30"
   }
 }
