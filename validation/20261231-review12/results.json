@@ -1,0 +1,361 @@
+{
+  "audit": {
+    "additional_sources": 4,
+    "aliases_quarantined": 2,
+    "chain": 12,
+    "contracts": 24,
+    "core": [
+      "melatonin_drive",
+      "muscle_activation",
+      "sleep_pressure"
+    ],
+    "counts": {
+      "另有基礎或相鄰試件": 86,
+      "文件或資產追溯": 5,
+      "未見指定功能的最小路徑": 1,
+      "本場景可見局部路徑": 25,
+      "歷史": 1,
+      "治理或批准邊界": 52
+    },
+    "daily_branches": 12,
+    "daily_proposals": 84,
+    "e8": 32,
+    "forms": {
+      "M": 21,
+      "Q": 21,
+      "S": 21
+    },
+    "full": "NOT_RUN",
+    "gates": 20,
+    "original_archives": 32,
+    "overrides": 36,
+    "previous": {
+      "初步試件待接入": 15,
+      "有基礎待連接": 102,
+      "歷史": 1,
+      "治理或批准邊界": 52
+    },
+    "priority": {
+      "P0": 12,
+      "P1": 8
+    },
+    "requirements": 170,
+    "source_limits": {
+      "歷史來源定位需補強": 36,
+      "歷史文件 MUST：需逐訊息原話再核": 21,
+      "歷史母版索引：非原聊天逐字": 113
+    },
+    "v184": 36,
+    "v185": 68
+  },
+  "baseline": {
+    "checked_same_host": true,
+    "controller_unchanged": true,
+    "full_qualification": false,
+    "prior_events": 8642,
+    "recovered": 5,
+    "repeated_false_hint": 40,
+    "study_hours": 28,
+    "tests_independent_host": false
+  },
+  "body": {
+    "distinct_traces": 1,
+    "eligible_inputs": 112,
+    "m_branches": 22,
+    "per_branch": 112,
+    "work_mJ": [
+      16,
+      24,
+      29,
+      30,
+      41
+    ]
+  },
+  "controller_changed": false,
+  "coverage": "PASS_WITH_SCOPE",
+  "date": "2026-12-31",
+  "deployed": false,
+  "evidence": "VERIFIED_OFFLINE",
+  "full_acceptance": "NOT_RUN",
+  "governance_fixture_only": {
+    "adopted": "ENACTED",
+    "no_rule": "NO_ACTIVE_PROCEDURE",
+    "old_copy_checked": true,
+    "out_of_scope": "PUBLIC_SCOPE_VIOLATION",
+    "prior_policy_still_listed": true,
+    "removed_at": 2,
+    "restore_read": "DELETED",
+    "restore_write": "DELETION_TOMBSTONE",
+    "stale": "STALE_PROCEDURE_EPOCH",
+    "unmanaged_copy_retains_test_marker": true
+  },
+  "implemented_new_capability": false,
+  "ledger_distinguishes_no_slot_from_decline": "FAIL",
+  "original_labels_preserved": true,
+  "other_host": "NOT_RUN",
+  "p02": "unchanged",
+  "private_summary": {
+    "bytes": 7669,
+    "sha256": "889c7ca67ff2f6a01e18ef1b3d970e227ef8c3e41c36404abca5424c05f81cf8"
+  },
+  "probe": {
+    "conditions_at_wake": [
+      "no_slot",
+      "decline",
+      "leave",
+      "blocked",
+      "late_revoke"
+    ],
+    "controller_changed": false,
+    "fixed": {
+      "blocked_99": {
+        "at": 99,
+        "confirmed_latest_revision": true,
+        "delivered": 1,
+        "label": null,
+        "later_calls": 0,
+        "mm": 261,
+        "moved": [
+          36
+        ],
+        "ordinary": {
+          "choice": "idle",
+          "reason": "CHOSEN_IDLE",
+          "screen": [],
+          "t": 99
+        },
+        "paid": 2,
+        "read": false
+      },
+      "decline_99": {
+        "at": 99,
+        "confirmed_latest_revision": true,
+        "delivered": 1,
+        "label": null,
+        "later_calls": 0,
+        "mm": 261,
+        "moved": [
+          36
+        ],
+        "ordinary": {
+          "choice": "idle",
+          "reason": "CHOSEN_IDLE",
+          "screen": [],
+          "t": 99
+        },
+        "paid": 2,
+        "read": false
+      },
+      "late_revoke_99": {
+        "at": 99,
+        "confirmed_latest_revision": true,
+        "delivered": 1,
+        "label": null,
+        "later_calls": 0,
+        "mm": 261,
+        "moved": [
+          36
+        ],
+        "ordinary": {
+          "choice": "idle",
+          "reason": "CHOSEN_IDLE",
+          "screen": [],
+          "t": 99
+        },
+        "paid": 2,
+        "read": false
+      },
+      "leave_99": {
+        "at": 99,
+        "confirmed_latest_revision": true,
+        "delivered": 1,
+        "label": null,
+        "later_calls": 0,
+        "mm": 261,
+        "moved": [
+          36
+        ],
+        "ordinary": {
+          "choice": "idle",
+          "reason": "CHOSEN_IDLE",
+          "screen": [],
+          "t": 99
+        },
+        "paid": 2,
+        "read": false
+      },
+      "no_slot_104": {
+        "at": 104,
+        "confirmed_latest_revision": false,
+        "delivered": 2,
+        "label": "unchecked",
+        "later_calls": 0,
+        "mm": 275,
+        "moved": [
+          36,
+          103
+        ],
+        "ordinary": {
+          "choice": "idle",
+          "reason": "CHOSEN_IDLE",
+          "screen": [],
+          "t": 104
+        },
+        "paid": 3,
+        "read": false
+      },
+      "no_slot_37": {
+        "at": 37,
+        "confirmed_latest_revision": false,
+        "delivered": 0,
+        "label": "no_authorized_check",
+        "later_calls": 0,
+        "mm": 261,
+        "moved": [
+          36
+        ],
+        "ordinary": {
+          "choice": "rest",
+          "reason": "NO_INPUT",
+          "screen": [],
+          "t": 37
+        },
+        "paid": 1,
+        "read": false
+      },
+      "no_slot_99": {
+        "at": 99,
+        "confirmed_latest_revision": true,
+        "delivered": 1,
+        "label": null,
+        "later_calls": 0,
+        "mm": 261,
+        "moved": [
+          36
+        ],
+        "ordinary": {
+          "choice": "idle",
+          "reason": "CHOSEN_IDLE",
+          "screen": [],
+          "t": 99
+        },
+        "paid": 2,
+        "read": false
+      },
+      "normal_99": {
+        "at": 99,
+        "confirmed_latest_revision": true,
+        "delivered": 3,
+        "label": "reconsider",
+        "later_calls": 1,
+        "mm": 275,
+        "moved": [
+          36,
+          103
+        ],
+        "ordinary": {
+          "choice": "idle",
+          "reason": "CHOSEN_IDLE",
+          "screen": [],
+          "t": 99
+        },
+        "paid": 3,
+        "read": true
+      },
+      "screen_100": {
+        "at": 100,
+        "confirmed_latest_revision": true,
+        "delivered": 3,
+        "label": null,
+        "later_calls": 1,
+        "mm": 275,
+        "moved": [
+          36,
+          106
+        ],
+        "ordinary": {
+          "choice": "inspect",
+          "reason": "REJECTED",
+          "screen": [
+            0,
+            500
+          ],
+          "t": 100
+        },
+        "paid": 3,
+        "read": false
+      },
+      "screen_99": {
+        "at": 99,
+        "confirmed_latest_revision": true,
+        "delivered": 3,
+        "label": "reconsider",
+        "later_calls": 1,
+        "mm": 275,
+        "moved": [
+          36,
+          103
+        ],
+        "ordinary": {
+          "choice": "idle",
+          "reason": "CHOSEN_IDLE",
+          "screen": [
+            0,
+            500
+          ],
+          "t": 99
+        },
+        "paid": 3,
+        "read": true
+      },
+      "two_screens_99": {
+        "at": 99,
+        "confirmed_latest_revision": true,
+        "delivered": 3,
+        "label": "reconsider",
+        "later_calls": 1,
+        "mm": 275,
+        "moved": [
+          36,
+          106
+        ],
+        "ordinary": {
+          "choice": "idle",
+          "reason": "CHOSEN_IDLE",
+          "screen": [
+            0,
+            500
+          ],
+          "t": 99
+        },
+        "paid": 3,
+        "read": true
+      }
+    },
+    "paired": {
+      "absent_offer": 0,
+      "absent_second_move": 0,
+      "after_decline": 0,
+      "declined_second_move": 0,
+      "matched": 19,
+      "no_available_wake_check": 5,
+      "normal_offer": 19,
+      "normal_second_move": 13,
+      "null_label_on_missing": 19,
+      "other_calls_after_absence": 0,
+      "regular_inspections_later": 0,
+      "same_balance": 19,
+      "same_end_state": 19,
+      "same_ledger": 19
+    },
+    "same_ledger_count": 1,
+    "same_state_count": 1,
+    "two_screens": {
+      "extra_diagnostic": "reconsider",
+      "last_move": 106,
+      "next_ordinary_inspect": "REJECTED"
+    }
+  },
+  "reset_stagnation_count": false,
+  "tests_run": "archive alignment, limited legacy fixtures, Link 01 replay diagnostics"
+}
