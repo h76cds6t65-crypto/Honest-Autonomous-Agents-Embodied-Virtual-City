@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "timezone": "Asia/Taipei",
   "branch": "main",
   "read_first": [
@@ -14,14 +14,14 @@
   "verified_public_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "Daily 04 PASS_WITH_SCOPE. Eight synthetic offline comparisons, 90 simulated days, full decoded journal matched on the same host. No resident or actual long-term validation. Prior failures retained.",
+  "last_verified_scope": "MITNC-1.1 public licensing delta restored. R-103 and Sense 02 offline PASS_WITH_SCOPE. Known common-mode failure. No deployment.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "下一輪建議先處理觀察中斷後要怎麼做。分清這次沒排到、對方拒絕、自己放棄與證據不足。保護對方的私人原因。共用視線與權限判定。本人可在期限內用另一個獲准且故障原因不同的來源重看，也可以暫緩。拒絕或撤回後不得重問。只有在能改變決策並驗證代價的地方局部填充。 醒後 24 組中有 19 組能配對。臨時沒有觀察機會與對方拒絕，在 19 組的生活紀錄、末態與額度均無法區分，判別 FAIL。跨批核對 82 個原始起點，強制雙人確認從 79 次到位退至 77 次。第 3698 和 5797 窗的兩次退步都發生在第二人睡著時。後續九個動作時段的起點也都未見第二人清醒。保留共同偏差 45 組誤信及 34 組未知。",
+  "next": "先延續感覺系統。檢查既有校準、參考點和資料來源能否在動作前辨識共同偏差。不得讀取評分真值。若兩種情況觀察仍完全相同，保留未知、暫緩或放棄。沿用 82 個起點、79 組配對與 53 次退步。後續按順序處理其餘系統，再處理沒空與拒絕、身體動作代價等反例。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -175,11 +175,11 @@
   },
   "current": {
     "date": "2026-12-28",
-    "license_identifier": "LicenseRef-MITNC-1.0",
-    "license_scope": "Eligible published original portions only. No change to third-party or private rights.",
-    "license_commit": "ffb8cb440c0dbd26087489801fbbae678f316970",
-    "upstream_commit": "c60939f0d38bcd3368c16680de33d2cf96adb87a",
-    "project_license_sha256": "59d48c69865cc78093b8a45a655f65eef2ddf95d123e003dd6e0b68deed7df76",
+    "license_identifier": "LicenseRef-MITNC-1.1",
+    "license_scope": "Current eligible public originals only, where the originator owns the rights or has the required written consents. Existing grants, component terms and historical 1.0 copies remain separate.",
+    "license_commit": "0c6ecee4345a835b763963d66c07538cd2891ab2",
+    "upstream_commit": "8dea197056e82416279401cd7223d6ff8ad0f198",
+    "project_license_sha256": "846a452797a585802cafc5f86e40538c9ab6096f2e99be0898569c0d4400e85a",
     "unified_world_complete": false,
     "agent_development": "P-02 unchanged",
     "initial": 147,
@@ -286,7 +286,7 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "下一輪建議先處理觀察中斷後要怎麼做。分清這次沒排到、對方拒絕、自己放棄與證據不足。保護對方的私人原因。共用視線與權限判定。本人可在期限內用另一個獲准且故障原因不同的來源重看，也可以暫緩。拒絕或撤回後不得重問。只有在能改變決策並驗證代價的地方局部填充。 醒後 24 組中有 19 組能配對。臨時沒有觀察機會與對方拒絕，在 19 組的生活紀錄、末態與額度均無法區分，判別 FAIL。跨批核對 82 個原始起點，強制雙人確認從 79 次到位退至 77 次。第 3698 和 5797 窗的兩次退步都發生在第二人睡著時。後續九個動作時段的起點也都未見第二人清醒。保留共同偏差 45 組誤信及 34 組未知。",
+    "next": "先延續感覺系統。檢查既有校準、參考點和資料來源能否在動作前辨識共同偏差。不得讀取評分真值。若兩種情況觀察仍完全相同，保留未知、暫緩或放棄。沿用 82 個起點、79 組配對與 53 次退步。後續按順序處理其餘系統，再處理沒空與拒絕、身體動作代價等反例。",
     "arm_evidence": "validation/20261230-recheck/README.md",
     "arm_commit": "0f455d984a021633a2c14886871664e32970bdce",
     "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
@@ -1490,7 +1490,8 @@
       "real_physics": "NOT_RUN",
       "prior_force_protection": "FAIL",
       "next": "第一個未驗項是誤信情境後能否自行暫緩、重新觀察、修正私人解釋並改變下次選擇。04 的 60 個留出樣本在提示互換後判錯 40 個，另 20 個保留不確定。保留同一批輸入，對照正確、錯誤與缺少提示，驗證撤權後不能重看，無法確認時可以不做。"
-    }
+    },
+    "license_as_of": "2027-01-01"
   },
   "previous_20261221_sleeve": {
     "applied": false,
@@ -2299,5 +2300,110 @@
     "goal_selected": false,
     "other_host": "NOT_RUN",
     "prior_handoff_date": "2026-12-30"
+  },
+  "mitnc_1_1": {
+    "date": "2027-01-01",
+    "public_commit": "0c6ecee4345a835b763963d66c07538cd2891ab2",
+    "previous": {
+      "license_identifier": "LicenseRef-MITNC-1.0",
+      "license_scope": "Eligible published original portions only. No change to third-party or private rights.",
+      "license_commit": "ffb8cb440c0dbd26087489801fbbae678f316970",
+      "upstream_commit": "c60939f0d38bcd3368c16680de33d2cf96adb87a",
+      "project_license_sha256": "59d48c69865cc78093b8a45a655f65eef2ddf95d123e003dd6e0b68deed7df76"
+    },
+    "upstream_tag": "v1.1",
+    "pinned_source": "https://github.com/the-shop/mitnc/blob/8dea197056e82416279401cd7223d6ff8ad0f198/LICENSE",
+    "upstream_main_checked": "ae1b101db4b537710ae8634c95a265a903932d22",
+    "upstream_sha256": "0949c23956044756098dd944286457dcaceb2d894a81a5b9e5705468c3a9b35b",
+    "applied_sha256": "846a452797a585802cafc5f86e40538c9ab6096f2e99be0898569c0d4400e85a",
+    "previous_text": "LICENSES/LicenseRef-MITNC-1.0.txt",
+    "previous_index": "rights/legacy-1.0.json",
+    "status": "REMOTE_VERIFIED",
+    "readback_files": 19,
+    "restore": "RESTORE_VERIFIED",
+    "restore_scope": "Public license delta with relevant pinned base dependencies only.",
+    "source_copies_unchanged": 139,
+    "notice_files_unchanged": 3,
+    "internal_negative_controls": 6,
+    "additional_mutations_rejected": 8,
+    "private_rights_changed": false,
+    "rights_review": "No blanket relicense. Prior copies stay at 1.0. Current eligible public originals only."
+  },
+  "r103_01": {
+    "date": "2026-12-31",
+    "public_commit": "41ba4fbc367f8776e5ceaa60e1467ea26e9fa74c",
+    "readme": "validation/20261231-r103/README.md",
+    "evidence": "VERIFIED_OFFLINE",
+    "acceptance": "PASS_WITH_SCOPE",
+    "prior_next": "下一輪建議先處理觀察中斷後要怎麼做。分清這次沒排到、對方拒絕、自己放棄與證據不足。保護對方的私人原因。共用視線與權限判定。本人可在期限內用另一個獲准且故障原因不同的來源重看，也可以暫緩。拒絕或撤回後不得重問。只有在能改變決策並驗證代價的地方局部填充。 醒後 24 組中有 19 組能配對。臨時沒有觀察機會與對方拒絕，在 19 組的生活紀錄、末態與額度均無法區分，判別 FAIL。跨批核對 82 個原始起點，強制雙人確認從 79 次到位退至 77 次。第 3698 和 5797 窗的兩次退步都發生在第二人睡著時。後續九個動作時段的起點也都未見第二人清醒。保留共同偏差 45 組誤信及 34 組未知。",
+    "prior_current_next": "下一輪建議先處理觀察中斷後要怎麼做。分清這次沒排到、對方拒絕、自己放棄與證據不足。保護對方的私人原因。共用視線與權限判定。本人可在期限內用另一個獲准且故障原因不同的來源重看，也可以暫緩。拒絕或撤回後不得重問。只有在能改變決策並驗證代價的地方局部填充。 醒後 24 組中有 19 組能配對。臨時沒有觀察機會與對方拒絕，在 19 組的生活紀錄、末態與額度均無法區分，判別 FAIL。跨批核對 82 個原始起點，強制雙人確認從 79 次到位退至 77 次。第 3698 和 5797 窗的兩次退步都發生在第二人睡著時。後續九個動作時段的起點也都未見第二人清醒。保留共同偏差 45 組誤信及 34 組未知。",
+    "prior_date": "2026-12-31",
+    "prior_scope": "Daily 04 PASS_WITH_SCOPE. Eight synthetic offline comparisons, 90 simulated days, full decoded journal matched on the same host. No resident or actual long-term validation. Prior failures retained.",
+    "registered_cards": 36,
+    "new_layer_assignments": 0,
+    "blocked_controls": 34,
+    "format_time_controls": 9,
+    "restarts": 10,
+    "legacy_conditions": 22,
+    "raw": [
+      8,
+      6,
+      4
+    ],
+    "temporary": [
+      0,
+      0,
+      4
+    ],
+    "standard_slow_choice": "FAIL",
+    "exploratory": {
+      "compared": 24,
+      "changed": 7,
+      "idle": 4,
+      "rest": 3,
+      "unchanged": 17,
+      "retracted_to_baseline": 24
+    },
+    "restore": "RESTORE_VERIFIED",
+    "deployed": false
+  },
+  "sense_02": {
+    "date": "2027-01-01",
+    "public_commit": "36adb5332976539ca5bda63a7d2a7d947be791eb",
+    "readme": "validation/20270101-sense02/README.md",
+    "results": "validation/20270101-sense02/results.json",
+    "evidence": "VERIFIED_OFFLINE",
+    "acceptance": "PASS_WITH_SCOPE",
+    "baseline": "daily_04 / source_01 / link_01",
+    "arms": 9,
+    "records": 714,
+    "opportunities": 82,
+    "matched": 79,
+    "unit": "mm",
+    "tolerance": 4,
+    "normal": {
+      "requires_guest": 77,
+      "candidate": 79,
+      "prior_single": 79
+    },
+    "changed_motion": {
+      "requires_guest": 33,
+      "candidate": 56
+    },
+    "shared_error": {
+      "hand_and_eye_conflict_detected": 79,
+      "all_channels_newly_outside": 53,
+      "indistinguishable": 79,
+      "status": "FAIL"
+    },
+    "charge": "One abstract diagnostic credit per capture. No biological conversion.",
+    "independence_assumed": true,
+    "controller_changed": false,
+    "distinction_busy_refused": "unresolved",
+    "action_to_body_cost": "unresolved",
+    "deployed": false,
+    "full_acceptance": "NOT_RUN",
+    "other_host": "NOT_RUN",
+    "restore": "RESTORE_VERIFIED"
   }
 }
