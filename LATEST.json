@@ -11,17 +11,17 @@
     "RESUME.md",
     "docs/RESEARCH_GUIDE.md"
   ],
-  "verified_public_snapshot": "860a6542ca8a05d8c5d650da173c44e3b6e436b9",
+  "verified_public_snapshot": "897cade10f032519f18582c6c7b607ec4a7c84b5",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "Link 03. Localized offline comparisons only. Increment read back and replayed on one host. Common offset FAIL. No deployment.",
+  "last_verified_scope": "Review 13 only. Source reconciliation and same-host replay verified. Late withdrawal, checkpoint completeness and detached work receipts failed. No deployment.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "先做讀頭獨立性盲測。保留 82 個起點、79 組配對與 53 次誤推。將失效來源、偏差量和相位對判斷端保密，加入 15 mm 重複標記和跨時漂移。比較拒用、獲准重看及放棄，同報漏修、誤推、觀察成本和原九窗期限。若可見資料完全相同，保留未知。",
+  "next": "審查 13 建議先完善框架。下一輪首題為「同一邀請中斷後安全續接」。配對原 19 組及另列 5 組，先驗撤回與延遲提議在重開前後的順序、過期權限及缺件停止。再將物件版本、動作回執和身體代價放在同一還原點，驗證不能多動或重扣。保留新同意後可自願重看的正對照。之後續作來源獨立性盲測與未知材料。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -286,7 +286,7 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "先做讀頭獨立性盲測。保留 82 個起點、79 組配對與 53 次誤推。將失效來源、偏差量和相位對判斷端保密，加入 15 mm 重複標記和跨時漂移。比較拒用、獲准重看及放棄，同報漏修、誤推、觀察成本和原九窗期限。若可見資料完全相同，保留未知。",
+    "next": "審查 13 建議先完善框架。下一輪首題為「同一邀請中斷後安全續接」。配對原 19 組及另列 5 組，先驗撤回與延遲提議在重開前後的順序、過期權限及缺件停止。再將物件版本、動作回執和身體代價放在同一還原點，驗證不能多動或重扣。保留新同意後可自願重看的正對照。之後續作來源獨立性盲測與未知材料。",
     "arm_evidence": "validation/20261230-recheck/README.md",
     "arm_commit": "0f455d984a021633a2c14886871664e32970bdce",
     "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
@@ -1492,7 +1492,8 @@
       "next": "第一個未驗項是誤信情境後能否自行暫緩、重新觀察、修正私人解釋並改變下次選擇。04 的 60 個留出樣本在提示互換後判錯 40 個，另 20 個保留不確定。保留同一批輸入，對照正確、錯誤與缺少提示，驗證撤權後不能重看，無法確認時可以不做。"
     },
     "license_as_of": "2027-01-01",
-    "latest_offline_comparison": "link_03"
+    "latest_offline_comparison": "link_03",
+    "latest_offline_review": "framework_review_13"
   },
   "previous_20261221_sleeve": {
     "applied": false,
@@ -2465,5 +2466,44 @@
     "previous_current_next": "先延續感覺系統。檢查既有校準、參考點和資料來源能否在動作前辨識共同偏差。不得讀取評分真值。若兩種情況觀察仍完全相同，保留未知、暫緩或放棄。沿用 82 個起點、79 組配對與 53 次退步。後續按順序處理其餘系統，再處理沒空與拒絕、身體動作代價等反例。",
     "previous_verified_scope": "MITNC-1.1 public licensing delta restored. R-103 and Sense 02 offline PASS_WITH_SCOPE. Known common-mode failure. No deployment.",
     "previous_verified_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771"
+  },
+  "framework_review_13": {
+    "date": "2027-01-01",
+    "public_commit": "897cade10f032519f18582c6c7b607ec4a7c84b5",
+    "report": "docs/FRAMEWORK_REVIEW_13.md",
+    "results": "validation/20270101-review13/results.json",
+    "results_sha256": "516512cacef337e10878cf670e90bf955b58ebbd97acbbe3c8c170e51e04b7dd",
+    "evidence": "VERIFIED_OFFLINE",
+    "audit": "PASS_WITH_SCOPE",
+    "baseline": "link_03",
+    "requirements": 170,
+    "evidence_changes": [
+      "R-076",
+      "R-103"
+    ],
+    "main_next": {
+      "保留": 53,
+      "填充": 5,
+      "接通": 101,
+      "核對": 5,
+      "補建": 6
+    },
+    "gates_open": 20,
+    "full_acceptance": "NOT_RUN",
+    "new_counterexamples": "FAIL",
+    "same_checkpoint": 19,
+    "late_withdrawal_followed_by_read": 19,
+    "late_withdrawal_followed_by_motion": 11,
+    "detached_repeated_charges": 3,
+    "intact_repeated_charges": 0,
+    "opposite_effect_pairs": 47,
+    "restore": "RESTORE_VERIFIED",
+    "other_host": "NOT_RUN",
+    "changed_controller": false,
+    "reset_stagnation_counter": false,
+    "new_stage_started": false,
+    "previous_next": "先做讀頭獨立性盲測。保留 82 個起點、79 組配對與 53 次誤推。將失效來源、偏差量和相位對判斷端保密，加入 15 mm 重複標記和跨時漂移。比較拒用、獲准重看及放棄，同報漏修、誤推、觀察成本和原九窗期限。若可見資料完全相同，保留未知。",
+    "previous_verified_scope": "Link 03. Localized offline comparisons only. Increment read back and replayed on one host. Common offset FAIL. No deployment.",
+    "previous_public_snapshot": "860a6542ca8a05d8c5d650da173c44e3b6e436b9"
   }
 }
