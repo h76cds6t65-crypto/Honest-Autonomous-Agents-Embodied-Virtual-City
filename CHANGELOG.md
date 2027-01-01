@@ -1,8 +1,12 @@
 # 版本與工程沿革
 
+## 2027-01-01　原創部分更新至 MITNC-1.1
+
+[MIT + No Capture License](LICENSE) 採用上游 v1.1 正式文本，沿用匿名發起者署名。現行版本的排除條件按行為判定。原有 [1.0 副本](LICENSES/LicenseRef-MITNC-1.0.txt)、第三方條款與私人範圍維持原狀。核對[權利說明](RIGHTS.md)及[既有試件索引](rights/legacy-1.0.json)。
+
 ## 2026-12-20　原創部分採 MITNC-1.0
 
-採用上游正式文本，原創範圍與第三方權利分開記錄。見[條款](LICENSE)、[清冊](LICENSE_REGISTRY.md)與[發布規範](RIGHTS.md)。保留舊提交和原有署名。
+採用上游正式文本，原創範圍與第三方權利分開記錄。見[條款](LICENSES/LicenseRef-MITNC-1.0.txt)、[清冊](LICENSE_REGISTRY.md)與[發布規範](RIGHTS.md)。保留舊提交和原有署名。
 
 ## 2026-12-14　配對還原點與右袖續跑
 

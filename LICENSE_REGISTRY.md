@@ -1,6 +1,6 @@
 # 來源、署名與權利
 
-沿用 [README 的公開範圍](README.md) 和 [v2.09 公開說明](docs/v2.09/PUBLICATION_SCOPE.md)。自 2026-12-20 起，有權授權的公開原創部分採 [MITNC-1.0](LICENSE)。請依[權利範圍](RIGHTS.md)與[機讀清冊](rights/inventory.json)核對。本表索引儲存庫原有的來源記錄，未逐件重新取得上游許可。私人保全、工程使用與公開散布分別追蹤。
+沿用 [README 的公開範圍](README.md) 和 [v2.09 公開說明](docs/v2.09/PUBLICATION_SCOPE.md)。自 2027-01-01 起，具備權利的現行公開原創部分採 [MITNC-1.1](LICENSE)。已按 [1.0](LICENSES/LicenseRef-MITNC-1.0.txt) 發布的副本保留原條款，另見[原始碼逐檔索引](rights/legacy-1.0.json)。涉及新版涵蓋的衍生成果，請一併核對第 1 節的通知及下游義務。請依[權利範圍](RIGHTS.md)與[機讀清冊](rights/inventory.json)核對。本表索引儲存庫原有的來源記錄，未逐件重新取得上游許可。私人保全、工程使用與公開散布分別追蹤。
 
 | 素材或程式 | 來源、版本與修改記錄 | 處理 |
 | --- | --- | --- |

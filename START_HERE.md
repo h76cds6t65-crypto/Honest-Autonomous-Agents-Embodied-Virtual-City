@@ -1,5 +1,7 @@
 # 自成之境｜從這裡接續
 
+**2027-01-01　現行授權**　[MITNC-1.1](LICENSE) 僅適用於有權授權的公開原創部分。核對[權利範圍](RIGHTS.md)、[先前發行的 1.0 原始碼](rights/legacy-1.0.json)和[第三方署名](LICENSE_REGISTRY.md)。
+
 ## 2026-12-31　防停滯審查 12｜一次沒看見以後
 
 [審查與十系統表](docs/FRAMEWORK_REVIEW_12.md) · [配對結果](validation/20261231-review12/results.json) · [兩次退步與成本補查](validation/20261231-review12/outcomes.json)
@@ -448,7 +450,7 @@ Humanoit 靜態頁及選定公開模組可用。合成試件 GLB 保留 7 骨與
 
 以下依原日期保留。舊文中的缺測數和待辦順序以本頁上方為準。
 
-**2026-12-20　授權入口**　[MITNC-1.0](LICENSE) 僅適用於發起者可以授權的公開原創部分。查看[適用範圍](RIGHTS.md)、[第三方清冊](LICENSE_REGISTRY.md)及[貢獻流程](CONTRIBUTING.md)。
+**2026-12-20　授權入口**　[MITNC-1.0](LICENSES/LicenseRef-MITNC-1.0.txt) 僅適用於發起者可以授權的公開原創部分。查看[適用範圍](RIGHTS.md)、[第三方清冊](LICENSE_REGISTRY.md)及[貢獻流程](CONTRIBUTING.md)。
 
 ## 2026-12-14　換機或中斷後先核對版本
 

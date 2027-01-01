@@ -81,4 +81,4 @@
 
 在本目錄執行 `python3 -B verify.py` 可檢查公開數據的內部一致性與七項負對照。完整重播需要私人資產，同機重開未涵蓋跨機驗證。未測器官與觸覺整合。正式基線仍為月光書房 v0.6。
 
-[授權範圍](../../RIGHTS.md) · [MITNC-1.0](../../LICENSE) · [第三方署名](../../LICENSE_REGISTRY.md)
+[授權範圍](../../RIGHTS.md) · [MITNC-1.0](../../LICENSES/LicenseRef-MITNC-1.0.txt) · [第三方署名](../../LICENSE_REGISTRY.md)

@@ -22,7 +22,7 @@ The synthetic GLB retains seven bones in Blender. Loading a full character requi
 
 [Independent 3D viscoelastic benchmark](research/tissue/README.md) · [TITS source review](research/tissue/SOURCES.md) · [294 measurement records, aggregate results](validation/20261220-sleeve.json)
 
-[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) applies to published original contributions the project originator is authorized to license. Custom SPDX identifier `LicenseRef-MITNC-1.0`. This source-available license permits commercial use, modification and redistribution subject to notice, flow-down and the exclusions in Section 2.
+[MIT + No Capture License (MITNC-1.1)](LICENSE) applies to published original contributions the project originator is authorized to license. Custom SPDX identifier `LicenseRef-MITNC-1.1`. This source-available license permits commercial use, modification and redistribution subject to Sections 1 and 2. The exclusions depend on conduct. Previously issued [1.0 copies](LICENSES/LicenseRef-MITNC-1.0.txt) and file-specific notices retain their terms.
 
 Third-party materials, resident identities and settings, personal records, external weights and unresolved assets are excluded. Existing grants remain in place. Check [scope](RIGHTS.md#english) and [attributions](LICENSE_REGISTRY.md) before sharing.
 

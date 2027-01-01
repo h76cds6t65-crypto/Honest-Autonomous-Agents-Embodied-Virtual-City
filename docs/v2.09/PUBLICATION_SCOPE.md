@@ -26,9 +26,9 @@ The two languages target the same formulas, substantive technical findings, matu
 
 ## 4. 授權狀態 / License status
 
-**2026-12-20**　現行有權授權的公開原創部分採 [MITNC-1.0](../../LICENSE)，識別碼為 `LicenseRef-MITNC-1.0`。第三方與私密資料分開管理。以下兩段只記錄 v2.09 發布當時的狀態。
+**2027-01-01**　現行有權授權的公開原創部分採 [MITNC-1.1](../../LICENSE)，識別碼為 `LicenseRef-MITNC-1.1`。[舊版副本](../../LICENSES/LicenseRef-MITNC-1.0.txt)、第三方與私密資料分開管理。以下兩段只記錄 v2.09 發布當時的狀態。
 
-Eligible published originals now use [MITNC-1.0](../../LICENSE). See [scope and exclusions](../../RIGHTS.md#english). The two paragraphs below are historical records from v2.09.
+The current default for eligible published originals is [MITNC-1.1](../../LICENSE). See [scope and exclusions](../../RIGHTS.md#english). The two paragraphs below are historical records from v2.09.
 
 ### 2026-10-27 歷史原文 / Historical release notice
 

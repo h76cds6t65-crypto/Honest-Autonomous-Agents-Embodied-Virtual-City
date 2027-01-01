@@ -28,7 +28,7 @@
 
 [M 型工作接續與驗證進度](RESUME.md) · [English overview](README_EN.md) · [現行公開狀態](CURRENT_STATUS.md) · [代號表](GLOSSARY.md)
 
-[MITNC-1.0 原創部分](LICENSE) · [權利與例外](RIGHTS.md)
+[MITNC-1.1 原創部分](LICENSE) · [權利與例外](RIGHTS.md)
 
 ## 研究與角色模型
 
@@ -61,8 +61,8 @@
 
 ## 公開範圍與授權
 
-[MIT + NO CLAUDE License（MITNC-1.0）](LICENSE) 適用於發起者有權授權的已發布原創部分。自訂 SPDX 識別碼為 `LicenseRef-MITNC-1.0`。本授權允許符合條件的使用者修改、再散布及商用，並設有第 2 節的排除及下游義務，屬原始碼可取得授權。
+[MIT + No Capture License（MITNC-1.1）](LICENSE) 適用於發起者有權授權的已發布原創部分。自訂 SPDX 識別碼為 `LicenseRef-MITNC-1.1`。符合第 1、2 節條件者可修改、再散布及商用。新版以行為界定排除對象，屬原始碼可取得授權。已發布的 [1.0 副本](LICENSES/LicenseRef-MITNC-1.0.txt)及另有授權標示的檔案保留各自條款。
 
 第三方作品、人物設定、私人資料、外部權重與來源未明的素材，均不在此項授權範圍內。既有合法授權保留。再散布前請核對[適用範圍](RIGHTS.md)、[第三方署名與清冊](LICENSE_REGISTRY.md)及[公開與隱私界線](docs/v2.09/PUBLICATION_SCOPE.md)。
 
-[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) applies to published original contributions the project originator is authorized to license. Custom SPDX identifier `LicenseRef-MITNC-1.0`. This source-available license permits commercial use, modification and redistribution subject to notice, flow-down and the exclusions in Section 2. See [scope and exclusions](RIGHTS.md#english) and [attributions](LICENSE_REGISTRY.md).
+[MIT + No Capture License (MITNC-1.1)](LICENSE) applies to published original contributions the project originator is authorized to license. Custom SPDX identifier `LicenseRef-MITNC-1.1`. This source-available license permits commercial use, modification and redistribution subject to Sections 1 and 2. The exclusions depend on conduct. Previously issued [1.0 copies](LICENSES/LicenseRef-MITNC-1.0.txt) and file-specific notices retain their terms. See [scope and exclusions](RIGHTS.md#english) and [attributions](LICENSE_REGISTRY.md).

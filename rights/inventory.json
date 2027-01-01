@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-20",
-  "identifier": "LicenseRef-MITNC-1.0",
-  "upstream": "https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE",
-  "upstream_sha256": "2090f6c6012b88de074e5c60de0a0fcd54bccae4b6250be747ebe0e90c9dfb71",
-  "applied_sha256": "59d48c69865cc78093b8a45a655f65eef2ddf95d123e003dd6e0b68deed7df76",
+  "as_of": "2027-01-01",
+  "identifier": "LicenseRef-MITNC-1.1",
+  "upstream": "https://github.com/the-shop/mitnc/blob/8dea197056e82416279401cd7223d6ff8ad0f198/LICENSE",
+  "upstream_sha256": "0949c23956044756098dd944286457dcaceb2d894a81a5b9e5705468c3a9b35b",
+  "applied_sha256": "846a452797a585802cafc5f86e40538c9ab6096f2e99be0898569c0d4400e85a",
   "copyright_only": true,
   "baseline": "c7463fb6b8f73465606f1e8425fddd007813fc73",
   "blobs": 1161,
@@ -17,8 +17,8 @@
     ".txt"
   ],
   "classification": "source-available",
-  "scope": "Published original portions within the grantor’s authority only. Component notices and prior rights survive.",
-  "limitations": "Pre-migration main tree. Text and source notice screening plus inventory by path. No blanket ownership finding or embedded binary clearance.",
+  "scope": "Current eligible public originals only, where the originator owns the rights or has the required written consents. Existing grants, component terms and historical 1.0 copies remain separate.",
+  "limitations": "The baseline, blob counts, file groups and text source counts describe the initial 2026-12-20 inventory. This update checks the license, notices and previously marked sources. No new ownership finding, third-party grant or clearance of embedded content.",
   "groups": [
     {
       "prefix": "assets/q-dragon/v48/",
@@ -156,19 +156,22 @@
       "source": "Voogie",
       "terms": "CC-BY-4.0 per acquisition record",
       "scope": "adapted head only",
-      "notice": "assets/q-dragon/v48/ATTRIBUTION.md"
+      "notice": "assets/q-dragon/v48/ATTRIBUTION.md",
+      "notice_sha256": "33b6e90cf692891b3b4b6c2255805a8348e73197baa9e147d9eaba21256644ca"
     },
     {
       "source": "HuBMAP HRA, Kristen Browne and Heidi Schlehlein",
       "terms": "CC-BY-4.0 per version notices",
       "scope": "seven source organs",
-      "notice": "assets/q-dragon/v49/organs/v01/ATTRIBUTION.md"
+      "notice": "assets/q-dragon/v49/organs/v01/ATTRIBUTION.md",
+      "notice_sha256": "fa2a3961b0ec38888ae73b0707c79edbf5de593a5b5b0183084d35f25a3c498d"
     },
     {
       "source": "BodyParts3D, The Database Center for Life Science",
       "terms": "CC BY 4.0 website and historical CC BY-SA 2.1 Japan header",
       "scope": "LICENSE_PENDING for version conflict",
-      "notice": "assets/m-dragon/v14/credits/ATTRIBUTION.md"
+      "notice": "assets/m-dragon/v14/credits/ATTRIBUTION.md",
+      "notice_sha256": "d99476931268cdf87619d98ee632830a454fc7e64c44c9fd2fd46cd23baed686"
     },
     {
       "source": "Other models, skin layers, textures, motion, weights, training and research materials",
@@ -184,5 +187,21 @@
     "personal and sensitive data",
     "third-party models and weights",
     "unknown provenance"
-  ]
+  ],
+  "previous": {
+    "as_of": "2026-12-20",
+    "identifier": "LicenseRef-MITNC-1.0",
+    "upstream": "https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE",
+    "upstream_sha256": "2090f6c6012b88de074e5c60de0a0fcd54bccae4b6250be747ebe0e90c9dfb71",
+    "applied_sha256": "59d48c69865cc78093b8a45a655f65eef2ddf95d123e003dd6e0b68deed7df76",
+    "license": "LICENSES/LicenseRef-MITNC-1.0.txt",
+    "revision": "41ba4fbc367f8776e5ceaa60e1467ea26e9fa74c",
+    "source_index": "rights/legacy-1.0.json",
+    "source_index_sha256": "318ea8d5df3362985aa656217cb849bb1d679423a09c672fee1e22939c997875",
+    "inventory": "https://github.com/h76cds6t65-crypto/Honest-Autonomous-Agents-Embodied-Virtual-City/blob/41ba4fbc367f8776e5ceaa60e1467ea26e9fa74c/rights/inventory.json",
+    "inventory_sha256": "36f2c78e79cb53513ca2f66273951f3cffcc9c82c928b179d86524c5635b93e0"
+  },
+  "upstream_tag": "v1.1",
+  "upstream_main_checked": "ae1b101db4b537710ae8634c95a265a903932d22",
+  "inventory_as_of": "2026-12-20"
 }

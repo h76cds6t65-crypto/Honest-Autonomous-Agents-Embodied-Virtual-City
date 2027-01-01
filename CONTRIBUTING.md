@@ -23,7 +23,7 @@
 
 **貢獻不等於自動批准。** 公開 Issues、翻譯、意見或 PR 不會自動成為新的 R 條文或推翻原已批准規則；專案發起者保留現行設計的審核與決議權。P-02 保持有效：不因此授權建立或部署居民程式。
 
-**隱私與權利：** 請勿貼上個人姓名、私人對話、角色日記、登入憑證、API 密鑰、私有檔案、未獲授權的圖片或其他人的機密資料。安全問題請先避免公開具有可利用細節的敏感資料；不要猜測存在未公開的私人資料。第三方素材需核實使用權；可授權的原創部分依 [MITNC-1.0](LICENSE) 與[適用範圍](RIGHTS.md)辦理。
+**隱私與權利：** 請勿貼上個人姓名、私人對話、角色日記、登入憑證、API 密鑰、私有檔案、未獲授權的圖片或其他人的機密資料。安全問題請先避免公開具有可利用細節的敏感資料；不要猜測存在未公開的私人資料。第三方素材需核實使用權；可授權的原創部分依 [MITNC-1.1](LICENSE) 與[適用範圍](RIGHTS.md)辦理。
 
 ## English｜How to submit a verifiable review
 
@@ -51,6 +51,6 @@ The v1.85 paper matrix has 48 DPB and 20 cross-system cases marked **NOT_RUN**. 
 
 ## 2026-12-20　貢獻與發布 / Contributions and releases
 
-請標明自行創作的範圍、是否有權按 [MITNC-1.0](LICENSE) 提供，以及任何上游版本、授權、修改與署名。新原創程式可標示 `SPDX-License-Identifier: LicenseRef-MITNC-1.0`。保留第三方檔頭。維護者在合入前核對可分離部分與權利，打包時按 [RIGHTS.md](RIGHTS.md) 複查。提交議題或歷史貢獻不構成轉讓。
+請標明自行創作的範圍、是否有權按 [MITNC-1.1](LICENSE) 提供，以及任何上游版本、授權、修改與署名。新原創程式可標示 `SPDX-License-Identifier: LicenseRef-MITNC-1.1`。改用新版前須確認著作權歸屬或取得所有相關貢獻者的書面同意。保留第三方檔頭。維護者在合入前核對可分離部分與權利，打包時按 [RIGHTS.md](RIGHTS.md) 複查。提交議題或歷史貢獻不構成轉讓。
 
-Identify original portions you may offer under MITNC-1.0. Supply upstream notices, versions, changes and permissions separately. Keep third-party headers intact. Follow the [release checklist](RIGHTS.md#english) for distributions, including derived datasets and weights. An issue or earlier contribution does not assign copyright.
+Identify original portions you may offer under MITNC-1.1. Supply upstream notices, versions, changes and permissions separately. For upgrades, verify copyright ownership or obtain written consent from all contributors. Keep third-party headers intact. Follow the [release checklist](RIGHTS.md#english) for distributions, including derived datasets and weights. An issue or earlier contribution does not assign copyright.
