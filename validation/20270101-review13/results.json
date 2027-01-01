@@ -1,0 +1,172 @@
+{
+  "audit": "PASS_WITH_SCOPE",
+  "audit_resets_stagnation_counter": false,
+  "changed_controller": false,
+  "coverage": {
+    "before": {
+      "另有基礎或相鄰試件": 86,
+      "文件或資產追溯": 5,
+      "未見指定功能的最小路徑": 1,
+      "本場景可見局部路徑": 25,
+      "歷史": 1,
+      "治理或批准邊界": 52
+    },
+    "changed": [
+      "R-076",
+      "R-103"
+    ],
+    "full_acceptance": "NOT_RUN",
+    "main_next": {
+      "保留": 53,
+      "填充": 5,
+      "接通": 101,
+      "核對": 5,
+      "補建": 6
+    },
+    "now": {
+      "另有基礎或相鄰試件": 85,
+      "文件或資產追溯": 5,
+      "本場景可見局部路徑": 27,
+      "歷史": 1,
+      "治理或批准邊界": 52
+    },
+    "original_count": 170
+  },
+  "documents": {
+    "additional_sources": 4,
+    "aliases_quarantined": 2,
+    "chain": 12,
+    "contracts": 24,
+    "core": [
+      "melatonin_drive",
+      "muscle_activation",
+      "sleep_pressure"
+    ],
+    "counts": {
+      "另有基礎或相鄰試件": 86,
+      "文件或資產追溯": 5,
+      "未見指定功能的最小路徑": 1,
+      "本場景可見局部路徑": 25,
+      "歷史": 1,
+      "治理或批准邊界": 52
+    },
+    "daily_branches": 12,
+    "daily_proposals": 84,
+    "e8": 32,
+    "forms": {
+      "M": 21,
+      "Q": 21,
+      "S": 21
+    },
+    "full": "NOT_RUN",
+    "gates": 20,
+    "original_archives": 32,
+    "overrides": 36,
+    "previous": {
+      "初步試件待接入": 15,
+      "有基礎待連接": 102,
+      "歷史": 1,
+      "治理或批准邊界": 52
+    },
+    "priority": {
+      "P0": 12,
+      "P1": 8
+    },
+    "requirements": 170,
+    "source_limits": {
+      "歷史來源定位需補強": 36,
+      "歷史文件 MUST：需逐訊息原話再核": 21,
+      "歷史母版索引：非原聊天逐字": 113
+    },
+    "v184": 36,
+    "v185": 68
+  },
+  "engineering": "FAIL",
+  "evidence": "VERIFIED_OFFLINE",
+  "full_acceptance": "NOT_RUN",
+  "issued_to_residents": false,
+  "original_volumes": 14,
+  "other_host": "NOT_RUN",
+  "payments": {
+    "commits": 3,
+    "detached_second_cost": 3,
+    "intact_second_cost": 0,
+    "per_fork_extra_mJ": [
+      56,
+      64,
+      64
+    ],
+    "unchanged_action_windows": 112
+  },
+  "receipt_priority": {
+    "opportunity_used": 8,
+    "orders": 8
+  },
+  "registry": {
+    "candidates": 24,
+    "decisions_open": [
+      "DEC-07",
+      "DEC-08"
+    ],
+    "directions": 12,
+    "independent_guards": [
+      "R-091",
+      "R-117"
+    ],
+    "newly_assigned": 0,
+    "rows": 36
+  },
+  "release": false,
+  "replies": {
+    "after_withdrawal_motion": 11,
+    "after_withdrawal_offer": 19,
+    "after_withdrawal_read": 19,
+    "both": 9,
+    "declined_new_reads": 0,
+    "deferred_only": 2,
+    "divergent_after_identical_follow_up": 19,
+    "immediate_only": 4,
+    "matched": 19,
+    "neither": 4,
+    "outside_comparison": 5,
+    "same_base_checkpoint": 19,
+    "same_busy_no_slot_actions": 19,
+    "withdrawal_recorded": 0,
+    "withdrawal_same_as_busy": 19
+  },
+  "signals": {
+    "continuity_mm": {
+      "intact": 275,
+      "lost_note": 261,
+      "no_history": 269,
+      "other_stop": 275,
+      "shifted": 275,
+      "stale_stop": 275,
+      "unknown_change": 274,
+      "unknown_stable": 269,
+      "unsafe_transfer": 286,
+      "withdraw_commitment": 261
+    },
+    "opposite_effect": 47,
+    "seen": {
+      "different_execution": 6,
+      "equal_recorded_inputs": 79,
+      "strip_common_inside": 17,
+      "strip_common_regression": 53,
+      "strip_fault_inside": 70,
+      "strip_fault_regression": 0,
+      "strip_ignore_inside": 17,
+      "strip_ignore_regression": 53,
+      "strip_motion_inside": 56,
+      "strip_motion_regression": 0,
+      "strip_untrusted_inside": 70,
+      "strip_untrusted_regression": 0
+    }
+  },
+  "synthetic": {
+    "complete_repeat": false,
+    "extra_mJ": 64,
+    "missing_receipt_posts": true,
+    "stale_body_rejected": true
+  }
+}
