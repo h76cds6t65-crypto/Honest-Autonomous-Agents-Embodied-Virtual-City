@@ -11,17 +11,17 @@
     "RESUME.md",
     "docs/RESEARCH_GUIDE.md"
   ],
-  "verified_public_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771",
+  "verified_public_snapshot": "860a6542ca8a05d8c5d650da173c44e3b6e436b9",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "MITNC-1.1 public licensing delta restored. R-103 and Sense 02 offline PASS_WITH_SCOPE. Known common-mode failure. No deployment.",
+  "last_verified_scope": "Link 03. Localized offline comparisons only. Increment read back and replayed on one host. Common offset FAIL. No deployment.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "先延續感覺系統。檢查既有校準、參考點和資料來源能否在動作前辨識共同偏差。不得讀取評分真值。若兩種情況觀察仍完全相同，保留未知、暫緩或放棄。沿用 82 個起點、79 組配對與 53 次退步。後續按順序處理其餘系統，再處理沒空與拒絕、身體動作代價等反例。",
+  "next": "先做讀頭獨立性盲測。保留 82 個起點、79 組配對與 53 次誤推。將失效來源、偏差量和相位對判斷端保密，加入 15 mm 重複標記和跨時漂移。比較拒用、獲准重看及放棄，同報漏修、誤推、觀察成本和原九窗期限。若可見資料完全相同，保留未知。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -286,7 +286,7 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "先延續感覺系統。檢查既有校準、參考點和資料來源能否在動作前辨識共同偏差。不得讀取評分真值。若兩種情況觀察仍完全相同，保留未知、暫緩或放棄。沿用 82 個起點、79 組配對與 53 次退步。後續按順序處理其餘系統，再處理沒空與拒絕、身體動作代價等反例。",
+    "next": "先做讀頭獨立性盲測。保留 82 個起點、79 組配對與 53 次誤推。將失效來源、偏差量和相位對判斷端保密，加入 15 mm 重複標記和跨時漂移。比較拒用、獲准重看及放棄，同報漏修、誤推、觀察成本和原九窗期限。若可見資料完全相同，保留未知。",
     "arm_evidence": "validation/20261230-recheck/README.md",
     "arm_commit": "0f455d984a021633a2c14886871664e32970bdce",
     "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
@@ -1491,7 +1491,8 @@
       "prior_force_protection": "FAIL",
       "next": "第一個未驗項是誤信情境後能否自行暫緩、重新觀察、修正私人解釋並改變下次選擇。04 的 60 個留出樣本在提示互換後判錯 40 個，另 20 個保留不確定。保留同一批輸入，對照正確、錯誤與缺少提示，驗證撤權後不能重看，無法確認時可以不做。"
     },
-    "license_as_of": "2027-01-01"
+    "license_as_of": "2027-01-01",
+    "latest_offline_comparison": "link_03"
   },
   "previous_20261221_sleeve": {
     "applied": false,
@@ -2405,5 +2406,64 @@
     "full_acceptance": "NOT_RUN",
     "other_host": "NOT_RUN",
     "restore": "RESTORE_VERIFIED"
+  },
+  "link_03": {
+    "date": "2027-01-01",
+    "readme": "validation/20270101-link03/README.md",
+    "results": "validation/20270101-link03/results.json",
+    "public_commit": "860a6542ca8a05d8c5d650da173c44e3b6e436b9",
+    "public_results_sha256": "e6f99486bce925b645070747afad546f3fee0b47a9118dcbdea6c0cd16a80d19",
+    "baseline": [
+      "daily_04",
+      "link_01",
+      "r103_01",
+      "sense_02"
+    ],
+    "evidence": "VERIFIED_OFFLINE",
+    "acceptance": "PASS_WITH_SCOPE",
+    "r103_new_assignments": 0,
+    "system_scope": "ten partial links in finite fixtures",
+    "observer_pairs": 19,
+    "immediate_inside": 13,
+    "delayed_with_fresh_offer_inside": 11,
+    "after_decline_retries": 0,
+    "common_error": "FAIL",
+    "strip": {
+      "normal": [
+        79,
+        82
+      ],
+      "actual_change": [
+        56,
+        79
+      ],
+      "independent_regressions": 0,
+      "common_regressions": 53,
+      "period_mm": 15
+    },
+    "work": {
+      "form": "M",
+      "actions": [
+        36,
+        103
+      ],
+      "assumed_resistance_N": 1,
+      "assumed_efficiency": 0.25,
+      "delta_mJ": {
+        "ATP_J": -120,
+        "core_heat_J": 90,
+        "world_heat_J": 30
+      },
+      "behavior_changed": false,
+      "human_calibration": "NOT_RUN"
+    },
+    "full_acceptance": "NOT_RUN",
+    "restore": "RESTORE_VERIFIED",
+    "other_host": "NOT_RUN",
+    "deployed": false,
+    "previous_next": "先延續感覺系統。檢查既有校準、參考點和資料來源能否在動作前辨識共同偏差。不得讀取評分真值。若兩種情況觀察仍完全相同，保留未知、暫緩或放棄。沿用 82 個起點、79 組配對與 53 次退步。後續按順序處理其餘系統，再處理沒空與拒絕、身體動作代價等反例。",
+    "previous_current_next": "先延續感覺系統。檢查既有校準、參考點和資料來源能否在動作前辨識共同偏差。不得讀取評分真值。若兩種情況觀察仍完全相同，保留未知、暫緩或放棄。沿用 82 個起點、79 組配對與 53 次退步。後續按順序處理其餘系統，再處理沒空與拒絕、身體動作代價等反例。",
+    "previous_verified_scope": "MITNC-1.1 public licensing delta restored. R-103 and Sense 02 offline PASS_WITH_SCOPE. Known common-mode failure. No deployment.",
+    "previous_verified_snapshot": "902165e564ac7169ca5531a10c6637b09c2b9771"
   }
 }
