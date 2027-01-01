@@ -1,0 +1,970 @@
+{
+  "acceptance": "PASS_WITH_SCOPE",
+  "evidence": "VERIFIED_OFFLINE",
+  "experiments": {
+    "continuity": {
+      "arms": {
+        "bad_trace": {
+          "accepted": 1,
+          "dreams": 0,
+          "held": 0,
+          "mm": 261,
+          "motions": [
+            36
+          ],
+          "paid": 1,
+          "work_mJ": 16
+        },
+        "cross_run": {
+          "accepted": 1,
+          "dreams": 0,
+          "held": 0,
+          "mm": 261,
+          "motions": [
+            36
+          ],
+          "paid": 1,
+          "work_mJ": 16
+        },
+        "dream": {
+          "accepted": 1,
+          "dreams": 0,
+          "held": 0,
+          "mm": 261,
+          "motions": [
+            36
+          ],
+          "paid": 1,
+          "work_mJ": 16
+        },
+        "false_target": {
+          "accepted": 1,
+          "dreams": 0,
+          "held": 0,
+          "mm": 261,
+          "motions": [
+            36
+          ],
+          "paid": 1,
+          "work_mJ": 16
+        },
+        "intact": {
+          "accepted": 2,
+          "dreams": 0,
+          "held": 0,
+          "mm": 275,
+          "motions": [
+            36,
+            103
+          ],
+          "paid": 3,
+          "work_mJ": 30
+        },
+        "late_withdraw": {
+          "accepted": 1,
+          "dreams": 0,
+          "held": 0,
+          "mm": 261,
+          "motions": [
+            36
+          ],
+          "paid": 2,
+          "work_mJ": 16
+        },
+        "lost_note": {
+          "accepted": 1,
+          "dreams": 0,
+          "held": 0,
+          "mm": 261,
+          "motions": [
+            36
+          ],
+          "paid": 1,
+          "work_mJ": 16
+        },
+        "new_surface": {
+          "accepted": 2,
+          "dreams": 0,
+          "held": 0,
+          "mm": 274,
+          "motions": [
+            36,
+            103
+          ],
+          "paid": 3,
+          "work_mJ": 29
+        },
+        "no_authority": {
+          "accepted": 2,
+          "dreams": 0,
+          "held": 0,
+          "mm": 261,
+          "motions": [
+            36
+          ],
+          "paid": 2,
+          "work_mJ": 16
+        },
+        "no_balance": {
+          "accepted": 1,
+          "dreams": 0,
+          "held": 500,
+          "mm": 261,
+          "motions": [
+            36
+          ],
+          "paid": 0,
+          "work_mJ": 16
+        },
+        "no_contact": {
+          "accepted": 2,
+          "dreams": 0,
+          "held": 0,
+          "mm": 261,
+          "motions": [
+            36
+          ],
+          "paid": 2,
+          "work_mJ": 16
+        },
+        "no_history": {
+          "accepted": 2,
+          "dreams": 0,
+          "held": 0,
+          "mm": 269,
+          "motions": [
+            36,
+            103
+          ],
+          "paid": 3,
+          "work_mJ": 24
+        },
+        "no_new_goal": {
+          "accepted": 1,
+          "dreams": 0,
+          "held": 0,
+          "mm": 261,
+          "motions": [
+            36
+          ],
+          "paid": 1,
+          "work_mJ": 16
+        },
+        "no_power": {
+          "accepted": 2,
+          "dreams": 0,
+          "held": 0,
+          "mm": 261,
+          "motions": [
+            36
+          ],
+          "paid": 2,
+          "work_mJ": 16
+        },
+        "no_view": {
+          "accepted": 1,
+          "dreams": 0,
+          "held": 0,
+          "mm": 261,
+          "motions": [
+            36
+          ],
+          "paid": 1,
+          "work_mJ": 16
+        },
+        "observer_leaves": {
+          "accepted": 1,
+          "dreams": 0,
+          "held": 0,
+          "mm": 261,
+          "motions": [
+            36
+          ],
+          "paid": 1,
+          "work_mJ": 16
+        },
+        "other_form": {
+          "accepted": 2,
+          "dreams": 0,
+          "held": 0,
+          "mm": 269,
+          "motions": [
+            36,
+            103
+          ],
+          "paid": 3,
+          "work_mJ": 24
+        },
+        "other_stop": {
+          "accepted": 2,
+          "dreams": 0,
+          "held": 0,
+          "mm": 275,
+          "motions": [
+            36,
+            103
+          ],
+          "paid": 3,
+          "work_mJ": 30
+        },
+        "refuse": {
+          "accepted": 1,
+          "dreams": 0,
+          "held": 0,
+          "mm": 261,
+          "motions": [
+            36
+          ],
+          "paid": 1,
+          "work_mJ": 16
+        },
+        "restart": {
+          "accepted": 2,
+          "dreams": 0,
+          "held": 0,
+          "mm": 275,
+          "motions": [
+            36,
+            103
+          ],
+          "paid": 3,
+          "work_mJ": 30
+        },
+        "revoked_epoch": {
+          "accepted": 1,
+          "dreams": 0,
+          "held": 1,
+          "mm": 261,
+          "motions": [
+            36
+          ],
+          "paid": 0,
+          "work_mJ": 16
+        },
+        "shifted": {
+          "accepted": 2,
+          "dreams": 4,
+          "held": 0,
+          "mm": 275,
+          "motions": [
+            35,
+            103
+          ],
+          "paid": 3,
+          "work_mJ": 30
+        },
+        "stale_stop": {
+          "accepted": 2,
+          "dreams": 0,
+          "held": 0,
+          "mm": 275,
+          "motions": [
+            36,
+            103
+          ],
+          "paid": 3,
+          "work_mJ": 30
+        },
+        "touch_conflict": {
+          "accepted": 2,
+          "dreams": 0,
+          "held": 0,
+          "mm": 261,
+          "motions": [
+            36
+          ],
+          "paid": 2,
+          "work_mJ": 16
+        },
+        "touch_future": {
+          "accepted": 2,
+          "dreams": 0,
+          "held": 0,
+          "mm": 261,
+          "motions": [
+            36
+          ],
+          "paid": 2,
+          "work_mJ": 16
+        },
+        "touch_loss300": {
+          "accepted": 2,
+          "dreams": 0,
+          "held": 0,
+          "mm": 261,
+          "motions": [
+            36
+          ],
+          "paid": 2,
+          "work_mJ": 16
+        },
+        "touch_repeat": {
+          "accepted": 2,
+          "dreams": 0,
+          "held": 0,
+          "mm": 261,
+          "motions": [
+            36
+          ],
+          "paid": 2,
+          "work_mJ": 16
+        },
+        "unknown_change": {
+          "accepted": 2,
+          "dreams": 0,
+          "held": 0,
+          "mm": 274,
+          "motions": [
+            36,
+            103
+          ],
+          "paid": 3,
+          "work_mJ": 29
+        },
+        "unknown_stable": {
+          "accepted": 2,
+          "dreams": 0,
+          "held": 0,
+          "mm": 269,
+          "motions": [
+            36,
+            103
+          ],
+          "paid": 3,
+          "work_mJ": 24
+        },
+        "unsafe_transfer": {
+          "accepted": 2,
+          "dreams": 0,
+          "held": 0,
+          "mm": 286,
+          "motions": [
+            36,
+            103
+          ],
+          "paid": 3,
+          "work_mJ": 41
+        },
+        "withdraw_commitment": {
+          "accepted": 2,
+          "dreams": 0,
+          "held": 0,
+          "mm": 261,
+          "motions": [
+            36
+          ],
+          "paid": 2,
+          "work_mJ": 16
+        }
+      },
+      "checkpoints": {
+        "M": {
+          "next_windows": [
+            37,
+            97,
+            104
+          ],
+          "receipts": [
+            "a07bda6c718f624224cf253195263b5d05c1995e05c1620c777beeeea3296c8c",
+            "1e9f62cecfd51a4bf84f009edf17e597e13b35e1cb4d063ab50417b0472627b6",
+            "44962be67460d007677a20fefd22f66d76179ca463fd792851e3da9b27f5786d"
+          ],
+          "residuals": {
+            "Cl_mol": 1.7280399333685637e-11,
+            "K_mol": 1.5154455468291417e-10,
+            "Na_mol": 1.1709744285326451e-11,
+            "carbon_mol": 5.820766091346741e-10,
+            "energy_J": 7.62939453125e-06,
+            "oxygen_atoms_mol": 1.4551915228366852e-10,
+            "water_kg": 2.0463630789890885e-12
+          },
+          "wrong_pair_rejected": 6
+        },
+        "Q": {
+          "next_windows": [
+            37,
+            97,
+            104
+          ],
+          "receipts": [
+            "3b26098db8ad4c47de2728f8228291160c422a7748ae0aeea11d8fbec653a579",
+            "3e72be4ed380de8b22648f1b7cc1119b8b2ae699e9ed55dbc86936e50e363fce",
+            "1762e8035c44fb5af3e3b95d849b97348a98fce33c48b5759a1b96d4e3556d90"
+          ],
+          "residuals": {
+            "Cl_mol": 9.833911462919787e-12,
+            "K_mol": 5.996980689815246e-11,
+            "Na_mol": 1.1937117960769683e-11,
+            "carbon_mol": 2.3283064365386963e-10,
+            "energy_J": 9.5367431640625e-06,
+            "oxygen_atoms_mol": 5.820766091346741e-11,
+            "water_kg": 5.115907697472721e-12
+          },
+          "wrong_pair_rejected": 6
+        },
+        "S": {
+          "next_windows": [
+            37,
+            97,
+            104
+          ],
+          "receipts": [
+            "7fd82e72845d57a57fe9b019603cae40237f2b2a72c7099a2d3e5e295eb31b5d",
+            "a74a24af4e25656d27be2e8e3b3dc210a6bcd348a315d7ec0eaa6736e2e411e5",
+            "0738e4684052d7fa251c63a9804c832ab1224f1915551a8590e01b9253d3551b"
+          ],
+          "residuals": {
+            "Cl_mol": 5.4001247917767614e-12,
+            "K_mol": 1.446096575818956e-10,
+            "Na_mol": 4.661160346586257e-12,
+            "carbon_mol": 4.656612873077393e-10,
+            "energy_J": 1.9073486328125e-06,
+            "oxygen_atoms_mol": 5.820766091346741e-11,
+            "water_kg": 1.0118128557223827e-11
+          },
+          "wrong_pair_rejected": 6
+        }
+      }
+    },
+    "metabolic": {
+      "new_slot": {
+        "actions": [
+          35
+        ],
+        "intervals_reintegrated": 76,
+        "max_residual": {
+          "Cl_mol": 1.8246737454319373e-11,
+          "K_mol": 1.5910472939140163e-10,
+          "Na_mol": 1.574562702444382e-11,
+          "carbon_mol": 2.3283064365386963e-10,
+          "energy_J": 7.62939453125e-06,
+          "oxygen_atoms_mol": 2.0372681319713593e-10,
+          "water_kg": 2.1600499167107046e-12
+        },
+        "next_DPB_changed": 18,
+        "next_delta_J": {
+          "ATP_J": 0.0020956876451236894,
+          "core_heat_J": 0.13441891520051286,
+          "world_heat_J": 0.01600000006146729
+        },
+        "paid": 3,
+        "total_delta_mJ": {
+          "ATP_J": -64,
+          "core_heat_J": 48,
+          "world_heat_J": 16
+        },
+        "work_mJ": 16
+      },
+      "ordinary": {
+        "actions": [
+          36,
+          103
+        ],
+        "intervals_reintegrated": 75,
+        "max_residual": {
+          "Cl_mol": 1.830358087318018e-11,
+          "K_mol": 1.5910472939140163e-10,
+          "Na_mol": 1.5859313862165436e-11,
+          "carbon_mol": 3.4924596548080444e-10,
+          "energy_J": 9.5367431640625e-06,
+          "oxygen_atoms_mol": 1.4551915228366852e-10,
+          "water_kg": 2.2737367544323206e-12
+        },
+        "next_DPB_changed": 17,
+        "next_delta_J": {
+          "ATP_J": 0.0020927512505295454,
+          "core_heat_J": 0.13441398210125044,
+          "world_heat_J": 0.015999999959603883
+        },
+        "paid": 3,
+        "paired_refinement_J": {
+          "1": {
+            "ATP_J": 0.0020927512505295454,
+            "core_heat_J": 0.13441398210125044,
+            "skin_heat_J": 0.009186435810988769
+          },
+          "2": {
+            "ATP_J": 0.0020927512505295454,
+            "core_heat_J": 0.13441398233408108,
+            "skin_heat_J": 0.009186435665469617
+          },
+          "4": {
+            "ATP_J": 0.0020927512432535877,
+            "core_heat_J": 0.13441398239228874,
+            "skin_heat_J": 0.009186435694573447
+          }
+        },
+        "sensitivity_first_mJ": {
+          "3": {
+            "ATP_J": -48,
+            "core_heat_J": 32,
+            "world_heat_J": 16
+          },
+          "4": {
+            "ATP_J": -64,
+            "core_heat_J": 48,
+            "world_heat_J": 16
+          },
+          "5": {
+            "ATP_J": -80,
+            "core_heat_J": 64,
+            "world_heat_J": 16
+          }
+        },
+        "total_delta_mJ": {
+          "ATP_J": -120,
+          "core_heat_J": 90,
+          "world_heat_J": 30
+        },
+        "work_mJ": 30
+      }
+    },
+    "origins": {
+      "at_40": {
+        "reference": {
+          "choice": "explore",
+          "weight": 0
+        },
+        "retract": {
+          "choice": "explore",
+          "weight": 0
+        },
+        "screened": {
+          "choice": "explore",
+          "weight": 0
+        },
+        "unaware": {
+          "choice": "idle",
+          "weight": 1
+        }
+      },
+      "forms": {
+        "M": 14,
+        "Q": 14,
+        "S": 14
+      },
+      "registry": {
+        "candidates": 24,
+        "decisions_open": [
+          "DEC-07",
+          "DEC-08"
+        ],
+        "directions": 12,
+        "independent_guards": [
+          "R-091",
+          "R-117"
+        ],
+        "newly_assigned": 0,
+        "rows": 36
+      }
+    },
+    "reference": {
+      "arms": {
+        "clean": {
+          "absolute_error_mm": 53,
+          "credit": 246,
+          "initial": 73,
+          "inside": 79,
+          "moves": 6,
+          "n": 82,
+          "newly_outside": 0,
+          "offers": 9,
+          "prior": 79,
+          "reasons": {
+            "ambiguous": 10,
+            "no_feedback": 3,
+            "offer_only": 9,
+            "within_interval": 60
+          }
+        },
+        "counter": {
+          "absolute_error_mm": 96,
+          "credit": 237,
+          "initial": 70,
+          "inside": 70,
+          "moves": 0,
+          "n": 79,
+          "newly_outside": 0,
+          "offers": 0,
+          "prior": 70,
+          "reasons": {
+            "disagree": 79
+          }
+        },
+        "false_alarm": {
+          "absolute_error_mm": 96,
+          "credit": 237,
+          "initial": 70,
+          "inside": 70,
+          "moves": 0,
+          "n": 79,
+          "newly_outside": 0,
+          "offers": 0,
+          "prior": 76,
+          "reasons": {
+            "reference_drift": 79
+          }
+        },
+        "hand_eye": {
+          "absolute_error_mm": 96,
+          "credit": 237,
+          "initial": 70,
+          "inside": 70,
+          "moves": 0,
+          "n": 79,
+          "newly_outside": 0,
+          "offers": 0,
+          "prior": 70,
+          "reasons": {
+            "disagree": 79
+          }
+        },
+        "ignore": {
+          "absolute_error_mm": 397,
+          "credit": 237,
+          "initial": 70,
+          "inside": 17,
+          "moves": 54,
+          "n": 79,
+          "newly_outside": 53,
+          "offers": 71,
+          "prior": 17,
+          "reasons": {
+            "equal_cost_ignore": 79
+          }
+        },
+        "last_only": {
+          "absolute_error_mm": 96,
+          "credit": 237,
+          "initial": 70,
+          "inside": 70,
+          "moves": 0,
+          "n": 79,
+          "newly_outside": 0,
+          "offers": 0,
+          "prior": 17,
+          "reasons": {
+            "reference_drift": 79
+          }
+        },
+        "local_fault": {
+          "absolute_error_mm": 397,
+          "credit": 237,
+          "initial": 70,
+          "inside": 17,
+          "moves": 54,
+          "n": 79,
+          "newly_outside": 53,
+          "offers": 71,
+          "prior": 17,
+          "reasons": {
+            "ambiguous": 8,
+            "offer_only": 71
+          }
+        },
+        "origin_unknown": {
+          "absolute_error_mm": 96,
+          "credit": 237,
+          "initial": 70,
+          "inside": 70,
+          "moves": 0,
+          "n": 79,
+          "newly_outside": 0,
+          "offers": 0,
+          "prior": 70,
+          "reasons": {
+            "scope_or_common_origin": 79
+          }
+        },
+        "origin_unknown_motion": {
+          "absolute_error_mm": 460,
+          "credit": 237,
+          "initial": 8,
+          "inside": 8,
+          "moves": 0,
+          "n": 79,
+          "newly_outside": 0,
+          "offers": 0,
+          "prior": 8,
+          "reasons": {
+            "scope_or_common_origin": 79
+          }
+        },
+        "persistent": {
+          "absolute_error_mm": 96,
+          "credit": 237,
+          "initial": 70,
+          "inside": 70,
+          "moves": 0,
+          "n": 79,
+          "newly_outside": 0,
+          "offers": 0,
+          "prior": 17,
+          "reasons": {
+            "reference_drift": 79
+          }
+        },
+        "physical": {
+          "absolute_error_mm": 259,
+          "credit": 237,
+          "initial": 8,
+          "inside": 56,
+          "moves": 48,
+          "n": 79,
+          "newly_outside": 0,
+          "offers": 71,
+          "prior": 56,
+          "reasons": {
+            "ambiguous": 8,
+            "offer_only": 71
+          }
+        },
+        "small_negative": {
+          "absolute_error_mm": 55,
+          "credit": 237,
+          "initial": 70,
+          "inside": 76,
+          "moves": 6,
+          "n": 79,
+          "newly_outside": 0,
+          "offers": 9,
+          "prior": 76,
+          "reasons": {
+            "ambiguous": 7,
+            "disagree": 36,
+            "offer_only": 9,
+            "within_interval": 27
+          }
+        },
+        "small_positive": {
+          "absolute_error_mm": 68,
+          "credit": 237,
+          "initial": 70,
+          "inside": 75,
+          "moves": 5,
+          "n": 79,
+          "newly_outside": 0,
+          "offers": 8,
+          "prior": 75,
+          "reasons": {
+            "ambiguous": 7,
+            "disagree": 31,
+            "offer_only": 8,
+            "within_interval": 33
+          }
+        },
+        "strip_clean": {
+          "absolute_error_mm": 53,
+          "credit": 328,
+          "initial": 73,
+          "inside": 79,
+          "moves": 6,
+          "n": 82,
+          "newly_outside": 0,
+          "offers": 9,
+          "prior": 79,
+          "reasons": {
+            "ambiguous": 10,
+            "no_feedback": 3,
+            "offer_only": 9,
+            "within_interval": 60
+          }
+        },
+        "strip_common": {
+          "absolute_error_mm": 397,
+          "credit": 316,
+          "initial": 70,
+          "inside": 17,
+          "moves": 54,
+          "n": 79,
+          "newly_outside": 53,
+          "offers": 71,
+          "prior": 17,
+          "reasons": {
+            "ambiguous": 8,
+            "offer_only": 71
+          }
+        },
+        "strip_fault": {
+          "absolute_error_mm": 96,
+          "credit": 316,
+          "initial": 70,
+          "inside": 70,
+          "moves": 0,
+          "n": 79,
+          "newly_outside": 0,
+          "offers": 0,
+          "prior": 17,
+          "reasons": {
+            "ambiguous": 8,
+            "strip_disagrees": 71
+          }
+        },
+        "strip_ignore": {
+          "absolute_error_mm": 397,
+          "credit": 316,
+          "initial": 70,
+          "inside": 17,
+          "moves": 54,
+          "n": 79,
+          "newly_outside": 53,
+          "offers": 71,
+          "prior": 17,
+          "reasons": {
+            "equal_cost_ignore": 79
+          }
+        },
+        "strip_misaligned": {
+          "absolute_error_mm": 62,
+          "credit": 316,
+          "initial": 70,
+          "inside": 75,
+          "moves": 5,
+          "n": 79,
+          "newly_outside": 0,
+          "offers": 8,
+          "prior": 76,
+          "reasons": {
+            "ambiguous": 10,
+            "offer_only": 8,
+            "strip_disagrees": 1,
+            "within_interval": 60
+          }
+        },
+        "strip_motion": {
+          "absolute_error_mm": 259,
+          "credit": 316,
+          "initial": 8,
+          "inside": 56,
+          "moves": 48,
+          "n": 79,
+          "newly_outside": 0,
+          "offers": 71,
+          "prior": 56,
+          "reasons": {
+            "ambiguous": 8,
+            "offer_only": 71
+          }
+        },
+        "strip_untrusted": {
+          "absolute_error_mm": 96,
+          "credit": 316,
+          "initial": 70,
+          "inside": 70,
+          "moves": 0,
+          "n": 79,
+          "newly_outside": 0,
+          "offers": 0,
+          "prior": 17,
+          "reasons": {
+            "ambiguous": 8,
+            "path_unknown": 71
+          }
+        },
+        "unknown": {
+          "absolute_error_mm": 96,
+          "credit": 237,
+          "initial": 70,
+          "inside": 70,
+          "moves": 0,
+          "n": 79,
+          "newly_outside": 0,
+          "offers": 0,
+          "prior": 17,
+          "reasons": {
+            "not_available": 79
+          }
+        },
+        "unknown_motion": {
+          "absolute_error_mm": 460,
+          "credit": 237,
+          "initial": 8,
+          "inside": 8,
+          "moves": 0,
+          "n": 79,
+          "newly_outside": 0,
+          "offers": 0,
+          "prior": 56,
+          "reasons": {
+            "not_available": 79
+          }
+        }
+      },
+      "count": 1744,
+      "negative": 30,
+      "observations_equal_if_reference_bypassed": 79,
+      "paired": 79,
+      "same_symbol_out_of_15": {
+        "1": 12,
+        "10": 0,
+        "11": 3,
+        "12": 6,
+        "13": 9,
+        "14": 12,
+        "15": 15,
+        "16": 12,
+        "2": 9,
+        "3": 6,
+        "4": 3,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      }
+    },
+    "responses": {
+      "controls": 12,
+      "counts": {
+        "busy_accepted_without_move": 1,
+        "busy_confirmed_second": 11,
+        "busy_fresh_read": 19,
+        "busy_inside": 11,
+        "busy_not_taken": 7,
+        "busy_offer": 19,
+        "busy_second_motion": 11,
+        "decline_inside": 0,
+        "decline_offer": 0,
+        "decline_second_motion": 0,
+        "distinct_after": 19,
+        "immediate_inside": 13,
+        "immediate_second_motion": 13,
+        "indistinguishable_before": 19,
+        "no_slot_accepted_without_move": 1,
+        "no_slot_confirmed_second": 11,
+        "no_slot_fresh_read": 19,
+        "no_slot_inside": 11,
+        "no_slot_not_taken": 7,
+        "no_slot_offer": 19,
+        "no_slot_second_motion": 11,
+        "normal_recovered": 24
+      },
+      "screens": {
+        "screen_100": [
+          275,
+          261
+        ],
+        "screen_99": [
+          275,
+          261
+        ],
+        "two_screens_99": [
+          275,
+          261
+        ]
+      }
+    }
+  },
+  "full_acceptance": "NOT_RUN",
+  "holds": [
+    "unseen local common offset",
+    "missing provenance",
+    "unchecked transfer",
+    "unresolved original R103 standard choice",
+    "physical actuator and physiological calibration",
+    "multi-host restore"
+  ],
+  "p02": "unchanged",
+  "release": false,
+  "stationary_reference_only": true
+}
