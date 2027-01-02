@@ -1,0 +1,601 @@
+{
+  "audit": "review_13",
+  "baseline": "link_03",
+  "batch": "link_04",
+  "body": {
+    "baseline": {
+      "actions": [
+        35,
+        104
+      ],
+      "cap_mJ": null,
+      "choice": null,
+      "external_test_mJ": 0,
+      "inside": true,
+      "mm": 275,
+      "paid": 4,
+      "proposed": null,
+      "second_debit_mJ": 56
+    },
+    "busy": {
+      "actions": [
+        35
+      ],
+      "cap_mJ": null,
+      "choice": null,
+      "external_test_mJ": 0,
+      "inside": false,
+      "mm": 261,
+      "paid": 3,
+      "proposed": null,
+      "second_debit_mJ": 0
+    },
+    "cal_changed": {
+      "actions": [
+        35,
+        104
+      ],
+      "cap_mJ": 48,
+      "choice": "quarantine",
+      "external_test_mJ": 19,
+      "inside": true,
+      "mm": 272,
+      "paid": 4,
+      "proposed": 12,
+      "second_debit_mJ": 44
+    },
+    "cal_mismatch": {
+      "actions": [
+        35,
+        104
+      ],
+      "cap_mJ": 48,
+      "choice": "keep",
+      "external_test_mJ": 11,
+      "inside": false,
+      "mm": 282,
+      "paid": 4,
+      "proposed": 12,
+      "second_debit_mJ": 84
+    },
+    "cal_same": {
+      "actions": [
+        35,
+        104
+      ],
+      "cap_mJ": 48,
+      "choice": "keep",
+      "external_test_mJ": 11,
+      "inside": true,
+      "mm": 273,
+      "paid": 4,
+      "proposed": 12,
+      "second_debit_mJ": 48
+    },
+    "cal_withdraw": {
+      "actions": [
+        35
+      ],
+      "cap_mJ": 48,
+      "choice": null,
+      "external_test_mJ": 0,
+      "inside": false,
+      "mm": 261,
+      "paid": 2,
+      "proposed": null,
+      "second_debit_mJ": 0
+    },
+    "full": {
+      "actions": [
+        35,
+        104
+      ],
+      "cap_mJ": 80,
+      "choice": "full",
+      "external_test_mJ": 0,
+      "inside": true,
+      "mm": 275,
+      "paid": 4,
+      "proposed": 14,
+      "second_debit_mJ": 56
+    },
+    "pause": {
+      "actions": [
+        35
+      ],
+      "cap_mJ": 36,
+      "choice": "defer",
+      "external_test_mJ": 0,
+      "inside": false,
+      "mm": 261,
+      "paid": 3,
+      "proposed": null,
+      "second_debit_mJ": 0
+    },
+    "short": {
+      "actions": [
+        35,
+        104
+      ],
+      "cap_mJ": 48,
+      "choice": "shorter",
+      "external_test_mJ": 0,
+      "inside": true,
+      "mm": 273,
+      "paid": 4,
+      "proposed": 12,
+      "second_debit_mJ": 48
+    },
+    "surface": {
+      "actions": [
+        35,
+        104
+      ],
+      "cap_mJ": 48,
+      "choice": "shorter",
+      "external_test_mJ": 0,
+      "inside": false,
+      "mm": 282,
+      "paid": 4,
+      "proposed": 12,
+      "second_debit_mJ": 84
+    },
+    "withdraw": {
+      "actions": [
+        35
+      ],
+      "cap_mJ": 80,
+      "choice": null,
+      "external_test_mJ": 0,
+      "inside": false,
+      "mm": 261,
+      "paid": 2,
+      "proposed": null,
+      "second_debit_mJ": 0
+    },
+    "withdraw_after": {
+      "actions": [
+        35,
+        104
+      ],
+      "cap_mJ": 80,
+      "choice": "full",
+      "external_test_mJ": 0,
+      "inside": true,
+      "mm": 275,
+      "paid": 3,
+      "proposed": 14,
+      "second_debit_mJ": 56
+    }
+  },
+  "coherent": {
+    "after_mJ": [
+      0,
+      0,
+      0
+    ],
+    "archived_cuts": 12,
+    "before_mJ": [
+      56,
+      64,
+      64
+    ],
+    "exercises": 192,
+    "missing_stopped": 3,
+    "ordinary_matched": true,
+    "same_host": true
+  },
+  "date": "2027-01-02",
+  "edge": {
+    "anchored_fault": {
+      "corrected": 0,
+      "credits_spent": 500,
+      "edge mismatch": 42,
+      "executed": 0,
+      "harm": 0,
+      "missed": 9,
+      "no credit": 29,
+      "no invitation": 8
+    },
+    "anchored_motion": {
+      "corrected": 27,
+      "credits_spent": 500,
+      "executed": 27,
+      "harm": 0,
+      "missed": 44,
+      "no credit": 29,
+      "no invitation": 8,
+      "provisional only": 42
+    },
+    "mix_bias": {
+      "corrected": 0,
+      "credits_spent": 458,
+      "executed": 0,
+      "harm": 0,
+      "missed": 9,
+      "no invitation": 8,
+      "reverse mismatch": 71
+    },
+    "mix_fault": {
+      "corrected": 0,
+      "credits_spent": 458,
+      "edge mismatch": 71,
+      "executed": 0,
+      "harm": 0,
+      "missed": 9,
+      "no invitation": 8
+    },
+    "mix_motion": {
+      "corrected": 48,
+      "credits_spent": 458,
+      "executed": 48,
+      "harm": 0,
+      "missed": 23,
+      "no invitation": 8,
+      "provisional only": 71
+    },
+    "mix_noise": {
+      "corrected": 48,
+      "credits_spent": 458,
+      "executed": 48,
+      "harm": 0,
+      "missed": 23,
+      "no invitation": 8,
+      "provisional only": 71
+    },
+    "mix_shared": {
+      "corrected": 0,
+      "credits_spent": 458,
+      "executed": 54,
+      "harm": 53,
+      "missed": 9,
+      "no invitation": 8,
+      "provisional only": 71
+    },
+    "shared_datum": {
+      "corrected": 0,
+      "credits_spent": 500,
+      "executed": 31,
+      "harm": 31,
+      "missed": 9,
+      "no credit": 29,
+      "no invitation": 8,
+      "provisional only": 42
+    }
+  },
+  "engineering": "PASS_WITH_SCOPE",
+  "evidence": "VERIFIED_OFFLINE",
+  "failures": [
+    "simultaneous shift of all references",
+    "unrepresentative coupon",
+    "missed physical corrections"
+  ],
+  "full_acceptance": "NOT_RUN",
+  "gates_open": 20,
+  "interfaces": {
+    "authored_tiles": 2,
+    "choice_with_pulse": [
+      "rest",
+      "rest",
+      "idle",
+      "idle",
+      "idle",
+      "explore"
+    ],
+    "choice_without_pulse": [
+      "explore",
+      "explore",
+      "idle",
+      "explore",
+      "explore",
+      "explore"
+    ],
+    "corrections": [
+      "old_revision",
+      "new_reading"
+    ],
+    "corrections_after_exit": [],
+    "followup": [
+      {
+        "adopted_at": 106,
+        "delta_mm": 0,
+        "readings": 1
+      },
+      {
+        "adopted_at": 106,
+        "delta_mm": 9,
+        "readings": 1
+      },
+      {
+        "adopted_at": 111,
+        "delta_mm": 9,
+        "readings": 0
+      },
+      {
+        "outcome": "not observed"
+      }
+    ],
+    "form_window": 99,
+    "forms": [
+      "M",
+      "Q",
+      "S"
+    ],
+    "memory": {
+      "A_hypothesis": 24,
+      "B_hypothesis": 3,
+      "B_none": 11,
+      "B_partial": 10
+    },
+    "pad_stop": 300,
+    "subsequent_read": 101,
+    "wake": 98
+  },
+  "invitations": {
+    "conditions": {
+      "after_commit": {
+        "accepted": 12,
+        "move": 11,
+        "proposed": 19,
+        "read": 19,
+        "trials": 19,
+        "verified_after_move": 0
+      },
+      "after_offer": {
+        "accepted": 12,
+        "move": 0,
+        "proposed": 19,
+        "read": 19,
+        "trials": 19,
+        "verified_after_move": 0
+      },
+      "before_offer": {
+        "accepted": 0,
+        "move": 0,
+        "proposed": 0,
+        "read": 19,
+        "trials": 19,
+        "verified_after_move": 0
+      },
+      "before_share": {
+        "accepted": 0,
+        "move": 0,
+        "proposed": 0,
+        "read": 0,
+        "trials": 19,
+        "verified_after_move": 0
+      },
+      "busy": {
+        "accepted": 12,
+        "move": 11,
+        "proposed": 19,
+        "read": 19,
+        "trials": 19,
+        "verified_after_move": 11
+      },
+      "conflict": {
+        "accepted": 0,
+        "move": 0,
+        "proposed": 0,
+        "read": 0,
+        "trials": 19,
+        "verified_after_move": 0
+      },
+      "decline": {
+        "accepted": 0,
+        "move": 0,
+        "proposed": 0,
+        "read": 0,
+        "trials": 19,
+        "verified_after_move": 0
+      },
+      "decline_late": {
+        "accepted": 0,
+        "move": 0,
+        "proposed": 0,
+        "read": 0,
+        "trials": 19,
+        "verified_after_move": 0
+      },
+      "delayed": {
+        "accepted": 0,
+        "move": 0,
+        "proposed": 0,
+        "read": 19,
+        "trials": 19,
+        "verified_after_move": 0
+      },
+      "new": {
+        "accepted": 16,
+        "move": 11,
+        "proposed": 19,
+        "read": 19,
+        "trials": 19,
+        "verified_after_move": 11
+      },
+      "no_slot": {
+        "accepted": 12,
+        "move": 11,
+        "proposed": 19,
+        "read": 19,
+        "trials": 19,
+        "verified_after_move": 11
+      },
+      "opt_out": {
+        "accepted": 0,
+        "move": 0,
+        "proposed": 0,
+        "read": 0,
+        "trials": 19,
+        "verified_after_move": 0
+      },
+      "pause": {
+        "accepted": 0,
+        "move": 0,
+        "proposed": 0,
+        "read": 0,
+        "trials": 19,
+        "verified_after_move": 0
+      },
+      "reverse": {
+        "accepted": 0,
+        "move": 0,
+        "proposed": 0,
+        "read": 0,
+        "trials": 19,
+        "verified_after_move": 0
+      },
+      "silent": {
+        "accepted": 0,
+        "move": 0,
+        "proposed": 0,
+        "read": 0,
+        "trials": 19,
+        "verified_after_move": 0
+      },
+      "stale": {
+        "accepted": 0,
+        "move": 0,
+        "proposed": 0,
+        "read": 0,
+        "trials": 19,
+        "verified_after_move": 0
+      }
+    },
+    "interlock_controls": 10,
+    "interrupted_comparisons": 304,
+    "paired": 19,
+    "permutations": 8,
+    "unpaired": 5
+  },
+  "limits": [
+    "anonymous finite fixtures",
+    "no autonomous resident",
+    "no calibrated body",
+    "no distributed commit"
+  ],
+  "max_energy_residual_J": 7.62939453125e-06,
+  "opposed": {
+    "bias": {
+      "acted": 0,
+      "corrected": 0,
+      "credits": 42,
+      "harmed": 0,
+      "missed": 9,
+      "paid": 458,
+      "reasons": {
+        "inconsistent zero": 71,
+        "no opportunity": 8
+      }
+    },
+    "bypass": {
+      "acted": 54,
+      "corrected": 0,
+      "credits": 42,
+      "harmed": 53,
+      "missed": 9,
+      "paid": 458,
+      "reasons": {
+        "equal cost ignore": 79
+      }
+    },
+    "drift": {
+      "acted": 0,
+      "corrected": 0,
+      "credits": 42,
+      "harmed": 0,
+      "missed": 9,
+      "paid": 458,
+      "reasons": {
+        "inconsistent zero": 71,
+        "no opportunity": 8
+      }
+    },
+    "drop": {
+      "acted": 0,
+      "corrected": 0,
+      "credits": 42,
+      "harmed": 0,
+      "missed": 71,
+      "paid": 458,
+      "reasons": {
+        "incomplete pair": 71,
+        "no opportunity": 8
+      }
+    },
+    "movement": {
+      "acted": 48,
+      "corrected": 48,
+      "credits": 42,
+      "harmed": 0,
+      "missed": 23,
+      "paid": 458,
+      "reasons": {
+        "no opportunity": 8,
+        "provisional": 71
+      }
+    },
+    "movement_noise": {
+      "acted": 48,
+      "corrected": 48,
+      "credits": 42,
+      "harmed": 0,
+      "missed": 23,
+      "paid": 458,
+      "reasons": {
+        "no opportunity": 8,
+        "provisional": 71
+      }
+    },
+    "movement_shift": {
+      "acted": 0,
+      "corrected": 0,
+      "credits": 42,
+      "harmed": 0,
+      "missed": 71,
+      "paid": 458,
+      "reasons": {
+        "inconsistent zero": 71,
+        "no opportunity": 8
+      }
+    },
+    "opposed_error": {
+      "acted": 54,
+      "corrected": 0,
+      "credits": 42,
+      "harmed": 53,
+      "missed": 9,
+      "paid": 458,
+      "reasons": {
+        "no opportunity": 8,
+        "provisional": 71
+      }
+    }
+  },
+  "opposite_pairs": 47,
+  "other_host": "NOT_RUN",
+  "p02": "unchanged",
+  "social_retest": {
+    "after_move": 0,
+    "after_read": 0,
+    "completed_before_exit": 11,
+    "fresh_motion": 11,
+    "separate_checkpoint": 19,
+    "was_moved": 11,
+    "was_read": 19
+  },
+  "topic": {
+    "abandoned": 1,
+    "created": 3,
+    "followed": 2,
+    "independent_decisions": false,
+    "not_created_if_unwilling": 0,
+    "readings": [
+      "uncertain",
+      "uncertain",
+      "uncertain",
+      "uncertain"
+    ],
+    "reserved": 1
+  }
+}
