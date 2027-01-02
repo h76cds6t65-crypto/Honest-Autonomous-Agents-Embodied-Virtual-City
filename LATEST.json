@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "timezone": "Asia/Taipei",
   "branch": "main",
   "read_first": [
@@ -11,17 +11,17 @@
     "RESUME.md",
     "docs/RESEARCH_GUIDE.md"
   ],
-  "verified_public_snapshot": "897cade10f032519f18582c6c7b607ec4a7c84b5",
+  "verified_public_snapshot": "ec6907ed25d0c89d7bf3a2f5a84be84021e79617",
   "source_main": "c459312b1f2ca64feec93f742202bd1b35b9d69c",
   "download_m14": "5894b612da898a1084aee7c3230f44c2f20bdae8",
-  "last_verified_scope": "Review 13 only. Source reconciliation and same-host replay verified. Late withdrawal, checkpoint completeness and detached work receipts failed. No deployment.",
+  "last_verified_scope": "Link 04 local counterfactuals only. Limited recovery and consent tests passed. Shared sensor shift and unrepresentative material samples still fail. No deployment.",
   "research_baseline": "v2.37",
   "C32_14": "FAIL",
   "Q": "v49/organs/v06",
   "M": "v14 + A04 candidates",
   "room_last_restorable": "v0.6",
   "room_in_progress": "v0.7 REPORTED_UNVERIFIED",
-  "next": "審查 13 建議先完善框架。下一輪首題為「同一邀請中斷後安全續接」。配對原 19 組及另列 5 組，先驗撤回與延遲提議在重開前後的順序、過期權限及缺件停止。再將物件版本、動作回執和身體代價放在同一還原點，驗證不能多動或重扣。保留新同意後可自願重看的正對照。之後續作來源獨立性盲測與未知材料。",
+  "next": "首個未驗項是同一物件換材質後，如何在第一次超出預估前識別試片不具代表性。保留同材質、換材質、試片失配、無試片及本人放棄，分帳記錄試探和實際行動的代價。接著檢查固定刻度也受共同偏差時有哪些額外證據。維持 ±4 mm、九個動作窗和 500 點額度，分報誤推、漏修和拒用。",
   "public_restore": "RESTORE_VERIFIED",
   "project_complete": false,
   "cleanup_authorized": false,
@@ -286,7 +286,7 @@
       "deployed": false
     },
     "cleanup_this_round": 0,
-    "next": "審查 13 建議先完善框架。下一輪首題為「同一邀請中斷後安全續接」。配對原 19 組及另列 5 組，先驗撤回與延遲提議在重開前後的順序、過期權限及缺件停止。再將物件版本、動作回執和身體代價放在同一還原點，驗證不能多動或重扣。保留新同意後可自願重看的正對照。之後續作來源獨立性盲測與未知材料。",
+    "next": "首個未驗項是同一物件換材質後，如何在第一次超出預估前識別試片不具代表性。保留同材質、換材質、試片失配、無試片及本人放棄，分帳記錄試探和實際行動的代價。接著檢查固定刻度也受共同偏差時有哪些額外證據。維持 ±4 mm、九個動作窗和 500 點額度，分報誤推、漏修和拒用。",
     "arm_evidence": "validation/20261230-recheck/README.md",
     "arm_commit": "0f455d984a021633a2c14886871664e32970bdce",
     "qs_evidence": "78817c5d6371ddad950574d5169c746a92de3bb7",
@@ -1492,7 +1492,7 @@
       "next": "第一個未驗項是誤信情境後能否自行暫緩、重新觀察、修正私人解釋並改變下次選擇。04 的 60 個留出樣本在提示互換後判錯 40 個，另 20 個保留不確定。保留同一批輸入，對照正確、錯誤與缺少提示，驗證撤權後不能重看，無法確認時可以不做。"
     },
     "license_as_of": "2027-01-01",
-    "latest_offline_comparison": "link_03",
+    "latest_offline_comparison": "link_04",
     "latest_offline_review": "framework_review_13"
   },
   "previous_20261221_sleeve": {
@@ -2505,5 +2505,53 @@
     "previous_next": "先做讀頭獨立性盲測。保留 82 個起點、79 組配對與 53 次誤推。將失效來源、偏差量和相位對判斷端保密，加入 15 mm 重複標記和跨時漂移。比較拒用、獲准重看及放棄，同報漏修、誤推、觀察成本和原九窗期限。若可見資料完全相同，保留未知。",
     "previous_verified_scope": "Link 03. Localized offline comparisons only. Increment read back and replayed on one host. Common offset FAIL. No deployment.",
     "previous_public_snapshot": "860a6542ca8a05d8c5d650da173c44e3b6e436b9"
+  },
+  "link_04": {
+    "date": "2027-01-02",
+    "public_commit": "ec6907ed25d0c89d7bf3a2f5a84be84021e79617",
+    "readme": "validation/20270102-link04/README.md",
+    "results": "validation/20270102-link04/results.json",
+    "public_results_sha256": "6f28ef48852e0636598348fca4cc7e39ccaf57b83f7c63a0b3e8b1a65adb51b6",
+    "evidence": "VERIFIED_OFFLINE",
+    "acceptance": "PASS_WITH_SCOPE",
+    "baseline": "link_03",
+    "audit": "framework_review_13",
+    "preserved_requirements": 170,
+    "partial": [
+      "R-003",
+      "R-074",
+      "R-138",
+      "R-142",
+      "R-161",
+      "R-167"
+    ],
+    "gates_open": 20,
+    "full_acceptance": "NOT_RUN",
+    "observer_pairs": 19,
+    "replayed_branches": 304,
+    "after_withdrawal": {
+      "read": 0,
+      "moved": 0
+    },
+    "fresh_invitation": {
+      "read": 19,
+      "accepted": 16,
+      "moved": 11
+    },
+    "missing_receipt_stops": 3,
+    "additional_debits_mJ": [
+      0,
+      0,
+      0
+    ],
+    "missed_motion": 23,
+    "shared_error_harms": 53,
+    "test_sample_mismatch_mm": 282,
+    "restore": "RESTORE_VERIFIED",
+    "other_host": "NOT_RUN",
+    "deployed": false,
+    "previous_next": "審查 13 建議先完善框架。下一輪首題為「同一邀請中斷後安全續接」。配對原 19 組及另列 5 組，先驗撤回與延遲提議在重開前後的順序、過期權限及缺件停止。再將物件版本、動作回執和身體代價放在同一還原點，驗證不能多動或重扣。保留新同意後可自願重看的正對照。之後續作來源獨立性盲測與未知材料。",
+    "previous_verified_scope": "Review 13 only. Source reconciliation and same-host replay verified. Late withdrawal, checkpoint completeness and detached work receipts failed. No deployment.",
+    "previous_public_snapshot": "897cade10f032519f18582c6c7b607ec4a7c84b5"
   }
 }
